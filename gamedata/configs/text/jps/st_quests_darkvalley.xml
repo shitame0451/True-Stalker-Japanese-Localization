@@ -1,0 +1,330 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="val_monster_factory_quest">
+		<text>工場の怪異</text>
+	</string>
+	<string id="val_monster_factory_quest_follow_the_bandit_desertir_name">
+		<text>トゥルフリャイについていく</text>
+	</string>
+	<string id="val_monster_factory_quest_follow_the_bandit_desertir_text">
+		<text>トゥルフリャイについて待ち合わせ場所へ向かおう。</text>
+	</string>
+	<string id="val_monster_factory_quest_follow_the_bandit_desertir_two_name">
+		<text>時間ができたらトゥルフリャイに会う</text>
+	</string>
+	<string id="val_monster_factory_quest_follow_the_bandit_desertir_two_text">
+		<text>工場で妙なことが起きてるらしい。トゥルフリャイにそう聞いて、一緒に様子を見に行く約束をした。</text>
+	</string>
+	<string id="val_monster_factory_quest_follow_the_squad_name">
+		<text>部隊についていく</text>
+	</string>
+	<string id="val_monster_factory_quest_follow_the_squad_text">
+		<text>部隊と一緒に工場へ行き、何があったのか確かめよう。</text>
+	</string>
+	<string id="val_monster_factory_quest_inspect_factory_name">
+		<text>建物内の調査</text>
+	</string>
+	<string id="val_monster_factory_quest_inspect_factory_text">
+		<text>工場で妙なことが起きてる。建物の中を調べよう。</text>
+	</string>
+	<string id="val_monster_factory_quest_kill_monster_name">
+		<text>化け物を始末する</text>
+	</string>
+	<string id="val_monster_factory_quest_kill_monster_text">
+		<text>工場に厄介な化け物がいた。始末しないと。</text>
+	</string>
+	<string id="val_monster_factory_quest_kill_speak_bandit_desertir_name">
+		<text>トゥルフリャイと話す</text>
+	</string>
+	<string id="val_monster_factory_quest_kill_speak_bandit_desertir_text">
+		<text>あんな激しい戦いは初めてだった…報酬を受け取りに行こう。</text>
+	</string>
+	<string id="val_case_with_stones">
+		<text>石の入ったケース</text>
+	</string>
+	<string id="val_case_with_stones_speak_leader_name">
+		<text>バンディットのリーダーのところへ戻る</text>
+	</string>
+	<string id="val_case_with_stones_speak_leader_text">
+		<text>またしくじったらしい。ケースの中身はアーティファクトどころか、ただの石ころだ！今さらバンディットのボスに会って何になるか分からないが、ほかに手がない。</text>
+	</string>
+	<string id="val_restore_justice">
+		<text>仕組まれた取引</text>
+	</string>
+	<string id="val_restore_justice_name">
+		<text>トレーダーのアーティファクトを取り戻す</text>
+	</string>
+	<string id="val_restore_justice_text">
+		<text>くそっ。あのモンゴルのクズについては、トゥルフリャイの言うとおりだった。しばらくダークバレーに残って、何か考えよう。</text>
+	</string>
+	<string id="val_job_in_the_darkvalley">
+		<text>ダークバレーでの仕事</text>
+	</string>
+	<string id="val_job_in_the_darkvalley_speak_bandit_desertir_name">
+		<text>トゥルフリャイに仕事をもらいに行く</text>
+	</string>
+	<string id="val_job_in_the_darkvalley_speak_bandit_desertir_text">
+		<text>トゥルフリャイから仕事を持ちかけられた。今の状況なら、引き受けるのがよさそうだ。</text>
+	</string>
+	<string id="val_task_farm">
+		<text>作業班の仕事</text>
+	</string>
+	<string id="val_task_farm_search_stalkers_name">
+		<text>放棄された豚舎にあるストーカーの野営地へ向かう</text>
+	</string>
+	<string id="val_task_farm_search_stalkers_text">
+		<text>ダークバレー周辺のどこかに、ラボX18への別の入口があるらしい。見つけないと。放棄された豚舎のストーカーたちが何か知っているかもしれない。</text>
+	</string>
+	<string id="val_task_farm_speak_first_name">
+		<text>ストーカーと話す</text>
+	</string>
+	<string id="val_task_farm_speak_first_text">
+		<text>ストーカーから何か提案があるらしい。話を聞こう。</text>
+	</string>
+	<string id="val_task_farm_searh_money_name">
+		<text>金を用意する</text>
+	</string>
+	<string id="val_task_farm_searh_money_text">
+		<text>金を持ってこなきゃストーカーたちは話をしてくれない。要求は1500ルーブルだ。</text>
+	</string>
+	<string id="val_task_farm_speak_quest_stalker_name">
+		<text>クラムジーと話す</text>
+	</string>
+	<string id="val_task_farm_speak_quest_stalker_text">
+		<text>クラムジーなら、欲しい情報を持ってるかもしれない。</text>
+	</string>
+	<string id="val_task_farm_searh_artefact_name">
+		<text>「フォールト」アノマリーフィールドへアーティファクトを取りに行く</text>
+	</string>
+	<string id="val_task_farm_searh_artefact_text">
+		<text>アーティファクトを手に入れれば、クラムジーがラボX18への隠し入口を教えてくれる。</text>
+	</string>
+	<string id="val_task_farm_follow_artefact_name">
+		<text>アーティファクトに「追いつく」</text>
+	</string>
+	<string id="val_task_farm_follow_artefact_text">
+		<text>あれはなんだ？近づくたびにアーティファクトがどこかに移動する…追いかけてみよう。</text>
+	</string>
+	<string id="val_task_farm_check_house_name">
+		<text>アーティファクトをつかむ</text>
+	</string>
+	<string id="val_task_farm_check_house_text">
+		<text>アーティファクトとの距離がだんだん縮まってきた。つかむなら今だ…</text>
+	</string>
+	<string id="val_task_farm_kill_boss_name">
+		<text>化け物を始末する</text>
+	</string>
+	<string id="val_task_farm_kill_boss_text">
+		<text>誰か、それとも何かが、俺を生かして帰す気はないらしい…</text>
+	</string>
+	<string id="val_task_farm_take_artefact_name">
+		<text>アーティファクトを拾う</text>
+	</string>
+	<string id="val_task_farm_take_artefact_text">
+		<text>うう、くそっ…何だったんだ？どれくらいたった？頭が割れそうだ…でもアーティファクトが動かなくなってよかった。</text>
+	</string>
+	<string id="val_task_farm_speak_quest_stalker_final_name">
+		<text>クラムジーにアーティファクトを渡す</text>
+	</string>
+	<string id="val_task_farm_speak_quest_stalker_final_text">
+		<text>妙な目に遭った…話したって誰も信じないだろうな。あのストーカーにアーティファクトを届けよう。</text>
+	</string>
+	<string id="val_task_farm_check_spot_name">
+		<text>隠し入口へ向かう</text>
+	</string>
+	<string id="val_task_farm_check_spot_text">
+		<text>クラムジーから研究所への隠し入口を教えてもらった。現地を調べてから報酬を取りに行こう。</text>
+	</string>
+	<string id="val_task_farm_alarm_call_name">
+		<text>バンディットの野営地へ戻る</text>
+	</string>
+	<string id="val_task_farm_alarm_call_text">
+		<text>トゥルフリャイから今すぐ野営地に来いと連絡があった。何か大事な話があるに違いない…</text>
+	</string>
+	<string id="val_task_farm_speak_scientist_name">
+		<text>科学者に会う</text>
+	</string>
+	<string id="val_task_farm_speak_scientist_text">
+		<text>科学者から薬を受け取り、金を渡してくれとトゥルフリャイに頼まれた。バンディットの拠点で隠し物資を盗む計画に使うそうだ。</text>
+	</string>
+	<string id="val_scientist_task">
+		<text>エレクトロのスキャナー</text>
+	</string>
+	<string id="val_scientist_task_set_scaner_name">
+		<text>アノマリーにスキャナーを設置する</text>
+	</string>
+	<string id="val_scientist_task_set_scaner_text">
+		<text>アノマリーにスキャナーを設置するのを手伝ってほしいと、科学者に頼まれた。</text>
+	</string>
+	<string id="val_scientist_task_scaner_place_compl_name">
+		<text>科学者と話す</text>
+	</string>
+	<string id="val_scientist_task_scaner_place_compl_text">
+		<text>スキャナーは置いてきた。科学者のところへ行こう。</text>
+	</string>
+	<string id="val_treasure_task">
+		<text>フリーダムの隠し物</text>
+	</string>
+	<string id="val_treasure_task_start_robbery_name">
+		<text>バンディットの拠点へ向かう</text>
+	</string>
+	<string id="val_treasure_task_start_robbery_text">
+		<text>さあ始めよう。バンディットの拠点へ行って、炊事場の飯に粉を混ぜる。</text>
+	</string>
+	<string id="val_treasure_task_come_back_speak_name">
+		<text>トゥルフリャイのところへ戻る</text>
+	</string>
+	<string id="val_treasure_task_come_back_speak_text">
+		<text>炊事場の飯に粉を混ぜた。数時間もすれば効いて、フリーダムの隠し物資をごっそり頂けるだろう。今はトゥルフリャイに戻って、うまくいったと伝えよう。</text>
+	</string>
+	<string id="val_treasure_task_wait_message_name">
+		<text>トゥルフリャイからの連絡を待つ</text>
+	</string>
+	<string id="val_treasure_task_wait_message_text">
+		<text>手が必要になったらトゥルフリャイから連絡が来る。それまでは研究所の入口の件を片付けよう。</text>
+	</string>
+	<string id="val_treasure_task_all_ready_name">
+		<text>集合場所へ向かう</text>
+	</string>
+	<string id="val_treasure_task_all_ready_text">
+		<text>どうやら作戦を始める準備が整ったらしい。トゥルフリャイの仲間と合流しよう。</text>
+	</string>
+	<string id="val_treasure_task_follow_squad_name">
+		<text>バンディットについていく</text>
+	</string>
+	<string id="val_treasure_task_follow_squad_text">
+		<text>トレーダーのケースを取り戻して、隠し場所に何があるのか確かめよう。</text>
+	</string>
+	<string id="val_labx18_boom">
+		<text>隠し入口</text>
+	</string>
+	<string id="val_labx18_boom_go_start_name">
+		<text>研究所の入口を爆破する</text>
+	</string>
+	<string id="val_labx18_boom_go_start_text">
+		<text>研究所へのもう一つの入口をふさいでくれと、トゥルフリャイに頼まれた。</text>
+	</string>
+	<string id="val_treasure_task_search_trader_case_name">
+		<text>トレーダーのケースを探す</text>
+	</string>
+	<string id="val_treasure_task_search_trader_case_text">
+		<text>バンディットが隠し場所の入口を何とかしている間、トレーダーのアーティファクトを探そう。</text>
+	</string>
+	<string id="val_treasure_task_start_robbery_squad_name">
+		<text>部隊のところへ戻る</text>
+	</string>
+	<string id="val_treasure_task_start_robbery_squad_text">
+		<text>バンディットたちのところへ戻ろう。もう隠し場所に入れるようになってるはずだ。</text>
+	</string>
+	<string id="val_bandits_base_passage_task">
+		<text>目的のために</text>
+	</string>
+	<string id="val_bandits_base_passage_task_name">
+		<text>バンディットへの通行料を用意する</text>
+	</string>
+	<string id="val_bandits_base_passage_task_text">
+		<text>バンディットの拠点に入ってクラッチのアーティファクトを取り戻すには、抗放射線薬10個か4000ルーブルを通行料として持っていく必要がある。いざとなれば、放射線を取り除くアーティファクトでもいい。</text>
+	</string>
+	<string id="val_prison_task">
+		<text>バンディットの巣窟</text>
+	</string>
+	<string id="val_prison_task_start_name">
+		<text>助けを求める声に応じる</text>
+	</string>
+	<string id="val_prison_task_start_text">
+		<text>バンディットの拠点の地下室から、ストーカーが助けを求めてきた。捕まっているんだろう。くそっ、前にもこんなことがあったな…どうすれば助けられるか聞いてみよう。</text>
+	</string>
+	<string id="val_prison_task_wait_need_moment_name">
+		<text>機会をうかがう</text>
+	</string>
+	<string id="val_prison_task_wait_need_moment_text">
+		<text>ミュートをバンディットの牢から逃がせる機会を待とう。仕事があれば、あのクズどもの下で働いてみるか。</text>
+	</string>
+	<string id="val_prison_task_help_go_name">
+		<text>ストーカーを救い出す</text>
+	</string>
+	<string id="val_prison_task_help_go_text">
+		<text>俺が離れてる間に薬が効いて、バンディットはもう寝てるはずだ。そう願うしかない。今のうちにストーカーを牢から出せるか、やってみよう。</text>
+	</string>
+	<string id="val_prison_task_open_door_name">
+		<text>牢を開ける</text>
+	</string>
+	<string id="val_prison_task_open_door_text">
+		<text>牢を開けてストーカーを出そう。扉を操作するパネルは、牢の近くの壁にある。</text>
+	</string>
+	<string id="val_stalker_technic_task">
+		<text>無線愛好家</text>
+	</string>
+	<string id="val_stalker_technic_task_start_name">
+		<text>照明器具とラジオを探す</text>
+	</string>
+	<string id="val_stalker_technic_task_start_text">
+		<text>豚舎の妙な奴に、研究所の入口近くの車庫で電気照明とラジオを探してくれと頼まれた。報酬は弾むとのことだ。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_name">
+		<text>ハープーンに照明器具とラジオを渡す</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_text">
+		<text>あの無線好きに頼まれたものは全部そろった。届けに行こう。</text>
+	</string>
+	<string id="val_stalker_technic_task_wait_name">
+		<text>ハープーンからの連絡を待つ</text>
+	</string>
+	<string id="val_stalker_technic_task_wait_text">
+		<text>地元の無線好きは、用事が片付いたらまた仕事を頼むそうだ。連絡を待とう。</text>
+	</string>
+	<string id="val_stalker_technic_task_sos_name">
+		<text>SOS信号に応じる</text>
+	</string>
+	<string id="val_stalker_technic_task_sos_text">
+		<text>豚舎にいるストーカーの一人、マグからSOSが入った。現地へ行って何があったか確かめよう。</text>
+	</string>
+	<string id="val_stalker_technic_task_kill_zombie_name">
+		<text>ゾンビを倒す</text>
+	</string>
+	<string id="val_stalker_technic_task_kill_zombie_text">
+		<text>豚舎のストーカーが全員ゾンビ化した。たぶんハープーンの仕業だ。連中をおとなしくさせて、この先どうするか考えよう。</text>
+	</string>
+	<string id="val_stalker_technic_task_check_farm_name">
+		<text>何が起きたか調べる</text>
+	</string>
+	<string id="val_stalker_technic_task_check_farm_text">
+		<text>豚舎をくまなく調べて、ストーカーたちがゾンビ化した原因を探ろう。もう間違いない。ハープーンの仕業だ。</text>
+	</string>
+	<string id="val_stalker_technic_task_kill_sniper_name">
+		<text>スナイパーを倒す</text>
+	</string>
+	<string id="val_stalker_technic_task_kill_sniper_text">
+		<text>正体不明の奴に襲われた。何者か確かめるには、倒すしかない。</text>
+	</string>
+	<string id="val_stalker_technic_task_check_sniper_name">
+		<text>スナイパーの持ち物を調べる</text>
+	</string>
+	<string id="val_stalker_technic_task_check_sniper_text">
+		<text>襲ってきた奴は死んだ。持ち物を調べれば、俺が狙われた理由が分かるかもしれない。</text>
+	</string>
+	<string id="val_stalker_technic_task_solution_name">
+		<text>依頼主と決着をつける</text>
+	</string>
+	<string id="val_stalker_technic_task_solution_text">
+		<text>傭兵ピューマのPDAに、依頼主とのやり取りが一部残っていた。仕事が済んだらガソリンスタンドで落ち合うつもりだったらしい。そこへ行って、依頼主と差しで話をつけよう。</text>
+	</string>
+	<string id="val_stalker_technic_task_kill_name">
+		<text>ハープーンを倒す</text>
+	</string>
+	<string id="val_stalker_technic_task_kill_text">
+		<text>穏便に話をつけることはできなかった。もう手荒な方法しか残っていない。</text>
+	</string>
+	<string id="val_stalker_technic_task_check_corp_name">
+		<text>ハープーンの持ち物を調べる</text>
+	</string>
+	<string id="val_stalker_technic_task_check_corp_text">
+		<text>ハープーンが自分で起こしたプサイ放射で死ななかったのには訳がある。何か身を守る物を持ってるはずだ。それを取って、プサイ装置を壊そう。</text>
+	</string>
+	<string id="val_stalker_technic_task_destroy_psy_name">
+		<text>プサイ装置を破壊する</text>
+	</string>
+	<string id="val_stalker_technic_task_destroy_psy_text">
+		<text>ハープーンの件は片付いた。もう誰もこの罠にかからないよう、奴が残したものを壊そう。</text>
+	</string>
+</string_table>

@@ -1,0 +1,612 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_yan_actor_check_bunker_territory">
+		<text>俺たちは先に敷地を調べる</text>
+	</string>
+	<string id="st_yan_actor_check_monsters_1">
+		<text>まったく…ここでは随分と\nひどい目に遭ったらしい</text>
+	</string>
+	<string id="st_yan_actor_check_monsters_2">
+		<text>この惨状じゃ 生存者は\n望み薄だな</text>
+	</string>
+	<string id="st_yan_actor_check_scientist_corp_1">
+		<text>科学者の遺体か\nこれで1人目だな</text>
+	</string>
+	<string id="st_yan_actor_check_scientist_corp_2">
+		<text>何がここまで引き裂いたんだ？</text>
+	</string>
+	<string id="st_yan_actor_final_scene_heli_start">
+		<text>急げ 急げ！離陸するぞ</text>
+	</string>
+	<string id="st_yan_actor_kill_aver_1">
+		<text>これ以上\n厄介事は要らない</text>
+	</string>
+	<string id="st_yan_actor_kill_aver_2">
+		<text>あいつには脱出する機会があった\nだが俺たちに協力しなかった</text>
+	</string>
+	<string id="st_yan_actor_kill_aver_3">
+		<text>ああいうクズは\n容赦しない</text>
+	</string>
+	<string id="st_yan_actor_kill_aver_4">
+		<text>よし 基地へ帰るぞ</text>
+	</string>
+	<string id="st_yan_actor_koval_lost">
+		<text>くそっ やっぱり\n厄介事を起こしやがった！</text>
+	</string>
+	<string id="st_yan_actor_koval_start_connect_1">
+		<text>コヴァリ 応答しろ\n機材の件は済んだか？</text>
+	</string>
+	<string id="st_yan_actor_koval_start_connect_2">
+		<text>応答しろ　聞こえるか？</text>
+	</string>
+	<string id="st_yan_actor_psy_talk_1">
+		<text>全部あの装置のせいだ</text>
+	</string>
+	<string id="st_yan_actor_psy_talk_2">
+		<text>ここの職員の半分が\n同じような症状を訴えてた</text>
+	</string>
+	<string id="st_yan_actor_psy_talk_3">
+		<text>さっさと\n停止させるぞ　前進！</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_1">
+		<text>よし みんな 着いたぞ</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_2">
+		<text>ここに\n仮の野営地を置こう</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_3">
+		<text>高台だから\n辺り一帯がよく見える</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_4">
+		<text>スカイ パイロットと残れ</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_5">
+		<text>俺たちが出ている間に\n移動司令部を設営してくれ</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_6">
+		<text>衛星につなげるといいんだが</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_7">
+		<text>そうすればこの一帯の状況を\n俺たちも把握できる</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_8">
+		<text>残りは一緒に\n移動ラボへ向かう</text>
+	</string>
+	<string id="st_yan_actor_start_yantar_task_9">
+		<text>気を抜くな　行くぞ！</text>
+	</string>
+	<string id="st_yan_actor_to_vuslich_condolence_1">
+		<text>契約した時から\n危険は分かってた</text>
+	</string>
+	<string id="st_yan_actor_to_vuslich_condolence_2">
+		<text>たとえ自分たちの最期を\n先に知ってたとしても</text>
+	</string>
+	<string id="st_yan_actor_to_vuslich_condolence_3">
+		<text>あいつらはゾーンに来たはずだ</text>
+	</string>
+	<string id="st_yan_aver_start_fuck_off_1">
+		<text>ちくしょう！放せ！</text>
+	</string>
+	<string id="st_yan_aver_start_fuck_off_2">
+		<text>神様 頼む！</text>
+	</string>
+	<string id="st_yan_aver_start_fuck_off_3">
+		<text>ああ やめろ！</text>
+	</string>
+	<string id="st_yan_aver_start_fuck_off_4">
+		<text>やめろ 近寄るな！</text>
+	</string>
+	<string id="st_yan_aver_start_help_1">
+		<text>助けてくれ！</text>
+	</string>
+	<string id="st_yan_aver_start_help_2">
+		<text>霧の中にいる！</text>
+	</string>
+	<string id="st_yan_aver_start_help_3">
+		<text>そいつを撃て 早く！</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_1">
+		<text>いつからあいつらと組んでたんだ？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_2_1">
+		<text>全部管理できてる\n起動計画も計算もお前が見ただろ</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_2_2">
+		<text>何の害もない\nサハロフは分かってる</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_3_1">
+		<text>よし そうだとしよう</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_3_2">
+		<text>なら 俺たちはここを出よう</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_3_3">
+		<text>装置のことは\nあいつらが何とかすればいい</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_4_1">
+		<text>正気か？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_4_2">
+		<text>牢に入れられるぞ 間抜け　警備に殺されるかもしれない</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_4_3">
+		<text>奴らは俺たちを撃つ機会を\n待ってるんだ！</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_1_phrase_5">
+		<text>分からないよ　もしかしたら…</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_1_1">
+		<text>誰とも組んでない</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_1_2">
+		<text>ストーカーたちが装置を止めたのには理由がある</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_1_3">
+		<text>扉を全部封鎖して\n二度とここに降りるべきじゃなかった</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_1_4">
+		<text>もう一度実験するなんて\nどうしたら思いつくんだ？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_2_1">
+		<text>とぼけるな\n自分の体で感じないのか？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_2_2">
+		<text>移動ラボの職員の半分が\n頭痛を訴えてるんだぞ！</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_2_3">
+		<text>あの脳と関係がないと思うのか？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_3_1">
+		<text>それはだめだ</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_3_2">
+		<text>ほかの仲間はどうする？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_3_3">
+		<text>あいつらと長いこと\nゾーンを調べてきただろ</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_3_4">
+		<text>ここで見殺しにするのか？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_3_5">
+		<text>だめだ　俺は装置を壊してみる</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_4_1">
+		<text>静かにやれば\n捕まらない</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_4_2">
+		<text>それに あと何人か\n手を貸してくれる</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_4_3">
+		<text>なあ 一緒にやるか？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_5_1">
+		<text>しっ　静かに！</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_5_2">
+		<text>誰かいる</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_2_phrase_5_3">
+		<text>隅で物音がしただろ？</text>
+	</string>
+	<string id="st_yan_koval_actor_long_dist_1">
+		<text>隊長 遅れるなよ！</text>
+	</string>
+	<string id="st_yan_koval_actor_long_dist_2">
+		<text>追いついてくれ ボス！どこ行った？</text>
+	</string>
+	<string id="st_yan_koval_actor_long_dist_3">
+		<text>追いついてくれ　何をもたついてる？</text>
+	</string>
+	<string id="st_yan_koval_bye_1">
+		<text>また連絡する</text>
+	</string>
+	<string id="st_yan_koval_bye_2">
+		<text>じゃあな　また会おう</text>
+	</string>
+	<string id="st_yan_koval_bye_3">
+		<text>またな ボス</text>
+	</string>
+	<string id="st_yan_koval_bye_4">
+		<text>何かあったら\n連絡をくれ</text>
+	</string>
+	<string id="st_yan_koval_bye_5">
+		<text>じゃあな　気をつけて</text>
+	</string>
+	<string id="st_yan_koval_can_handle">
+		<text>行ってくれ　俺一人でできる　心配はいらない</text>
+	</string>
+	<string id="st_yan_koval_devices_start">
+		<text>今から機材を設置する　その間 よく見張っててくれ</text>
+	</string>
+	<string id="st_yan_koval_dogs_death">
+		<text>いいところに来た！</text>
+	</string>
+	<string id="st_yan_koval_hello_1">
+		<text>どうした　話してくれ</text>
+	</string>
+	<string id="st_yan_koval_hello_2">
+		<text>聞いてるよ 隊長</text>
+	</string>
+	<string id="st_yan_koval_hello_3">
+		<text>何か用か 隊長？</text>
+	</string>
+	<string id="st_yan_koval_hello_4">
+		<text>どうも</text>
+	</string>
+	<string id="st_yan_koval_hello_5">
+		<text>何か用か？</text>
+	</string>
+	<string id="st_yan_koval_sorry">
+		<text>機嫌を直してくれ 隊長\n二度とこんなことはしない</text>
+	</string>
+	<string id="st_yan_vuslich_actor_go_off_switcher">
+		<text>隊長 上へ行ってくれ　援護する　大勢いるから急いでくれ！</text>
+	</string>
+	<string id="st_yan_vuslich_actor_kill_aver">
+		<text>隊長 なぜだ？そのままヤンターをさまよわせればよかったんだ　ここで死んだ奴はもう十分多い…</text>
+	</string>
+	<string id="st_yan_vuslich_actor_switcher_compl">
+		<text>大丈夫か 隊長？もう少しでおしまいだった　よく間に合ったな</text>
+	</string>
+	<string id="st_yan_vuslich_bye_1">
+		<text>じゃあな　また会おう</text>
+	</string>
+	<string id="st_yan_vuslich_bye_2">
+		<text>またな</text>
+	</string>
+	<string id="st_yan_vuslich_bye_3">
+		<text>じゃあな 隊長</text>
+	</string>
+	<string id="st_yan_vuslich_condolence_1">
+		<text>気の毒にな…科学者も 警備員も ストーカーも…みんなここに残る　埋葬してくれる人もいない…</text>
+	</string>
+	<string id="st_yan_vuslich_condolence_2">
+		<text>どっちにしろ悔やまれるよ　こんな馬鹿げたことが原因だったなんて…</text>
+	</string>
+	<string id="st_yan_vuslich_hello_1">
+		<text>よお 隊長！</text>
+	</string>
+	<string id="st_yan_vuslich_hello_2">
+		<text>どうも</text>
+	</string>
+	<string id="st_yan_vuslich_hello_3">
+		<text>会えてうれしいよ！</text>
+	</string>
+	<string id="st_yan_vuslich_psy_talk">
+		<text>隊長 ここは本当に変だ　俺もちょっとふらつく</text>
+	</string>
+	<string id="st_yan_vuslich_see_oddities">
+		<text>隊長 周囲を監視してるんだが 何か見えた気がする　妙なものが…</text>
+	</string>
+	<string id="st_yan_vuslich_see_zombie">
+		<text>隊長 ゾンビだ！</text>
+	</string>
+	<string id="st_yan_vuslich_stop_koval_sleep">
+		<text>おい ストーカーさん！起きろ　仕事の時間だ！</text>
+	</string>
+	<string id="st_yan_xottab_breaking_the_door_final_1">
+		<text>よし 扉が外れた</text>
+	</string>
+	<string id="st_yan_xottab_breaking_the_door_final_2">
+		<text>入れるぞ</text>
+	</string>
+	<string id="st_yan_xottab_breaking_the_door_in_process_1">
+		<text>待ってくれ 隊長\n扉がまだびくともしない</text>
+	</string>
+	<string id="st_yan_xottab_breaking_the_door_in_process_2">
+		<text>急かさないでくれ\nそう簡単じゃない</text>
+	</string>
+	<string id="st_yan_xottab_breaking_the_door_in_process_3">
+		<text>くそ 開かないな\nその間に自分の用を済ませてくれ</text>
+	</string>
+	<string id="st_yan_xottab_breaking_the_door_start">
+		<text>扉は俺が何とかしてみる</text>
+	</string>
+	<string id="st_yan_xottab_bye_1">
+		<text>また連絡する</text>
+	</string>
+	<string id="st_yan_xottab_bye_2">
+		<text>またな</text>
+	</string>
+	<string id="st_yan_xottab_bye_3">
+		<text>じゃあな 隊長</text>
+	</string>
+	<string id="st_yan_xottab_bye_4">
+		<text>指示を待つ</text>
+	</string>
+	<string id="st_yan_xottab_bye_5">
+		<text>用があれば連絡をくれ</text>
+	</string>
+	<string id="st_yan_xottab_hello_1">
+		<text>隊長 会えてうれしいぞ！</text>
+	</string>
+	<string id="st_yan_xottab_hello_2">
+		<text>どうも ボス</text>
+	</string>
+	<string id="st_yan_xottab_hello_3">
+		<text>よう</text>
+	</string>
+	<string id="st_yan_xottab_hello_4">
+		<text>聞こうか 隊長</text>
+	</string>
+	<string id="st_yan_xottab_hello_5">
+		<text>言ってくれ　仕事か？</text>
+	</string>
+	<string id="st_yan_xottab_question_about_bunker">
+		<text>で 移動ラボでは何が起きてる？</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_1_record_1">
+		<text>今日は装置の本格起動に向けた準備の最終日だ</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_1_record_2">
+		<text>稼働させればプサイ活動の研究が進むだろう</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_1_record_3">
+		<text>今や脳の活動は完全に制御下にある</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_1_record_4">
+		<text>脳からの放射は指定区域の外に漏れない</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_1_record_5">
+		<text>出力は自在に調整できる</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_1_record_6">
+		<text>そればかりか 影響を与える標的まで選べる</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_1_record_7">
+		<text>湖の汚らわしいスノークも喜ぶだろう</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_1">
+		<text>投獄されようが撃たれようが もうどうでもいい</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_2">
+		<text>研究所で起きていることを見過ごせない</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_3">
+		<text>すでに半数が頭痛を訴えている</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_4">
+		<text>装置はまだ待機状態なのにだ</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_5">
+		<text>本格的に動かしたら全員おしまいだ</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_6">
+		<text>資料を読んだ　装置を壊して</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_7">
+		<text>脳を萎縮させ 二度と機能できなくする方法を知っている</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_8">
+		<text>大半の人間はあとで俺に感謝するだろう</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_9">
+		<text>面倒を起こさず 制御室の鍵を盗めればいいが</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_record_10">
+		<text>あとは気づかれないよう静かにやる</text>
+	</string>
+	<string id="st_yan_help_message_1">
+		<text>助けてくれ！</text>
+	</string>
+	<string id="st_yan_help_message_2">
+		<text>これが聞こえてる人！</text>
+	</string>
+	<string id="st_yan_help_message_3">
+		<text>［雑音混じりの通信］</text>
+	</string>
+	<string id="st_yan_help_message_3_cc">
+		<text>［雑音混じりの通信］</text>
+	</string>
+	<string id="st_yan_help_message_4">
+		<text>聞こえるか？</text>
+	</string>
+	<string id="st_yan_labx16_task_fly_stalker_record_1">
+		<text>地上の放射能汚染の調査は無事終わった</text>
+	</string>
+	<string id="st_yan_labx16_task_fly_stalker_record_2">
+		<text>放射線レベルは正常だ　心配ないぞ</text>
+	</string>
+	<string id="st_yan_labx16_task_fly_stalker_record_3">
+		<text>あとは格納庫を確認すれ…</text>
+	</string>
+	<string id="st_yan_labx16_task_fly_stalker_record_4_cc">
+		<text>［爆発音］</text>
+	</string>
+	<string id="st_yan_sky_connect_koval_seen_1">
+		<text>ジュラヴリョフ 応答しろ！</text>
+	</string>
+	<string id="st_yan_sky_connect_koval_seen_2">
+		<text>コヴァリの信号を捉えた　工場の裏 アーチアノマリーの近くだ</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_go_check_pda_1">
+		<text>よし プサイ波はほぼゼロだ</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_go_check_pda_2">
+		<text>崩落口はもう安全だ　動いていいぞ！</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_1">
+		<text>ジュラヴリョフ 移動ラボで見つけたデータから分かったことがある</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_2">
+		<text>ストーカーの遺体に近づく方法がある</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_3">
+		<text>ラボX16のメインホールが崩れた所の近くだ</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_4">
+		<text>工場の敷地内の格納庫で 冷却装置を起動してくれ</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_5">
+		<text>そうすれば崩落口のプサイ波が安定し 遺体に近づけるはずだ</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_6">
+		<text>主な発生源は事実上壊れてるのに なぜプサイ波が出てるのかは分からん</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_7">
+		<text>まあ 何でも起こり得る　座標を送るぞ</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_8">
+		<text>それと 以前レフシャってストーカーが冷却装置を調整している</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_9">
+		<text>だから長居はいらない　起動するだけだ</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_10">
+		<text>サハロフのノートPCの図面では ボタンを一つ押すだけだ</text>
+	</string>
+	<string id="st_yan_sky_connect_labx16_first_info_11">
+		<text>じゃあ 気をつけて！</text>
+	</string>
+	<string id="st_yan_sky_first_connect_1">
+		<text>分隊 応答しろ！</text>
+	</string>
+	<string id="st_yan_sky_first_connect_2">
+		<text>衛星との接続を試したが だめだった</text>
+	</string>
+	<string id="st_yan_sky_first_connect_3">
+		<text>連絡は無線だけだ</text>
+	</string>
+	<string id="st_yan_sky_first_connect_4">
+		<text>生存者から基地に信号が届かなかったのも たぶん同じ理由だ　いればだが</text>
+	</string>
+	<string id="st_yan_sky_first_connect_5">
+		<text>ドローンを飛ばした　辺りの動きとアノマリー活動を調べてくれる</text>
+	</string>
+	<string id="st_yan_sky_first_connect_6">
+		<text>ひどい妨害で映像は受け取れない　何かが信号を遮ってる</text>
+	</string>
+	<string id="st_yan_sky_first_connect_7">
+		<text>センサーでは今のところ何もない　変化があれば知らせる</text>
+	</string>
+	<string id="st_yan_sky_first_connect_8">
+		<text>通信終わり</text>
+	</string>
+	<string id="st_yan_sky_connect_someone_alive_1">
+		<text>分隊 応答しろ！</text>
+	</string>
+	<string id="st_yan_sky_connect_someone_alive_2">
+		<text>お前らの北西で弱いPDAの信号を捉えた</text>
+	</string>
+	<string id="st_yan_sky_connect_someone_alive_3">
+		<text>これ以上は分からないが 生きてる奴なのは確かだ！</text>
+	</string>
+	<string id="st_yan_sky_connect_someone_alive_4">
+		<text>おおよその位置を地図に記した</text>
+	</string>
+	<string id="st_yan_sky_connect_more_accurate_pda">
+		<text>ジュラヴリョフ 気をつけろ！信号源が急に動いた　まっすぐそっちへ向かってる！</text>
+	</string>
+	<string id="st_yan_sky_connect_200_pda">
+		<text>目標まで200メートル</text>
+	</string>
+	<string id="st_yan_sky_connect_100_pda">
+		<text>100メートルだ　誰か見えるか？</text>
+	</string>
+	<string id="st_yan_sky_connect_koval_lost_1">
+		<text>野営地にもいない　まだ信号も捉えられない</text>
+	</string>
+	<string id="st_yan_sky_connect_koval_lost_2">
+		<text>何かあれば知らせる</text>
+	</string>
+	<string id="st_yan_collect_info_solo_zombie_record_1">
+		<text>今 工場で何かが爆発した</text>
+	</string>
+	<string id="st_yan_collect_info_solo_zombie_record_2">
+		<text>足元が揺れて バットで頭を殴られたみたいだ</text>
+	</string>
+	<string id="st_yan_collect_info_solo_zombie_record_3">
+		<text>計画に何か関係しているのかもしれない　だが 何がうまくいかなかったんだ？</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_record_1">
+		<text>ロマン・セルゲーエヴィチに 格納庫の放射能汚染を確認するよう言われた</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_record_2">
+		<text>移動ラボの職員が何人か 計数器が振り切れると言っていた</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_record_3">
+		<text>ヴォリノフを連れてきた　最近 装置についてよく質問していたからだ</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_record_4">
+		<text>何にそんなに興味を持ったのか ついでに聞いてみよう</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_record_5">
+		<text>実験を妨害されるかもしれないという サハロフの懸念には根拠があったのか？</text>
+	</string>
+	<string id="yan_labx16_second_task_transiver_record_name">
+		<text>管制室</text>
+	</string>
+	<string id="st_yan_labx16_second_task_transiver_record_1">
+		<text>警備班 緊急事態だ！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_transiver_record_2">
+		<text>今 プロホロフが部屋に飛び込んできて 俺の頭を割りやがった</text>
+	</string>
+	<string id="st_yan_labx16_second_task_transiver_record_3">
+		<text>俺が気絶してる間に 制御室の鍵を持っていかれた</text>
+	</string>
+	<string id="st_yan_labx16_second_task_transiver_record_4">
+		<text>何を企んでるかは分からないが 止めないと</text>
+	</string>
+	<string id="st_yan_labx16_second_task_transiver_record_5">
+		<text>あそこには装置がある　やつが何かしたら全員おしまいだ！</text>
+	</string>
+	<string id="st_yan_collect_info_bunker_zombie_scientist_record_1">
+		<text>このプサイ波発生装置にはうんざりだ　何でこんな所に設置したんだ？</text>
+	</string>
+	<string id="st_yan_collect_info_bunker_zombie_scientist_record_2">
+		<text>ろくに動かない上に 研究施設との連絡までつかない</text>
+	</string>
+	<string id="st_yan_collect_info_bunker_zombie_scientist_record_3">
+		<text>ご自慢の技術屋をさっさとよこせ　そいつが作ったんだ 自分で後始末させろ</text>
+	</string>
+	<string id="st_yan_collect_info_bunker_zombie_scientist_record_4">
+		<text>聞こえるか？応答しろ　聞こえてんのか クソったれ！</text>
+	</string>
+	<string id="st_yan_xottab_breaking_the_door_complete">
+		<text>扉を開けた　こっちへ来てくれ</text>
+	</string>
+	<string id="st_yan_koval_go_factory_psy_hit_1">
+		<text>あああっ！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_1">
+		<text>第7班と第9班 すぐに制御室へ！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_2">
+		<text>イカれた学者が ライフルで人を撃ってる</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_3">
+		<text>すでに三人死亡！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_4">
+		<text>了解 向かっている！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_5">
+		<text>急いでくれ みんな！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_6">
+		<text>装置に近づけるな！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_7">
+		<text>今は脳に何もしてはいけないんだ！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_8">
+		<text>装置は不安定なんだ　取り返しがつかないことになる！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_9">
+		<text>じゃあ失せろ 間抜け　お前が止めろ！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_10">
+		<text>白衣を着ただけで命令しやがって クソが</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_11">
+		<text>分かってない！奴が操作盤にたどり着いたら全員おしまいだ！</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_12">
+		<text>一人残らず！分かるか？</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_record_13">
+		<text>もう怒鳴るな　何とかする</text>
+	</string>
+</string_table>

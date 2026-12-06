@@ -1,0 +1,828 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="mil_trader_start_dialog_0_1">
+		<text>寄ってけよ、遠慮はいらん！</text>
+	</string>
+	<string id="mil_trader_start_dialog_0_2">
+		<text>さあ、ストーカー。品物を見ていけ！</text>
+	</string>
+	<string id="mil_trader_start_dialog_0_3">
+		<text>品物を選びな、ストーカー！</text>
+	</string>
+	<string id="mil_trader_start_dialog_1_1">
+		<text>おお、戻ったか！何かいい知らせか？ツケでも払いに来たか？</text>
+	</string>
+	<string id="mil_trader_start_dialog_1_2">
+		<text>よう。この辺じゃ見かけない顔だな。何か話でもあるのか？</text>
+	</string>
+	<string id="mil_trader_actor_break_dialog_0_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="mil_trader_actor_break_dialog_0_2">
+		<text>またな。</text>
+	</string>
+	<string id="mil_trader_actor_break_dialog_0_3">
+		<text>じゃあ。</text>
+	</string>
+	<string id="mil_trader_second_actor_first_dialog_0">
+		<text>情報も売ってるのか？</text>
+	</string>
+	<string id="mil_trader_second_actor_first_dialog_1">
+		<text>いらっしゃい、ストーカー！好きなもん見ていきな！それとも何か売りたいのか？</text>
+	</string>
+	<string id="mil_trader_second_actor_first_dialog_2">
+		<text>ストーカーを一人探してる。コードっていう男だ。知ってるか？</text>
+	</string>
+	<string id="mil_trader_second_actor_first_dialog_3">
+		<text>ツケのある奴を忘れるわけないだろ！こっちだって探してるんだ。弾薬を3箱も持っていって、そのままドロンだ！</text>
+	</string>
+	<string id="mil_trader_second_actor_first_dialog_4">
+		<text>探してる相手は同じってわけか。居場所を教えてくれ。ツケのことも話しておく。</text>
+	</string>
+	<string id="mil_trader_second_actor_first_dialog_5">
+		<text>よし、そうしてみるか。あいつ、仲間とこの近くに小さな隠れ家を作ってるんだ。村を出たら道を渡れ。トレーラーが見える。今はあいつら、そこにいるかもしれん。行ってこい。それと、あのクソ野郎にツケのことを思い出させてやれ！</text>
+	</string>
+	<string id="mil_trader_second_actor_first_dialog_6">
+		<text>了解だ！</text>
+	</string>
+	<string id="mil_merc_leader_start_dialog_0">
+		<text>おや、後を追ってきたか。こうも早く足取りをつかまれるとは驚きだな。</text>
+	</string>
+	<string id="mil_merc_leader_start_dialog_1">
+		<text>お前だったのか…研究施設の近くで目撃された連中の一人だな。</text>
+	</string>
+	<string id="mil_merc_leader_start_dialog_2">
+		<text>ご名答。ずいぶん熱心に探してくれたな。ほら、俺はここだ。さて、どうする？</text>
+	</string>
+	<string id="mil_merc_leader_start_dialog_3">
+		<text>教授はどこだ？</text>
+	</string>
+	<string id="mil_merc_leader_start_dialog_4">
+		<text>教授か？お前らのろくでもない施設より、ずっといい場所にいるさ。お前も手遅れになる前に、正しい側につくことを勧めるよ。</text>
+	</string>
+	<string id="mil_merc_leader_start_dialog_5">
+		<text>正しい側だと？お前は人殺しだ！このキャンプの連中も、コルドンのストーカーも殺した。それに教授も─お前らが攫ったんだろう？</text>
+	</string>
+	<string id="mil_merc_leader_start_dialog_6">
+		<text>攫っただと？ハハハ！あの男は光の速さでお前らから逃げ出したんだよ。政府のために働いたところで報われない。奴はそれをよく分かっていたんだ。</text>
+	</string>
+	<string id="mil_merc_leader_start_dialog_7">
+		<text>お前らは何者だ？</text>
+	</string>
+	<string id="mil_merc_leader_after_katakomb_dialog_0">
+		<text>さて、具合はどうだ？</text>
+	</string>
+	<string id="mil_merc_leader_after_katakomb_dialog_1">
+		<text>ごまかすな。話はまだ終わってない。お前たちは何者で、ドゥビニン教授はどこだ？</text>
+	</string>
+	<string id="mil_merc_leader_after_katakomb_dialog_2">
+		<text>その長い話は少し後にしようか。俺たちを地下に追い込んだ連中が、まだ何の報いも受けずにのさばっている。それに、お前も持ち物を取り戻したいだろう？</text>
+	</string>
+	<string id="mil_merc_leader_after_katakomb_dialog_3">
+		<text>どうするつもりだ？</text>
+	</string>
+	<string id="mil_merc_leader_after_katakomb_dialog_4">
+		<text>あのクズどもの所へ行って、きっちり報いを受けさせる。ほら、急げ。</text>
+	</string>
+	<string id="mil_merc_leader_after_katakomb_dialog_5">
+		<text>言っておくが、妙な真似をしたらいつでも撃てるぞ。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_1_1">
+		<text>悪いが、ツケを払う奴はもういない。コードも仲間も死んだ。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_1_2">
+		<text>コードの野営地に行ってきた。知り合いだろ？いや、知り合いだった、か。コードも仲間も死んだ。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_2">
+		<text>ちくしょう！</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_3">
+		<text>殺された。どうやら、一瞬のうちに、誰にも気づかれずにやられたらしい。あいつらも何が起きたか分からなかっただろう。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_4">
+		<text>どうしてあいつらが…気の毒に。仕事を手伝ってくれたし、お宝も運んできてくれた。せめてアーティファクトに囲まれて眠れよ…</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_5">
+		<text>この辺のことは、俺はまるで分かってなかったらしい。近くに居着いてる、あのやけにでかい顔をした傭兵どもは何者だ？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_6">
+		<text>ああ、あいつらか…まったく、でかい顔しやがって！ほら、手が見えるか？俺にはさっぱり見えねえ！あのクズどもがやったんだ！</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_7">
+		<text>まさか。どうしてまた？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_8">
+		<text>前にあいつらが品物を見に来てな。ちょっと値段で揉めたんだ。俺がだまそうとしたと思ったらしい。まあ、実際そうなんだけどな…金を持ってそうだから、二千ほど上乗せしようと思ったんだ。そしたら腕をばっさりだ！今じゃあいつらの野営地に、土産物みたいにぶら下がってるよ…</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_9">
+		<text>連中のゲームのことは聞いてるか？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_10">
+		<text>ああ。誰かにしゃべったら、あの手の横に俺の体のほかの部分も吊るすって、最初に釘を刺されたよ。くそ、こうしてお前にしゃべっちまったな…</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_11">
+		<text>心配するな。連中はもう野営地にいない。ゲームの相手を間違えたんだ。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_12">
+		<text>嘘だろ？こいつは驚いた！よく知らせてくれた！人が死んで喜ぶもんじゃないが、これならホリールカで一杯やっても罰は当たらん！飲むか？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_13">
+		<text>じゃあ、一杯だけ。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_14">
+		<text>それで、コードの一団に何の用だったんだ？まさかお前がやったんじゃないだろうな？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_15">
+		<text>まさか。俺一人であの人数を相手にできると思うか？ターミネーターじゃあるまいし。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_16">
+		<text>じゃあ何があったんだ？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_17">
+		<text>殺された。俺がここまで追ってきた連中にな。この辺で変わった制服を着た、よく武装した一団を見なかったか？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_18">
+		<text>俺は見てないが、そんな噂は聞いた。まあ、ここには誰が流れ着いてもおかしくない。で、コードは何をして奴らの恨みを買ったんだ？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_19">
+		<text>連中は身を隠してる。コードは奴らを目撃して、知らせるべき相手に知らせた。そのせいで命を落とした。どこにいると思う？野営地を張れそうな場所はあるか？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_20">
+		<text>この辺りにか？まずないな。バリアにはフリーダムがいるし、倉庫はとうの昔に廃墟だ。村にはブラッドサッカーの一家が住み着いた。ほかに隠れられる所なんかない。地元の連中じゃないのは確かだ。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_21">
+		<text>倉庫か。前はフリーダムの基地だっただろ？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_22">
+		<text>フリーダムはバリアを固めて、今じゃみんなそっちだ。倉庫じゃ妙なことが起き始めたんだよ。俺も詳しくは知らんが、ストーカーはあそこを避けてる。用もないし、妙なものが見えるらしい。幽霊なのか、幻影なのか。コントローラーでも住み着いたかね？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_23">
+		<text>分かった。教えてくれてありがとう！</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_24">
+		<text>あんた自身は何者なんだ？どうして武装した連中を捜してる？</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_25">
+		<text>ただの働き手さ。連中を捜す仕事を引き受けたから、今はそれをやってる。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_26">
+		<text>なるほど、働き手か…うちで働く気になったら声をかけてくれ。あんたみたいな奴が来たら大助かりだ！</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_27">
+		<text>覚えておくよ。まず自分の仕事を片づけないとな。一時間くらい仮眠できる所はあるか？もう足がもたない。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_28">
+		<text>いいとも。村に横になれる所がいくつかある。野営地の連中が見張ってくれるから、寝てきな。</text>
+	</string>
+	<string id="mil_trader_second_actor_after_katakomb_dialog_29">
+		<text>助かる！</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_0">
+		<text>大丈夫か？疲れた顔してるぞ。</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_1">
+		<text>まあ、生きてる。そっちは？無事に来られたか？</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_2">
+		<text>ああ。バーには近づかずに来た。ストーカーのネットワークで大騒ぎになってたのは、お前たちのことだったんだな。コヴァリは残念だった。</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_3">
+		<text>あいつがいなきゃ、今頃は「軍人を撃ち殺したぞ」ってストーカーが大喜びで書き込んでただろうな。教授の足取りも、まずつかめなかった。</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_4">
+		<text>何が分かった？</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_5">
+		<text>大して分かってない。教授に非公式に協力していたストーカーは、連中に殺された。知りすぎたか、何かで邪魔をしたんだろう。数時間前に一人と直接話した。手を引け、追い続けるなら俺たちも同じ目に遭う、とほのめかされたよ。</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_6">
+		<text>それで、どうする？</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_7">
+		<text>任務はドゥビニン教授を見つけることだ。脅しがどうあれ、やり遂げる。そもそも相手が何者か、何人いるか、脅しを真に受けるべきかすら分かってない。</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_8">
+		<text>ドゥビニンについては何か？奴らにさらわれたのか？</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_9">
+		<text>今は誘拐だったとはとても思えない。教授が自分から進んで研究施設を出た可能性もある。あとは、なぜかを突き止めるだけだ。</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_10">
+		<text>どう動く？</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_11">
+		<text>俺たちはかなり近くまで来てるはずだ。あとは連中が野営地を張れそうな場所を見つける。</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_12">
+		<text>それなら何とかなるかもな。無線を傍受する機材を持ってきた。相手も何かしら通信はするだろう。信号さえ拾えば、発信源を割り出せる。ただ、広い範囲をカバーするには高い場所が要る。</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_13">
+		<text>近くに廃軍事基地がある。見張り塔が何本かあるが、使えそうか？</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_14">
+		<text>試す価値はありそうだ。じゃあ行くか？</text>
+	</string>
+	<string id="mil_soldier_sky_first_dialog_15">
+		<text>行こう。ただし、あそこでは用心しろ。少し前までフリーダムが軍事倉庫を押さえていたが、慌ただしく基地を引き払ったそうだ。ストーカーも近寄りたがらない。何かおかしい。気を抜くな。</text>
+	</string>
+	<string id="mil_soldier_sky_army_base_tower_dialog_0">
+		<text>ふう、何とか通れたな！</text>
+	</string>
+	<string id="mil_soldier_sky_army_base_tower_dialog_1">
+		<text>幽霊どもに邪魔される前に、さっさと済ませよう。</text>
+	</string>
+	<string id="mil_soldier_sky_army_base_tower_dialog_2">
+		<text>こうしよう。この機材を塔に置いてくれ。俺は下で信号を拾う。みんなが援護してくれる。</text>
+	</string>
+	<string id="mil_soldier_sky_army_base_tower_dialog_3">
+		<text>よし。</text>
+	</string>
+	<string id="mil_soldier_sky_after_army_base_dialog_0">
+		<text>抜け出せたな！</text>
+	</string>
+	<string id="mil_soldier_sky_after_army_base_dialog_1">
+		<text>まったくだ！成果はあったか？塔の上で、無線から何かの数字が聞こえたんだが。</text>
+	</string>
+	<string id="mil_soldier_sky_after_army_base_dialog_2">
+		<text>装置が信号をいくつか拾ったぞ！この辺のストーカーの通信だとはっきり分かるものもある。だが、一つはかなり強い暗号通信だ。発信源は、トレーダーの村の近くにある墜落ヘリの辺りだ。</text>
+	</string>
+	<string id="mil_soldier_sky_after_army_base_dialog_3">
+		<text>なら行ってみる価値はあるな！それで、無線の暗号はどうだ？内容は分かりそうか？</text>
+	</string>
+	<string id="mil_soldier_sky_after_army_base_dialog_4">
+		<text>まだ分からない。乱数放送っぽいな。学生の頃に扱ったことがあるんだ。腰を据えて調べてみるよ。</text>
+	</string>
+	<string id="mil_soldier_sky_after_army_base_dialog_5">
+		<text>よし、それはあと回しだ。行くぞ。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_psy_zone_dialog_0">
+		<text>参ったな。とんでもないプサイ放射だ！</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_psy_zone_dialog_1">
+		<text>ヘリの中に何かあるぞ。うまく隠した入り口みたいだ。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_psy_zone_dialog_2">
+		<text>確かに。だが、これじゃ入れない。プサイ放射で計器が振り切れてる。ヘリにあと二、三歩も近づいたら、脳が一瞬で焼けるぞ。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_psy_zone_dialog_3">
+		<text>何か手はないか？</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_psy_zone_dialog_4">
+		<text>専用の防護装備がなきゃ入るのは無理だ。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_psy_zone_dialog_5">
+		<text>トレーダーのバイソンなら何か知ってるかもしれない。あいつの目と鼻の先だからな。村へ行こう。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_0">
+		<text>よう。急ぎで聞きたいことがある。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_1">
+		<text>おお、またお前か！暗い部屋で黒猫を追いかけた首尾はどうだった？</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_2">
+		<text>猫は思ったほど黒くなかった。部屋の方は、もう少しお前に教えてもらいたいことがある。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_3">
+		<text>下手なことをしゃべって、残った手まで失いたくないんだ。お前が正体不明と呼んでる連中はコードの一団を殺した。コードたちは駆け出しなんかじゃなかったんだぞ。俺はただのトレーダーだ。お前らの揉め事に首を突っ込んで、命まで懸けたくない。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_4">
+		<text>ただのトレーダーなら、なぜ市場でメロンを売らずにここで商売してる？お前もここの連中と同じ不法侵入者だ。協力してくれれば、ここで商売を続けられる。軍の人間はお前に手を出さない。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_5">
+		<text>やっぱりな！軍の人間だと思ったよ。だが、お前らを怖がる理由があるか？もう話はついてる。渡す相手にはフリヴニャの入った封筒を渡した。お前らが俺に手を出さないようにな。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_6">
+		<text>誰と話をつけたかは知らんが、俺に協力しないならその話はご破算だ。そこは保証する。何を聞いても、話はここだけにしておく。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_7">
+		<text>何が知りたい？</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_8">
+		<text>村の近くのヘリだ。何を知ってる？</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_9">
+		<text>ただの墜落ヘリだ。ずいぶん前からそこに転がってる。近寄らないほうがいいぞ。頭が沸騰して、その中で茶がいれられるくらいだ！</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_10">
+		<text>近づこうとしたストーカーはいないのか？</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_11">
+		<text>何のために？頭のイカれた奴はコルドンかガーベジで脱落する。ここまで来た奴には、プサイ放射の発生源に突っ込まない分別があるよ。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_12">
+		<text>あそこを調べたい。プサイ放射が定期的に弱まることはないのか？</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_13">
+		<text>そんな話は聞いたことがないな。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_14">
+		<text>なあ、何か手は思いつかないか？損はさせないぞ、商人。</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_15">
+		<text>俺には思いつかんが、そういうのが大好きな奴なら知ってる。腕も立つし頭も切れるが、やたらへそを曲げやすくてな。前はこの村でストーカーの装備や電子機器を直してたんだ。少し揉めて、今は村を離れてる。そいつのPDAのIDを教えるから、村に戻るよう説得してくれ。お互いに悪くない条件で話をつける気だと伝えてほしい。どうだ？</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_16">
+		<text>いいだろう！</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_17">
+		<text>決まりだ！PDAにIDを送った。気をつけてな！</text>
+	</string>
+	<string id="mil_trader_after_army_base_dialog_18">
+		<text>ありがとう。また寄るよ。</text>
+	</string>
+	<string id="mil_soldier_sky_stalker_technic_info_dialog_0">
+		<text>どうだった？</text>
+	</string>
+	<string id="mil_soldier_sky_stalker_technic_info_dialog_1">
+		<text>ヘリに近づくのに力を貸してくれそうな奴がいる。そいつのPDAのIDをもらった。居場所を割り出せるか？</text>
+	</string>
+	<string id="mil_soldier_sky_stalker_technic_info_dialog_2">
+		<text>問題ない。IDを送ってくれ。</text>
+	</string>
+	<string id="mil_soldier_sky_stalker_technic_info_dialog_3">
+		<text>よし。お前は村に残って、拾った信号を解読できるか試してくれ。何か新しく拾ったら知らせろ。ヴスリチも残す。ホッターブはヘリの監視だ。周りで誰かが動いたら、見逃したくない。</text>
+	</string>
+	<string id="mil_soldier_sky_stalker_technic_info_dialog_4">
+		<text>お前は？一人で大丈夫か？</text>
+	</string>
+	<string id="mil_soldier_sky_stalker_technic_info_dialog_5">
+		<text>分隊全員で動くと目立つ。ただでさえ騒ぎを起こしすぎた。じきに誰もが俺たちのことを知る。一人で行って、そのストーカーと話してくる。</text>
+	</string>
+	<string id="mil_soldier_sky_stalker_technic_info_dialog_6">
+		<text>道の向こうの廃村でPDAの信号を捉えた。ブラッドサッカーがいるって噂だぞ！本当に大丈夫か？</text>
+	</string>
+	<string id="mil_soldier_sky_stalker_technic_info_dialog_7">
+		<text>俺は大丈夫だ。あとはそのストーカーが無事でいてくれればいい。よし、行ってくる。</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_first_dialog_0">
+		<text>やっと生きてる奴が来た！</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_first_dialog_1">
+		<text>そんなところで何してる？</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_first_dialog_2">
+		<text>床下にジャムを取りに来たのさ！ブラッドサッカーに追われて、ここに落っこちたんだ！</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_first_dialog_3">
+		<text>そこで待ってろ。まずブラッドサッカーを片づける。周りが安全になったら、引き上げる方法を考えよう。</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_second_dialog_0_1">
+		<text>どうだ、ブラッドサッカーは片づけたか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_second_dialog_0_2">
+		<text>もういいか？ブラッドサッカーは倒したか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_second_dialog_0_3">
+		<text>ブラッドサッカーは死んだか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_second_dialog_1_1">
+		<text>まだだ。待ってくれ。</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_second_dialog_1_2">
+		<text>まだ全部じゃない。待ってろ。</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_alive_second_dialog_1_3">
+		<text>まだだ。もう少しそこで待ってくれ。</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_compl_first_dialog_0">
+		<text>やっと生きた人間に会えた！</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_compl_first_dialog_1">
+		<text>そんなところで何してる？</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_compl_first_dialog_2">
+		<text>床下にジャムを取りに来たのさ！ブラッドサッカーに追われて、ここに落っこちたんだ！</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_compl_first_dialog_3">
+		<text>さて、どうやって引き上げるか…</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_compl_second_dialog_0">
+		<text>どうだ、化け物どもは倒したか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_bloodsuckers_compl_second_dialog_1">
+		<text>たぶんな。さて、どうやって引き上げるか。</text>
+	</string>
+	<string id="mil_stalker_technic_village_wait_ladder_dialog_0_1">
+		<text>なあ、はしごはまだか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_wait_ladder_dialog_0_2">
+		<text>おい、落ち着かないんだ。はしごを持ってきてくれ！</text>
+	</string>
+	<string id="mil_stalker_technic_village_wait_ladder_dialog_0_3">
+		<text>はしごはどこだ、ストーカー？頼む、引き上げてくれ！</text>
+	</string>
+	<string id="mil_stalker_technic_village_wait_ladder_dialog_1_1">
+		<text>慌てるな。すぐ持ってくる。</text>
+	</string>
+	<string id="mil_stalker_technic_village_wait_ladder_dialog_1_2">
+		<text>落ち着け。今探すから。</text>
+	</string>
+	<string id="mil_stalker_technic_village_wait_ladder_dialog_1_3">
+		<text>落ち着け。すぐはしごを見つけてくる。</text>
+	</string>
+	<string id="mil_stalker_technic_village_ladder_compl_dialog_0">
+		<text>やっと来たか！はしごをこっちに！</text>
+	</string>
+	<string id="mil_stalker_technic_village_ladder_compl_dialog_1">
+		<text>どいてろ、下ろすぞ。</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_0">
+		<text>助かったよ、ストーカー！ここで餓死するかと思った。この村に生きた人間が来るなんてめったにないからな。</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_1">
+		<text>お前は何でこんな所に来たんだ？</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_2">
+		<text>見てみろよ。明かりはついてるし、冷蔵庫は動いてる。ラジオだってザーザー鳴ってるだろ？</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_3">
+		<text>見落としようがないな。村じゅうに明かりがついてる。</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_4">
+		<text>その理由を調べてるんだ。大昔の機器が急に動き出したんだぞ。</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_5">
+		<text>研究には向いてない場所だな。ブラッドサッカーだらけだ。電気を帯びてるようなのまでいたぞ。</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_6">
+		<text>そうそう、そいつに追われてこの家に逃げ込んだんだ。庭はもう静かか？全部倒したのか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_7">
+		<text>何匹か見かけて倒したが、たぶんまだいる。</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_8">
+		<text>庭に火花を散らしてる変圧器があってな。あそこまで行くのに手を貸してくれないか？あれが電気の供給源だと思う。礼はするよ！</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_9">
+		<text>何と呼べばいい？</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_10">
+		<text>マーモットだ。</text>
+	</string>
+	<string id="mil_stalker_technic_village_after_under_dialog_11">
+		<text>よし、マーモット。手を貸そう。案内してくれ。</text>
+	</string>
+	<string id="mil_stalker_technic_village_final_dialog_0">
+		<text>これはすごい！こんな物、見たことあるか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_final_dialog_1">
+		<text>いや。アーティファクトのせいで村の電化製品が全部動き出したのか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_final_dialog_2">
+		<text>これを取り出したら、ほら、全部消えただろ。これでもう小屋の電気には困らないな！</text>
+	</string>
+	<string id="mil_stalker_technic_village_final_dialog_3">
+		<text>自分の小屋があるのか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_final_dialog_4">
+		<text>そりゃそうさ。あんなクズと集落に残ってられるか。</text>
+	</string>
+	<string id="mil_stalker_technic_village_final_dialog_5">
+		<text>トレーダーのことか？</text>
+	</string>
+	<string id="mil_stalker_technic_village_final_dialog_6">
+		<text>ああ、そいつだ。そろそろずらからないか？ここの住人に、アーティファクトがなくなったのを勘づかれるとまずい…俺の小屋に来いよ。装備が穴だらけだ。助けてくれた礼に直してやる。</text>
+	</string>
+	<string id="mil_stalker_technic_village_final_dialog_7">
+		<text>そうだな。行こう。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_0">
+		<text>着いたぞ！</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_1">
+		<text>よくこんな所に隠れ家を作ろうと思ったな。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_2">
+		<text>いい場所だろ！確かに沼の臭いはちょっとするが、周りに地雷があるからミュータントは来られない。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_3">
+		<text>近所にあんな連中がいるのに、怖くないのか？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_4">
+		<text>逆だよ。誰もここに寄りつかない。軍事基地で起きてることが怖いんだ。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_5">
+		<text>お前は怖くないのか？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_6">
+		<text>俺はあそこに行かないからな。たまに行きたくはなるさ。軍やフリーダムが置いていった物で、使えるのが山ほどあるだろうしな。でも不気味じゃないか！ところで、お前は何者だ？この辺じゃ見ない顔だな。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_7">
+		<text>ストーカーだ。スパロウと呼ばれてる。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_8">
+		<text>あまりストーカーには見えないな。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_9">
+		<text>なぜだ？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_10">
+		<text>村で見つけたアーティファクトを見たら、普通のストーカーなら目の色が変わる。だがお前は興味がなさそうだった！</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_11">
+		<text>俺は別の用で来た。近くに落ちたヘリの操縦席に入りたい。だが、プサイ放射が出てて近づけない。切り抜ける手はないか？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_12">
+		<text>村で会ったのは偶然だと思ってたよ。俺を捜してたのか？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_13">
+		<text>心理学者か？お前には隠し事ができないな。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_14">
+		<text>いや、あまりに話ができすぎてるんだ。俺はお前の助けが要る。お前には俺の助けが要る。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_15">
+		<text>それで、俺はもうお前を助けた。今度はそっちが手を貸してくれるか？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_16">
+		<text>どうしてそんなにヘリが気になるんだ？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_17">
+		<text>ブラックボックスを探してる。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_18">
+		<text>はは、ブラックボックスだって？あのヘリが落ちたのはたぶん前の世紀だ。残ってた物はとっくに持っていかれてる。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_19">
+		<text>それでも賭けてみたい。で、手を貸してくれるか？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_20">
+		<text>防護装備が要るな。俺なら組めるぞ、経験もある。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_21">
+		<text>ほう、どこでそんな経験を？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_22">
+		<text>まだスコーチャーが動いてた頃、ストーカーが何人かやって来てな。プリピャチへ抜けるために、一緒にヘルメットをいくつか組んでみたんだよ。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_23">
+		<text>うまくいったのか？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_24">
+		<text>いや。レーダーでそれっきりだ。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_25">
+		<text>そいつは心強いな。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_26">
+		<text>死んだのは確かだが、防護ヘルメットがない連中よりずっと先まで行けた。ヘリのプサイ放射はそこまで強くないから、あれで通れるかもしれん。ただ、少し問題があってな…</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_27">
+		<text>何だ？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_28">
+		<text>俺にも手持ちの限りってものがある。ヘルメットを組むには部品が要るが、今は持ってない。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_29">
+		<text>どこで手に入る？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_30">
+		<text>うまくいけば、ここから300メートルってところにある。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_31">
+		<text>軍事基地か？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_32">
+		<text>そうだ！前から行きたかったが、一人じゃ怖くてな。つき合ってくれる奴もいなかったんだよ。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_33">
+		<text>お前にも目当てがあるんだな？</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_34">
+		<text>そりゃあるさ。あそこの倉庫には面白い道具がいろいろ眠ってそうだ。俺も少しは暮らし向きをよくしたいしな。沼の小屋を整えて、周りに地雷を少し増やして、遠くまで届く無線も据えたい。そういう物がそろうのは軍事基地だけだ。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_35">
+		<text>なら、行き先は同じだな。できるだけ早く済ませたい。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_36">
+		<text>今すぐにでも出られるぞ。</text>
+	</string>
+	<string id="mil_stalker_technic_hut_start_dialog_37">
+		<text>行こう！</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_vodka_dialog_0">
+		<text>あの幻影は酒がないとぼやいてる。一本渡してみろよ。案外うまくいくかもしれない。</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_vodka_dialog_1">
+		<text>試してみる。</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_final_dialog_0">
+		<text>静かか？あの倉庫番、見てるだけで鳥肌が立つよ！</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_final_dialog_1">
+		<text>静かだ。収穫はあったか？</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_final_dialog_2">
+		<text>見つけた材料で、ヘルメットは組めそうだ。</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_final_dialog_3">
+		<text>一つか？</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_final_dialog_4">
+		<text>一つだ。もっと要るのか？</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_final_dialog_5">
+		<text>あれば大助かりだ。</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_final_dialog_6">
+		<text>幽霊が出る別の軍事基地に心当たりがあるなら、遠慮なく言ってくれ。そっちにも行こう。もう二つくらい作れるかもな！</text>
+	</string>
+	<string id="mil_stalker_technic_army_base_warehouse_final_dialog_7">
+		<text>分かった。一つあればいい…よし、引き上げるぞ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_0">
+		<text>手は作り方を覚えてるみたいだ。さっそく組んでみるよ！</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_1">
+		<text>時間はかかるか？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_2">
+		<text>何をそんなに急いでるんだ？あのヘリは誰も盗まないから安心しろ！</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_3">
+		<text>それで、どのくらいだ？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_4">
+		<text>一時間ってところだ。今までに五つくらい作ってる。配線図もあるし、あとは腕次第。俺の腕な。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_5">
+		<text>本当に効くんだろうな？脳みそを溶かしたくはない。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_6">
+		<text>失礼だな！手を貸して、はしごまで下ろしてくれた相手をがっかりさせるかよ！そうだ、改めてありがとな。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_7">
+		<text>こっちこそありがとう。そもそも、どうして技術屋になったんだ？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_8">
+		<text>ゾーンに来た頃は、何一つできなくてな。その後、湿地である人に出会った。ほかのストーカーとアーティファクトを探しに行って、一緒にえらい目に遭ったんだ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_9">
+		<text>話しながらで作業の邪魔にならないか？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_10">
+		<text>いいや、その方が調子いい。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_11">
+		<text>じゃあ続けてくれ。湿地に行って、それから？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_12">
+		<text>ああ。湿地はコルドンほど人が入ってないからな。うまい具合にアーティファクトが拾えて、みんなバックパックがいっぱいだった。静かな中を歩いてたら、不意にPDAが光熱放射の警告で鳴りっぱなしだ。辺りを見回すと廃農場があったから、あそこでやり過ごそうって走った。もう着くって時に、葦の中からボアの大群が飛び出してきたんだ！光熱放射に怯えて、群れごと駆けてきやがった。撃ち返したが三十匹もいたらどうにもならん。波みたいに押し寄せてきて、全員なぎ倒された。何匹に踏まれたか知らないけど、倒れたまま体の感覚がなくなって、とうとう気を失った。次に目を開けたらベッドの上だ。腕も脚も肋骨も折れて、全身あざだらけ。息をするのも痛くてな。後で聞いたが、助けてくれたのは湿地の外れで一人暮らしをしてたストーカーだった。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_13">
+		<text>沼地のドクターか？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_14">
+		<text>違う。俺も目が覚めた時は沼地のドクターに助けられたと思ったが、イワンと名乗った。本名かは怪しいけどな。沼のほとりで死にかけてた俺を見つけて、野営地まで運んで、傷の手当てと添え木までしてくれたそうだ。「嫌でもここで一か月は寝ててもらうぞ」って言われたよ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_15">
+		<text>ほかの奴らは？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_16">
+		<text>辺りには誰もいなかった。仲間どころか、戦利品の入ったバックパックすらなかった。武器まで持ってかれて、見殺しだ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_17">
+		<text>ひどいもんだ。いい友達だな。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_18">
+		<text>友達ってわけでもなかった。村で知り合って、一緒にお宝を探しに行こうって話になっただけさ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_19">
+		<text>いくら何でも、湿地に置き去りにして見殺しとはな…少しは情ってものがあるだろう。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_20">
+		<text>寝込んでる間は俺もそう思ってた。立てるようになったらあいつらを捜し出して、一人ずつ弾を食らわせてやるって、そればかり考えてたよ。でもイワンに言われたんだ。見つけた時にはもう死人同然だったし、光熱放射も迫ってた。俺を助けようとしても、まともに運べず全員死んでただろうって。それで頭が冷めた。で、肝心なのはここからさ。寝込んでる間に、イワンがいろんなことを教えてくれた。銃の掃除も、アーマーの繕い方も、無線のいじり方もな。今の俺が知ってることは全部あの人のおかげだ。一か月で済むって話だったのに、野営地には十か月もいた。でも、身につけたことを思えば、あの大ケガの代償としては最高だよ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_21">
+		<text>それから？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_22">
+		<text>その後はコルドンに戻って、普通のストーカー暮らしさ。二か月ほどして、ウォッカとつまみでも持ってイワンを訪ねようと思った。ちゃんと礼がしたくてね。ところがもう住みかは空っぽだ。出ていったんだよ。それきり会ってない。元気でやってるといいけどな。あの人がいなきゃ、今こうしてお前と座って話すこともなかった。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_23">
+		<text>それで、軍事倉庫にはどうして来た？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_24">
+		<text>地元のトレーダーのバイソンがここに店を出すってんで、俺を誘ったんだ。ストーカーの装備を直してくれれば、売り上げからいくらか回すってな。ゾーンの北にもバーみたいな場所を作れば、誰でも装備を繕ったり物資を買い足したりできるだろうって。傭兵に腕を切り落とされるまでは、話の通りだった。その後はまるで別人さ。それまでは払いもよかったのに、俺から金を取るようになった。「俺の村で商売してるのに、俺には何も入らない。分け前をよこせ」だと。馬鹿らしくなって出ていったよ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_25">
+		<text>そりゃ無理もないな。実はバイソンから、村に戻る気はないか聞いてくれと頼まれてる。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_26">
+		<text>ああ、知り合いなのか？戻る気は全くない！そう伝えてくれ！</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_27">
+		<text>お互いに悪くない条件を出すと言っていた。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_28">
+		<text>俺はここで十分だ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_29">
+		<text>だが、ここじゃ一人だ。野営地なら、いざという時にはストーカーが助けてくれる。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_30">
+		<text>だから倉庫へ行ったのさ。地雷がいくつか見つかったから、明日ここらに置いておく。俺に気づかれずに小屋へ近づける奴はいない。あとは装備を直せるってストーカーたちに知らせるだけさ。この辺じゃ客には困らない。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_31">
+		<text>お前が決めることだ。で、作業はどうだ？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_32">
+		<text>ほとんどできた！ところで、お前は何者なんだ？さっきから俺の話ばっかりだな。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_33">
+		<text>口外しないと約束するなら話す。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_34">
+		<text>告げ口なんかしない。安心しろよ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_35">
+		<text>軍のストーカーだ。任務で来ている。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_36">
+		<text>軍人だと！？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_37">
+		<text>正確には軍のストーカーだ。やってることはお前らと同じで、正式な所属があるだけさ。不法侵入者を捜して捕まえるのは俺の仕事じゃない。心配するな。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_38">
+		<text>じゃあ何をしてるんだ？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_39">
+		<text>普通の兵士は、コルドンや研究施設より奥にはめったに行かない。俺たちはその先が専門だ。ところで、どうやらお前は頭が切れる。俺たちにはそういう人間が必要だ。考えてみてくれ。給料は悪くないし、安全な所で好きな仕事ができる。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_40">
+		<text>ふむ。ありがたいが…</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_41">
+		<text>まあ、これで顔見知りだ。これきりにならず、またお互いに手を貸せるといいな。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_42">
+		<text>俺もそう思うよ。さあ、できたぞ！</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_43">
+		<text>ちゃんと動くか？</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_44">
+		<text>動くさ！ただ、すぐに熱くなる。完全にオーバーヒートするまで、プサイ放射の中にいられる時間はそう長くない。頭が痛くなったらすぐ逃げろ。俺は神様じゃない。完璧な装置は作れないが、ヘリの操縦席を調べる時間くらいは稼げるはずだ。</text>
+	</string>
+	<string id="mil_stalker_technic_psy_helm_final_dialog_45">
+		<text>ありがとう！もう行かないと。元気でな、マーモット！</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_0">
+		<text>どうだ、何か分かったか？</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_1">
+		<text>地元の技術屋にプサイヘルメットを作ってもらった。連中がまだいるうちに降りる。今度こそ全部突き止める。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_2">
+		<text>ヘルメットは一つだけか？俺たちは？一人で行くなんて無茶だ！相手の人数すら分からないんだぞ！</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_3">
+		<text>ほかに手はあるか？お前も聞いただろ。連中は俺たちが近くにいると気づいて、急いで逃げるつもりだ。今を逃せば次はない。お前たちは外を見張ってくれ。また通信を拾ったら知らせろ。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_4">
+		<text>分かった。本当にいいんだな？</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_5">
+		<text>ああ。本格的な任務を何か月も待って、土壇場で腰が引けるなんてごめんだ。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_6">
+		<text>危ないと思ったら、死ににいくような真似だけはするな。逃げられても、また捜せばいい！弾が飛んでくる所にわざわざ突っ込むなよ！</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_7">
+		<text>誰が言ってるんだ。原発に突入した時、俺の命令を無視して先へ行こうとした奴が。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_8">
+		<text>はは、あの時は俺がお前の言うことを聞いた。今度は俺の話を聞いてくれ。分が悪ければ退け。</text>
+	</string>
+	<string id="mil_soldier_sky_helicopter_final_dialog_9">
+		<text>ランボーごっこはしない。そっちこそ用心しろ！数時間前に俺は襲われた。ここに連中が出てきてもおかしくない。じゃあ、また連絡する。</text>
+	</string>
+	<string id="mil_stalker_idle_dialog_0_1">
+		<text>会えてうれしいよ！</text>
+	</string>
+	<string id="mil_stalker_idle_dialog_0_2">
+		<text>よう！</text>
+	</string>
+	<string id="mil_stalker_idle_dialog_0_3">
+		<text>どうした？話してみろ。</text>
+	</string>
+	<string id="mil_stalker_technic_idle_dialog_0_1">
+		<text>会えてうれしいよ！</text>
+	</string>
+	<string id="mil_stalker_technic_idle_dialog_0_2">
+		<text>さあ、何の用だ、ストーカー？</text>
+	</string>
+	<string id="mil_stalker_technic_idle_dialog_0_3">
+		<text>聞いてるぞ、相棒。</text>
+	</string>
+	<string id="mil_stalker_technic_idle_dialog_1_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="mil_stalker_technic_idle_dialog_1_2">
+		<text>そろそろ行くよ。</text>
+	</string>
+	<string id="mil_stalker_technic_idle_dialog_1_3">
+		<text>またな。</text>
+	</string>
+</string_table>

@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+<string id="gunsl_sig220_up_barrel_sil_name">
+     <text>消音器用ねじ付き銃身</text>
+</string>
+<string id="gunsl_sig220_up_barrel_sil_descr">
+     <text>消音器を取り付けられるよう、ねじ付きの延長銃身に交換する。</text>
+</string>
+<string id="gunsl_sig220_up_barrel_accuracy_name">
+     <text>銃身の精密調整</text>
+</string>
+<string id="gunsl_sig220_up_barrel_accuracy_descr">
+     <text>弾のばらつきを抑え、集弾性と命中精度を高める。</text>
+</string>
+<string id="gunsl_sig220_up_barrel_speed_name">
+     <text>ライフリングピッチを変更した銃身</text>
+</string>
+<string id="gunsl_sig220_up_barrel_speed_descr">
+     <text>弾の初速を高める。</text>
+</string>
+<string id="gunsl_sig220_up_body_reliability_name">
+     <text>保護コーティング</text>
+</string>
+<string id="gunsl_sig220_up_body_reliability_descr">
+     <text>銃の部品に保護コーティングを施し、寿命を延ばす。</text>
+</string>
+<string id="gunsl_sig220_up_polymer_buffer_name">
+     <text>ポリマーバッファー</text>
+</string>
+<string id="gunsl_sig220_up_polymer_buffer_descr">
+     <text>復座機構にポリマー製のバッファーを追加し、射手が感じる反動を抑える。</text>
+</string>
+<string id="gunsl_sig220_up_handle_name">
+     <text>人間工学に基づくグリップ</text>
+</string>
+<string id="gunsl_sig220_up_handle_descr">
+     <text>射手に合ったグリップパネルを選んで取り付けることで、より良い射撃結果が得られる。</text>
+</string>
+<string id="gunsl_sig220_up_zatvor_zapiratel_name">
+     <text>閉鎖機構のすり合わせ</text>
+</string>
+<string id="gunsl_sig220_up_zatvor_zapiratel_descr">
+     <text>銃身後端をより密に閉鎖し、気密性を高めて弾の初速を上げる。</text>
+</string>
+<string id="gunsl_sig220_up_usm_recoil_name">
+     <text>トリガー荷重の軽減</text>
+</string>
+<string id="gunsl_sig220_up_usm_recoil_descr">
+     <text>反動を抑え、命中精度を高める。</text>
+</string>
+<string id="gunsl_sig220_up_light_mag_name">
+     <text>軽量マガジン</text>
+</string>
+<string id="gunsl_sig220_up_light_mag_descr">
+     <text>樹脂製マガジンにより、銃全体を少し軽くできる。</text>
+</string>
+<string id="gunsl_sig220_up_patonnik_name">
+     <text>薬室の精密調整</text>
+</string>
+<string id="gunsl_sig220_up_patonnik_descr">
+     <text>がたつきをなくして気密性を高め、命中精度を向上させる。</text>
+</string>
+<string id="gunsl_sig220_up_polymer_ramka_name">
+     <text>軽量フレーム</text>
+</string>
+<string id="gunsl_sig220_up_polymer_ramka_descr">
+     <text>標準フレームを軽量品に換え、信頼性やほかの性能を損なわずに銃を軽くする。</text>
+</string>
+<string id="gunsl_sig220_up_titan_details_name">
+     <text>高強度部品</text>
+</string>
+<string id="gunsl_sig220_up_titan_details_descr">
+     <text>摩耗しにくい部品により、銃の信頼性が高まる。</text>
+</string>
+<string id="gunsl_sig220_up_shell_ejector_name">
+     <text>エキストラクターの改良</text>
+</string>
+<string id="gunsl_sig220_up_shell_ejector_descr">
+     <text>発射後に排出される薬きょうが引っ掛かる不具合を減らす。</text>
+</string>
+<string id="gunsl_sig220_up_sights_name">
+     <text>トリチウムインサート</text>
+</string>
+<string id="gunsl_sig220_up_sights_descr">
+     <text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+</string>
+<string id="gunsl_sig220_up_usm_rpm_name">
+     <text>撃発機構の高速化</text>
+</string>
+<string id="gunsl_sig220_up_usm_rpm_descr">
+     <text>撃発機構を再調整し、一部の部品にも手を加える。引き金のストロークが短くなり、軽く引けるため、連射速度が上がる。</text>
+</string>
+<string id="gunsl_sig220_up_light_details_name">
+     <text>軽量部品</text>
+</string>
+<string id="gunsl_sig220_up_light_details_descr">
+     <text>主要部品を軽合金製に換え、ほかの性能をほとんど落とさずに銃を軽くする。</text>
+</string>
+</string_table>

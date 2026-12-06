@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_intro_game_skip_info">
+		<text>%c[info_orange][ESC] %c[info_title]スキップ</text>
+	</string>
+	<string id="st_intro_game_phrase_1_1">
+		<text>俺の名はアックス</text>
+	</string>
+	<string id="st_intro_game_phrase_1_2">
+		<text>どこにでもいるストーカーだ</text>
+	</string>
+	<string id="st_intro_game_phrase_1_3">
+		<text>1年ほど前 初めて立入禁止区域に入った</text>
+	</string>
+	<string id="st_intro_game_phrase_1_4">
+		<text>あの時 ゾーンに喉元をつかまれた気がした\n今もなお 放してもらえない</text>
+	</string>
+	<string id="st_intro_game_phrase_2_1">
+		<text>それから何度かゾーンに潜り込んだ</text>
+	</string>
+	<string id="st_intro_game_phrase_2_2">
+		<text>ストーカーの仕事を覚え お宝を探しに出ては\nルーキー村の焚き火で時間をつぶした</text>
+	</string>
+	<string id="st_intro_game_phrase_2_3">
+		<text>それでもコルドンの先へ行く勇気は出なかった</text>
+	</string>
+	<string id="st_intro_game_phrase_3">
+		<text>ゾーンの北にどれほど引かれても\n未知の世界が怖くて いつも足がすくんだ</text>
+	</string>
+	<string id="st_intro_game_phrase_4_1">
+		<text>でも いつかは腹をくくって\n運命に立ち向かわなきゃならない</text>
+	</string>
+	<string id="st_intro_game_phrase_4_2">
+		<text>歩き慣れた土地をあとにして\nまだ見ぬ土地を探索するんだ</text>
+	</string>
+	<string id="st_intro_game_phrase_5_1">
+		<text>どのみち ゾーンの外に俺の居場所はもうない</text>
+	</string>
+	<string id="st_intro_game_phrase_5_2">
+		<text>心は決まってる　これからはゾーンが俺の家だ</text>
+	</string>
+	<string id="st_intro_game_phrase_6_1">
+		<text>こうして過去に別れを告げ\n再びチョルノービリ立入禁止区域へと足を踏み入れる</text>
+	</string>
+	<string id="st_intro_game_phrase_6_2">
+		<text>ガイドと共に目指すのは コルドンだ</text>
+	</string>
+</string_table>

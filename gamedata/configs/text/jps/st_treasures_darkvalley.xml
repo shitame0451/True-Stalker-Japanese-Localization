@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="val_treasure_1_name">
+		<text>金庫</text>
+	</string>
+
+	<string id="val_treasure_1_descr">
+		<text>余った荷物は工場の金庫に入れとこう。誰も押しかけてこなきゃいいが。</text>
+	</string>
+
+	<string id="val_treasure_2_name">
+		<text>豚舎脇の切り株</text>
+	</string>
+
+	<string id="val_treasure_2_descr">
+		<text>双眼鏡で見てたら、誰かが切り株に荷物を詰めてた。辺りが静かになったら、機会を見てのぞいてみよう。</text>
+	</string>
+
+	<string id="val_treasure_3_name">
+		<text>野営地の箱</text>
+	</string>
+
+	<string id="val_treasure_3_descr">
+		<text>荷物の大半は野営地に置いていく。仲間が油断しなきゃいいが、誰かに持っていかれたら困る！</text>
+	</string>
+
+	<string id="val_treasure_4_name">
+		<text>タンクの下</text>
+	</string>
+
+	<string id="val_treasure_4_descr">
+		<text>荷物の一部はタンクの下にあるパイプに隠そう。目立たないし、いい場所だ。</text>
+	</string>
+
+	<string id="val_treasure_5_name">
+		<text>アノマリーの中の丸太</text>
+	</string>
+
+	<string id="val_treasure_5_descr">
+		<text>ストーカーがアーティファクトを見つけ、すぐに丸太に隠すのを見た。急いで隠したのは放射線を出してたからだろう。実は役立つ品かもしれないし、確かめてみよう。</text>
+	</string>
+
+	<string id="val_treasure_6_name">
+		<text>茂みのバックパック</text>
+	</string>
+
+	<string id="val_treasure_6_descr">
+		<text>古い地下道の近くの茂みに隠し場所を作った。遠出から戻ったら忘れずに回収しよう。せっかくの荷物を無駄にする手はない。</text>
+	</string>
+
+	<string id="val_treasure_7_name">
+		<text>野原の切り株</text>
+	</string>
+
+	<string id="val_treasure_7_descr">
+		<text>拠点の物資をくすねてたコソ泥の後をつけた！あいつのねぐらに着いたら、何もかもぶち壊してやる！</text>
+	</string>
+
+	<string id="val_treasure_8_name">
+		<text>俺の備蓄</text>
+	</string>
+
+	<string id="val_treasure_8_descr">
+		<text>岸辺の近くに、いざというときの物資を隠した。よそ者に見つからなきゃいいが。</text>
+	</string>
+
+	<string id="val_treasure_9_name">
+		<text>妙なパイプ</text>
+	</string>
+
+	<string id="val_treasure_9_descr">
+		<text>入るのは簡単だが、出るのが難しい妙な構造物を見つけた。余った荷物はあそこなら安全そうだ。</text>
+	</string>
+
+	<string id="val_quest_treasure_1_name">
+		<text>物資</text>
+	</string>
+
+	<string id="val_quest_treasure_1_descr">
+		<text>最近はずいぶん稼いだ。この先に備えて、どこかに蓄えておこう。</text>
+	</string>
+
+	<string id="val_quest_treasure_2_name">
+		<text>パイプの切れ端</text>
+	</string>
+
+	<string id="val_quest_treasure_2_descr">
+		<text>あるストーカーが戦利品を置いてた、目立たない場所がある。あいつは結構羽振りがよかったから、あの隠し場所はのぞいてみる価値がある。</text>
+	</string>
+
+	<string id="val_quest_treasure_3_name">
+		<text>ごみの中の金庫</text>
+	</string>
+
+	<string id="val_quest_treasure_3_descr">
+		<text>これでガソリンスタンドにある俺の金庫を開けられる。拠点のクズどもには気をつけろ。通りがかりのストーカーを襲う機会ばかり狙ってる。</text>
+	</string>
+
+	<string id="val_quest_treasure_4_name">
+		<text>バックパック</text>
+	</string>
+
+	<string id="val_quest_treasure_4_descr">
+		<text>近くに仲間の隠し場所がある。あいつは放射線を浴びすぎて一か月寝込んでた。何かしらお宝があるはずだ。</text>
+	</string>
+
+	<string id="labx18_quest_treasure_1_name">
+		<text>フラスコの部屋</text>
+	</string>
+	
+	<string id="labx18_quest_treasure_1_descr">
+		<text>換気ダクトから研究所に入り込んだら、近くで妙な物音がする。身軽になるため装備を少し置いた。地上への出口を探しに行く…</text>
+	</string>
+
+</string_table>

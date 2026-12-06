@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+<string id="gunsl_wpn_deagle_up_barrel_compensator_name">
+     <text>銃口コンペンセーター</text>
+</string>
+<string id="gunsl_wpn_deagle_up_barrel_compensator_descr">
+     <text>銃口に専用の部品を装着し、発射時の反動の一部を抑える。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_barrel_hp_name">
+     <text>高圧銃身</text>
+</string>
+<string id="gunsl_wpn_deagle_up_barrel_hp_descr">
+     <text>特殊なライフリングを施した銃身で、発射時に銃身内の圧力を上げる。弾道が不安定になり、弾が相手の体に不規則な角度で入るため、致命傷を負わせることが多い。命中精度は下がり、圧力の上昇で反動も強くなる。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_mag_uderzhatel_name">
+     <text>マガジン保持機構の改良</text>
+</string>
+<string id="gunsl_wpn_deagle_up_mag_uderzhatel_descr">
+     <text>発射時の強い衝撃と振動で標準の保持部品はすぐに緩くなり、マガジンをしっかり固定できず不発につながる。この改良はそれを防ぐためのもの。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_barrel_accuracy_name">
+     <text>銃身の精密調整</text>
+</string>
+<string id="gunsl_wpn_deagle_up_barrel_accuracy_descr">
+     <text>弾道が安定し、命中精度が上がる。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_light_mag_name">
+     <text>軽合金製マガジン</text>
+</string>
+<string id="gunsl_wpn_deagle_up_light_mag_descr">
+     <text>銃を少し軽くできる。わずかな違いだが、もともとかなり重いピストルだけにありがたい。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_mag_balance_name">
+     <text>重量バランス調整</text>
+</string>
+<string id="gunsl_wpn_deagle_up_mag_balance_descr">
+     <text>射手の好みに合わせて銃の内部にカウンターウェイトを取り付け、反動を抑えて射撃精度を高める。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_usm_accuracy_name">
+     <text>撃発機構の調整</text>
+</string>
+<string id="gunsl_wpn_deagle_up_usm_accuracy_descr">
+     <text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_rail_name">
+     <text>マウントレール</text>
+</string>
+<string id="gunsl_wpn_deagle_up_rail_descr">
+     <text>レールの追加により各種モジュールを取り付けられるようになり、戦術的な用途が広がる。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_flashlaser_name">
+     <text>複合タクティカルモジュール</text>
+</string>
+<string id="gunsl_wpn_deagle_up_flashlaser_descr">
+     <text>狭い範囲を照らすタクティカルライトとレーザー照準器を一体化。特に夜間に役立つ。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_sights_name">
+     <text>トリチウムインサート</text>
+</string>
+<string id="gunsl_wpn_deagle_up_sights_descr">
+     <text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_patronnik_name">
+     <text>薬室の精密調整</text>
+</string>
+<string id="gunsl_wpn_deagle_up_patronnik_descr">
+     <text>命中精度を高める。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_pokritie_name">
+     <text>保護コーティング</text>
+</string>
+<string id="gunsl_wpn_deagle_up_pokritie_descr">
+     <text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_usm_rpm_name">
+     <text>撃発機構の高速化</text>
+</string>
+<string id="gunsl_wpn_deagle_up_usm_rpm_descr">
+     <text>撃発機構を再調整し、一部の部品にも手を加える。トリガーの移動距離が短くなり、軽く引けるため、連射速度が上がる。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_usm_recoil_name">
+     <text>反動軽減機構</text>
+</string>
+<string id="gunsl_wpn_deagle_up_usm_recoil_descr">
+     <text>反動を大幅に抑え、命中精度を高める。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_zapiratel_name">
+     <text>閉鎖機構のすり合わせ</text>
+</string>
+<string id="gunsl_wpn_deagle_up_zapiratel_descr">
+     <text>銃身後端をより密に閉鎖し、気密性を高めて弾の初速を上げる。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_reliability_name">
+     <text>保護コーティング</text>
+</string>
+<string id="gunsl_wpn_deagle_up_reliability_descr">
+     <text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_gazootvod_name">
+     <text>ガス作動機構の改良</text>
+</string>
+<string id="gunsl_wpn_deagle_up_gazootvod_descr">
+     <text>射手が感じる反動を抑える。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_polymer_details_name">
+     <text>ポリマー製部品</text>
+</string>
+<string id="gunsl_wpn_deagle_up_polymer_details_descr">
+     <text>標準の金属部品を軽量なポリマー製部品に換え、銃を大幅に軽くする。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_handle_name">
+     <text>ゴム張りグリップ</text>
+</string>
+<string id="gunsl_wpn_deagle_up_handle_descr">
+     <text>射手に合ったグリップパネルを選んで取り付けることで、射撃の成績が向上する。</text>
+</string>
+<string id="gunsl_wpn_deagle_up_usm_reliability_name">
+     <text>チタン製撃発機構</text>
+</string>
+<string id="gunsl_wpn_deagle_up_usm_reliability_descr">
+     <text>撃発機構の標準部品を高強度のチタン製に換え、銃の耐摩耗性を大幅に高める。</text>
+</string>
+
+</string_table>

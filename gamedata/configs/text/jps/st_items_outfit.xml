@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="csky_heavy_outfit_name">
+		<text>CS-3a ボディアーマー</text>
+	</string>
+	<string id="dolg_heavy_outfit_name">
+		<text>PSZ-9D デューティー・アーマー</text>
+	</string>
+	<string id="dolg_outfit_name">
+		<text>PS5-M ユニバーサル防護スーツ</text>
+	</string>
+		<string id="dolg_outfit_nimble_name">
+		<text>PSZ-9D ハンター</text>
+	</string>
+	<string id="exo_outfit_name">
+		<text>エクソスケルトン</text>
+	</string>
+	<string id="military_outfit_name">
+		<text>ブラト・アーマースーツ</text>
+	</string>
+	<string id="mp_exo_outfit_description">
+		<text>Экзоскелет превосходно защищает носителя от поражения пулями и осколками, однако заметно снижает подвижность. Проницаем для бронебойной пули.</text>
+	</string>
+	<string id="mp_exo_outfit_name">
+		<text>Экзоскелет</text>
+	</string>
+	<string id="mp_military_outfit_description">
+		<text>Армейский бронекостюм, созданный для штурмовых операций. Обеспечивает прекрасную защиту от оболочечных пуль и осколков, при этом не снижает подвижность владельца. Проницаем для бронебойной пули.</text>
+	</string>
+	<string id="mp_military_outfit_name">
+		<text>Армейский бронекостюм</text>
+	</string>
+	<string id="novice_outfit_description">
+		<text>駆け出しのストーカーが身につけるありふれた服。弾丸にもアノマリーにも無力だが、着心地はいい。</text>
+	</string>
+	<string id="novice_outfit_name">
+		<text>革ジャケット</text>
+	</string>
+	<string id="scientific_outfit_name">
+		<text>SEVAスーツ</text>
+	</string>
+	<string id="specops_outfit_name">
+		<text>ベリル5M アーマースーツ</text>
+	</string>
+	<string id="specops_outfit_nimble_name">
+		<text>ベリル5M1 アーマースーツ</text>
+	</string>
+	<string id="st_helm_battle">
+		<text>スフィアM12 ヘルメット</text>
+	</string>
+	<string id="st_helm_battle_descr">
+		<text>アルミニウムとチタンを用いた、表面を布で覆ったヘルメット。鋼製の装甲部材を入れるポケットと装甲マスクを備える。通常は特殊部隊向けのPS3クラスのボディアーマーとセットで支給される。呼吸保護具と内蔵の暗視装置を備え、頭部の保護性能も高いため、ゾーンではかなり人気がある。電子機器の追加も可能。</text>
+	</string>
+	<string id="st_helm_hardhat">
+		<text>鋼鉄製ヘルメット</text>
+	</string>
+	<string id="st_helm_hardhat_descr">
+		<text>軍の標準的な鋼鉄製ヘルメット。アノマリーや放射線は防げないが、斜めにかすめる弾ならそらすことができる。ゾーンでは、派閥間の衝突が始まった頃にだけ需要があった。</text>
+	</string>
+	<string id="st_helm_protective">
+		<text>ザスロン・ヘルメット</text>
+	</string>
+	<string id="st_helm_protective_descr">
+		<text>気密バイザー付きの軽量ヘルメット。一部のアノマリーの作用から顔を守る。技術の特徴から見て、SEVAスーツと同じ国防研究所の開発品らしい。軍用防護スーツと組み合わせるために作られたと考えられる。</text>
+	</string>
+	<string id="st_helm_respirator">
+		<text>ガスマスク</text>
+	</string>
+	<string id="st_helm_respirator_descr">
+		<text>空気中の放射性粉じんや有毒物質を除去する標準的なガスマスク。代わりの利かない装備で、派閥を問わずルーキーからベテランまで幅広く使う。弾丸や破片、物理的な衝撃を防ぐ機能はない。</text>
+	</string>
+	<string id="st_helm_tactic">
+		<text>タクティカルヘルメット</text>
+	</string>
+	<string id="st_helm_tactic_descr">
+		<text>刻印のない西側製のタクティカルヘルメット。対応する電子機器を組み込むと、部隊の指揮官に幅広い戦術情報を提供できる。構造が補強され、多層ケブラーの防護材、呼吸保護具、暗視装置も備える。</text>
+	</string>
+	<string id="stalker_outfit_name">
+		<text>サンライズスーツ</text>
+	</string>
+	<string id="svoboda_heavy_outfit_name">
+		<text>フリーダムガードスーツ</text>
+	</string>
+	<string id="svoboda_light_outfit_description">
+		<text>フリーダムの職人が作る、極限まで軽量化したストーカースーツ。生地を「ホリゾント」剤で処理し、アノマリーの影響下での防護性能を大きく高めている。ボディアーマーとアーティファクト用コンテナを内蔵する。</text>
+	</string>
+		<string id="svoboda_light_outfit_nimble_description">
+		<text>フリーダムの職人が作る、極限まで軽量化したストーカースーツの改造型。生地を「ホリゾント」剤で処理し、アノマリーの影響下での防護性能を大きく高めている。ボディアーマーとアーティファクト用コンテナを内蔵する。電場や磁場から身を守る金属メッシュも組み込まれている。</text>
+	</string>
+	<string id="svoboda_light_outfit_name">
+		<text>ウィンド・オブ・フリーダムスーツ</text>
+	</string>
+	<string id="svoboda_light_outfit_nimble_name">
+		<text>M2 ウィンド・オブ・フリーダムスーツ</text>
+	</string>
+	<string id="dolg_outfit_description">
+		<text>デューティーの新しいスーツ。比較的軽い防具に慣れたストーカーの新兵に向いている。PS3シリーズと違ってアノマリーへの防護性能が高く、ピストル弾も止められる。アーティファクト用コンテナは付かないが、さまざまな補助システムを取り付けられる。</text>
+	</string>
+	<string id="dolg_outfit_nimble_description">
+		<text>デューティーの新しいスーツを狩猟用に一部改造したもの。裂傷を防ぐ性能が高く、ピストル弾も止められる。アーティファクト用コンテナは付かないが、さまざまな補助システムを取り付けられる。</text>
+	</string>
+	<string id="military_outfit_description">
+		<text>アノマリー活動のある地帯での強襲作戦向けに作られた、新型の軍用アーマースーツ。PSZ-12pシリーズの重ボディアーマー、対アノマリースーツ、補償スーツを組み合わせている。弾丸や破片への防護に優れ、着心地がよく、動きもほとんど妨げない。アーティファクト用コンテナは付属しない。</text>
+	</string>
+	<string id="mp_scientific_outfit_description">
+		<text>Предназначен для проведения исследовательской деятельности в Зоне. Снабжён внешним изоляционным покрытием и системой дыхания замкнутого цикла, благодаря чему великолепно защищает от аномальных воздействий. При этом стойкость к механическим воздействиям невысока, поэтому носитель очень уязвим перед огнём противника. Оснащён встроенным контейнером для переноса артефактов.</text>
+	</string>
+	<string id="scientific_outfit_description">
+		<text>キーウの国防研究所の一つが製造するスーツ。ストーカーの手製スーツに代わる装備として作られた。内蔵のボディアーマーはピストル弾までしか止められないが、アノマリーと放射線に対する防護性能は並ぶものがない。改造が可能で、アーティファクト用コンテナを2つ内蔵しており、ベテランのストーカーに人気がある。</text>
+	</string>
+	<string id="specops_outfit_description">
+		<text>軍用のPS5シリーズにベリリウムを吹き付け、ゾーンでの活動に合わせて改造したボディアーマー。放射線量の高い地域での強襲作戦用だが、アノマリー活動の激しい場所では効果が薄い。軍の支給品を戦利品と交換する兵士を通じて、ストーカーの手に渡る。アーティファクト用コンテナは付属しない。</text>
+	</string>
+	<string id="specops_outfit_nimble_description">
+		<text>軍用のPS5シリーズにベリリウムを吹き付け、ゾーンでの活動に合わせて改造したボディアーマー。放射線量の高い地域での強襲作戦用だが、アノマリー活動の激しい場所では効果が薄い。軍の支給品を戦利品と交換する兵士を通じて、ストーカーの手に渡る。アーティファクト用コンテナは付属しない。生地には傷の治癒を促すストレプトシド軟こうが染み込ませてある。</text>
+	</string>
+	<string id="stalker_outfit_description">
+		<text>地元の職人が作るストーカー用スーツ。プレキシグラスの層を備えた二層のゴム引き布と、内蔵の防弾ベストを組み合わせている。ベストは拳銃弾にも貫かれるが、安価で改造の選択肢も多く、広く普及している。アーティファクト用コンテナを内蔵。</text>
+	</string>
+	<string id="svoboda_heavy_outfit_description">
+		<text>フリーダムの職人が作った、強化ボディアーマー付きのストーカースーツ。弾丸とアノマリーの両方に対する防護性能を兼ね備える。装甲板と多層のケブラーを組み合わせた内蔵アーマーはピストル弾を止められる。アノマリー対策に、生地には「スヴェレン」剤が染み込ませてある。アーティファクト用コンテナ付き。</text>
+	</string>
+	<string id="dolg_heavy_outfit_description">
+		<text>デューティーの初期型スーツ。特殊部隊用のPS3-9シリーズのボディアーマーを、ゾーンで使えるようにしたもの。自動小銃の弾を防げるが、かさばるうえ、アノマリーにはほとんど無力。アーティファクト用コンテナは取り付けられないが、さまざまな補助システムに対応する。</text>
+	</string>
+	<string id="csky_heavy_outfit_description">
+		<text>かつてのクリアスカイ強襲部隊の標準装備。その派閥の壊滅は、どれほど優れた装備でもゾーンでの安全は保証できないことを思い知らせた。ピストル弾を止められるうえ、アノマリーへの防護性能も高い。アーティファクト用コンテナを内蔵している。</text>
+	</string>
+	<string id="exo_outfit_description">
+		<text>軍用エクソスケルトンの試作型。製造原価が桁外れに高く、設計にもいくつか問題があったため、量産には至らなかった。それでも装着者の機動力が大幅に上がることから需要があり、ウクライナ国外でひそかに少数ずつ生産されている。アーティファクト用コンテナを内蔵する。</text>
+	</string>
+	<string id="mp_scientific_outfit_name">
+		<text>Комбинезон «СЕВА»</text>
+	</string>
+
+	<string id="bandit_outfit_description">
+		<text>バンディットの定番である、装甲材を縫い込んだ革ジャケット。危険を多少は防げるものの、ゾーンの過酷な環境には到底足りない。 </text>
+	</string>
+	<string id="bandit_outfit_name">
+		<text>バンディットジャケット</text>
+	</string>
+	<string id="bandit_brownrain_outfit_description">
+		<text>装甲材を縫い込んだ、しゃれたバンディットの革コート。ジャケットよりも有害な作用を多少は防げるが、ゾーンの過酷な環境には到底足りない。アーティファクト用コンテナを内蔵する。</text>
+	</string>
+	<string id="bandit_brownrain_outfit_name">
+		<text>バンディットコート 茶</text>
+	</string>
+	<string id="bandit_blackrain_outfit_description">
+		<text>装甲材を縫い込んだ、しゃれたバンディットの革コート。ジャケットに比べて銃撃やゾーンの有害な作用に多少は強いが、過酷な環境で使うには到底足りない。アーティファクト用コンテナを内蔵する。</text>
+	</string>
+	<string id="bandit_blackrain_outfit_name">
+		<text>バンディットコート 黒</text>
+	</string>
+	<string id="bandit_light_outfit_description">
+		<text>手作りのストーカースーツの一種。実質的には、アノマリーへの防護を追加した軽量の軍用ボディアーマーだ。アーティファクト用コンテナを内蔵する。</text>
+	</string>
+	<string id="bandit_light_outfit_name">
+		<text>ジェントルマン・オブ・フォーチュン</text>
+	</string>
+
+	<string id="merc_outfit_description">
+		<text>手作りのストーカースーツの一種。実質的には、アノマリーへの防護を追加した軽量の軍用ボディアーマーだ。アーティファクト用コンテナを内蔵する。</text>
+	</string>
+	<string id="merc_outfit_name">
+		<text>ソルジャー・オブ・フォーチュン</text>
+	</string>
+	<string id="exo_merc_outfit_description">
+		<text>標準的なエクソスケルトンの改造型。強襲用で、銃撃と爆発への防護を高めている。アノマリーへの防護は標準型と同程度。</text>
+	</string>
+	<string id="exo_merc_outfit_name">
+		<text>ハイヤリング・エクソスケルトン</text>
+	</string>
+
+	<string id="soldier_outfit_description">
+		<text>兵士の標準装備となる軽量の軍用ボディアーマー。ピストル弾や破片に対してはかなり有効だが、アノマリーなどの作用は防げない。アーティファクト用コンテナの取り付けには対応しない。</text>
+	</string>
+	<string id="soldier_outfit_name">
+		<text>軍用ボディアーマー</text>
+	</string>
+
+	<string id="dolg_scientific_outfit_description">
+		<text>ゾーン用の優れた防護スーツ。アノマリーと銃撃の両方に強く、ストーカーに重宝されている。PSZ-9Dスーツをベースに、閉鎖循環式の呼吸装置とアノマリーフィールドの作用を抑える装置を内蔵する。弾丸と破片の直撃をよく防ぐ。</text>
+	</string>
+	<string id="dolg_scientific_outfit_name">
+		<text>PSZ-9Md ユニバーサル防護スーツ</text>
+	</string>
+	<string id="exo_dolg_outfit_description">
+		<text>標準的なエクソスケルトンの改造型。より強い素材を使い、衝撃などへの防護性能と装備そのものの耐久性を高めた。</text>
+	</string>
+	<string id="exo_dolg_outfit_name">
+		<text>デューティー・エクソスケルトン</text>
+	</string>
+
+	<string id="svoboda_outfit_description">
+		<text>フリーダムの職人が作る標準的なストーカースーツ。アーティファクト用コンテナを内蔵する。</text>
+	</string>
+	<string id="svoboda_outfit_name">
+		<text>フリーダムスーツ</text>
+	</string>
+	<string id="exo_freedom_outfit_description">
+		<text>標準的なエクソスケルトンの改造型。軽い素材を使って装備そのものを軽量化し、耐久性も高めた。</text>
+	</string>
+	<string id="exo_freedom_outfit_name">
+		<text>フリーダム・エクソスケルトン</text>
+	</string>
+
+	<string id="neutral_assault_outfit_description">
+		<text>エクソスケルトンの装甲部材を使った軽量型。油圧機構は搭載していない。ボディアーマーが小火器の弾から体を守り、内蔵のガスマスクとゴム引き生地のスーツがアノマリーへの高い防護性能をもたらす。アーティファクト用コンテナを内蔵する。</text>
+	</string>
+	<string id="neutral_assault_outfit_name">
+		<text>強襲用アーマースーツ</text>
+	</string>
+
+	<string id="monolith_outfit_description">
+		<text>ボディアーマーはピストル弾を止められる。外装は二層で、多くのアノマリーの作用や放射線から装着者を守る。アーティファクト用コンテナ付き。\n製造技術は不明。</text>
+	</string>
+	<string id="monolith_outfit_name">
+		<text>モノリス2スーツ</text>
+	</string>
+	<string id="monolith_scientific_outfit_description">
+	<text>モノリス製の装備の多くと同じく、製造技術は不明。未知の素材が使われていることは判明している。従来の同種素材より軽く、放射線への防護性能が極めて高い。閉鎖循環式の呼吸装置を備える。</text>
+	</string>
+	<string id="monolith_scientific_outfit_name">
+		<text>モノリス科学防護スーツ</text>
+	</string>
+	<string id="monolith_assault_outfit_description">
+		<text>モノリスの強襲部隊の標準装備。エクソスケルトンの装甲部材が使われている。ボディアーマーは小火器の弾をよく防ぎ、内蔵のガスマスクと未知の生地で作られたスーツは、アノマリーへの高い防護性能を備える。アーティファクト用コンテナを内蔵する。\n製造技術は不明。</text>
+	</string>
+	<string id="monolith_assault_outfit_name">
+		<text>モノリスSh アーマースーツ</text>
+	</string>
+	<string id="exo_mono_outfit_description">
+		<text>モノリスのエクソスケルトン。あらゆる種類の脅威に強く、劣化しにくい。\n製造技術は不明。</text>
+	</string>
+	<string id="exo_mono_outfit_name">
+		<text>モノリス・エクソスケルトン</text>
+	</string>
+	<string id="ecolog_outfit_description">
+		<text>SSP-99 エコロジストの高性能な改造型。胴体に弾丸や破片を防ぐ装甲を追加した。科学調査隊の護衛向けで、放射線や生物系アノマリーに強い。腐食性の高い化学環境など、人体に有害な条件にも耐えられる。第2世代の暗視装置付き。</text>
+	</string>
+	<string id="ecolog_outfit_name">
+		<text>SSP-99M ヴェガ</text>
+	</string>
+	<string id="red_ecolog_red_outfit_name">
+		<text>SSP-99 エコロジスト</text>
+	</string>
+	<string id="red_ecolog_red_outfit_description">
+		<text>ゾーンでの活動用に作られた化学防護スーツ。科学調査隊と、彼らに協力するエコロジストのストーカーが着用する。空気のろ過と空調のシステムを内蔵。戦闘用には設計されていない。第2世代の暗視装置付き。</text>
+	</string>
+	<string id="dolg_scientific_outfit_name">
+		<text>PSZ-9Md ユニバーサル防護スーツ</text>
+	</string>
+	<string id="dolg_scientific_outfit_description">
+		<text>ゾーン用の優れた防護スーツ。アノマリーと銃撃の両方に強く、ストーカーに重宝されている。PSZ-9Dスーツをベースに、閉鎖循環式の呼吸装置とアノマリーフィールドの作用を抑える装置を内蔵する。弾丸と破片をよく防ぐ。第1世代の暗視装置付き。</text>
+	</string>
+	<string id="st_helm_respirator_gp7">
+		<text>M40 ガスマスク</text>
+	</string>
+	<string id="st_helm_respirator_gp7_descr">
+		<text>毒性物質や事故で放出される危険な化学物質の多くに加え、放射性粉じんや細菌性の物質からも確実に守る。ストーカーからも評価が高く、主に傭兵が使っている。</text>
+	</string>
+	<string id="st_helm_battle_dolg">
+		<text>スフィア・ヘルメット</text>
+	</string>
+	<string id="st_helm_battle_dolg_descr">
+		<text>デューティーの技術者が自派閥向けに調整したスフィア・ヘルメット。ガスマスクが放射線と化学物質への防護性能を高めている。暗視装置を内蔵する。 </text>
+	</string>	
+	<string id="svoboda_scientific_outfit_name">
+		<text>フリーダム科学防護スーツ</text>
+	</string>
+	<string id="svoboda_scientific_outfit_description">
+		<text>フリーダムの職人がゾーンでの科学調査専用に作ったアーマースーツ。閉鎖循環式の呼吸装置と、素材に施した特殊な処理により、放射線や有害なアノマリーに対する防護性能に優れる。ただし内蔵のボディアーマーはピストル弾でも貫通するため、本格的な戦闘には向かない。</text>
+	</string>
+
+	<string id="st_stalker_outfit_barge">
+		<text>ツーリストスーツ</text>
+	</string>
+
+	<string id="st_stalker_outfit_barge_descr">
+		<text>前の持ち主は本格派のツーリストだったらしく、体力の限界を試すような遠征を何度も経験したようだ。持ち物の重さをどう分散し、何を優先して持っていくべきか心得ていた。その知恵が詰まったジャケットのポケットと、使い勝手のよいバックパックのおかげで、より重い荷物を運べる。</text>
+	</string>
+
+</string_table>

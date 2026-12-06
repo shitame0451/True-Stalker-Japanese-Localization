@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_toz34_up_reliability_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_toz34_up_reliability_descr">
+		<text>特殊なコーティングを施し、銃身の摩耗を抑える。</text>
+	</string>
+	
+	<string id="gunsl_toz34_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_toz34_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+
+	<string id="gunsl_toz34_up_calibration_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_toz34_up_calibration_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	
+	<string id="gunsl_toz34_up_barrel_name">
+		<text>銃身の切り詰め</text>
+	</string>
+	<string id="gunsl_toz34_up_barrel_descr">
+		<text>銃身を大幅に短くすると散弾銃が軽くなり、取り回しがよくなる一方、弾のばらつきが大きくなり、射程と命中精度が低下する。</text>
+	</string>
+	
+	<string id="gunsl_toz34_up_stock_name">
+		<text>ストックの切り詰め</text>
+	</string>
+	<string id="gunsl_toz34_up_stock_descr">
+		<text>ストックがなくなることで散弾銃が大幅に軽くなり、取り回しもよくなるが、反動は強くなる。</text>
+	</string>
+	
+	<string id="gunsl_toz34_up_plate_name">
+		<text>改良型バットプレート</text>
+	</string>
+	<string id="gunsl_toz34_up_plate_descr">
+		<text>標準のバットプレートを柔らかく衝撃を吸収しやすいものに換え、散弾銃を扱いやすくする。</text>
+	</string>
+	
+	<string id="gunsl_toz34_up_weaver_name">
+		<text>ウィーバーレール</text>
+	</string>
+	<string id="gunsl_toz34_up_weaver_descr">
+		<text>ウィーバーレール対応のブラケットを備えた照準器を散弾銃に装着できる。</text>
+	</string>
+	
+	<string id="gunsl_toz34_up_usm_name">
+		<text>超高強度部品</text>
+	</string>
+	<string id="gunsl_toz34_up_usm_descr">
+		<text>一部の部品をより強度の高いものに換え、摩耗を抑える。</text>
+	</string>
+
+	<string id="gunsl_toz34_up_barrel_narezka_name">
+		 <text>ライフリング付き銃身</text>
+	</string>
+	<string id="gunsl_toz34_up_barrel_narezka_descr">
+		 <text>ライフリングにより命中精度が大幅に上がり、弾の初速も上がるが、散弾は使えなくなる。</text>
+	</string>	
+	
+</string_table>

@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_loading_lights">
+		<text>照明を読み込み中</text>
+	</string>
+	<string id="st_client_connecting_to">
+		<text>クライアント: 接続先</text>
+	</string>
+	<string id="st_client_spawning">
+		<text>クライアント: 生成中</text>
+	</string>
+	<string id="st_client_synchronising">
+		<text>クライアント: 同期中</text>
+	</string>
+	<string id="st_creating_new_game">
+		<text>ニューゲームを準備中</text>
+	</string>
+	<string id="ui_mm_always_active">
+		<text>常にアクティブ</text>
+	</string>
+	<string id="ui_mm_detail_radius">
+		<text>草の描画距離</text>
+	</string>
+	<string id="ui_mm_ui_style">
+		<text>インターフェースの外観</text>
+	</string>
+	<string id="ui_style_default">
+		<text>Call of Pripyat</text>
+	</string>
+	<string id="ui_mm_loadingstages">
+		<text>読み込みの進行状況を表示</text>
+	</string>
+	<string id="renderer_gl">
+		<text>OpenGL</text>
+	</string>
+	<string id="ui_mm_r2_fxaa">
+		<text>FXAA</text>
+	</string>
+	<string id="ui_mm_r2_smap_size">
+		<text>シャドウマップ解像度</text>
+	</string>
+	<string id="ui_mm_r3_dynamic_wet_surfaces_opt">
+		<text>濡れ表現の最適化</text>
+	</string>
+	<string id="ui_mm_r3_dynamic_wet_surfaces_near">
+		<text>濡れ表現の開始距離</text>
+	</string>
+	<string id="ui_mm_r3_dynamic_wet_surfaces_far">
+		<text>濡れ表現の終了距離</text>
+	</string>
+	<string id="ui_mm_r3_dynamic_wet_surfaces_sm_res">
+		<text>濡れ表現の品質</text>
+	</string>
+	<string id="ui_mm_fov">
+		<text>視野角</text>
+	</string>
+	<string id="ui_mm_localization">
+		<text>言語</text>
+	</string>
+	<string id="ui_mm_localization_ingame">
+		<text>言語［プレイ中は変更不可］</text>
+	</string>
+	<string id="eng">
+		<text>英語</text>
+	</string>
+	<string id="fra">
+		<text>フランス語</text>
+	</string>
+	<string id="ger">
+		<text>ドイツ語</text>
+	</string>
+	<string id="ita">
+		<text>イタリア語</text>
+	</string>
+	<string id="pol">
+		<text>ポーランド語</text>
+	</string>
+	<string id="rus">
+		<text>ロシア語</text>
+	</string>
+	<string id="ukr">
+		<text>ウクライナ語</text>
+	</string>
+	<string id="spa">
+		<text>スペイン語</text>
+	</string>
+	<string id="cze">
+		<text>チェコ語</text>
+	</string>
+	<string id="chs">
+		<text>中国語</text>
+	</string>
+	<string id="jps">
+		<text>日本語</text>
+	</string>
+</string_table>

@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_wpn_gauss_up_computer_name">
+		<text>銃器状態監視システム</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_computer_descr">
+		<text>銃の主要機構と一体化した内蔵コンピューターが、各部の状態を常時監視し、診断結果を画面に表示する。射手の好みに合わせて動作を細かく設定できる。 \n \n%c[01,255,128,0]（ヒント: 射撃モード切替キーでコンピューターの機能を切り替えられます）</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_guard_name">
+		<text>スナイプガード</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_guard_descr">
+		<text>赤外線センサーで戦場の標的を自動識別する統合システム。着弾が見込めない場合は引き金をロックし、発射を防ぐ。生体標的専用。 \n \n%c[01,255,128,0]（ヒント: 射撃モード切替キーで内蔵コンピューターを起動すると機能が有効になります）</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_safari_name">
+		<text>サファリスナイプ</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_safari_descr">
+		<text>銃の確実な作動が何より重要となる、熟練の軍狙撃手を主な対象として開発された。作動中は、予想着弾点が捕捉した標的と重なるか、射手が引き金を放した時点で発射する。この仕組みにより、敵がどんな偽装を施していても、自動捕捉の失敗による影響を最小限に抑えられる。標的を認識しなくても、引き金を放すだけで確実に撃てる。自動機能は生体標的専用。 \n \n%c[01,255,128,0]（ヒント: 射撃モード切替キーで内蔵コンピューターを起動すると機能が有効になります）</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_ideal_name">
+		<text>イデアルM</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_ideal_descr">
+		<text>常時作動する高性能射撃支援システム。構造は複雑だが、使い方は簡単。引き金を引いたまま標的に銃を向ければ、あとはライフルが自動で処理する。応答も速い。もともと生体標的用だが、生体以外の標的も多くの場合に認識できる。初心者でも弾を外す回数が大幅に減ることが実証されている。 \n \n%c[01,255,128,0]（ヒント: 射撃モード切替キーで内蔵コンピューターを起動すると機能が有効になります）</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_provoda_name">
+		<text>配線の交換</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_provoda_descr">
+		<text>アルミ配線を高品質の銅線に換えて損失を減らし、弾の初速を高める。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_katushki_name">
+		<text>低抵抗加速コイル</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_katushki_descr">
+		<text>発射時の発熱を抑え、寿命を延ばすとともに弾の初速を上げる。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_compensator_name">
+		<text>磁気式反動軽減装置</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_compensator_descr">
+		<text>電磁誘導を利用して、発射時に反動と逆向きの力を生じさせ、射撃時の負担を軽減する。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_fast_conders_name">
+		<text>急速充電コンデンサ</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_fast_conders_descr">
+		<text>発射に必要なエネルギーを従来よりはるかに短時間で蓄えられるため、連射速度が大幅に上がる。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_ionistori_name">
+		<text>電気二重層コンデンサ</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_ionistori_descr">
+		<text>標準のコンデンサを電気二重層コンデンサに換えることで、何より銃の寿命が延び、信頼性が向上する。弾の初速と威力も上がる。一方、1発あたりに消費するエネルギーが増え、バッテリー1回の充電で撃てる回数は減る。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_lowesr_name">
+		<text>低ESRコンデンサ</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_lowesr_descr">
+		<text>抵抗と漏れ電流が小さい。バッテリー1回の充電で撃てる回数が増え、寿命も延びる。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_zoom_name">
+		<text>光学ズームユニット</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_zoom_descr">
+		<text>取り付けると、スコープの倍率を広い範囲で調整できる。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_nv_name">
+		<text>光電子増倍ユニット</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_nv_descr">
+		<text>コントラストを調整でき、暗所でも格段に射撃しやすくなる。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_kardan_ammo_name">
+		<text>電源部の改良</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_kardan_ammo_descr">
+		<text>銃の信頼性が向上し、工場で製造されたもの以外のバッテリーでも発射できるようになる。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_priklad_weight_name">
+		<text>軽量ストック</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_priklad_weight_descr">
+		<text>銃が軽くなれば、どんなストーカーにとってもありがたい。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_priklad_ergonomics_name">
+		<text>人間工学に基づくストック</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_priklad_ergonomics_descr">
+		<text>ストックを改良し、射手が感じる反動を大幅に抑える。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_tsevie_ergonomics_name">
+		<text>人間工学に基づくハンドガード</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_tsevie_ergonomics_descr">
+		<text>標準のハンドガードを射手に合わせたものに換え、射撃しやすくする。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_pokritie_name">
+		<text>特殊コーティング</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_pokritie_descr">
+		<text>主要部に保護コーティングを施し、腐食と摩耗を抑えて銃の寿命を延ばす。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_zoom_speed_name">
+		<text>スコープ用デジタル制御ユニット</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_zoom_speed_descr">
+		<text>レンズの焦点調整と画像処理を制御する。倍率を切り替えた後、焦点が合うまでの時間を大幅に短縮できる。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_magnetic_shield_name">
+		<text>電磁シールド</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_magnetic_shield_descr">
+		<text>意外なことに、銃の電力系統を電磁シールドで覆うと、放出に起因する不発がほとんど起きなくなる。</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_detector_name">
+		<text>目標捕捉システム</text>
+	</string>
+	<string id="gunsl_wpn_gauss_up_detector_descr">
+		<text>最新の自動識別・捕捉・追尾システムを照準ユニットに組み込む。天候を問わず、巧妙に隠れた敵も検知できる。標的を見つけると、スコープの視野外にいる場合でもホログラムの枠で知らせ、狙いを合わせやすくする。さらに敵味方を識別する機能も備えている。</text>
+	</string>
+</string_table>

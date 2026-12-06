@@ -1,0 +1,1938 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gar_mishgan_start_help_dialog_0">
+		<text>おい、手を貸してくれ！</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_1">
+		<text>何だ？どうした？</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_2">
+		<text>助けてくれ！ダチが二人、バンディットに捕まった。俺たち、大した稼ぎもなかったのに、何の用でさらったんだか。車両墓場に閉じ込められてる。助け出すのを手伝ってくれないか？</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_3">
+		<text>野営地にバンディットは何人いる？</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_4">
+		<text>9人だ。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_5">
+		<text>冗談だろ？たった二人でどうやって仲間を取り返す気だ？</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_6">
+		<text>不意を突くんだ。手は考えてある。二つもな。で、手を貸してくれるか？タダで助けろとは言わねえ。礼はする。そこは心配すんな。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_7">
+		<text>どんな手だ？ろくでもない話なら悪いが乗れないぞ。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_8">
+		<text>バンディットの気をそらしてくれ。奴らが騒いでる間に、俺が背後から何人か片づける。柵の穴を抜けて後ろに回るか、丘から二、三人撃つかだ。そこまでいけば、あとは何とかなる。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_9">
+		<text>つまり、俺がおとりか？どうやって注意を引くんだ？</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_10">
+		<text>撃たれやしない。奴らはなぜかストーカーを生け捕りにしたがってる。お前は話しかけに行くだけでいい。その間に俺が何人か倒す。どうだ？</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_11">
+		<text>どうだもこうだもあるか！そんな無茶な手、本当にうまくやれると思ってんのか？</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_12">
+		<text>やれる！信じてくれ。それにだ…金がある！前金で1万払う。どうだ？</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_13_1">
+		<text>分かった。だが先に、どう仕掛けるか決めよう。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_13_2">
+		<text>悪いが、9人相手におとり役はごめんだ！じゃあな！</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_14">
+		<text>さっきも言ったが、車両墓場の茂みから気づかれずに入ることもできるし、全体を見渡せる丘に上がることもできる。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_15_1">
+		<text>茂みから行け。無茶はするなよ。丘からじゃ撃つには遠すぎる。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_15_2">
+		<text>見晴らしがいいなら丘に上がれ。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_15_3">
+		<text>気が変わった。</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_16">
+		<text>じゃあ、行くぞ！</text>
+	</string>
+	<string id="gar_mishgan_start_help_dialog_17">
+		<text>行こう！</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_0">
+		<text>なんとかなったみたいだな…</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_1">
+		<text>やるじゃねえか！俺たち、うまくやったな！</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_2">
+		<text>そっちこそ大したもんだ！いい芝居だったぜ！</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_3_1">
+		<text>なあ…さっきの金、返すよ。受け取るのも気が引けるし…</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_3_2">
+		<text>力になれてよかった。</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_4_1">
+		<text>ありがとな、ストーカー！縁があればまた会おう！人にした親切は返ってくるもんだ。覚えとけよ！そうだ、ちょっとした礼だ。受け取ってくれ。</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_4_2">
+		<text>助かったよ、ストーカー。ところで、ガーベジには何しに来た？見かけたことない顔だが、何か力になろうか？</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_5_1">
+		<text>ありがとよ！ガーベジってどんなところなんだ？何か拾えるもんとか、稼げる仕事はあるか？</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_5_2">
+		<text>ああ、初めてだ。ガーベジってどんなところなんだ？何か拾えるもんとか、稼げる仕事はあるか？</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_6">
+		<text>ここはさっぱりだな。俺たちはもっと先の、赤い森の方まで行こうと思ってる。危ないが稼ぐあてはある。まあ、それはまた今度だ。まずは休まねえと。この辺じゃ、地元のトレーダーの仕事を請けるくらいだな。廃格納庫の敷地にいるから、寄ってみな。</text>
+	</string>
+	<string id="gar_mishgan_bandits_complete_7">
+		<text>ありがとな。じゃあな。</text>
+	</string>
+	<string id="gar_mishgan_dialog_final_0">
+		<text>くそっ、ここからずらかるぞ！俺たちは格納庫の拠点に向かう。一緒に来るか？</text>
+	</string>
+	<string id="gar_mishgan_dialog_final_1">
+		<text>ああ、急いでずらかろう！</text>
+	</string>
+	<string id="gar_mishgan_dialog_final_2">
+		<text>いや、俺はもう少し自分で歩いてみる。みんなも気をつけてな。</text>
+	</string>
+	<string id="gar_mishgan_default_meet_0">
+		<text>手を貸してくれてありがとな。この恩は忘れないぜ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_no_dialog_0">
+		<text>お前、何者だ？とっとと行け！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_no_dialog_1">
+		<text>ずいぶん機嫌が悪いな…</text>
+	</string>
+	<string id="gar_stalker_ohrannik_start_dialog_0">
+		<text>どこへ行く？待てよ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_start_dialog_1">
+		<text>よう！トレーダーに会いたいんだ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_start_dialog_2">
+		<text>今は会えないぞ！忙しいんだ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_start_dialog_3">
+		<text>時間かかりそうか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_start_dialog_4">
+		<text>さあな。クラッチのとこにお偉いさんが何人か来てな。話が済んでから機嫌が悪い。誰も通すなってさ。しばらくその辺をぶらついてろ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_start_dialog_5">
+		<text>そうか…</text>
+	</string>
+	<string id="gar_stalker_ohrannik_wait_dialog_0">
+		<text>今度は何だ？もう話は済んだだろ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_wait_dialog_1">
+		<text>もう行くよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_dialog_0">
+		<text>どこへ行く？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_dialog_1">
+		<text>トレーダーのところだ。もう手は空いたか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_dialog_2">
+		<text>じきに来る。通っていいぞ。ただし変な真似はするな。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_dialog_3">
+		<text>さっさと通してくれよ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_0">
+		<text>どうだ、ストーカー。クラッチに断られたか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_1">
+		<text>そんなとこだ…やけに機嫌が悪かったよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_2">
+		<text>あいつは普段から知らない奴とは取引しねえ。まして今は時期が悪い。どうも面倒を抱えててな。相当深刻らしい。会いに来た連中は見たか？脅しに来たって話だ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_3">
+		<text>商売敵か？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_4">
+		<text>さあな…だが待てよ！お互いに得する話がある。二人で少し稼げるし、お前はトレーダーにも認めてもらえる。聞く気はあるか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_5_1">
+		<text>ああ、聞かせてくれ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_5_2">
+		<text>後でまた来るよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_6">
+		<text>アグロプロムにストーカーの小さな一団が住み着いてな。地下に潜っちゃガラクタをあさってるらしい。普段はろくなもんが出ねえんだが、この間の探索で、珍しい書類を掘り当てた。おかげで買い手がわんさか来てる。クラッチも大金を積んだが、話はまとまらなかった。それでも書類だけは譲れないらしい。俺はくすねようとして見つかって、もう出入りできねえ。代わりにやってみないか？トレーダーは喜ぶし、金は分けよう。ここの連中にも顔が売れる。どうだ？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_7">
+		<text>興味はあるが、どうやってケースを盗めっていうんだ？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_8">
+		<text>俺は失敗したが、向こうでいろいろ見てきた。手はある。ケースは暗証番号付きの金庫の中だ。連中は前にもめて、一部が抜けたんだが、そいつらは下っ端じゃない。場数を踏んだストーカーだ。分かるか？暗証番号を知ってるはずだ。俺のダチが、抜けた連中の何人かと仲がいい。そいつらだって元の仲間がケースを高く売って儲けるのは面白くないだろう。ダチを紹介するから、あとは直接話してくれ。どうだ？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_9">
+		<text>いい考えだ。やってみる。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_two_0">
+		<text>よし、話はつけた。ミィスラフのところに行け。詳しいことはあいつと話してくれ。座標はもう送ったぞ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_two_1">
+		<text>分かった。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_0">
+		<text>例の仕事、何か進展はあったか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_1_1">
+		<text>まだだ。取りかかってるよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_1_2">
+		<text>ああ、進展があった。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_2">
+		<text>まさか、手に入れたのか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_3_1">
+		<text>手に入れた。思ったより簡単だったよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_3_2">
+		<text>手には入れたよ。途中でバレて敷地から追い出されたが、結局あとで盗み出した。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_3_3">
+		<text>何人か殺しちまった！くそっ、そこまでする値打ちがあったのか…</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_4_1">
+		<text>やってくれたな！ほら、ハイタッチだ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_4_2">
+		<text>まったく、よくやるぜ…それでも手に入れたんだろ。大したもんだ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_4_3">
+		<text>何だって！？とんでもねえ奴だな…まあ、ケースは手に入れたんだよな…</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_5_1">
+		<text>ちょっと怖いんだよな。あとで奴らに見つかったらどうする？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_5_2">
+		<text>かなり怖いな。連中、たぶん俺を捜すぞ…</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_5_3">
+		<text>くそっ、これからどうなるんだ…</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_6_1_and_2">
+		<text>ないだろう。お前を捜しにアグロプロムの外までは出ないよ。トレーダーに持ってけ。喜ぶぞ。金の約束は忘れるなよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_6_3">
+		<text>何も起きねえよ、落ち着け！ケースをトレーダーに持ってけ。喜ぶぞ。金の約束は忘れるなよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_wait_dialog_7">
+		<text>忘れないよ。</text>
+	</string>
+	<string id="gar_desertir_start_dialog_0">
+		<text>ストーカー、ここから抜け出すのを手伝ってくれ…</text>
+	</string>
+	<string id="gar_desertir_start_dialog_1">
+		<text>ご苦労さん！こんなとこで何してるんだ？</text>
+	</string>
+	<string id="gar_desertir_start_dialog_2">
+		<text>自分がここまで落ちるとは思わなかった…でも逃げてきた！脱走だよ、ちくしょう！情けねえ！</text>
+	</string>
+	<string id="gar_desertir_start_dialog_3">
+		<text>何か理由があったんだろ？</text>
+	</string>
+	<string id="gar_desertir_start_dialog_4">
+		<text>ああ、家庭の事情で帰らなきゃならねえんだ。なのにあのクソ指揮官が帰してくれねえ！</text>
+	</string>
+	<string id="gar_desertir_start_dialog_5">
+		<text>逃げる方向が逆だぞ！</text>
+	</string>
+	<string id="gar_desertir_start_dialog_6">
+		<text>分かってる！この辺りに詳しくなくて、道に迷ったんだよ…</text>
+	</string>
+	<string id="gar_desertir_start_dialog_7">
+		<text>で、これからどうするんだ？逃げたと知られたら殺されるぞ！</text>
+	</string>
+	<string id="gar_desertir_start_dialog_8">
+		<text>家に帰れりゃその先はどうなってもいい…手を貸してくれるか？</text>
+	</string>
+	<string id="gar_desertir_start_dialog_9">
+		<text>で、最初に会った奴にいきなり助けを求めたってわけか？</text>
+	</string>
+	<string id="gar_desertir_start_dialog_10">
+		<text>でもあんたらストーカーは、困ったときは助け合うだろ。</text>
+	</string>
+	<string id="gar_desertir_start_dialog_11">
+		<text>あんたはストーカーじゃないだろ…</text>
+	</string>
+	<string id="gar_desertir_start_dialog_12">
+		<text>この先どうなるか分からねえだろ…それで、頼めるか？ゾーンの外まで案内してくれないか？</text>
+	</string>
+	<string id="gar_desertir_start_dialog_13">
+		<text>いや、無理だ！俺もまだ駆け出しなんだ。こんなに奥まで来たのも初めてだよ。</text>
+	</string>
+	<string id="gar_desertir_start_dialog_14">
+		<text>金なら払う！持ってる分は全部あんたのものだ！</text>
+	</string>
+	<string id="gar_desertir_start_dialog_15_1">
+		<text>分かった。一つ考えがある。</text>
+	</string>
+	<string id="gar_desertir_start_dialog_15_2">
+		<text>悪いな。時間がないんだ。</text>
+	</string>
+	<string id="gar_desertir_second_dialog_0">
+		<text>どうだ？</text>
+	</string>
+	<string id="gar_desertir_second_dialog_1">
+		<text>大きな門のところでガイドが待っててくれる。準備はいいか？</text>
+	</string>
+	<string id="gar_desertir_second_dialog_2">
+		<text>ああ！</text>
+	</string>
+	<string id="gar_desertir_second_dialog_3">
+		<text>じゃあ行こう！</text>
+	</string>
+	<string id="gar_jurok_desertir_0">
+		<text>よう！</text>
+	</string>
+	<string id="gar_jurok_desertir_1">
+		<text>よう！ほら、あんたの客だ！</text>
+	</string>
+	<string id="gar_jurok_desertir_2">
+		<text>兵隊か？信用できるのか、アックス？</text>
+	</string>
+	<string id="gar_jurok_desertir_3">
+		<text>心配ない。脱走してきたんだ。厄介事にはならないよ。金はたっぷり払うってさ。話はつくと思うぜ。</text>
+	</string>
+	<string id="gar_jurok_desertir_4">
+		<text>こいつはちょっと別の道から連れていく。すぐそこのパイプを抜けるんだ。数時間前にがれきを片づけたばかりだから、今なら通れる。引き受けて後悔しなきゃいいがな。</text>
+	</string>
+	<string id="gar_jurok_desertir_5">
+		<text>後悔しないさ。じゃあな！</text>
+	</string>
+	<string id="gar_ambush_dialog_0">
+		<text>おい、ストーカー。どういうことだ？なんで兵隊が一緒なんだ？それとも、あんたがついてきたのか？</text>
+	</string>
+	<string id="gar_ambush_dialog_1_1">
+		<text>落ち着けよ、みんな。こいつは俺のダチだ。兵隊からスーツを盗んだんだ。なかなかいい防具だろ。</text>
+	</string>
+	<string id="gar_ambush_dialog_1_2">
+		<text>バカじゃないのか？ストーカーに撃たれるぞ！何者かなんて確かめやしない。照準に軍服が映ったら、その場でおしまいだ。少しは頭を使えよ！</text>
+	</string>
+	<string id="gar_ambush_dialog_1_3">
+		<text>もっともだな。そこまで考えてなかった。ありがとな、みんな！</text>
+	</string>
+	<string id="gar_ambush_dialog_1_4">
+		<text>待てよ！何かおかしいぞ。新品みたいな防具じゃないか。撃ち合った跡すらない！</text>
+	</string>
+	<string id="gar_ambush_dialog_1_5">
+		<text>狙う場所さえ分かってりゃいいのさ。</text>
+	</string>
+	<string id="gar_ambush_dialog_1_6">
+		<text>そりゃそうだ。</text>
+	</string>
+	<string id="gar_ambush_dialog_2_1">
+		<text>お前には関係ねえよ、若造。回れ右してとっとと行け！</text>
+	</string>
+	<string id="gar_ambush_dialog_2_2">
+		<text>ずいぶん威勢がいいじゃねえか。</text>
+	</string>
+	<string id="gar_ambush_dialog_2_3">
+		<text>俺が威勢いいだと？呼び止めて言いがかりをつけたのはそっちだろ！俺が兵隊と一緒だろうが、お前らに関係あるか？だいたい何でこいつが兵隊だと思うんだ？邪魔だ、さっさと失せろ。後悔したくなきゃな！</text>
+	</string>
+	<string id="gar_ambush_dialog_2_4">
+		<text>分かった。みんな、もう行こう。奴らは放っとけ。</text>
+	</string>
+	<string id="gar_ambush_dialog_2_5">
+		<text>ああ、そっちもせいぜい気をつけてな。</text>
+	</string>
+	<string id="gar_ambush_dialog_3_1">
+		<text>落ち着け、みんな。こいつに敵意はない。部隊を脱走して、ゾーンの外まで連れてってくれと頼まれたんだ。</text>
+	</string>
+	<string id="gar_ambush_dialog_3_2">
+		<text>敵意がない？こいつが？知るかよ！兵隊どもにはさんざんむしり取られてきたんだ。そいつを俺らが許してやれってか？金に魂を売ったクズ野郎が！</text>
+	</string>
+	<string id="gar_ambush_dialog_3_3">
+		<text>落ち着けって！こいつに敵意はないし、代金も払うって言ってるだろ！</text>
+	</string>
+	<string id="gar_ambush_dialog_3_4">
+		<text>そうかよ。なら半分よこせ！</text>
+	</string>
+	<string id="gar_ambush_dialog_3_5">
+		<text>なんでお前らに払うんだよ？</text>
+	</string>
+	<string id="gar_ambush_dialog_3_6">
+		<text>なら、力ずくで取るまでだ！</text>
+	</string>
+	<string id="gar_ambush_dialog_3_7">
+		<text>へえ、そうかよ。</text>
+	</string>
+	<string id="gar_ambush_dialog_4_1">
+		<text>俺はガイドだ。誰であろうと案内するのが仕事なんだ。</text>
+	</string>
+	<string id="gar_ambush_dialog_4_2">
+		<text>兵隊だぞ！このクズどもは俺たちからアーティファクトも金も巻き上げてる。それを助けるってのか！</text>
+	</string>
+	<string id="gar_ambush_dialog_4_3">
+		<text>そいつが何者で、何をしたかなんてどうでもいい。金をもらったから案内する。それだけだ。何か文句でもあるか？</text>
+	</string>
+	<string id="gar_ambush_dialog_4_4">
+		<text>こいつが全部仕組んでて、お前をストーカー稼業の件でしょっ引くつもりだったらどうする？</text>
+	</string>
+	<string id="gar_ambush_dialog_4_5">
+		<text>そういう企みで、何か怪しいと思ったら自分で奴の頭を撃ち抜く。どのみちお前らには関係ない。落ち着け。</text>
+	</string>
+	<string id="gar_ambush_dialog_4_6">
+		<text>いいだろう。お前の勝手だ。ただし野営地には近づけるな。分かったか？</text>
+	</string>
+	<string id="gar_ambush_dialog_4_7">
+		<text>分かった。</text>
+	</string>
+	<string id="gar_dyatlov_start_0">
+		<text>お前は何者だ？</text>
+	</string>
+	<string id="gar_dyatlov_start_1">
+		<text>ただのストーカーさ。</text>
+	</string>
+	<string id="gar_dyatlov_start_2">
+		<text>だったら自分の道を行け。ただのストーカーさんよ。</text>
+	</string>
+	<string id="gar_dyatlov_start_3">
+		<text>厳しいな…デューティーはいつもこうなのか？仕事を探してるんだ。何か口を利いてもらえないかと思ってさ。</text>
+	</string>
+	<string id="gar_dyatlov_start_4">
+		<text>任務ならうちの隊員で足りている。来るところを間違えたな。</text>
+	</string>
+	<string id="gar_dyatlov_start_5">
+		<text>残念だ…じゃあ、元気でな…</text>
+	</string>
+	<string id="gar_dyatlov_start_6">
+		<text>いや…待て。お前に頼めそうなことが一つある。厄介事でな。うちの野営地の人間じゃない方がいい。</text>
+	</string>
+	<string id="gar_dyatlov_start_7">
+		<text>人殺しなら引き受けないぞ。</text>
+	</string>
+	<string id="gar_dyatlov_start_8">
+		<text>うちはそんなやり方はしない！覚えとけ。別の話だ。</text>
+	</string>
+	<string id="gar_dyatlov_start_9">
+		<text>じゃあ、聞こうか。</text>
+	</string>
+	<string id="gar_dyatlov_start_10">
+		<text>頭がおかしくなったと思わないでくれよ。毎晩、ここで妙なことが起きるんだ。隊員が言うには、夜中に誰かが野営地を歩き回る音がするらしい。鼻を鳴らす音やささやき声、それに、首筋に息がかかった奴までいる…気味が悪いだろ。私も最初は作り話だと思ってた。二日ほど前に、自分の身にも起きてな。うとうとした途端、背後で誰かが息をしてる。振り返っても誰もいない。髪の毛が逆立ったよ。ゾーンでもあれほどぞっとしたことはない。それが毎晩続くんだ。怖さは増す一方で、隊員は落ち着かなくなるし、余計な噂まで広がり始めた。</text>
+	</string>
+	<string id="gar_dyatlov_start_11">
+		<text>ゾーンに来てまだ日が浅いが、ここじゃ何が起きてもおかしくないってことは分かったよ！でも、俺に何ができる？</text>
+	</string>
+	<string id="gar_dyatlov_start_12">
+		<text>お前はここの人間じゃないし、この野営地に来たのも初めてだ。だからこそ外から見てどう思うか聞きたい。何か本当に妙なことが起きてるのか、全員で幻覚でも見てるのか、それとも隊員の誰かが悪ふざけしてるだけなのか。</text>
+	</string>
+	<string id="gar_dyatlov_start_13">
+		<text>夜にここを見張ってみるしかなさそうだな。</text>
+	</string>
+	<string id="gar_dyatlov_start_14">
+		<text>今夜やれるか？無理強いはしない。気が向いたら来てくれ。報酬は保証するし、バーにも通れるようにしてやる。まだ行ったことがないだろう。休むにも仕事を探すにもいい場所だ。</text>
+	</string>
+	<string id="gar_dyatlov_start_15_1">
+		<text>今夜、何が起きてるか見てみよう。</text>
+	</string>
+	<string id="gar_dyatlov_start_15_2">
+		<text>また今度な、隊長。</text>
+	</string>
+	<string id="gar_dyatlov_start_two_0">
+		<text>どうだ、ストーカー。仕事を引き受ける気になったか？</text>
+	</string>
+	<string id="gar_dyatlov_start_two_1_1">
+		<text>何が起きてるのか見てみよう、隊長。</text>
+	</string>
+	<string id="gar_dyatlov_start_two_1_2">
+		<text>また来るよ。</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_0">
+		<text>どうした、あんた。</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_1">
+		<text>なんで寝てないんだ？たき火の番か？</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_2">
+		<text>こんなところで眠れるかよ…あの騒ぎが始まってから、まともに眠った覚えがない。気味が悪くて、寝不足で神経も限界だ。俺だけじゃないぞ。上に頼んで、バーに配置換えしてもらおうかと思ってる。あっちの方がよっぽど落ち着けるよ。</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_3">
+		<text>夜中に何が起きてると思う？</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_4">
+		<text>さっぱりだ。食い物に妙な薬を盛られたのかもな。フリーダムの連中とかにさ。俺たちをここから追い出したくて、音を上げるのを待ってるんじゃないか。薬を使うなんて、いかにも奴ららしい。</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_5">
+		<text>悪いけど、考えすぎだろ、そりゃ。</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_6">
+		<text>あり得そうなことは一通り考えてるだけだ。何か説明はつくはずだろ。</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_7">
+		<text>最後に妙なことが起きたのはいつだ？</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_8">
+		<text>正直、分からねえ。本当に何かが起きたことは何度かある。あれは気づかない方が無理だ。でもそれからは、毎晩あれがいるように思えてな。今だって、すぐそこにいる気がする。</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_ghost_9">
+		<text>誰もいない。落ち着け。俺もここに座っててやる。みんなおかしくなったのか、本当に妙なことが起きてるのか、確かめようぜ。</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_0">
+		<text>何だ？</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_1">
+		<text>起きてくれ！</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_2">
+		<text>何だ？どうした？</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_3">
+		<text>聞こえたんだ！見た、あれをこの目で見た！何が起きてるか知らんが、心臓が止まるかと思ったぞ！</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_4">
+		<text>もういなくなったか？</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_5">
+		<text>ああ、もう聞こえない。みんなの幻覚でも、隊員の悪ふざけでもねえよ、あれは！</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_6">
+		<text>まいったな！いったい何なんだ、あれは？</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_7">
+		<text>俺にはさっぱりだが、ここにいるのは気味が悪い。</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_8">
+		<text>何とかしないと…どうしたものか…</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_9">
+		<text>朝になったら廃格納庫のトレーダーに会いに行くつもりだったんだ。あそこには居心地のよさそうなストーカーの野営地もある。向こうにも、似たような目に遭った奴がいないか聞いてみるよ。</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_10">
+		<text>いい考えだ！その間に隊員たちに話を聞いてみる。何か分かるかもしれん。</text>
+	</string>
+	<string id="gar_dyatlov_smoke_relax_11">
+		<text>またな。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_1_0">
+		<text>どうした、ストーカー。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_1_1">
+		<text>よう！デューティーの前哨基地について、いくつか聞きたいんだ。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_1_2">
+		<text>俺に何の関係がある？ただのストーカーだ。デューティーとは無関係だぞ。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_1_3">
+		<text>あそこについて何か妙な話は聞いてないか？ここで話題になってるとか、噂があるとか。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_1_4">
+		<text>何も言ってないと思うよ。俺は聞いてない。なんでそんなこと聞くんだ？あそこで何かあったのか？</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_1_5">
+		<text>それを知りたいんだ…じゃあな！</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_2_0">
+		<text>よう、何か用か？</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_2_1">
+		<text>よう！ガーベジにあるデューティーの前哨基地について聞いてもいいか？</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_2_2">
+		<text>聞くのはいいけど、なんで俺に聞くんだ？</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_2_3">
+		<text>あそこで妙なことが起きててな。何が起きてるか調べてくれと頼まれた。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_2_4">
+		<text>ああ、それなら聞いたことがあるぞ！だが作り話だろ？</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_2_5">
+		<text>そうは思わないな…</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_2_6">
+		<text>じゃあ、まんまと乗せられたな。いいカモにされたんだよ！</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_2_7">
+		<text>そうか、ありがとな…</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_0">
+		<text>どうも。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_1">
+		<text>よう！ちょっと聞いてもいいか？</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_2">
+		<text>聞いてみな！</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_3">
+		<text>デューティーの前哨基地で何が起きてるか、調べてくれと頼まれてね。どうも普通じゃ説明がつかない。何か知ってる奴がいるかと思って、みんなに聞いて回ってるんだ。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_4">
+		<text>ゾーンじゃ何でもありだ。あの前哨基地の話なら聞いたが、これといった手掛かりはないぞ。夜になると妙なことが次々起こるって話で、俺たちもなるべく近寄らないようにしてる。何が原因かは知らねえな。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_5">
+		<text>困ったな…</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_6">
+		<text>コルヴァロルに聞いてみな。あいつ、しばらくその話に首ったけだったから、何かつかんでるはずだ。</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_7">
+		<text>どこにいる？</text>
+	</string>
+	<string id="gar_stalker_base_dialog_zastava_dolg_3_8">
+		<text>お宝探しに行ったよ。ガーベジのどこかだと思う。フリーマーケットの先の空き地を探してみな。</text>
+	</string>
+	<string id="gar_dyatlov_task_in_process_0">
+		<text>ストーカー、例の件で何か分かったか？</text>
+	</string>
+	<string id="gar_dyatlov_task_in_process_1">
+		<text>まだだ。調べてるところだよ。</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_0">
+		<text>ん、何か用か？</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_1">
+		<text>よう、アーティファクトハンター！</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_2">
+		<text>はいはい、どうも…何か用か？</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_3">
+		<text>実はそうなんだ。デューティーの前哨基地の一件で、あんたが何か知ってるかもしれないと野営地で聞いた。</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_4">
+		<text>何の一件だ？</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_5">
+		<text>妙なことが起きてるって話だよ…あんたなら何のことか分かってるだろ。</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_6">
+		<text>何のために知りたいんだ？</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_7">
+		<text>デューティーに調べてくれと頼まれたんだ。どんな情報でも助かる。ほんの些細なことでもな！</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_8">
+		<text>わけが分かんねえ！俺が興味を持って探ってたときは、奴らに危うく脅されるところだったんだぞ。口をつぐんで、余計なことに首を突っ込むなってさ。</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_9">
+		<text>まさか。そう言われたのか？</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_10">
+		<text>そのまま言われたわけじゃない。前哨基地で妙なことが起きるって噂が、うちの野営地まで広がったんだ。夜中に幽霊が出るとかさ。俺はそういう話が大好きなんだ。謎めいたものに惹かれるから、ゾーンに居ついちまったのかもな。出くわしたら怖いけど、たまらなく面白い。</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_11">
+		<text>それからどうなった？</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_12">
+		<text>本当か確かめたくなって、前哨基地に行ったんだ。見張りのついたところで一晩泊めてくれって頼んだら、いいって言うからさ。夜中に誰かに見られてる気がして、ふっと目が覚めた。目の前に黒い煙みたいなのが漂ってた。濃いやつだ。飛び起きたら、すうっと消えたよ。何だったのか、結局分からない。だが、ここで本当に妙なことが起きてるのは分かった。新しいアノマリーか、ポルターガイストの新しい変異種か。どっちにしろ怖かった。今も思い出すとぞっとする。</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_13">
+		<text>それでどうしたんだ？</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_14">
+		<text>朝になって、何気ないふりで隊員に聞いてみたんだ。何か得体の知れないものが何度も出るって、大勢が認めた。危害は加えないが、ひどく怖がらせるらしい。もう少し探ったら、一人が面白い話をした。行方不明の隊員の幽霊じゃないかって。二か月ほど前、そいつが消えた頃からおかしくなった。魂が古巣に戻ってきてるんだとさ。名前や詳しいことは聞いても教えちゃくれなかったよ。それで基地を出た。その日の夕方、お宝探しから野営地に戻ったら、デューティーの奴が待ってた。「自分の心配だけしてろ。デューティーのことには首を突っ込むな」ってさ。それで手を引いたよ。下手に探って殺されちゃかなわねえしな。</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_15">
+		<text>なるほどな…どんな隊員だった？覚えてるか？</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_16">
+		<text>黒いマスクをしてたから、誰かまでは分からない。ただ、話し方からして場慣れしてた。入ったばかりの奴じゃないよ。</text>
+	</string>
+	<string id="gar_corvalol_dolg_zastava_17">
+		<text>ありがとう！助かったよ。いい獲物が見つかるといいな、ストーカー！</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_0">
+		<text>よう。調査は進んでいるか？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_1">
+		<text>どうも。手掛かりはつかめた。ただ、少し手を貸してほしいんだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_2">
+		<text>話せ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_3">
+		<text>ここで起きてる怪現象を探るなと、そっちの隊員がストーカーを脅したらしい。誰だったのか知りたいんだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_4">
+		<text>あり得ん！うちの隊員は私に隠れて動いたりしない！どいつとも苦楽を共にしてきたんだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_5">
+		<text>それでも…部下の一人が行方不明になった件と、つながりがあるかもしれない。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_6">
+		<text>そこまで調べたか。大したものだ。確かにガルーシキン二等兵が行方不明になった。責任感のある、いい奴だった。私の右腕にするつもりでな。ただ、それが今回の件にどうつながるのか、まだ分からん。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_7">
+		<text>脅されたストーカーは、その隊員の失踪について聞き回っていた。何が起きたのか、詳しく話してくれないか？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_8">
+		<text>話せることがあればな。私たちにもよく分からないんだ。フリーダムの隠し場所があると聞いて、確認のために三人で森に向かわせた。戻ったのは二人だけだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_9">
+		<text>何があったんだ？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_10">
+		<text>途中でガルーシキンの姿が見えなくなった。そのまま忽然と消えたんだ。仲間が捜したが、見つからなかった。行き先は見当もつかん。脱走した可能性も捨てきれない。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_11">
+		<text>ほかの二人は今どこに？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_12">
+		<text>ステツリンは隊を抜け、ゾーンの外に帰った。アヴェリャノフはまだうちにいる。前哨基地にいるから、必要なら話を聞くといい。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_info_soldier_13">
+		<text>そうするよ。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_0">
+		<text>何の用だ？</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_1">
+		<text>よう！隊長から、少し聞いてもいいと言われたんだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_2">
+		<text>ああ、例の「問題」を調べることになった奴か。だが力になれるかね。俺はアノマリーの専門家じゃない。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_3">
+		<text>アノマリーだと思うのか？</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_4">
+		<text>ほかに何がある？俺は幽霊なんか信じない。お前もやめとけ。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_5">
+		<text>ゾーンじゃどうだか…</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_6">
+		<text>ゾーンでは何でも起きる、なんて話はやめてくれ。何にでも筋の通った説明がつく。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_7">
+		<text>ずいぶん神経質だな。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_8">
+		<text>それが何だ？質問しろ。時間がないんだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_9">
+		<text>分かった。あの時ガルーシキンに何があったか、教えてくれ。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_10">
+		<text>それが何の関係がある！？俺から話すことはない！全部隊長に報告してある。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_11">
+		<text>それで？付け加えることはないのか？あいつが消えたことについて、どう思う？</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_12">
+		<text>脱走したんだ！ほかにあるか。隙を見て俺たちから離れたんだよ。</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_13">
+		<text>ほかには何も？</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_14">
+		<text>話は済んだだろ！</text>
+	</string>
+	<string id="gar_dolg_zastava_aver_dialog_15">
+		<text>分かった。じゃあな。今日は暑いから、そのマスクでのぼせるなよ…</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_0">
+		<text>どうだ？何か分かったか？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_1_0">
+		<text>まだだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_1_1">
+		<text>どうやら、手掛かりがつかめたよ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_2">
+		<text>何だ？何が分かった？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_3">
+		<text>妙に聞こえるだろうが、この野営地に出るのはガルーシキンの幽霊で、まず間違いないと思う。あいつが消えた場所を調べたら、井戸の底に遺体があった。どうやら、そっちの隊員に突き落とされたみたいだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_4">
+		<text>ばかばかしい。何を根拠に言ってる？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_5">
+		<text>森の井戸のそばで妙なことがあって、幽霊を見たんだ。そこで何があったのか、そいつが分からせてくれた。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_6">
+		<text>くだらん！</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_7">
+		<text>じゃあ、自分で思い出してくれ。前哨基地で、亡くなったあいつはどう扱われてた？俺は心理学者じゃないが、歓迎してた奴はほとんどいなかったんじゃないか。あんたが誰よりもあいつを信頼していたのを見て、そんな扱いに値しないと思ってた奴が大勢いたんだよ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_8">
+		<text>そんな話は信じられん！</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_9">
+		<text>なら、アヴェリャノフに聞いてみろよ。俺と話したとき、明らかに落ち着きがなかった。隠し事があるはずだ。今どこにいる？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_10">
+		<text>知らん。ここにいるはずだったが。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_11">
+		<text>逃げたのか？だから言っただろう。くだらないって、聞く耳も持ってくれなかったじゃないか。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_12">
+		<text>それでも信じられん！本当にそうなのか？あいつは私の右腕で、一度も期待を裏切らなかった。信じられん！</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_13">
+		<text>やましいことがなければ逃げ隠れしない！</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_14">
+		<text>そのとおりだ。ステツリンがデューティーを抜けた理由も、これで分かる。良心がとがめたんだな。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_15">
+		<text>良心がとがめたのは一人だけじゃなさそうだな。どうするんだ？こっちもそのまま逃がすのか？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_16">
+		<text>いや。罰を受けさせる！まだ奴のPDAの信号を拾える。捜し出してくれ。デューティーとして礼は必ずする！</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_forest_scene_17">
+		<text>できるだけのことはするよ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_0">
+		<text>どうだ？アヴェリャノフはどこだ？見つけたか？</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_1_1">
+		<text>終わった。アヴェリャノフは死んだよ。いや、死んだと言っていいのか…とにかく、もうこっちの世界にはいない。あんたの隊員が、死んでから仇を討ったんだ。俺にもどう説明していいか分からないよ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_1_2">
+		<text>終わったよ。アヴェリャノフは死んだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_2_1">
+		<text>なんてこった。とても信じられん。よくやってくれた、ありがとう。これで毎晩あんなものを見ずに済むといいんだが。さて、この話はもういい。約束の報酬だ。付属品つきの古いAN-94 "Abakan"、いくつか改良した上等なヘルメット。現金でも払える。どれがいい？</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_2_2">
+		<text>ありがとう、ストーカー。これで毎晩あんな目に遭わずに済むといいんだが。ガルーシキンの幽霊が仇を討ちたかったってことか？まあ、その話はもういい。報酬だ。まず、今後はいつでもバーに通してやる。それから付属品つきの古いAN-94 "Abakan"、いくつか改良した上等なヘルメット。現金でも払える。どれがいい？</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_3_1">
+		<text>銃をくれ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_3_2">
+		<text>ヘルメットか。悪くないな。それにする！</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_3_3">
+		<text>現金で頼むよ、隊長。</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_4_1">
+		<text>いい選択だ。持っていけ！いつでも顔を出してくれ。道中気をつけてな。</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_4_2">
+		<text>そうだ、防護は何よりも大事だ！また寄ってくれ、ストーカー。気をつけてな。</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_4_3">
+		<text>こんな品を断るとはもったいない。まあ、お前が決めることだ。助かったよ。道中気をつけてな。</text>
+	</string>
+	<string id="gar_dolg_zastava_dialog_final_5">
+		<text>じゃあな、隊長！</text>
+	</string>
+	<string id="gar_trader_first_dialog_0">
+		<text>で、何の用だ？</text>
+	</string>
+	<string id="gar_trader_first_dialog_1">
+		<text>どうも。仕事を探してるんだけど、何かないか？</text>
+	</string>
+	<string id="gar_trader_first_dialog_2">
+		<text>またか…トレーダーなら仕事がもらえるなんて、誰が言い出したんだ？俺は商売人だ。職業紹介所じゃねえ。欲しいものがあるなら買ってけ。なきゃ帰っていい。仕事は出さないよ。まして、よそから来たストーカーにはな。</text>
+	</string>
+	<string id="gar_trader_first_dialog_3">
+		<text>どうも機嫌が悪そうだな。</text>
+	</string>
+	<string id="gar_trader_first_dialog_4">
+		<text>はっきり言ったつもりなんだがな！何か買うのか？</text>
+	</string>
+	<string id="gar_trader_first_dialog_5">
+		<text>じゃあ、買い物はよそでするよ。それじゃ。</text>
+	</string>
+	<string id="gar_trader_second_dialog_0">
+		<text>もう話は済んだだろ。まだ何か用か？</text>
+	</string>
+	<string id="gar_trader_second_dialog_1">
+		<text>いや、何でもない。もう行くよ。</text>
+	</string>
+	<string id="gar_task_kill_tonnel_bandits_1">
+		<text>ほかに仕事はあるか？</text>
+	</string>
+	<string id="gar_task_kill_tonnel_bandits_2">
+		<text>簡単な仕事だ。トンネルのバンディットどもを始末してくれ。やれるか？</text>
+	</string>
+	<string id="gar_task_kill_tonnel_bandits_3">
+		<text>やってみる。</text>
+	</string>
+	<string id="gar_task_kill_tonnel_bandits_4">
+		<text>いや、人を殺す気はない。</text>
+	</string>
+	<string id="gar_task_kill_tonnel_bandits_reward_1">
+		<text>バンディットはもうあんたの邪魔をしないよ。</text>
+	</string>
+	<string id="gar_task_kill_tonnel_bandits_reward_2">
+		<text>よくやった！ほら、報酬だ！</text>
+	</string>
+	<string id="gar_task_kill_tonnel_bandits_reward_3">
+		<text>また何かあったら言ってくれ。</text>
+	</string>
+	<string id="gar_trader_case_dialog_0">
+		<text>何の用だ？</text>
+	</string>
+	<string id="gar_trader_case_dialog_1">
+		<text>よう、クラッチ！</text>
+	</string>
+	<string id="gar_trader_case_dialog_2">
+		<text>またお前か？今度は何の用だよ？</text>
+	</string>
+	<string id="gar_trader_case_dialog_3">
+		<text>あんたに渡したい物がある。見てくれ。</text>
+	</string>
+	<string id="gar_trader_case_dialog_4">
+		<text>まさか！嘘だろ！</text>
+	</string>
+	<string id="gar_trader_case_dialog_5">
+		<text>俺ならこれくらいできるさ！</text>
+	</string>
+	<string id="gar_trader_case_dialog_6">
+		<text>やるじゃないか、ストーカー！こんなに驚くのは久しぶりだ。その書類はずっと探してたんだよ！</text>
+	</string>
+	<string id="gar_trader_case_dialog_7">
+		<text>もうあんたのものだ。報酬はもらいたいけど、これで少しは俺のことを信用してくれないか。</text>
+	</string>
+	<string id="gar_trader_case_dialog_8">
+		<text>もちろんだ。1万と、そこそこいいバックパックをやる。悪いが今はそれが精いっぱいだ。厳しくてな。小銭一枚だっておろそかにできねえ。</text>
+	</string>
+	<string id="gar_trader_case_dialog_9">
+		<text>何があったんだ？</text>
+	</string>
+	<string id="gar_trader_case_dialog_10">
+		<text>それはいい。大事なのは、お前に稼ぎが入るってことだ。こっちも仕事が入れば、たまに回してやれる。</text>
+	</string>
+	<string id="gar_trader_case_dialog_11">
+		<text>それでいい。</text>
+	</string>
+	<string id="gar_trader_case_dialog_12">
+		<text>少ししたら来い。仕事を用意しとく。その間、うちの医者に会ってみな。ガムザトって奴だ。お前は信用できるって伝えとくよ。</text>
+	</string>
+	<string id="gar_trader_case_dialog_13">
+		<text>分かったよ。</text>
+	</string>
+	<string id="gar_patron_money_dialog_0">
+		<text>どうだった？トレーダーは払ったか？</text>
+	</string>
+	<string id="gar_patron_money_dialog_1">
+		<text>払ったけど、少ない額だ。どうやら金に困ってるらしい。</text>
+	</string>
+	<string id="gar_patron_money_dialog_2">
+		<text>それは聞いた。約束は約束だろ？俺の取り分は？</text>
+	</string>
+	<string id="gar_patron_money_dialog_3_1">
+		<text>ほら、あんたの取り分だ。</text>
+	</string>
+	<string id="gar_patron_money_dialog_3_2">
+		<text>考えてみたんだけどさ、危ない目に遭ったのは俺で、報酬だけ山分けってのは割に合わない。金は俺がもらっておく。じゃあな。</text>
+	</string>
+	<string id="gar_patron_money_dialog_3_3">
+		<text>それがさ、うれしくって金を受け取ったその場で使い果たしちまって…</text>
+	</string>
+	<string id="gar_patron_money_dialog_4_1">
+		<text>よくやった、ストーカー。じゃあ、道中気をつけてな。また寄ってくれ！</text>
+	</string>
+	<string id="gar_patron_money_dialog_4_2">
+		<text>へえ、そう出るか。この落とし前はいつかつけてもらうぞ。とっとと行け。</text>
+	</string>
+	<string id="gar_patron_money_dialog_5_1">
+		<text>またな。</text>
+	</string>
+	<string id="gar_patron_money_dialog_5_2">
+		<text>ああ、もちろんだ。</text>
+	</string>
+	<string id="gar_stalker_medic_idle_dialog_0_1">
+		<text>やあ、ストーカー。具合はどうだい？</text>
+	</string>
+	<string id="gar_stalker_medic_idle_dialog_0_2">
+		<text>やあ、ストーカー。</text>
+	</string>
+	<string id="gar_stalker_medic_idle_dialog_0_3">
+		<text>手当てが必要かい？</text>
+	</string>
+	<string id="gar_stalker_drunk_medic_idle_dialog_0_1">
+		<text>よう、あんた。</text>
+	</string>
+	<string id="gar_stalker_drunk_medic_idle_dialog_0_2">
+		<text>会えてうれしいよ。</text>
+	</string>
+	<string id="gar_stalker_drunk_medic_idle_dialog_0_3">
+		<text>どうも。</text>
+	</string>
+	<string id="gar_stalker_medic_need_health_care_0">
+		<text>手当てを頼みたい。</text>
+	</string>
+	<string id="gar_stalker_medic_need_health_care_1">
+		<text>じゃあ、ちょっと診てみようか…</text>
+	</string>
+	<string id="gar_stalker_medic_need_health_care_2">
+		<text>何ともないじゃないか、ストーカー！</text>
+	</string>
+	<string id="gar_stalker_medic_need_health_care_3">
+		<text>[次へ…]</text>
+	</string>
+	<string id="gar_stalker_medic_need_health_care_4">
+		<text>終わったよ。体には気をつけな！</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_0">
+		<text>よう！クラッチから、あんたが仕事を回してくれるかもって聞いたよ。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_1">
+		<text>ついさっき、クラッチから君の話を聞いたよ。見込みがあるから、頼み事をしても大丈夫だろうってね。私が何をしてるかは聞いたかい？</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_2">
+		<text>医者だろ？</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_3">
+		<text>まあね。そっちは仕事だよ。趣味の方はちょっと変わってて、危険もある。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_4">
+		<text>妙な言い方だな…</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_5">
+		<text>ゾーンの変異を調べるのが趣味でね。とりわけ、ミュータントに興味がある。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_6">
+		<text>なんだ…てっきり…で、具体的に何をしてるんだ？</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_7">
+		<text>いずれ全部話すよ。実物も見せてあげよう。君が信頼できる相手かどうか、まずは確かめないとね。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_8">
+		<text>報酬は仕事に見合うのか？</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_9">
+		<text>悪いようにはしないよ。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_10">
+		<text>じゃあ、聞こうか。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_11">
+		<text>手ごわいブラッドサッカーを巣からおびき出すんだ。君に注意を引いてもらって、私が麻酔弾を撃ち込む。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_12">
+		<text>待てよ。生きたブラッドサッカーを捕まえるってのか？とんでもない趣味だな！いったい何やってるんだ？それに俺の役目だ。ついこの間もおとりになったばっかりで、もう一度やりたいとは思わないね。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_13">
+		<text>やるだけの価値はあるよ。あとでミュータントについて面白い話をたくさん聞かせよう。心配はいらない。君はおびき出したら、さっと横に逃げればいい。麻酔弾は外さないから、眠らせられる。危険はごく小さいよ。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_14">
+		<text>悪いけど、確認させてくれ。いくら払う？</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_15">
+		<text>ミュータントの研究より金の方が気になるかい？なら朗報だ。1万払うよ。ガーベジでこれほど割のいい仕事を出せる奴はほかにいない。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_16_1">
+		<text>引き受けるよ。行こう。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_16_2">
+		<text>引き受ける。ただ、いくつか用事を済ませたい。すぐ戻るよ。</text>
+	</string>
+	<string id="gar_stalker_medic_job_dialog_two_0">
+		<text>支度はできた。行こう。</text>
+	</string>
+	<string id="gar_stalker_medic_hunt_dialog_0">
+		<text>私の後ろにくぼ地があるだろう。ブラッドサッカーはその辺りにいた。私はここから上に登る。君は奴を私の方におびき出してくれ。姿が見えたらすぐに眠らせる。近くにデューティーの前哨基地があるから注意するんだ。周りは地雷原だよ。さあ、行こう。</text>
+	</string>
+	<string id="gar_stalker_medic_hunt_dialog_1">
+		<text>神様、頼むぜ！</text>
+	</string>
+	<string id="gar_stalker_trader_good_idle_dialog_0">
+		<text>よう。何か要るか？</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_0">
+		<text>よう！何か面白いもん売ってるか？安いやつで頼むよ。</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_1">
+		<text>何でもある。スーツに武器、物資…金さえ払ってくれりゃ、ご要望どおりってな！</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_2">
+		<text>見せてもらうよ。そろそろ装備を新調しないとな。</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_3">
+		<text>そういえば、お前に仕事がある。ガムザトから、よくやってくれたって聞いた。なら、任せられそうなことがあるんだ。</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_4">
+		<text>ブラッドサッカーに肩を引きちぎられかけたって話は聞かなかったか？</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_5">
+		<text>何言ってる、どうせかすり傷が二つばかりだろ。引き受けるのか？断るならほかに回すぞ。貨車の荷降ろしなんてさせやしないから、肩は心配すんな。ほら、これを飲め。少し楽になる。</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_6">
+		<text>分かった。どんな仕事だ？</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_7">
+		<text>ダークバレーにバンディットの小さな拠点がある。あそこのアーティファクトを買い取って、いい商売をさせてもらってる。次の荷を引き取る時期だから、行ってアーティファクト入りのケースを受け取ってきてくれ。向こうのボスはモンゴルだ。そいつを探せばいい。</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_8">
+		<text>バンディットと取引してるのか？まともじゃない奴らだぞ！</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_9">
+		<text>ダークバレーの連中は、だいたい話の通じる奴らだ。チンピラやゴロツキもいるが、そういう手合いはあそこじゃ長生きできねえ。心配すんな。まあ、用心はしとけよ。</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_10">
+		<text>ケースの代金は払うのか？</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_11">
+		<text>必要な金は渡す。連中に払って、アーティファクトを受け取れ。途中で使い込むなよ。そうなったら自腹だからな。</text>
+	</string>
+	<string id="gar_stalker_trader_bandits_job_12">
+		<text>分かった。さっと行ってくる！</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_0">
+		<text>ありがとう！あの化け物どもに食われるところだった！</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_1">
+		<text>大したことじゃない。俺の立場なら誰だって助けたよ。シューターの紹介で来たんだ。ケースの件はどうなってる？</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_2">
+		<text>あの一団が割れた話はもう聞いたんだな？よかった。抜けたストーカーの何人かと面識がある。誰か金庫の暗証番号を知ってると思う。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_3">
+		<text>分かった。どこを探せばいい？</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_4">
+		<text>連絡はつかないが、よくいる場所なら分かる。まずミチャイ。亡くなった兄貴の友達だ。昔はよく集まったが、兄貴が死んでからは会わなくなってな。それが二人ともゾーンに来てた。あいつは例の一団に入って、俺はクラッチの仕事を請けた。仲間割れの前に訪ねると、書類をどう見つけたか聞いたよ。その晩は一団の別の二人とも知り合って飲んだ。いい奴らさ。その三人と何人かが、もめて抜けた。誰かは金庫の番号を知ってるし、喜んで力を貸すはずだ。あれだけ派手にやり合ったんだ。昔の「仲間」に書類を高く売られちゃ面白くないだろ。ミチャイはアグロプロムのどこか。あとはテイルとバリン。テイルは普段ガーベジ、バリンはコルドンへ行った。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_5">
+		<text>すごい話だな…見ず知らずの連中を捜すのか？追い返されたらどうする？</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_6">
+		<text>大丈夫、追い返されはしない。俺の紹介だと言えば、後は簡単だよ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_7">
+		<text>分かった、ありがとう。じゃあ行くよ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_8">
+		<text>ああ、道中気をつけてな。命を救ってくれて、改めて礼を言うよ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_9">
+		<text>大したことじゃないよ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_thx_0">
+		<text>ありがとな、ストーカー！</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_1">
+		<text>そのストーカーたちについて教えてくれ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_2">
+		<text>いいよ。誰のことが知りたい？</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_3_1">
+		<text>ミチャイのことを教えてくれ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_3_2">
+		<text>テイルのことを教えてくれ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_3_3">
+		<text>バリンのことを教えてくれ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_3_4">
+		<text>やっぱりいい。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_4_1">
+		<text>亡くなった兄貴の友達だ。兄貴を通じて知り合ったって話したろ。ゾーンに来てからは長いこと二人でシドロヴィッチの下で働いた。面白い話はないよ。アーティファクトを一緒に拾って、稼ぎは折半。大事なのは、あいつとはすぐ話が通じるってことさ。ブレイン・スコーチャーが止まってからは奥に向かった。俺はガーベジ止まりだが、ミチャイはジュピターに飛び込んでったよ。戻って聞いた話じゃ、バンディットともめて捕虜になったらしい。何人かのストーカーに助け出されたが、その一人が軍の人間だったと後で分かった。たしかSBUだ。妙な話だよな！その辺を少し回って外縁へ戻り、アグロプロムのディガーに入った。そんな経歴だ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_4_2">
+		<text>面白い奴だよ。ちょっと変わってるけどな。ミチャイに会いに行ったとき、書類を見つけた祝いでみんな飲んでたって話したろ。帰ろうとしたらテイルに引き止められてさ。それから腰を据えて、ストーカー暮らしの話をした。面白い場所をいくつも探ってきたって聞かせてくれたよ。要するに、それに取りつかれてるんだ。意外と自分のことは話さなかったから、知ってるのはそれくらいだ。ストーカーとしてはいい奴だが、少し人を寄せつけないところがあるな…</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_4_3">
+		<text>元デューティーだ。正直、あまり感じのいい奴じゃない。一緒に飲んだときは悪くなかったが、どうも信用できなさそうでな。デューティーを抜けた理由ははっきりしない。当時の装備は持ったままで、今もそれで出歩いてる。その後ミチャイの話を聞いて、やっぱりなと思ったよ。欲深くてすぐ根に持つし、何でも自分の得にしようとする…そういう奴だ。一度しか会ってないから、それ以上は分からない。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_5">
+		<text>ありがとう。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_friends_6">
+		<text>全員の話はもうしただろ！</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_1">
+		<text>ちょっと伝えたいことがある。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_2">
+		<text>ああ、何だ？</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_3_1">
+		<text>ミチャイの遺体を見つけた。気の毒に。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_3_2">
+		<text>テイルは死んだ。ガーベジで遺体を見つけたよ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_3_3">
+		<text>バリンは死んだ。コルドンで遺体を見つけたよ。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_4_1">
+		<text>ミチャイが！？相棒、なんでこんなことに…何があったんだ？</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_4_2">
+		<text>まさか。そいつは驚いた…何があったんだ？</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_4_3">
+		<text>バリンが？あの評判なら、あまり驚きもしねえな…</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_5_1">
+		<text>悪いが、俺には分からない…</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_5_2">
+		<text>さっぱり分からない。</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_5_3">
+		<text>どんな評判だったのか、知らんけどな…</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_6_1">
+		<text>いい奴だったのに…このクソったれなゾーンで、とうとう一人になっちまった。知らせてくれてありがとな。これ、受け取ってくれ…</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_6_2">
+		<text>ろくに知りもしなかったが、ストーカーが一人死んだと思うと気の毒だな…</text>
+	</string>
+	<string id="gar_stalker_messenger_dialog_base_6_3">
+		<text>どんな奴だろうと、やっぱり気の毒だな。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_1_0">
+		<text>どうだ、ストーカー。例の件で何か進展はあったか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_1_1">
+		<text>まだ何も。これからミィスラフに会う。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_1_2">
+		<text>急いでくれよ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_2_0">
+		<text>どうだ、ストーカー。ミィスラフから何か聞けたか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_2_1_1">
+		<text>ああ。もめ事があって何人かがディガーを抜けたらしい。そのうち3人が知り合いで、居場所を教えてくれた。ミィスラフの話じゃ、誰かは金庫の暗証番号を知ってるはずだ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_2_1_2">
+		<text>よし、知らせを待ってるぞ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_2_1_3">
+		<text>何か分かり次第、知らせるよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_2_2_1">
+		<text>ミィスラフは死んだ…残念だ。遺体から、元ディガーの知り合い三人についての情報を手に入れた。誰かは暗証番号を知ってると思う。捜してみるよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_2_2_2">
+		<text>くそっ！ミィスラフ、なんてことだ…</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_2_2_3">
+		<text>こうなっちまったんだ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_3_0">
+		<text>で、何か進展はあったか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_wait_3_1">
+		<text>まだだ。取りかかってるよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_final_1_1">
+		<text>ああ、ケースは手に入れた。血を流さずに済むよう、ずいぶん苦労したよ…</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_final_1_2">
+		<text>ああ、ケースは手に入れた。ただ、まずいことに撃ち合いになった。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_final_2_1">
+		<text>やるじゃねえか！じゃあ、気づかれもしなかったのか？</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_final_2_2">
+		<text>まったく、どうやったらそうなるんだ？向こうも話の通じる奴らだろ。それが撃ち合いにまでなるとはな…まあいい。トレーダーにそのブツを見せて驚かせてやれ。金の約束は忘れるなよ。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_final_3_1">
+		<text>十分離れてから、なくなったことに気づかれたよ。無線で聞いた。くそっ、奴ら俺を捜すぞ！</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_final_4_1">
+		<text>そりゃないだろ。お前を捜しにアグロプロムの外まで出てきやしないよ。そのブツをトレーダーに持ってって、驚かせてやれ。金の約束は忘れるな。</text>
+	</string>
+	<string id="gar_stalker_ohrannik_quest_dialog_final_5">
+		<text>忘れないよ。</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_0">
+		<text>やっと戻ったか！</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_1">
+		<text>お待たせ！</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_2">
+		<text>まさかチョルノービリ原発経由でダークバレーまで行ったのか？どこで何してたんだ？何かあったのか？</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_3">
+		<text>いや、ただ…</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_4">
+		<text>バンディット相手にカードで負けたんだろ？</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_5">
+		<text>そうなんだ！あのイカサマ師どもと勝負なんかしなきゃよかった。</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_6">
+		<text>まさかケースまで賭けてないだろうな？</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_7">
+		<text>いや、中身は全部そろってる。開けて確かめてくれ。</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_8">
+		<text>まあ、初めてにしては悪くない。だが待たせたせいで、客が俺をせっついてきてな。またこんなに遅くなるなら、次の仕事はなしだ。用があれば連絡する。もう行っていいぞ。</text>
+	</string>
+	<string id="gar_stalker_trader_case_reward_dialog_9">
+		<text>またな。</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_wait_dialog_0">
+		<text>よう、頼れる昔なじみ！今、手は空いてるかい？</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_wait_dialog_1">
+		<text>クラッチに約束の物を届けてから話そう。</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_0">
+		<text>よう、頼れる昔なじみ！どこに行ってたんだい？</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_1">
+		<text>おう、ブラッドサッカー男爵！大事な仕事でダークバレーに行ってたんだ。</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_2">
+		<text>なるほど。仕事は今も探してるのかい？この間の続きをやらないか？</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_3">
+		<text>またミュータントから逃げ回るなら勘弁してくれ。あの後、しばらく肩が痛かったんだ。</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_4">
+		<text>心配しないでくれ。もう走らなくていい。ただ、一つ手を貸してほしいことがあるんだ。</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_5">
+		<text>聞こう。</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_6">
+		<text>隠れ家へ行こう。ここじゃ聞き耳を立てる奴が多すぎる。</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_7_1">
+		<text>行こう。</text>
+	</string>
+	<string id="gar_stalker_medic_after_case_dialog_7_2">
+		<text>現地で会おう。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_0">
+		<text>着いたよ。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_1">
+		<text>じゃあ、仕事の話をしてもいいか？何でそんなに内緒にするんだ？</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_2">
+		<text>拠点の鼻先にブラッドサッカーが住みついてるなんて、誰にでも話していいことじゃないだろう。あれだけおとなしくてもね。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_3">
+		<text>それもそうか。そもそも、どうやっておとなしくさせたんだ？</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_4">
+		<text>どこから話そうか。長くなるよ。研究施設にいた頃から取り組んでたんだが、上層部が危険だし信用ならないと言って、計画を打ち切ってね。しばらくは志を同じくする仲間とひそかに続けたものの、見つかってしまった。それで研究の世界を離れて、ストーカーの拠点に身を寄せたんだ。目指していたのはミュータントの攻撃性を抑えること。毒をもって毒を制す、というだろう。使ったのはアーティファクトだよ。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_5">
+		<text>面白いな。アーティファクトの話にはずっと興味があったんだ。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_6">
+		<text>あるとき、手に入れた「コンパス」の試料で、偶然ミュータントの行動が変わったんだ。変化は小さかったが、研究を進めるには十分な手応えだった。そこで始めたのがアーティファクトの選別合成だ。組み合わせがうまくいけば、いくつかの効果を一つにできる。そうやって、ついにミュータントをおとなしくさせる性質を組み合わせられたんだ。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_7">
+		<text>ああ、机の上のアーティファクトはそれか！アーティファクトの選別合成なんて作り話だと思ってたよ。「グラビ」を作るって言って、犬の尻尾とウォッカをアノマリーに放り込んだ馬鹿がいてな。俺もこの目で見たんだ。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_8">
+		<text>ふふ。それで、できたのかい？</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_9">
+		<text>どう思う？村の連中はウォッカを失ったし、アーティファクトもできなかったよ。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_10">
+		<text>そう簡単にはいかないよ。考えることは山ほどあるし、いい機材も欲しい。研究施設を離れてから、何をやるにも難しくなった。志を同じくする仲間の助けがなければ、もっとひどいことになってたよ。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_11">
+		<text>つまり、アーティファクトを変異合成して、あのブラッドサッカーを操れるようにしたのか？</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_12">
+		<text>そうならいいんだがね。今できるのは、先に眠らせてから攻撃性を抑えるところまでだ。アーティファクトで一体、あるいは何体かまとめておとなしくさせられるかは、実験を重ねないと分からない。協力者はこれ以上増やしたくないね。私の隠れ家にブラッドサッカーがいるなんて噂が立つとまずい。今まで連中の手当てをしてきたことなんか、誰も思い出しちゃくれないよ。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_13">
+		<text>どうする？</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_14">
+		<text>新しくアーティファクトを選別合成してみたんだ。今度のなら、ミュータントの攻撃性を抑えられるかもしれない。ここ数日ブラインドドッグの群れがうろついてる空き地に行って、試してみよう。君はアーティファクトを持って私の後ろを歩く。念のため、私がライフルで援護するよ。どうだい？</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_15">
+		<text>俺がアーティファクトを運んで、あんたが援護する。そうだな？</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_16">
+		<text>ああ。何かあったら、そこから逃げるだけだ。まあ、うまくいくと思うよ。犬じゃスーツをまともにかみ切れもしないし、何とかなる。</text>
+	</string>
+	<string id="gar_stalker_medic_new_job_dialog_17">
+		<text>じゃあ行こう。</text>
+	</string>
+	<string id="gar_stalker_medic_final_dialog_0">
+		<text>大丈夫か？</text>
+	</string>
+	<string id="gar_stalker_medic_final_dialog_1">
+		<text>おい、しっかりしろ！今手当てするから、あんたが自分で届ければいい！</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_0">
+		<text>やあ！具合はどうだ？頭は痛くないか？</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_1">
+		<text>よう！まあ、大丈夫さ。あんたはどうしてる？落ち着いたか？</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_2">
+		<text>ああ、ひどいもんさ。医者がいない間に、ストーカーが自分で手当てし始めてね。医療バッグを片っ端から開けて、全部持っていきやがった！包帯一つ残ってない。これでどう治療しろっていうんだ？</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_3">
+		<text>ここを仕切ってるのはトレーダーのクラッチだ。あいつに聞いてみたらどうだ？</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_4">
+		<text>もう聞いた。医薬品を買う金は出してくれたが、どこで買えばいい？そこから先は自分で何とかしろってさ。</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_5_1">
+		<text>俺が力になれるかもな。近くにデューティーの前哨基地がある。余った医薬品がないか聞いてみようか。</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_5_2">
+		<text>悪いけど、俺にはどうにもできないな。</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_6_1">
+		<text>本当に手伝ってくれるのか？そりゃありがたい！</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_6_2">
+		<text>いいさ、何とかしてみる。</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_7_1">
+		<text>やってみるよ。</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_dialog_7_2">
+		<text>うまくいくといいな。</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_reversed_dialog_0">
+		<text>医薬品の件、やっぱり力になれると思う。</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_reversed_dialog_1">
+		<text>本当か？何か心当たりがあるのか？</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_reversed_dialog_2">
+		<text>デューティーの前哨基地に行って、指揮官に聞いてみる。何か分けてもらえるかもな。</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_reversed_dialog_3">
+		<text>そりゃありがたい！</text>
+	</string>
+	<string id="gar_stalker_new_medic_start_reversed_dialog_4">
+		<text>待っててくれ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_dialog_0">
+		<text>何の用で来た？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_dialog_1">
+		<text>どうも。余ってる医療キットはないか？近くのストーカーの拠点で必要なんだ。代金なら払う。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_dialog_2">
+		<text>面白いことを言うな。支給された医薬品をこっそり売るとでも思ったのか？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_dialog_3">
+		<text>何か話をつけられると思ってな。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_dialog_4">
+		<text>ふむ、そうかもしれん。だが今回は金じゃない。金はいつでも要るが、今はそれより大事なことがある。手を貸してくれたら、医療バッグをいくつか分けよう。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_dialog_5">
+		<text>何をすればいい？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_dialog_6">
+		<text>この近くにイノシシが群れを作った。今のうちに片づけなきゃ、いずれ前哨基地にも来るぞ。イノシシを始末したら、医薬品を渡そう。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_dialog_7">
+		<text>分かった。引き受けるよ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_final_dialog_0">
+		<text>どうだ、片付いたか？</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_final_dialog_1_1">
+		<text>片づいたよ。そっちには腕の立つ隊員があれだけいるのに、なんで自分でやらなかったんだか。考えると怖いな。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_final_dialog_1_2">
+		<text>まだだ。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_final_dialog_2">
+		<text>今はもっと重要な任務がある。ほら、約束の品だ。またミュータントを撃ちたくなったら来い。</text>
+	</string>
+	<string id="gar_dolg_zastava_dyatlov_drugs_final_dialog_3">
+		<text>ありがとよ。またな。</text>
+	</string>
+	<string id="gar_stalker_new_medic_second_dialog_0">
+		<text>どうだった？医薬品は手に入ったか？</text>
+	</string>
+	<string id="gar_stalker_new_medic_second_dialog_1_1">
+		<text>ああ、少しだが、しばらくはもつだろう。</text>
+	</string>
+	<string id="gar_stalker_new_medic_second_dialog_1_2">
+		<text>まだだ。待っててくれ。</text>
+	</string>
+	<string id="gar_stalker_new_medic_second_dialog_2">
+		<text>ありがとう！礼もなしに帰すわけにゃいかない。いいお宝が眠ってる場所に心当たりがあるんだ。興味あるか？</text>
+	</string>
+	<string id="gar_stalker_new_medic_second_dialog_3">
+		<text>もちろん！</text>
+	</string>
+	<string id="gar_stalker_new_medic_second_dialog_4">
+		<text>この間、うちの研究施設の科学者が、アノマリーを調べにガーベジへ行ったんだ。エレクトロだったのは間違いない。データを取ってたら、いきなり化け物の群れが押し寄せたらしい。兵隊が撃退しようとしたが…結局、何もかも放り出して逃げた。地元の連中が見つけて持っていってなきゃ、物資はまだ残ってるはずだ。悪いが正確な場所までは知らない。大きなエレクトロのそばを探してみてくれ。</text>
+	</string>
+	<string id="gar_stalker_new_medic_second_dialog_5">
+		<text>ありがとよ。時間があったら探してみる。</text>
+	</string>
+	<string id="gar_ambush_leader_idle_dialog_0_1">
+		<text>ん、何か用か？</text>
+	</string>
+	<string id="gar_ambush_leader_idle_dialog_0_2">
+		<text>聞こう。</text>
+	</string>
+	<string id="gar_ambush_leader_idle_dialog_0_3">
+		<text>何か用か、ストーカー？</text>
+	</string>
+	<string id="gar_ambush_leader_idle_dialog_0_4">
+		<text>早く話せよ。</text>
+	</string>
+	<string id="gar_ambush_leader_idle_dialog_0_5">
+		<text>聞いてるぞ。</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_1">
+		<text>何か用か？</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_2">
+		<text>何が欲しい？</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_3">
+		<text>何をじろじろ見てる？</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_4">
+		<text>で、話してみな。</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_5">
+		<text>話なら聞くぞ。</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_6">
+		<text>早く言え。何の用だ？</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_7">
+		<text>何の話だ？言ってみろ。</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_8">
+		<text>さっさと話せ。何が聞きたい？</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_9">
+		<text>言ってみな。</text>
+	</string>
+	<string id="gar_ambush_stalkers_idle_dialog_0_10">
+		<text>何か聞きたいことでも？</text>
+	</string>
+	<string id="gar_corvalol_present_start_dialog_0">
+		<text>また生きて会えてよかったよ！よりによってバーでバンディットに出くわすとは、やるなあ。</text>
+	</string>
+	<string id="gar_corvalol_present_start_dialog_1">
+		<text>このところ運がないんだ。頭を殴られたのも一度や二度じゃない。生きててよかったよ。</text>
+	</string>
+	<string id="gar_corvalol_present_start_dialog_2">
+		<text>そうか。軍曹に手に入れた物があってな。俺と飲んだあとになくした、あいつの古い認識票だ。この間、地元の奴から奇跡的に買い戻せたんだ。それとこのアーティファクトも渡してくれ。機会があったら、科学者に届けてもらいたい。</text>
+	</string>
+	<string id="gar_corvalol_present_start_dialog_3">
+		<text>分かった。バーに行ったら渡しとくよ。</text>
+	</string>
+	<string id="gar_corvalol_present_start_dialog_4">
+		<text>ああ、気をつけてな。時間があったら寄ってくれ。アーティファクトの仕事なら回せるよ。</text>
+	</string>
+	<string id="gar_corvalol_present_start_dialog_5">
+		<text>分かった。またな。</text>
+	</string>
+	<string id="gar_corvalol_base_idle_dialog_1_1">
+		<text>またな。</text>
+	</string>
+	<string id="gar_corvalol_base_idle_dialog_1_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="gar_corvalol_base_idle_dialog_1_3">
+		<text>そろそろ行くよ。</text>
+	</string>
+	<string id="gar_corvalol_base_idle_dialog_0_1">
+		<text>やあやあ。</text>
+	</string>
+	<string id="gar_corvalol_base_idle_dialog_0_2">
+		<text>どうも。</text>
+	</string>
+	<string id="gar_corvalol_base_idle_dialog_0_3">
+		<text>で、何か話はあるか？</text>
+	</string>
+	<string id="gar_corvalol_base_second_actor_idle_dialog_0_1">
+		<text>何か用か？この辺じゃ見ない顔だな…</text>
+	</string>
+	<string id="gar_corvalol_base_second_actor_idle_dialog_0_2">
+		<text>何が要るんだ、あんた？</text>
+	</string>
+	<string id="gar_corvalol_base_second_actor_idle_dialog_0_3">
+		<text>何か用か？</text>
+	</string>
+	<string id="gar_corvalol_base_second_actor_idle_dialog_1_1">
+		<text>もう行くよ。</text>
+	</string>
+	<string id="gar_corvalol_base_second_actor_idle_dialog_1_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="gar_corvalol_base_second_actor_idle_dialog_1_3">
+		<text>またな。</text>
+	</string>
+	<string id="gar_stalker_drunk_medic_second_actor_idle_dialog_0_1">
+		<text>手当てしてやろうか、そこのあんた？</text>
+	</string>
+	<string id="gar_stalker_drunk_medic_second_actor_idle_dialog_0_2">
+		<text>どこかでやられたか？手当てが要るかい？</text>
+	</string>
+	<string id="gar_stalker_drunk_medic_second_actor_idle_dialog_0_3">
+		<text>どうした、あんた。</text>
+	</string>
+	<string id="gar_stalker_messenger_second_hero_dialog_0_1">
+		<text>で、何が欲しい？</text>
+	</string>
+	<string id="gar_stalker_messenger_second_hero_dialog_0_2">
+		<text>欲しいものを言ってくれないか？</text>
+	</string>
+	<string id="gar_stalker_messenger_second_hero_dialog_0_3">
+		<text>何の用だ？</text>
+	</string>
+	<string id="gar_mishgan_default_second_hero_meet_0">
+		<text>邪魔だよ、あんた。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_0">
+		<text>助かったよ！あの探知機をなくしたら、大佐に殺されるところだった！</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_1">
+		<text>いいから黙れ。ここで何をしていたかは聞かん。お前と大佐が何をやってるかは知ってる。俺に火の粉がかからなきゃ、正直どうでもいい。話は通じたな。今後、お前らの商売に俺を巻き込むな。うちの部隊にも、なるべく顔を出すな。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_2">
+		<text>でも、大佐からあんたの部隊に入るよう言われたんだが…</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_3">
+		<text>なら、お前の任務は俺たちの目に入らないことだ。自分の商売でもやってろ、商売人。もう行け。アーティファクトを持ってって、パパを喜ばせてやれ。よろしく伝えとけ。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_4">
+		<text>捜査は進んでるのか？手が必要なら貸すぞ。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_5">
+		<text>お前が気にすることじゃない。アーティファクトでも探してこい、ストーカー。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_6">
+		<text>情報があっても聞かないのか？俺だって伊達に部隊に入ったんじゃない。手をこまねいてたわけでもないんだ。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_7">
+		<text>そうか。どんな情報だ？</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_8">
+		<text>2日ほど前、知り合いのストーカーの一団が、武装した連中と出くわした。話を聞いた限りじゃ、教授が消えた日にアグロプロムで目撃された連中によく似てる。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_9">
+		<text>場所は？そのストーカーたちは生きてるのか？</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_10">
+		<text>逃げ切ったよ。廃墟になった軍事倉庫の周辺だ。行って確かめよう。数時間もあれば着くぞ。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_11">
+		<text>情報はありがたいが、俺はこれまでどおり一人で動く。話を聞くには、そいつらをどこで捜せばいい？</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_12">
+		<text>あれから連絡がつかない。地元のトレーダーに聞いてくれ。座標を送るよ。ただ、俺があんたなら助けを断らないね。軍事倉庫まで一番安全なのは、バーを通る道だ。あんたがストーカーじゃないって誰かに気づかれたら…</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_13">
+		<text>何とかする。情報が外れて時間を無駄にしたら、ただじゃ済まんぞ。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_14">
+		<text>よく知ってるストーカーたちだよ。いつも役に立つ情報を回してくれた。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_15">
+		<text>名前は？</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_16">
+		<text>直接知ってるのは一人だけだ。コード。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_dialog_17">
+		<text>話は終わりだ。アグロプロムに戻れ。その高い探知機に傷をつけるなよ。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_idle_dialog_0_1">
+		<text>隊長？</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_idle_dialog_0_2">
+		<text>会えてうれしいよ、ボス。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_idle_dialog_0_3">
+		<text>まだ何かあるか？</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_idle_dialog_1_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_idle_dialog_1_2">
+		<text>気をつけろよ。</text>
+	</string>
+	<string id="gar_stalker_koval_after_help_idle_dialog_1_3">
+		<text>またな。</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_reward_dialog_0">
+		<text>農場のバンディットがそっちを悩ませることは、もうないよ。</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_reward_dialog_1">
+		<text>助かったぞ、ストーカー。ありがとう！上に報告して、うちの部隊をそこに向かわせる。</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_reward_dialog_2">
+		<text>礼ならいいよ。</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_reward_dialog_3">
+		<text>けちな真似はしないさ、ストーカー。仕事の報酬だ。受け取れ。</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_reward_dialog_4">
+		<text>そういうことなら。では、また！</text>
+	</string>
+	<string id="gar_composer_task_bandit_savior_treasure_start_dialog_0">
+		<text>何を見てんだよ。隠し場所に手を突っ込んで、PDAを出して読め。その間、俺が見張っとく。</text>
+	</string>
+	<string id="gar_composer_task_bandit_savior_treasure_start_dialog_1">
+		<text>切り株が隠し場所なのか？</text>
+	</string>
+	<string id="gar_composer_task_bandit_savior_treasure_start_dialog_2">
+		<text>何だと思ってたんだ？選んでる暇がなかったんだよ。</text>
+	</string>
+	<string id="gar_composer_task_bandit_savior_treasure_start_dialog_3">
+		<text>今見るよ…</text>
+	</string>
+	<string id="gar_composer_task_bandit_savior_treasure_second_dialog_0">
+		<text>死んだ奴の一人が、事件の前日に相棒のPDAの周波数を自分のPDAに登録したってさ。「はぐれないように」だと。これが相棒の現在地だ。</text>
+	</string>
+	<string id="gar_composer_task_bandit_savior_treasure_second_dialog_1">
+		<text>そいつが荷物も情報も持ってるかもしれないな。</text>
+	</string>
+	<string id="gar_composer_task_bandit_savior_treasure_second_dialog_2">
+		<text>荷物がひとりでに消えるわけもない。生き残った奴らが持ち出したんだろう。座標の場所へ行こう。</text>
+	</string>
+	<string id="gar_composer_task_bandit_savior_treasure_second_dialog_3">
+		<text>行こう。</text>
+	</string>
+	<string id="gar_stalker_nimble_start_dialog_0">
+		<text>よう、あんた。新入りか？何ていうんだ？</text>
+	</string>
+	<string id="gar_stalker_nimble_start_dialog_1_1">
+		<text>どうも！ああ、この辺には来たばかりだ。普通のストーカーで、アックスって呼ばれてる。あんたはここで何を？</text>
+	</string>
+	<string id="gar_stalker_nimble_start_dialog_1_2">
+		<text>どうも。ここは初めてだが、駆け出しじゃない。ストーカーだ。スパロウと呼ばれてる。あんたは何をしてる？</text>
+	</string>
+	<string id="gar_stalker_nimble_start_dialog_2">
+		<text>武器や防具の注文を受けてる。いらないガラクタがあれば、武器でも防護スーツでも安く買い取るよ。</text>
+	</string>
+	<string id="gar_stalker_nimble_start_dialog_3">
+		<text>必要なものがあったら頼めるってことか？</text>
+	</string>
+	<string id="gar_stalker_nimble_start_dialog_4">
+		<text>もちろん。まずは品ぞろえを見てくれ。すぐには届かないが、長くても二日だ。珍しい銃でも防具でも取り寄せてやるよ！</text>
+	</string>
+	<string id="gar_stalker_nimble_start_dialog_5">
+		<text>覚えとくよ。</text>
+	</string>
+	<string id="gar_stalker_nimble_idle_dialog_0_1">
+		<text>よう！どんな用だ？</text>
+	</string>
+	<string id="gar_stalker_nimble_idle_dialog_0_2">
+		<text>やあ、ストーカー。</text>
+	</string>
+	<string id="gar_stalker_nimble_idle_dialog_0_3">
+		<text>言ってくれ。聞いてるよ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_0">
+		<text>注文したいものがある。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_1">
+		<text>お安い御用だ！武器か、防具か？</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_2_1">
+		<text>武器。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_2_2">
+		<text>防具。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_2_3">
+		<text>その他。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_2_4">
+		<text>気が変わった。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_weapons">
+		<text>いいぞ。どんな銃を使うんだ？</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_outfits">
+		<text>どんな防具がいい？</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_others">
+		<text>何を探してる？</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_others_ruck">
+		<text>バックパック。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_others_detectors">
+		<text>探知機。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_weapons_pistols">
+		<text>拳銃。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_weapons_shotguns">
+		<text>ショットガン。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_weapons_submachine_guns">
+		<text>サブマシンガン。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_weapons_assault_rifles">
+		<text>アサルトライフル。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_weapons_sniper_rifles">
+		<text>スナイパーライフル。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_show_assortment">
+		<text>今なら、次の品を取り寄せられる。\n \n</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_assortment_empty">
+		<text>また後で来てくれ。今はその手のものは用意できない。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_outfits_helmets">
+		<text>ヘルメット。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_outfits_communities_outfits">
+		<text>派閥のスーツ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_outfits_light_outfits">
+		<text>軽装防具。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_outfits_scientific_outfits">
+		<text>科学防護服。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_outfits_heavy_outfits">
+		<text>重装防具。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_outfits_exo_outfits">
+		<text>エクソスケルトン。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_have_money_1">
+		<text>それでいい。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_have_money_2">
+		<text>買うよ！</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_have_money_3">
+		<text>決まりだ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_dont_have_money_1">
+		<text>今の俺には手が出ないな。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_dont_have_money_2">
+		<text>高いな。手が出ない。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_dont_have_money_3">
+		<text>そんなに持ってない…</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_cancel_1">
+		<text>また今度来るよ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_cancel_2">
+		<text>気が変わった。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_cancel_3">
+		<text>もう少し考えるよ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_select_complete_1">
+		<text>お安い御用だ！じゃあ、代金は</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_select_complete_2">
+		<text>いいぞ！値段は</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_select_complete_3">
+		<text>話は決まりだ。代金は</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_wait_one_day">
+		<text>品物は一日くらいで届く。連絡するから、それまでその辺で時間をつぶしててくれ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_wait_two_days">
+		<text>品物は二日くらいで届く。そろったら知らせるから、それまでほかの用事でも済ませててくれ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_final_phrase_1">
+		<text>じゃあ、またな。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_final_phrase_2">
+		<text>分かった。じゃあな。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_dialog_actor_final_phrase_3">
+		<text>それでいい。またな。</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_dialog_0_1">
+		<text>ストーカー、注文品はまだだ。よけりゃ、今は手元にある品で取引しよう。</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_dialog_0_2">
+		<text>後で来てくれ。注文品はまだだよ。</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_dialog_0_3">
+		<text>注文品はまだだ。受け取りに来ていい頃に連絡するよ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_dialog_0_1">
+		<text>よう！品物が届いたぞ。持ってけ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_dialog_0_2">
+		<text>いいところに来た！注文品だ、ストーカー。ほら。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_dialog_0_3">
+		<text>ストーカー、注文の品がそろったよ。さあ、持ってってくれ！</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_dialog_1_1">
+		<text>ありがとよ！早速、新しいやつを試してくる。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_dialog_1_2">
+		<text>ありがとな！待ったかいはあったな。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_dialog_1_3">
+		<text>いい品だな。またそのうち寄るよ。ありがとう！</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_after_ghost_dialog_0">
+		<text>おい！あんたも見たか？俺の見間違いじゃないよな！？</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_after_ghost_dialog_1">
+		<text>ああ…何だったのか、さっぱりだ。今まで生きてきて、あんなことは想像もしてなかったよ。</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_after_ghost_dialog_2">
+		<text>これからどうやって暮らせばいいんだ？</text>
+	</string>
+	<string id="gar_zastava_dolg_soldier_after_ghost_dialog_3">
+		<text>今までどおりだろ。たぶん…</text>
+	</string>
+	<string id="gar_trader_primary_task_start_dialog_0">
+		<text>よう。急ぎの話って何だ？</text>
+	</string>
+	<string id="gar_trader_primary_task_start_dialog_1">
+		<text>知り合いのストーカーたちに、急ぎの仕事を引き受ける奴を探してくれと頼まれた。でも、さっきから呼びかけても応答がないんだ。</text>
+	</string>
+	<string id="gar_trader_primary_task_start_dialog_2">
+		<text>俺に何をしてほしい？</text>
+	</string>
+	<string id="gar_trader_primary_task_start_dialog_3">
+		<text>直接会いに行って、どんな仕事か聞いてきてくれ。その前に、まずどうして連絡がつかないのか確かめてほしい。</text>
+	</string>
+	<string id="gar_trader_primary_task_start_dialog_4">
+		<text>座標を教えてくれ。見に行こう。</text>
+	</string>
+	<string id="gar_trader_primary_task_start_dialog_5">
+		<text>最後に話したときは、農場の近くの小さな沼で足を止めてると言ってた。急いでくれ。</text>
+	</string>
+	<string id="gar_trader_primary_task_start_dialog_6">
+		<text>またな。</text>
+	</string>
+	<string id="gar_trader_radio_dialog_1">
+		<text>あんたのラジオもソ連時代の曲を流してるのか？</text>
+	</string>
+	<string id="gar_trader_radio_dialog_2">
+		<text>どこでも同じさ！ゾーンで入る局は今聞いてるここ一つで、こんな曲ばっかり流してる。ゾーンの中から誰かが放送してるって話もあれば、昔の電波が今になって届くと信じてる奴もいる。俺はどっちでもいい。音楽は音楽だ。たき火端の冗談や、ギタリスト気取りの連中の歌より、よっぽど楽しいよ。</text>
+	</string>
+</string_table>

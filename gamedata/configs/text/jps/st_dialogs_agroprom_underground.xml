@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="agru_fake_bandit_dialog_0">
+		<text>おい、タバコ一本あるか？</text>
+	</string>
+	<string id="agru_fake_bandit_dialog_1">
+		<text>吸わない。お前もやめておけ。</text>
+	</string>
+	<string id="agru_fake_bandit_dialog_2">
+		<text>おい、聞こえなかったか、カモ野郎？荷物を置け。お前はもう逃げられねえぞ！</text>
+	</string>
+	<string id="agru_fake_bandit_dialog_3">
+		<text>くそったれ…</text>
+	</string>
+	<string id="agru_stalker_help_dialog_0">
+		<text>さて、どっちを運ぶ？脚が骨ばってる方か、それとも全身が骨になってる方か？</text>
+	</string>
+	<string id="agru_stalker_help_dialog_1">
+		<text>何だって？</text>
+	</string>
+	<string id="agru_stalker_help_dialog_2">
+		<text>冗談だよ。もう手遅れだ。アノマリーの中で安らかに、ってな。間に合わなかったが、約束の礼だ。受け取れ。バーに来たら顔を出せよ。話でもして、飲んで、一服しよう。</text>
+	</string>
+	<string id="agru_stalker_help_dialog_3">
+		<text>あいつらはどうする？</text>
+	</string>
+	<string id="agru_stalker_help_dialog_4">
+		<text>どうもこうも、今じゃゾーンの風景の一部だ。俺たちにできることはもうないよ。欲しけりゃ武器は持ってってもいい。あの銃はバザードがついこの間買って、誰にでも自慢してたもんだ。ただ、あそこに入るのは勧めない。骨の山はもう十分だろ。</text>
+	</string>
+	<string id="agru_stalker_help_dialog_5">
+		<text>そもそも二人はここで何をしてた？</text>
+	</string>
+	<string id="agru_stalker_help_dialog_6">
+		<text>アーティファクト探しだ。バザードなんか、そのために特別な探知機まで手に入れてた。ずる賢くて嫌な奴だったが、ストーカーとしての腕は確かだった。どうして死ぬ羽目になったのか、気になるよ。いつもなら、あそこに転がってる骨みたいに、おとり役が代わりに死んでたんだ。じゃあ、達者でな。</text>
+	</string>
+	<string id="agru_stalker_help_dialog_7">
+		<text>じゃあな…</text>
+	</string>
+</string_table>

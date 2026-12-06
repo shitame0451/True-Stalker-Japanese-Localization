@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="side_tasks_dialog_start">
+		<text>仕事を探してる。何かないか？</text>
+	</string>
+
+	<string id="side_tasks_dialog_has_tasks_1">
+		<text>仕事ならあるぞ。</text>
+	</string>
+
+	<string id="side_tasks_dialog_has_tasks_2">
+		<text>こんなのはどうだ？</text>
+	</string>
+
+	<string id="side_tasks_dialog_has_tasks_3">
+		<text>ちょうどこういう仕事がある。</text>
+	</string>
+
+	<string id="side_tasks_dialog_has_tasks_back">
+		<text>気が変わった。</text>
+	</string>
+
+	<string id="side_tasks_dialog_hasnt_tasks_1">
+		<text>今のところ仕事はない。</text>
+	</string>
+
+	<string id="side_tasks_dialog_hasnt_tasks_2">
+		<text>今は頼めることがないな。</text>
+	</string>
+
+	<string id="side_tasks_dialog_hasnt_tasks_3">
+		<text>あいにく、今は仕事がない。</text>
+	</string>
+
+	<string id="side_tasks_dialog_hasnt_tasks_back">
+		<text>また今度来る。</text>
+	</string>
+
+	<string id="side_tasks_dialog_task_take">
+		<text>引き受ける。</text>
+	</string>
+
+	<string id="side_tasks_dialog_task_wont_take">
+		<text>その仕事は遠慮しとく。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_start">
+		<text>依頼の件で来た。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_about_task">
+		<text>どの依頼のことだ？</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_about_task_cancel">
+		<text>また今度来る。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_question_task_1">
+		<text>で、その依頼はどうなった？</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_question_task_2">
+		<text>ああ、聞いてるよ。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_question_task_3">
+		<text>どうした？あの依頼はどうなった？</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_question_task_cancel">
+		<text>いや、何でもない。また今度来る。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_complete_task">
+		<text>片づけたよ。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_reversed_task">
+		<text>あの依頼は降りる。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_complete_task_ok_1">
+		<text>よし、これが報酬だ！</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_complete_task_ok_2">
+		<text>上出来だ。ほら、報酬だ！</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_complete_task_ok_3">
+		<text>そうか。なら、仕事の報酬を受け取ってくれ。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_reversed_task_ok_1">
+		<text>残念だな。まあ、決めるのはお前だ。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_reversed_task_ok_2">
+		<text>まあ、好きにしな。</text>
+	</string>
+
+	<string id="side_tasks_reward_dialog_reversed_task_ok_3">
+		<text>お前の好きにすればいいさ。</text>
+	</string>
+
+	<string id="side_tasks_type_find_artefact">
+		<text>アーティファクト探索</text>
+	</string>
+
+	<string id="side_tasks_type_find_item">
+		<text>アイテム探索</text>
+	</string>
+
+	<string id="side_tasks_type_find_uniq">
+		<text>固有アイテム</text>
+	</string>
+
+	<string id="side_tasks_type_kill_stalker">
+		<text>暗殺依頼</text>
+	</string>
+
+	<string id="side_tasks_type_kill_stalkers">
+		<text>暗殺依頼</text>
+	</string>
+
+	<string id="side_tasks_type_kill_monster">
+		<text>ミュータント討伐</text>
+	</string>
+
+	<string id="side_tasks_type_kill_monsters">
+		<text>ミュータントの巣の掃討</text>
+	</string>
+
+	<string id="side_tasks_type_monster_part">
+		<text>ミュータント素材</text>
+	</string>
+
+</string_table>

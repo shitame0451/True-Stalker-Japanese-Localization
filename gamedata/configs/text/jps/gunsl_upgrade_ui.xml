@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="ui_gunsl_disassemble_button_hint">
+		<text>技術者にアイテムを渡して部品を取り出す</text>
+	</string>
+	<string id="ui_gunsl_disassemble">
+		<text>分解</text>
+	</string>
+	<string id="ui_gunsl_disassemble_impossible">
+		<text>技術者はこの種の部品を必要としていません。</text>
+	</string>
+	<string id="ui_gunsl_disassemble_question">
+		<text>このアイテムを部品取り用に技術者に渡しますか？別の同種のアイテムの修理費が安くなる場合があります。</text>
+	</string>
+	<string id="ui_gunsl_disassemble_reward">
+		<text>技術者がこのアイテムを買い取ってくれます。売却しますか？ 売却価格: </text>
+	</string>
+	<string id="ui_gunsl_mechanic_needs_parts">
+		<text>技術者はこのアイテムの修理に必要な部品を十分に持っていません。</text>
+	</string>
+	<string id="ui_gunsl_mechanic_wait_parts_for_discount">
+		<text>同種のアイテムを部品取り用に渡せば、修理費をさらに抑えられます。</text>
+	</string>
+</string_table>

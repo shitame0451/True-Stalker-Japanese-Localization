@@ -1,0 +1,327 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="cant_walk">
+		<text>疲れ切って動けません</text>
+	</string>
+	<string id="cant_walk_weight">
+		<text>荷物が重すぎて動けません</text>
+	</string>
+	<string id="general_complete_task">
+		<text>タスク完了:</text>
+	</string>
+	<string id="general_fail_task">
+		<text>タスク失敗:</text>
+	</string>
+	<string id="general_in_item">
+		<text>アイテム入手:</text>
+	</string>
+	<string id="general_in_money">
+		<text>所持金を獲得:</text>
+	</string>
+	<string id="general_new_task">
+		<text>新しいタスク:</text>
+	</string>
+	<string id="general_out_item">
+		<text>アイテムを失った:</text>
+	</string>
+	<string id="general_out_money">
+		<text>所持金を失った:</text>
+	</string>
+	<string id="general_reverse_task">
+		<text>タスク取り消し:</text>
+	</string>
+	<string id="general_update_task">
+		<text>タスク更新:</text>
+	</string>
+	<string id="gun_jammed">
+		<text>ジャム発生</text>
+	</string>
+	<string id="torch_battery_out">
+		<text>バッテリー切れ</text>
+	</string>
+	<string id="jup_b10_ufo_searching_tips">
+		<text>Обыскать летательный аппарат ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b1_bar_door">
+		<text>Дверь заклинило</text>
+	</string>
+	<string id="jup_b1_door_is_closed">
+		<text>Дверь закрыта изнутри</text>
+	</string>
+	<string id="jup_b202_treasures_closed">
+		<text>Сейф закрыт</text>
+	</string>
+	<string id="jup_b205_tip_door_closed">
+		<text>Необходим код</text>
+	</string>
+	<string id="jup_b205_tip_door_decode">
+		<text>Ввести код ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b206_use_plant">
+		<text>Сорвать растение ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b209_scanner_place_tips">
+		<text>Установить сканер ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b209_scanner_remove_tips">
+		<text>Забрать сканер ($$ACTION_USE$$)</text>
+	</string>
+	<string id="lx8_raduga">
+		<text>Подавитель агрессии «Радуга»\nмакет внешнего излучательного комплекса\nмасштаб 1:20</text>
+	</string>
+	<string id="pas_b400_tip_switcher">
+		<text>Включить рубильник ($$ACTION_USE$$)</text>
+	</string>
+	<string id="pri_a18_use_idol">
+		<text>Осмотреть конструкцию ($$ACTION_USE$$)</text>
+	</string>
+	<string id="pri_a25_blow_up_enter_door">
+		<text>Установить взрывчатку ($$ACTION_USE$$)</text>
+	</string>
+	<string id="pri_a28_talk_with_stupid_medic">
+		<text>意識を取り戻させる ($$ACTION_USE$$)</text>
+	</string>
+	<string id="pri_b306_elevator_door_locked_used">
+		<text>Лифт обесточен</text>
+	</string>
+	<string id="pri_b306_generator_use">
+		<text>Запустить генератор ($$ACTION_USE$$)</text>
+	</string>
+	<string id="sleep_ok_button">
+		<text>寝る</text>
+	</string>
+	<string id="st_ach_balance_advocate">
+		<text>実績「均衡を守る者」を解除しました。</text>
+	</string>
+	<string id="st_ach_battle_systems_master">
+		<text>実績「戦闘システムの達人」を解除しました。</text>
+	</string>
+	<string id="st_ach_detective">
+		<text>実績「探偵」を解除しました。</text>
+	</string>
+	<string id="st_ach_diplomat">
+		<text>実績「外交官」を解除しました。</text>
+	</string>
+	<string id="st_ach_friend_of_duty">
+		<text>実績「デューティーの友」を解除しました。</text>
+	</string>
+	<string id="st_ach_friend_of_freedom">
+		<text>実績「フリーダムの友」を解除しました。</text>
+	</string>
+	<string id="st_ach_friend_of_stalkers">
+		<text>実績「ストーカーの友」を解除しました。</text>
+	</string>
+	<string id="st_ach_herald_of_justice">
+		<text>実績「正義の使者」を解除しました。</text>
+	</string>
+	<string id="st_ach_high_tech_master">
+		<text>実績「先端技術の達人」を解除しました。</text>
+	</string>
+	<string id="st_ach_information_dealer">
+		<text>実績「情報屋」を解除しました。</text>
+	</string>
+	<string id="st_ach_keeper_of_secrets">
+		<text>実績「秘密の番人」を解除しました。</text>
+	</string>
+	<string id="st_ach_kingpin">
+		<text>実績「顔役」を解除しました。</text>
+	</string>
+	<string id="st_ach_leader">
+		<text>実績「リーダー」を解除しました。</text>
+	</string>
+	<string id="st_ach_mutant_hunter">
+		<text>実績「ミュータントハンター」を解除しました。</text>
+	</string>
+	<string id="st_ach_one_of_the_lads">
+		<text>実績「仲間の一員」を解除しました。</text>
+	</string>
+	<string id="st_ach_pioneer">
+		<text>実績「開拓者」を解除しました。</text>
+	</string>
+	<string id="st_ach_research_man">
+		<text>実績「研究員」を解除しました。</text>
+	</string>
+	<string id="st_ach_seeker">
+		<text>実績「探求者」を解除しました。</text>
+	</string>
+	<string id="st_ach_skilled_stalker">
+		<text>実績「ベテランストーカー」を解除しました。</text>
+	</string>
+	<string id="st_ach_wealthy">
+		<text>実績「裕福な客」を解除しました。</text>
+	</string>
+	<string id="st_autosave">
+		<text>オートセーブ中…</text>
+	</string>
+	<string id="st_can_use_weapon_now">
+		<text>武器を取り出せるようになりました。</text>
+	</string>
+	<string id="st_detective_news">
+		<text>ストーカーの失踪事件を解決した報酬として、スカドフスク号の個人用ボックスに医薬品が届けられました。</text>
+	</string>
+	<string id="st_duty_first_reward_news">
+		<text>За помощь «Долгу» в личный ящик на «Янове» помещён костюм ПС5-М «Универсальная защита».</text>
+	</string>
+	<string id="st_duty_second_reward_news">
+		<text>За помощь «Долгу» в личный ящик на «Янове» помещён костюм ПСЗ-9д «Броня «Долга».</text>
+	</string>
+	<string id="st_freedom_first_reward_news">
+		<text>За помощь «Свободе» в личный ящик на «Янове» помещён костюм «Ветер свободы».</text>
+	</string>
+	<string id="st_freedom_second_reward_news">
+		<text>За помощь «Свободе» в личный ящик на «Янове» помещён костюм «Страж свободы».</text>
+	</string>
+	<string id="st_freeplay_text_ok">
+		<text>ヘリに間に合いませんでした。退避部隊はあなたを残してゾーンを離れました。</text>
+	</string>
+	<string id="st_freeplay_text_yes_no">
+		<text>ゾーンを離れる準備はできましたか？引き返すことはできません。</text>
+	</string>
+	<string id="st_game_over">
+		<text>YOU ARE DEAD</text>
+	</string>
+	<string id="st_game_over_lol_1">
+		<text>死</text>
+	</string>
+	<string id="st_game_over_lol_2">
+		<text>wasted</text>
+	</string>
+	<string id="st_game_over_lol_3">
+		<text>Fを押して敬意を払え</text>
+	</string>
+	<string id="st_game_over_advice_1">
+		<text>ゾーンでは気を抜くな</text>
+	</string>
+	<string id="st_game_over_load_save">
+		<text>%c[info_orange][$$ACTION_JUMP$$] %c[info_title]最新のセーブをロード</text>
+	</string>
+	<string id="st_game_over_exit_menu">
+		<text>%c[info_orange][$$ACTION_QUIT$$] %c[info_title]メインメニューに戻る</text>
+	</string>
+	<string id="st_game_paused">
+		<text>一時停止</text>
+	</string>
+	<string id="st_game_saved">
+		<text>セーブ中</text>
+	</string>
+	<string id="st_herald_of_justice_news">
+		<text>マグパイの正体を暴く手助けをした報酬として、スカドフスク号の個人用ボックスにアーティファクトが届けられました。</text>
+	</string>
+	<string id="st_jup_b41_door_locked">
+		<text>Необходимо дождаться герметизации шлюза</text>
+	</string>
+	<string id="st_lx8_button_press_true">
+		<text>Доступ разрешён</text>
+	</string>
+	<string id="st_lx8_lift_button">
+		<text>Подняться на лифте ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_pri_b306_go_down">
+		<text>Спуститься на лифте ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_attention">
+		<text>警告</text>
+	</string>
+	<string id="st_psy_danger">
+		<text>プサイ放射が極めて危険なレベルです！直ちに危険区域から離れてください！</text>
+	</string>
+	<string id="st_radiation_danger">
+		<text>放射線量が危険なレベルです！通過には防護が必要です！</text>
+	</string>
+	<string id="st_search_helicopter">
+		<text>ヘリを調べる ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_sleep_hours">
+		<text>時間</text>
+	</string>
+	<string id="st_tip">
+		<text>メッセージ</text>
+	</string>
+	<string id="tip_door_closed_base_alarm">
+		<text>Дверь заперта - в лагере тревога</text>
+	</string>
+	<string id="tip_door_closed_hide_weapon">
+		<text>Дверь заперта - необходимо спрятать оружие</text>
+	</string>
+	<string id="tip_door_locked">
+		<text>%c[ts_ui_red] 鍵がかかっている</text>
+	</string>
+	<string id="tip_door_no_electricity">
+		<text>Дверь обесточена</text>
+	</string>
+	<string id="tip_gate_locked">
+		<text>Ворота заблокированы</text>
+	</string>
+	<string id="tip_need_access_card">
+		<text>Воспользоватся картой доступа ($$ACTION_USE$$)</text>
+	</string>
+	<string id="tip_no_access_card">
+		<text>Необходима карта доступа</text>
+	</string>
+	<string id="tip_open_another_site">
+		<text>Дверь нельзя открыть с этой стороны</text>
+	</string>
+	<string id="ui_st_mp_experience_grow">
+		<text>-</text>
+	</string>
+	<string id="zat_b12_conteiner_full_locked">
+		<text>Контейнер закрыт - необходимы два ключа</text>
+	</string>
+	<string id="zat_b12_conteiner_has_one_key">
+		<text>Использовать ключ ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b12_conteiner_has_two_key">
+		<text>Использовать ключи ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b12_conteiner_locked">
+		<text>Контейнер закрыт - необходим второй ключ</text>
+	</string>
+	<string id="zat_b12_conteiner_open">
+		<text>Открыть контейнер ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b14_door_locked_hint">
+		<text>Дверной механизм заблокирован изнутри</text>
+	</string>
+	<string id="zat_b57_balon_use_hint">
+		<text>Подключить газовый баллон ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b57_gas_warning">
+		<text>Осторожно! Химическая опасность!</text>
+	</string>
+	<string id="zat_b57_vintil_press">
+		<text>Повернуть вентиль ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b33_car_searching_tip">
+		<text>Обыскать «Запорожец» ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_resupply_ready">
+		<text>Перед операцией можно пополнить запас медикаментов и боеприпасов у лейтенантов Роговца и Кириллова.</text>
+	</string>
+	<string id="st_surge_while_asleep">
+		<text>少し前にゾーンで光熱放射が発生しました。</text>
+	</string>
+	<string id="st_ach_marked_by_zone">
+		<text>実績「ゾーンに選ばれし者」を解除しました。</text>
+	</string>
+	<string id="st_mutant_hunter_news">
+		<text>危険なミュータントを倒した報酬として、ヤニフの個人用ボックスに弾薬が届けられました。</text>
+	</string>
+	<string id="st_found_old_treasure">
+		<text>発見済みのスタッシュの座標を入手</text>
+	</string>
+	<string id="st_got_treasure">
+		<text>スタッシュを発見</text>
+	</string>
+	<string id="st_found_new_treasure">
+		<text>スタッシュの座標を入手</text>
+	</string>
+	<string id="st_press_any_key">
+		<text>[SPACE] 続ける</text>
+	</string>
+	<string id="st_game_complete">
+		<text>つづく…</text>
+	</string>
+	<string id="st_playing_time">
+		<text>プレイ時間</text>
+	</string>
+</string_table>

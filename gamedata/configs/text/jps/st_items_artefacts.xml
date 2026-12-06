@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_af_baloon_descr">
+		<text>有機物でできた中空の構造体がいくつも連なったアーティファクト。皮膚に作用して傷を治すガスを放つ。人体への悪影響は確認されていない。効果が高く、非常に人気がある。</text>
+	</string>
+	<string id="st_af_baloon_name">
+		<text>バブル</text>
+	</string>
+	<string id="st_af_blood_descr">
+		<text>植物片や土、動物の死骸が押し固められて石化した、赤みがかった塊。人体に有害な物質をある程度中和するが、放射線を放つ。</text>
+	</string>
+	<string id="st_af_blood_name">
+		<text>ストーンブラッド</text>
+	</string>
+	<string id="st_af_cristall_descr">
+		<text>高温のアノマリーフィールドで生まれる。周囲から余分な熱を盛んに吸収する一方、本体に触れてもひんやりしている。放射線を放つ。</text>
+	</string>
+	<string id="st_af_cristall_flower_descr">
+		<text>花こう岩に似た性質を持つ石状のアーティファクト。極めて強い重力場の作用で生まれる。体内の放射性物質を一部、あるいは完全に排出できる。ナイトスターに性質が似ており、身につけるといくらか満腹感も得られる。</text>
+	</string>
+	<string id="st_af_cristall_flower_name">
+		<text>ストーンフラワー</text>
+	</string>
+	<string id="st_af_cristall_name">
+		<text>クリスタル</text>
+	</string>
+	<string id="st_af_dummy_battery_descr">
+		<text>静電気を帯びる成分を含むことは分かっているが、どんな条件で生まれるのかはまだ解明されていない。体に活力を与えるため、ゾーンの住人にも訪問者にも重宝される。ただし、長時間作用を受けるとかえって体力を消耗する。放射線を放つ。</text>
+	</string>
+	<string id="st_af_dummy_battery_name">
+		<text>バッテリー</text>
+	</string>
+	<string id="st_af_dummy_dummy_descr">
+		<text>かつては何の役にも立たないガラクタと見なされていた。ところが少し前に、体に触れた状態を保つと体内の放射性物質が排出され、満腹感が得られることが分かった。</text>
+	</string>
+	<string id="st_af_dummy_dummy_name">
+		<text>シェル</text>
+	</string>
+	<string id="st_af_dummy_glassbeads_descr">
+		<text>いまだ謎の多いアーティファクト。ただし、ママズ・ビーズのふくらみが脈打つときに生じる放射が、脳内の神経のつながりを修復することは確認されている。放射線を放つ。</text>
+	</string>
+	<string id="st_af_dummy_glassbeads_name">
+		<text>ママズ・ビーズ</text>
+	</string>
+	<string id="st_af_electra_flash_descr">
+		<text>静電気を帯びるアーティファクト。身につけた者の筋肉への刺激を吸収するという、不思議な性質がある。体のこわばりをほぐし、涼しさと潤いをもたらす。大地の力も宿しているのかもしれない。放射線を放つ。</text>
+	</string>
+	<string id="st_af_electra_flash_name">
+		<text>フラッシュ</text>
+	</string>
+	<string id="st_af_electra_moonlight_descr">
+		<text>放射線を受けると共鳴する静電系アーティファクト。ストーカーたちは、主な放射線源に位相を合わせてムーンライトを共鳴させ、筋肉を強く刺激する方法を身につけた。放射線を放つ。</text>
+	</string>
+	<string id="st_af_electra_moonlight_name">
+		<text>ムーンライト</text>
+	</string>
+	<string id="st_af_electra_sparkler_descr">
+		<text>静電系アーティファクトの一種。その輝きからこの名がついた。筋肉の緊張を和らげる効果がある。放射線を発する。</text>
+	</string>
+	<string id="st_af_electra_sparkler_name">
+		<text>スパークラー</text>
+	</string>
+	<string id="st_af_eye_descr">
+		<text>見た目はまさに眼球。負傷時には代謝を促し、精神状態の回復を早める。アイは幸運をもたらすという言い伝えも、ベテランのストーカーの間にある。放射線を放つ。</text>
+	</string>
+	<string id="st_af_eye_name">
+		<text>アイ</text>
+	</string>
+	<string id="st_af_fire_descr">
+		<text>熱活動の活発な地帯で生まれる。強い放射を発し、その作用で持ち主の皮膚は熱の影響を受けつけなくなる。極めて珍しいため、取引価格は非常に高い。</text>
+	</string>
+	<string id="st_af_fire_name">
+		<text>フレイム</text>
+	</string>
+	<string id="st_af_fireball_descr">
+		<text>その名のとおり熱に関わる性質を持つが、ファイアボールはやけどの心配なく手に取ることができる。周囲の環境を問わず、一定の狭い範囲を摂氏約24度に保つため重宝される。</text>
+	</string>
+	<string id="st_af_fireball_name">
+		<text>ファイアボール</text>
+	</string>
+	<string id="st_af_fuzz_kolobok_descr">
+		<text>化学汚染のひどい地帯で生まれる、比較的珍しいアーティファクト。体の回復を大幅に促し、どれほど重い傷でも数分で治るため珍重される。持ち主の遺伝物質にも作用すると科学者は伝えているが、まだ裏付けはない。放射線を放つ。</text>
+	</string>
+	<string id="st_af_fuzz_kolobok_name">
+		<text>コロボーク</text>
+	</string>
+	<string id="st_af_glass_name">
+		<text>デイサイト</text>
+	</string>
+	<string id="st_af_gold_fish_descr">
+		<text>複数の重力場が干渉する場所で生まれ、周囲の球状の範囲に一定方向の重力場を作り出す。同じ性質を持つほかのアーティファクトに比べ、バックパックの中身をはるかに軽くできるため、ストーカーの間で引く手あまただ。放射線を放つ。</text>
+	</string>
+	<string id="st_af_gold_fish_name">
+		<text>ゴールドフィッシュ</text>
+	</string>
+	<string id="st_af_gravi_descr">
+		<text>金属を含む物質に重力が長時間作用して生まれる。周囲に小さな反重力場を維持できる。バックパックを大幅に軽くするため、多くのストーカーが使っている。放射線を放つ。</text>
+	</string>
+	<string id="st_af_gravi_name">
+		<text>グラビ</text>
+	</string>
+	<string id="st_af_ice_descr">
+		<text>見た目はコロボークに似ている。実際、強い電場に入ったコロボークが変化したものだという説もある。身につけると筋肉の張りが急激に増す。放射線を放つ。</text>
+	</string>
+	<string id="st_af_ice_name">
+		<text>スノーフレーク</text>
+	</string>
+	<string id="st_af_medusa_descr">
+		<text>脳内の神経のつながりを修復する性質を持つ重力系アーティファクト。ゾーンでは広く見られ、外の世界でも、公にはされないものの脳のがんの治療に広く使われている。</text>
+	</string>
+	<string id="st_af_medusa_name">
+		<text>ジェリーフィッシュ</text>
+	</string>
+	<string id="st_af_mincer_meat_descr">
+		<text>変形した動物組織からなる有機系アーティファクト。有害な作用が及ぶ範囲に入ると、持ち主の体の治癒を促し始める。放射線を放つ。</text>
+	</string>
+	<string id="st_af_mincer_meat_name">
+		<text>ミートチャンク</text>
+	</string>
+	<string id="st_af_night_star_descr">
+		<text>放射線を吸収する発光性アーティファクト。体調を整え、満腹感をもたらす。放射線量の高い場所へ向かうストーカーたちに広く使われている。 </text>
+	</string>
+	<string id="st_af_night_star_name">
+		<text>ナイトスター</text>
+	</string>
+	<string id="st_af_soul_descr">
+		<text>独特の性質を持つ有機系アーティファクト。仕組みは分かっていないが、どんな原因で負った傷からも体が早く回復するようになり、毒素の蓄積が早まることもない。見た目が美しく、収集家からも注目されている。放射線を放つ。</text>
+	</string>
+	<string id="st_af_soul_name">
+		<text>ソウル</text>
+	</string>
+	<string id="st_af_vyvert_descr">
+		<text>重力活動が活発な場所で生まれる奇妙な形のアーティファクト。身体に良い影響を与え、身につけると力が湧いてくるのを感じられる。</text>
+	</string>
+	<string id="st_af_vyvert_name">
+		<text>レンチド</text>
+	</string>
+	<string id="st_compass">
+		<text>コンパス</text>
+	</string>
+	<string id="st_compass_descr">
+		<text>珍しいアーティファクトで、最後に見つかったのは何か月も前のこと。アノマリーフィールドの切れ目を示す。これさえあれば、どれほど複雑なアノマリーも危険を冒さずに抜けられるという。ただし、使い方を知る者はほとんどいない。</text>
+	</string>
+	<string id="st_oasis_heart">
+		<text>ハート・オブ・オアシス</text>
+	</string>
+	<string id="st_oasis_heart_descr">
+		<text>伝説のオアシスの中心で得られるアーティファクト。結晶化した植物らしく、体全体の調子を整えるというオアシスの性質を受け継いでいる。オアシスそのものと違い、強い放射線を放つ。</text>
+	</string>
+	<string id="st_af_glass_descr">
+		<text>デイサイトはプサイ放射の強い区域で生まれる。熱に強く、プサイ活動区域にいるときに受ける悪影響もいくらか抑える。</text>
+	</string>
+	<string id="st_af_drops">
+		<text>ドロップレット</text>
+	</string>
+	<string id="st_af_drops_descr">
+		<text>高温下でバーナーから生まれる。黒ずんだしずくのような形で、つやのある表面にはひびが入っている。</text>
+	</string>
+	<string id="st_af_ameba_slime">
+		<text>スライム</text>
+	</string>
+	<string id="st_af_ameba_slime_descr">
+		<text>化学系アノマリーで生まれることが確認されている。ベルトに着けると傷口からの出血を抑えられる一方、持ち主は被ばくする恐れがある。</text>
+	</string>
+	<string id="st_af_ameba_slug">
+		<text>スラグ</text>
+	</string>
+	<string id="st_af_ameba_slug_descr">
+		<text>化学系アノマリーフィールドで生まれる。放射線を放つが、血液の凝固を促進する。あまり出回らず、売ればそれなりの値がつく。</text>
+	</string>
+	<string id="st_af_ameba_mica">
+		<text>マイカ</text>
+	</string>
+	<string id="st_af_ameba_mica_descr">
+		<text>化学系アノマリーの中でも、ごくまれに極端な物理条件が重なると生まれる。半透明で硬く、希少なため高値で取引される。</text>
+	</string>
+	<string id="st_af_dummy_pellicle">
+		<text>ペリクル</text>
+	</string>
+	<string id="st_af_dummy_pellicle_descr">
+		<text>自然界にこんな物質が存在するとは考えもしない研究者が多いほど、珍しいアーティファクト。腐食性の化学成分をはじく。</text>
+	</string>
+	<string id="st_af_rusty_sea_urchin">
+		<text>アーチン</text>
+	</string>
+	<string id="st_af_rusty_sea_urchin_descr">
+		<text>バーント・ファズからごくまれに生まれる。化学物質で汚染された空気を浄化する力に優れる。サハロフは論文「希少アーティファクトの成分におけるイオン化と分極」で、この生成物の組成は極めて安定しており、今後数十年のうちに実験室で再現するのは現実的ではないと指摘した。</text>
+	</string>	
+	<string id="st_af_dummy_spring">
+		<text>スプリング</text>
+	</string>
+	<string id="st_af_dummy_spring_descr">
+		<text>理論研究者の中には、バッテリーとシェルが融合してできたと考える者もいる。</text>
+	</string>
+	<string id="af_rusty_thorn">
+		<text>ソーン</text>
+	</string>
+	<string id="af_rusty_thorn_descr">
+		<text>うかつなストーカーの体がバーント・ファズに触れた結果、生まれる。どう着けても突起が持ち主の体に刺さるが、もともとの原因である化学ガスを体から取り除くのにも役立つ。比較的よく見つかり、値段は安い。放射線を放つ。</text>
+	</string>
+	<string id="af_rusty_kristall">
+		<text>クリスタル・ソーン</text>
+	</string>
+	<string id="af_rusty_kristall_descr">
+		<text>バーント・ファズの中で結晶化する。めったに見つからず、化学ガスをよくろ過するため、アーティファクト市場では安定した値がつく。</text>
+	</string>
+	<string id="st_af_jagel_name">
+		<text>ライケン</text>
+	</string>
+	<string id="st_af_jagel_descr">
+		<text>プサイ放射の弱い区域でしか生まれない。放射線を放つが、弱い放電を吸収する性質でその欠点を補っている。</text>
+	</string>
+	<string id="st_af_tuber_name">
+		<text>トリュフ</text>
+	</string>
+	<string id="st_af_tuber_descr">
+		<text>プサイ放射がかなり強い区域で生まれる、数少ないアーティファクトの一つ。ライケンより電気に対する抵抗力が高いが、両者が放つ放射線の強さはほぼ同じだ。</text>
+	</string>
+	<string id="st_af_mumiyo_name">
+		<text>ムミヨー</text>
+	</string>
+	<string id="st_af_mumiyo_descr">
+		<text>プサイ放射が極めて強い区域で生まれる、非常に珍しいアーティファクト。電気をほとんど通さないが、高周波の光子（ガンマ線）を放ち、身につけていると放射線障害を起こすことがある。</text>
+	</string>
+		<string id="st_af_oskolok_vikidish_name">
+		<text>ミスキャリッジ</text>
+	</string>
+	<string id="st_af_oskolok_vikidish_descr">
+		<text>生成途中で死んだアーティファクト。光熱放射のあとに消えたアノマリーの跡で見つかることが多い。放射線を放つ以外の性質は確認されていない。</text>
+	</string>
+		<string id="st_af_oskolok_sirota_name">
+		<text>オーファン</text>
+	</string>
+	<string id="st_af_oskolok_sirota_descr">
+		<text>アノマリーが消えた跡に残る、死んだアーティファクト。硬い岩石のもろい破片にすぎない。放射線を放つ。</text>
+	</string>
+		<string id="st_af_oskolok_shmatok_name">
+		<text>クランプ</text>
+	</string>
+	<string id="st_af_oskolok_shmatok_descr">
+		<text>軟らかい岩からはがれた、もろいかけら。ゾーンが生んだ不完全な代物で、持ち主への良い影響も悪い影響もない。研究用の試料として、科学者なら進んで買い取るだろう。</text>
+	</string>
+	<string id="st_esc_stalker_liar_artefact">
+		<text>ドッグズ・ハート</text>
+	</string>
+	<string id="st_esc_stalker_liar_artefact_descr">
+		<text>かなり珍しいアーティファクトで、なぜゾーンの外縁部に現れるかは分かっていない。ソウルなどと似た治癒作用のある波を放つ。さらに、持ち主の皮膚を硬くして、切り傷や擦り傷を防ぐ。有用な一方で放射線を放つため、扱いには注意がいる。</text>
+	</string>
+</string_table>

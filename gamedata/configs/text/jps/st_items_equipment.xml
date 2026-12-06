@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_antirad">
+		<text>抗放射線薬</text>
+	</string>
+	<string id="st_antirad_descr">
+		<text>ゾーンで広く出回っている抗放射線薬「コリゼロンB53」。末梢血管を収縮させ、体内の酸素を不足させる作用があり、放射線障害の予防と治療に使われる。大半の人は問題なく使えるが、場合によっては軽い吐き気やめまい、痛みを伴い、嘔吐することもまれにある。</text>
+	</string>
+	<string id="st_bandage">
+		<text>包帯</text>
+	</string>
+	<string id="st_bandage_descr">
+		<text>止血と傷口の感染予防に使う無菌包帯。出血した傷を覆うほか、動脈からの出血を抑えるための圧迫にも使える。</text>
+	</string>
+	<string id="st_binocular_descr">
+		<text>調整機構を備えた軍用双眼鏡。調整範囲は最大7.5ディオプター。遠く離れた地形や建物の細部を観察できる。</text>
+	</string>
+	<string id="st_binocular_name">
+		<text>双眼鏡</text>
+	</string>
+	<string id="st_bread">
+		<text>スライスパン</text>
+	</string>
+	<string id="st_bread_descr">
+		<text>ゾーンの中で誰がこのパンを焼いているのか、境界を越えて持ち込むとしたらどうやっているのか、誰も知らない。それでも汚染も放射能もなく、割と新鮮で、ちゃんと食べられる。少なくとも、今まで苦情を言ったストーカーはいない。余談だが、かつてこの手のパンを使って自社製品の宣伝を始めた会社があった。</text>
+	</string>
+	<string id="st_conserva">
+		<text>ツーリストの朝食</text>
+	</string>
+	<string id="st_conserva_descr">
+		<text>ストーカーたちが軍の食料倉庫から拝借してきた缶詰と思われるが、ラベルが一切ないため確証はない。何より大事なのは、どうやら賞味期限がまだ切れていないことだ。</text>
+	</string>
+	<string id="st_detector1">
+		<text>エコー検出器</text>
+	</string>
+	<string id="st_detector1_descr">
+		<text>旧型のアノマリー活動検出器。アノマリーに近づき、専用の検出室に異常粒子が入り込むと、音で知らせる。アーティファクトの存在も検知でき、信号音の間隔から最も近いアーティファクトまでの距離が分かる。前面のアンテナを兼ねたカバーを起こすと、アーティファクト探索モードに切り替わる。構造が単純なため、検出できるのはごく一般的なアーティファクトに限られる。</text>
+	</string>
+	<string id="st_detector2">
+		<text>ベアー検出器</text>
+	</string>
+	<string id="st_detector2_descr">
+		<text>前世代のアノマリー活動検出器。アノマリーの位置を特定する機構と、アーティファクトの方向を表示するLEDパネルを備える。アーティファクトを検知するだけでなく、そこまでの距離も測れる。前面のアンテナを兼ねたカバーを起こすとアーティファクト探索モードになる。ただし、検出対象の一覧はやや古いうえに、ハードウェアに固定されていて更新できない。</text>
+	</string>
+	<string id="st_detector3">
+		<text>ベルズ検出器</text>
+	</string>
+	<string id="st_detector3_descr">
+		<text>科学者が使う走査機能付き検出器。改良型の検出室を3つ備え、アーティファクトがどの位置にあるかを専用画面に表示できる。放射線やアノマリーの存在も検知する。前面の表示パネルを起こすと探索モードに切り替わり、科学的に確認されているすべてのアーティファクトを検出できる。</text>
+	</string>
+	<string id="st_detector4">
+		<text>スヴァログ検出器</text>
+	</string>
+	<string id="st_detector4_descr">
+		<text>科学者が使う新世代の検出・走査装置。データベースに登録されている固定型のアノマリーフィールドを識別できるようになり、従来のアーティファクト検知機能も備えている。前世代のベルズ検出器を基準としたアノマリーフィールドの位置は、専用画面に表示される。前面の表示パネルを起こすと作動するアーティファクト探索プログラムも改良され、理論上は科学的に未確認のアノマリーも検出できる。</text>
+	</string>
+	<string id="st_device_torch_descr">
+		<text>頭に装着するライト。移動中に日が暮れたときに重宝するが、厄介な相手に見つかる恐れもある。</text>
+	</string>
+	<string id="st_device_torch_name">
+		<text>ヘッドランプ</text>
+	</string>
+	<string id="st_drug_anabiotic">
+		<text>アナバイオティクス</text>
+	</string>
+	<string id="st_drug_antidot">
+		<text>解毒薬</text>
+	</string>
+	<string id="st_drug_antidot_descr">
+		<text>「エクスデモデル・ファルムIP2」は、メトクロプラミドやピリドキシン、チアミン、リボクシアなどを組み合わせた解毒薬。タンパク質性の毒を分解する成分や、合成毒を吸着する成分を血中に送り込む。大半のストーカーはガスマスクと防護スーツのほうを頼りにしており、あまり人気はない。効果は長時間続く。</text>
+	</string>
+	<string id="st_drug_booster">
+		<text>ヘラクレス</text>
+	</string>
+	<string id="st_drug_coagulant">
+		<text>ヴィンカ</text>
+	</string>
+	<string id="st_drug_coagulant_descr">
+		<text>「ヴィカソール」はビタミンKと似た働きを持つ合成薬で、主に血液の凝固を促進する。裂けた傷の治りを早めるため、ストーカーの間で重宝される。効果は長時間続く。</text>
+	</string>
+	<string id="st_drug_psy_blockade">
+		<text>プサイ防護薬</text>
+	</string>
+	<string id="st_drug_psy_blockade_descr">
+		<text>神経の興奮が連鎖的に広がるのを抑える麻薬性の薬。服用すると、あらゆる感情が一時的に消えるという変わった副作用がある。ゾーンではプサイ活動の強いアノマリーフィールドへの対策に使われるが、ゾーンの外では用途が見つかっていない。効果は長時間続く。</text>
+	</string>
+	<string id="st_drug_radioprotector">
+		<text>放射線防護薬</text>
+	</string>
+	<string id="st_energy_drink">
+		<text>エナジードリンク「SChS」</text>
+	</string>
+	<string id="st_energy_drink_descr">
+		<text>「『ストーカー・チェストノイ・スジブィ』社のノンアルコールエナジードリンク『SChS』。次のアーティファクト探しに向かう活力を与えてくれます。配合されたカフェインが頭の働きを活発にし、反応速度と集中力を高めます。これを飲めば、ゾーンでいちばん賢いミュータントだって出し抜ける！」</text>
+	</string>
+	<string id="st_guitar_name">
+		<text>ギター</text>
+	</string>
+	<string id="st_guitar_descr">
+		<text>七弦ギターよ、せめてお前だけでも俺の話し相手になってくれ…</text>
+	</string>
+	<string id="st_kolbasa">
+		<text>セルヴェラート「無関心なイノシシ」</text>
+	</string>
+	<string id="st_kolbasa_descr">
+		<text>角とひづめに香辛料と塩を混ぜ合わせたようなソーセージ。ほかにまともな食い物がなければ、ストーカーの朝食も昼食も夕食もこれになる。保存料がたっぷり入っているので、そう簡単には傷まない。</text>
+	</string>
+	<string id="st_medkit">
+		<text>回復キット</text>
+	</string>
+	<string id="st_medkit_army">
+		<text>軍用回復キット</text>
+	</string>
+	<string id="st_medkit_army_descr">
+		<text>戦場で負傷した際の応急処置に使う医療キット。メナジオン系の凝固促進剤、鎮痛剤、抗生物質、免疫刺激剤が入っている。弾丸や破片を取り除くための簡易手術器具も付属する。軍の標準装備で、デューティーの隊員が携行していることもある。</text>
+	</string>
+	<string id="st_medkit_descr">
+		<text>使い切りの汎用医療キット。傷や打撲、熱や薬品によるやけど、さまざまな中毒に対応する。軽いものから重いものまで幅広く使え、ストーカーの間では根強い人気がある。</text>
+	</string>
+	<string id="st_medkit_science">
+		<text>科学回復キット</text>
+	</string>
+	<string id="st_medkit_science_descr">
+		<text>ゾーンで活動する研究者向けに開発された医療キット。外力による傷の治療と、放射線障害の発症予防の両方に対応する。ほかのキットにはないヴィカソール、バチロール、S-ナフチジンが入っている。</text>
+	</string>
+	<string id="st_pda_descr">
+		<text>保存されたデータはありません。</text>
+	</string>
+	<string id="st_pda_name">
+		<text>PDA</text>
+	</string>
+	<string id="st_vodka">
+		<text>ゴンチャロフカ</text>
+	</string>
+	<string id="st_vodka_descr">
+		<text>AP-PRO社製のウォッカ。口当たりがよく、人体への放射線の影響をかなり抑えるが、飲みすぎは禁物。</text>
+	</string>
+	<string id="st_drug_anabiotic_descr">
+		<text>ゾーンの研究チーム向けに開発された実験薬。成分のテトロドトキシンは「ゾンビの粉」とも呼ばれ、中枢神経系を完全にまひさせる。これによって、光熱放射に見舞われても屋外で生き延びられると考えられている。実地試験も臨床試験も済んでおらず、実際に効くか、どんな副作用が出るかは分からない。</text>
+	</string>
+	<string id="st_bolt">
+		<text>ボルト</text>
+	</string>
+	<string id="st_drug_booster_descr">
+		<text>主成分はテストステロンと化学組成が似た合成ステロイド。ストーカーは長距離を移動する際、筋肉が疲れにくくなるように使う。持ち運べる重量が大幅に増える。効果は長時間続く。</text>
+	</string>
+	<string id="st_drug_radioprotector_descr">
+		<text>放射線防護薬「エムエシュUT」は、原発職員の携行用医療キットに入っていた。毒性が強すぎる塩酸シスタミン（RS1）に代わる薬としてゾーンに入ってきた。生体組織に対するガンマ線の影響を弱める。即効性がないため、被ばくする前の予防用とされる。効果は長時間続く。</text>
+	</string>
+	<string id="st_harmonica_name">
+		<text>ハーモニカ</text>
+	</string>
+	<string id="st_harmonica_descr">
+		<text>ブルースと塀の中のロマンを愛する人に。</text>
+	</string>
+</string_table>

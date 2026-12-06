@@ -1,0 +1,555 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="not_enough_money_actor">
+		<text>所持金が足りない</text>
+	</string>
+	<string id="not_enough_money_partner">
+		<text>取引相手の所持金が足りない</text>
+	</string>
+	<string id="quick_use_str_1">
+		<text>$$ACTION_QUICK_USE_1$$</text>
+	</string>
+	<string id="quick_use_str_2">
+		<text>$$ACTION_QUICK_USE_2$$</text>
+	</string>
+	<string id="quick_use_str_3">
+		<text>$$ACTION_QUICK_USE_3$$</text>
+	</string>
+	<string id="quick_use_str_4">
+		<text>$$ACTION_QUICK_USE_4$$</text>
+	</string>
+	<string id="quick_use_str_5">
+		<text>$$ACTION_QUICK_USE_5$$</text>
+	</string>
+	<string id="st_activate_artefact">
+		<text>アーティファクトを活性化</text>
+	</string>
+	<string id="st_attach_gl">
+		<text>グレネードランチャーを装着 →</text>
+	</string>
+	<string id="st_attach_scope">
+		<text>スコープを装着 →</text>
+	</string>
+	<string id="st_attach_silencer">
+		<text>消音器を装着 →</text>
+	</string>
+	<string id="st_base_cost">
+		<text>価格</text>
+	</string>
+	<string id="st_community">
+		<text>派閥:</text>
+	</string>
+	<string id="st_condition">
+		<text>状態</text>
+	</string>
+	<string id="st_detach_gl">
+		<text>グレネードランチャーを外す</text>
+	</string>
+	<string id="st_detach_scope">
+		<text>スコープを外す</text>
+	</string>
+	<string id="st_detach_silencer">
+		<text>消音器を外す</text>
+	</string>
+	<string id="st_dress_outfit">
+		<text>スーツを着る</text>
+	</string>
+	<string id="st_drop">
+		<text>捨てる</text>
+	</string>
+	<string id="st_drop_all">
+		<text>すべて捨てる</text>
+	</string>
+	<string id="st_buy">
+		<text>買う</text>
+	</string>
+	<string id="st_buy_all">
+		<text>すべて買う</text>
+	</string>
+	<string id="st_sell">
+		<text>売る</text>
+	</string>
+	<string id="st_sell_all">
+		<text>すべて売る</text>
+	</string>
+	<string id="st_move">
+		<text>移す</text>
+	</string>
+	<string id="st_move_all">
+		<text>すべて移す</text>
+	</string>
+	<string id="st_no_buy">
+		<text>購入を取り消す</text>
+	</string>
+	<string id="st_no_buy_all">
+		<text>すべての購入を取り消す</text>
+	</string>
+	<string id="st_no_sell">
+		<text>売却を取り消す</text>
+	</string>
+	<string id="st_no_sell_all">
+		<text>すべての売却を取り消す</text>
+	</string>
+	<string id="st_eat">
+		<text>食べる</text>
+	</string>
+	<string id="st_weight_info">
+		<text>重量</text>
+	</string>
+	<string id="st_kg">
+		<text>kg</text>
+	</string>
+	<string id="st_move_on_belt">
+		<text>ベルトに装着</text>
+	</string>
+	<string id="st_unequip">
+		<text>バックパックに戻す</text>
+	</string>
+	<string id="st_move_to_bag">
+		<text>バックパックに入れる</text>
+	</string>
+	<string id="st_move_to_slot">
+		<text>スロットに移す</text>
+	</string>
+	<string id="st_item_cost">
+		<text>取引価格</text>
+	</string>
+	<string id="st_no_trade_tip_1">
+		<text>トレーダーが買い取りません</text>
+	</string>
+	<string id="st_no_trade_tip_2">
+		<text>アイテムの状態が悪い</text>
+	</string>
+	<string id="st_play">
+		<text>再生する</text>
+	</string>
+	<string id="st_sell_item">
+		<text>アイテムを売る</text>
+	</string>
+	<string id="st_ui_armor_static">
+		<text>防具の状態</text>
+	</string>
+	<string id="st_ui_main_sensor">
+		<text>放射能汚染</text>
+	</string>
+	<string id="st_undress_outfit">
+		<text>スーツを脱ぐ</text>
+	</string>
+	<string id="st_unload_magazine">
+		<text>弾薬を抜く</text>
+	</string>
+	<string id="st_use">
+		<text>使う</text>
+	</string>
+	<string id="st_weight">
+		<text>重量</text>
+	</string>
+	<string id="ui_ammo_count">
+		<text>装弾数</text>
+	</string>
+	<string id="ui_inv_accuracy">
+		<text>精度</text>
+	</string>
+	<string id="ui_inv_wpn_param_rpm">
+		<text>連射速度</text>
+	</string>
+	<string id="ui_inv_wpn_param_range">
+		<text>射程</text>
+	</string>
+	<string id="ui_inv_wpn_param_damage">
+		<text>ダメージ</text>
+	</string>
+	<string id="ui_inv_wpn_param_accuary">
+		<text>精度</text>
+	</string>
+	<string id="ui_inv_wpn_param_ammo_count">
+		<text>装弾数</text>
+	</string>
+	<string id="ui_inv_wpn_param_handling">
+		<text>操作性</text>
+	</string>
+	<string id="ui_inv_wpn_param_weight">
+		<text>重量</text>
+	</string>
+	<string id="ui_inv_ammo_pistol">
+		<text>Купить базовые патроны для пистолета (Q)</text>
+	</string>
+	<string id="ui_inv_ammo_rifle">
+		<text>Купить патроны для винтовки (W)</text>
+	</string>
+	<string id="ui_inv_bleeding">
+		<text>傷の治癒</text>
+	</string>
+	<string id="ui_inv_cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="ui_inv_cant_buy_item">
+		<text>武器を購入できません</text>
+	</string>
+	<string id="ui_inv_count_restr">
+		<text>個数制限</text>
+	</string>
+	<string id="ui_inv_damage">
+		<text>損傷</text>
+	</string>
+	<string id="ui_inv_default(F5)">
+		<text>初期装備 (F5)</text>
+	</string>
+	<string id="ui_inv_exit">
+		<text>戻る</text>
+	</string>
+	<string id="ui_inv_granadelauncher_rifle">
+		<text>Купить подствольник для винтовки (D)</text>
+	</string>
+	<string id="ui_inv_granades_rifle">
+		<text>Купить гранаты для подствольника (E)</text>
+	</string>
+	<string id="ui_inv_handling">
+		<text>操作性</text>
+	</string>
+	<string id="ui_inv_has">
+		<text>現在</text>
+	</string>
+	<string id="ui_inv_health">
+		<text>体力回復</text>
+	</string>
+	<string id="ui_inv_heavy_weapons">
+		<text>Тяжёлое</text>
+	</string>
+	<string id="ui_inv_last_buy">
+		<text>Купить последний приобретённый набор</text>
+	</string>
+	<string id="ui_inv_last_buy(F4)">
+		<text>前回の装備 (F4)</text>
+	</string>
+	<string id="ui_inv_money">
+		<text>所持金</text>
+	</string>
+	<string id="ui_inv_need">
+		<text>必要</text>
+	</string>
+	<string id="ui_inv_not_enought_money">
+		<text>所持金が足りない</text>
+	</string>
+	<string id="ui_inv_ok">
+		<text>OK</text>
+	</string>
+	<string id="ui_inv_outfit_additional_weight">
+		<text>携行重量</text>
+	</string>
+	<string id="ui_inv_outfit_burn_protection">
+		<text>熱防護</text>
+	</string>
+	<string id="ui_inv_outfit_chemical_burn_protection">
+		<text>化学防護</text>
+	</string>
+	<string id="ui_inv_outfit_fire_wound_protection">
+		<text>装甲</text>
+	</string>
+	<string id="ui_inv_outfit_radiation_protection">
+		<text>放射線防護</text>
+	</string>
+	<string id="ui_inv_outfit_shock_protection">
+		<text>電気防護</text>
+	</string>
+	<string id="ui_inv_outfit_telepatic_protection">
+		<text>プサイ防護</text>
+	</string>
+	<string id="ui_inv_outfit_wound_protection">
+		<text>衝撃軽減</text>
+	</string>
+	<string id="ui_inv_outfit_param_burn_protection">
+		<text>熱防護</text>
+	</string>
+	<string id="ui_inv_outfit_param_chemical_burn_protection">
+		<text>化学防護</text>
+	</string>
+	<string id="ui_inv_outfit_param_fire_wound_protection">
+		<text>装甲</text>
+	</string>
+	<string id="ui_inv_outfit_param_radiation_protection">
+		<text>放射線防護</text>
+	</string>
+	<string id="ui_inv_outfit_param_shock_protection">
+		<text>電気防護</text>
+	</string>
+	<string id="ui_inv_outfit_param_telepatic_protection">
+		<text>プサイ防護</text>
+	</string>
+	<string id="ui_inv_outfit_param_wound_protection">
+		<text>衝撃防護</text>
+	</string>
+	<string id="ui_inv_outfit_param_explosion_protection">
+		<text>爆発防護</text>
+	</string>
+	<string id="ui_inv_outfit_param_weight">
+		<text>重量</text>
+	</string>
+	<string id="ui_inv_power">
+		<text>スタミナ回復</text>
+	</string>
+	<string id="ui_inv_preset1(F1)">
+		<text>装備セット1 (F1)</text>
+	</string>
+	<string id="ui_inv_preset2(F2)">
+		<text>装備セット2 (F2)</text>
+	</string>
+	<string id="ui_inv_preset3(F3)">
+		<text>装備セット3 (F3)</text>
+	</string>
+	<string id="ui_inv_radiation">
+		<text>放射線</text>
+	</string>
+	<string id="ui_inv_rank_restr">
+		<text>ランク制限</text>
+	</string>
+	<string id="ui_inv_rate_of_fire">
+		<text>連射速度</text>
+	</string>
+	<string id="ui_inv_reset_items(C)">
+		<text>クリア (C)</text>
+	</string>
+	<string id="ui_inv_rifles">
+		<text>Автоматы</text>
+	</string>
+	<string id="ui_inv_satiety">
+		<text>空腹</text>
+	</string>
+	<string id="ui_inv_thirst">
+		<text>渇き</text>
+	</string>
+	<string id="ui_inv_scope_rifle">
+		<text>Купить оптический прицел для винтовки (S)</text>
+	</string>
+	<string id="ui_inv_sell_items(X)">
+		<text>バックパックの中身をすべて売る (X)</text>
+	</string>
+	<string id="ui_inv_shotguns">
+		<text>Ружья</text>
+	</string>
+	<string id="ui_inv_silencer_pistol">
+		<text>Купить глушитель для пистолета (A)</text>
+	</string>
+	<string id="ui_inv_silencer_rifle">
+		<text>Купить глушитель для винтовки (F)</text>
+	</string>
+	<string id="ui_inv_sniper_rifles">
+		<text>Снайперское</text>
+	</string>
+	<string id="ui_inv_time">
+		<text>時間</text>
+	</string>
+	<string id="ui_inv_you_already_have">
+		<text>所持済み</text>
+	</string>
+	<string id="ui_st_err_gs_not_available">
+		<text>S.T.A.L.K.E.R.のオンラインサービスを利用できません。</text>
+	</string>
+	<string id="ui_st_err_sb_master_server_conn_fail">
+		<text>マスターサーバーに接続できません。</text>
+	</string>
+	<string id="ui_st_outfit_protect">
+		<text>防護:</text>
+	</string>
+	<string id="ui_st_preset_def">
+		<text>Стартовый</text>
+	</string>
+	<string id="ui_st_preset_stored_to">
+		<text>購入した装備セットの保存先</text>
+	</string>
+	<string id="ui_total_weight">
+		<text>総重量:</text>
+	</string>
+	<string id="st_drink">
+		<text>飲む</text>
+	</string>
+	<string id="ui_inv_outfit_power_restore">
+		<text>スタミナ回復</text>
+	</string>
+	<string id="st_ui_bleeding_sensor">
+		<text>出血</text>
+	</string>
+	<string id="ui_inv_weight">
+		<text>最大重量</text>
+	</string>
+	<string id="st_ui_health_sensor">
+		<text>健康状態</text>
+	</string>
+	<string id="ui_ammo_types">
+		<text>弾薬</text>
+	</string>
+	<string id="ui_inv_effect_time">
+		<text>効果時間</text>
+	</string>
+	<string id="ui_inv_seconds_short">
+		<text>秒</text>
+	</string>
+	<string id="ui_inv_rpm">
+		<text>発/分</text>
+	</string>
+	<string id="ui_inv_range">
+		<text>m</text>
+	</string>
+	<string id="ui_inv_mag_size">
+		<text>発</text>
+	</string>
+	<string id="ui_inv_survive_surge">
+		<text>光熱放射を生き延びられる</text>
+	</string>
+	<string id="st_undress_helmet">
+		<text>ヘルメットを外す</text>
+	</string>
+	<string id="st_dress_helmet">
+		<text>ヘルメットをかぶる</text>
+	</string>
+	<string id="st_undress_ruck">
+		<text>バックパックを下ろす</text>
+	</string>
+	<string id="st_dress_ruck">
+		<text>バックパックを背負う</text>
+	</string>
+	<string id="st_unload_magazine_all">
+		<text>すべての弾薬を抜く</text>
+	</string>
+	<string id="ui_st_weapons">
+		<text>武器</text>
+	</string>
+	<string id="ui_st_equipments">
+		<text>装備</text>
+	</string>
+	<string id="ui_st_quick_slots">
+		<text>クイックアクセス</text>
+	</string>
+	<string id="ui_inv_slot_name_3">
+		<text>メイン武器</text>
+	</string>
+	<string id="ui_inv_slot_name_2">
+		<text>サブ武器</text>
+	</string>
+	<string id="ui_inv_slot_name_14">
+		<text>ホルスター</text>
+	</string>
+	<string id="ui_inv_slot_name_12">
+		<text>ヘルメット</text>
+	</string>
+	<string id="ui_inv_slot_name_7">
+		<text>スーツ</text>
+	</string>
+	<string id="ui_inv_slot_name_13">
+		<text>バックパック</text>
+	</string>
+	<string id="ui_inv_slot_name_9">
+		<text>アーティファクト検出器</text>
+	</string>
+	<string id="st_inv_slot_empty">
+		<text>なし</text>
+	</string>
+	<string id="st_inv_slot_locked">
+		<text>使用不可</text>
+	</string>
+	<string id="ui_inv_cell_silencer">
+		<text>消音器</text>
+	</string>
+	<string id="ui_inv_cell_scope">
+		<text>スコープ</text>
+	</string>
+	<string id="ui_inv_cell_launcher">
+		<text>GL</text>
+	</string>
+	<string id="ui_inv_cell_ammo">
+		<text>弾薬</text>
+	</string>
+	<string id="ui_inv_cell_ammo2">
+		<text>グレネード弾</text>
+	</string>
+	<string id="ui_inv_cell_not_attached">
+		<text>未装着</text>
+	</string>
+	<string id="ui_inv_cell_not_available">
+		<text>使用不可</text>
+	</string>
+	<string id="ui_st_sort_all">
+		<text>すべてのアイテム</text>
+	</string>
+	<string id="ui_st_sort_weapons">
+		<text>武器</text>
+	</string>
+	<string id="ui_st_sort_ammo">
+		<text>弾薬</text>
+	</string>
+	<string id="ui_st_sort_protection">
+		<text>防具</text>
+	</string>
+	<string id="ui_st_sort_drugs">
+		<text>医薬品</text>
+	</string>
+	<string id="ui_st_sort_food">
+		<text>食料</text>
+	</string>
+	<string id="ui_st_sort_artefacts">
+		<text>アーティファクト</text>
+	</string>
+	<string id="ui_st_sort_other">
+		<text>その他</text>
+	</string>
+	<string id="ui_st_sort_equipped">
+		<text>装備中</text>
+	</string>
+	<string id="ui_st_storyline_tasks_title">
+		<text>メインタスク</text>
+	</string>
+	<string id="ui_st_secondary_tasks_title">
+		<text>サブタスク</text>
+	</string>
+	<string id="ui_st_trade_window">
+		<text>取引</text>
+	</string>
+	<string id="ui_st_upgrade_window">
+		<text>改造</text>
+	</string>
+	<string id="ui_st_cancel_trade">
+		<text>キャンセル</text>
+	</string>
+	<string id="ui_st_exit_trade">
+		<text>取引を終了</text>
+	</string>
+	<string id="ui_st_confirm_trade">
+		<text>確定</text>
+	</string>
+	<string id="st_btn_cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="st_btn_confirm">
+		<text>確定</text>
+	</string>
+	<string id="st_btn_max">
+		<text>最大</text>
+	</string>
+	<string id="st_btn_install">
+		<text>取り付け</text>
+	</string>
+	<string id="ui_st_searchloot_window">
+		<text>所持品を調べる</text>
+	</string>
+	<string id="st_btn_take_all">
+		<text>すべて取る</text>
+	</string>
+	<string id="st_btn_exit_searchloot">
+		<text>閉じる</text>
+	</string>
+	<string id="st_ui_selected">
+		<text>選択中</text>
+	</string>
+	<string id="st_ui_compare_open">
+		<text>%c[info_orange][TAB] %c[info_text]装備中のアイテムと比較</text>
+	</string>
+	<string id="st_ui_compare_close">
+		<text>%c[info_orange][TAB] %c[info_text]比較を終了</text>
+	</string>
+	<string id="st_ui_switch_to">
+		<text>%c[info_orange][ALT] %c[info_text]比較対象を切り替え \n</text>
+	</string>
+	<string id="st_ui_take_all_question">
+		<text>すべてのアイテムを取りますか？</text>
+	</string>
+</string_table>

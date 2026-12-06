@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="yan_treasure_1_name">
+		<text>KAMAZ脇のパイプ</text>
+	</string>
+
+	<string id="yan_treasure_1_descr">
+		<text>工場の放射線が強いうちに、近くに薬を隠しておく。もうずっと持ち歩くのにはうんざりだ。</text>
+	</string>
+
+	<string id="yan_treasure_2_name">
+		<text>金庫</text>
+	</string>
+
+	<string id="yan_treasure_2_descr">
+		<text>ミュータント狩りを手伝ってやった男から、ヤンターの隠し場所を教えてもらった。もっとも、いつかあそこまで行けるかどうかも分からないが。</text>
+	</string>
+
+	<string id="yan_treasure_3_name">
+		<text>柵脇の配電盤</text>
+	</string>
+
+	<string id="yan_treasure_3_descr">
+		<text>これだけ稼いだんだ。一部は隠しておいてもいい。すぐ近くにいい場所がある。荷物はそこに置いとこう。</text>
+	</string>
+
+	<string id="yan_treasure_4_name">
+		<text>配電室</text>
+	</string>
+
+	<string id="yan_treasure_4_descr">
+		<text>工場へ向かう道沿いに配電室がある。ヤンターでプサイ放射が荒れ狂ってるうちは、誰も危険を冒してあの辺りに入り込まないだろう。</text>
+	</string>
+
+	<string id="yan_treasure_5_name">
+		<text>丘の上の切り株</text>
+	</string>
+
+	<string id="yan_treasure_5_descr">
+		<text>この前、ゾンビが朽ちた切り株をあさってた！まだ頭が完全にやられたわけじゃないらしい。仲間が行ったら、あいつが何を隠したか見てみよう。</text>
+	</string>
+
+	<string id="yan_treasure_6_name">
+		<text>目立たないスタッシュ</text>
+	</string>
+
+	<string id="yan_treasure_6_descr">
+		<text>科学者の移動ラボにいる契約兵の仲間がSOSを送ってきた。もう何日も連絡がない。次にヤンターへ行ったら、やつの荷物をもらう好機かもな。せっかくの物を無駄にする手はないだろ？</text>
+	</string>
+
+	<string id="yan_treasure_7_name">
+		<text>ヘリの上のバックパック</text>
+	</string>
+
+	<string id="yan_treasure_7_descr">
+		<text>ヘリへ近づく道は今じゃすっかり水浸しで、怪物も増えた。あの辺りに隠した荷物を取りに行くべきか、迷うな…</text>
+	</string>
+
+	<string id="yan_treasure_8_name">
+		<text>さびたパイプ</text>
+	</string>
+
+	<string id="yan_treasure_8_descr">
+		<text>頭でっかちどもから正々堂々奪い取った物を隠すのに、いい場所を見つけた。気づかれるまでは、ここに置く物を増やしていこう。</text>
+	</string>
+
+	<string id="yan_treasure_9_name">
+		<text>ハッチ</text>
+	</string>
+
+	<string id="yan_treasure_9_descr">
+		<text>重たい古いハッチの下に、誰かがいい物をたっぷり隠してた。バックパックを下ろしてから戻ろう。戦利品を山ほど抱えて銃まで構えて歩くなんて、やってられない。</text>
+	</string>
+
+	<string id="yan_treasure_10_name">
+		<text>ガレージ脇の丸太</text>
+	</string>
+
+	<string id="yan_treasure_10_descr">
+		<text>三つ並んだガレージの近くに小さな丸太がある。中は広くて戦利品を置くのにぴったりだ。しばらく荷物をいくらか置いておく。</text>
+	</string>
+
+	<string id="yan_quest_treasure_1_name">
+		<text>がれきの下の配電盤</text>
+	</string>
+
+	<string id="yan_quest_treasure_1_descr">
+		<text>研究所の出口を探してるうちに、使えそうな物を山ほど見つけた。残念ながら全部は運べないし、一部はここに置いていく。いつか取りに戻れるかもしれない。</text>
+	</string>
+
+	<string id="yan_quest_treasure_2_name">
+		<text>トイレのケース</text>
+	</string>
+
+	<string id="yan_quest_treasure_2_descr">
+		<text>トイレの扉の奥にケースがある。ここに来たことのあるストーカーの一人が物資を隠したんだ。何か役に立つものがあるかもな。</text>
+	</string>
+
+</string_table>

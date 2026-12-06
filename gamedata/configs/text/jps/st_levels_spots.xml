@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="escape">
+		<text>コルドン</text>
+	</string>
+
+	<string id="garbage">
+		<text>ガーベジ</text>
+	</string>
+
+	<string id="agroprom">
+		<text>アグロプロム</text>
+	</string>
+
+	<string id="agroprom_underground">
+		<text>アグロプロム地下</text>
+	</string>
+
+	<string id="darkvalley">
+		<text>ダークバレー</text>
+	</string>
+
+	<string id="labx18">
+		<text>ラボX18</text>
+	</string>
+
+	<string id="ts_valley_katakomb">
+		<text>Cゲート</text>
+	</string>
+
+	<string id="ts_nshep">
+		<text>ノヴォシェペリチ</text>
+	</string>
+
+	<string id="bar">
+		<text>バー</text>
+	</string>
+
+	<string id="yantar">
+		<text>ヤンター</text>
+	</string>
+
+	<string id="military">
+		<text>軍事倉庫</text>
+	</string>
+
+	<string id="ts_military_katakomb">
+		<text>Dゲート</text>
+	</string>
+
+	<string id="ts_millab">
+		<text>第21施設</text>
+	</string>
+
+	<string id="to_esc">
+		<text>コルドンへ</text>
+	</string>
+
+	<string id="to_gar">
+		<text>ガーベジへ</text>
+	</string>
+
+	<string id="to_agr">
+		<text>アグロプロムへ</text>
+	</string>
+
+	<string id="to_val">
+		<text>ダークバレーへ</text>
+	</string>
+
+	<string id="to_labx18">
+		<text>ラボX18へ</text>
+	</string>
+
+	<string id="st_lchanger_to_ts_nshep">
+		<text>ノヴォシェペリチへ</text>
+	</string>
+
+	<string id="st_lchanger_to_bar">
+		<text>バーへ</text>
+	</string>
+
+	<string id="esc_sr_dynamite_spot_name">
+		<text>ウルフがダイナマイトを隠したのはこの辺りだ</text>
+	</string>
+
+	<string id="esc_robbery_novices_spot_elevator_name">
+		<text>製粉所\nここで泥棒を捜す</text>
+	</string>
+
+	<string id="esc_robbery_novices_spot_ferma_name">
+		<text>農場\nここで泥棒を捜す</text>
+	</string>
+
+	<string id="esc_sr_forestry_spot_name">
+		<text>製材所</text>
+	</string>
+
+	<string id="nsp_sr_pool_spot_name">
+		<text>プール</text>
+	</string>
+
+	<string id="nsp_sr_military_base_spot_name">
+		<text>軍事基地</text>
+	</string>
+
+	<string id="nsp_sr_village_spot_name">
+		<text>ノヴォシェペリチ村</text>
+	</string>
+
+	<string id="nsp_sr_bridge_spot_name">
+		<text>橋</text>
+	</string>
+
+	<string id="nsp_sr_oil_industry_name">
+		<text>石油貯蔵所</text>
+	</string>
+
+	<string id="nsp_thermal_anomaly_spot_name">
+		<text>「コトロヴァン」アノマリーフィールド</text>
+	</string>
+
+	<string id="nsp_kladbishe_spot_name">
+		<text>墓地</text>
+	</string>
+
+	<string id="nsp_zone_place_scanner">
+		<text>ここにスキャナーを設置する</text>
+	</string>
+
+	<string id="nsp_village_stalkers_spot">
+		<text>ノヴォシェペリチで起きた不可解な死亡事件について、地元のストーカーに話を聞く</text>
+	</string>
+
+	<string id="nsp_masters_flashback_kill_spot">
+		<text>ストーカーたちを始末する</text>
+	</string>
+
+	<string id="yan_primary_spot">
+		<text>現場を調べる</text>
+	</string>
+
+	<string id="agr_scientists_base_soldiers_spot">
+		<text>行方不明の科学者について、軍の関係者から詳しい話を聞く</text>
+	</string>
+
+	<string id="nsp_sr_hunters_base_spot_name">
+		<text>ハンターの野営地</text>
+	</string>
+
+	<string id="st_global_map_level_escape">
+		<text>コルドン</text>
+	</string>
+
+	<string id="st_global_map_level_garbage">
+		<text>ガーベジ</text>
+	</string>
+
+	<string id="st_global_map_level_agroprom">
+		<text>アグロプロム</text>
+	</string>
+
+	<string id="st_global_map_level_darkvalley">
+		<text>ダークバレー</text>
+	</string>
+
+	<string id="st_global_map_level_ts_nshep">
+		<text>ノヴォシェペリチ</text>
+	</string>
+
+	<string id="st_global_map_level_bar">
+		<text>バー</text>
+	</string>
+
+	<string id="st_global_map_level_yantar">
+		<text>ヤンター</text>
+	</string>
+
+	<string id="st_global_map_level_military">
+		<text>軍事倉庫</text>
+	</string>
+
+	<string id="st_global_map_level_not_known">
+		<text>未探索</text>
+	</string>
+
+	<string id="st_global_map_level_actor_current_level">
+		<text>現在地</text>
+	</string>
+
+	<string id="gar_stalker_messenger_stalkers_spot_title">
+		<text>アグロプロムにあるディガーの金庫の暗証番号を知るストーカーが、この辺りにいるかもしれない</text>
+	</string>
+
+</string_table>

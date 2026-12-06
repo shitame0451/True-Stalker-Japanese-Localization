@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_apb_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_apb_up_barrel_accuracy_descr">
+		<text>弾のばらつきを抑え、集弾性と命中精度を高める。</text>
+	</string>
+	<string id="gunsl_apb_up_barrel_speed_name">
+		<text>ライフリングの再加工</text>
+	</string>
+	<string id="gunsl_apb_up_barrel_speed_descr">
+		<text>銃腔のライフリングピッチを変え、弾の初速を上げて着弾のばらつきを抑える。</text>
+	</string>
+	<string id="gunsl_apb_up_barrel_silencer_name">
+		<text>消音器マウント付き銃身</text>
+	</string>
+	<string id="gunsl_apb_up_barrel_silencer_descr">
+		<text>APBの銃身に換え、対応する消音器を装着できるようにする。</text>
+	</string>
+	<string id="gunsl_apb_up_zaschelka_name">
+		<text>マガジンキャッチの改良</text>
+	</string>
+	<string id="gunsl_apb_up_zaschelka_descr">
+		<text>グリップ内でのマガジンのがたつきを減らし、弾を薬室へ確実に送り込めるようにする。</text>
+	</string>
+	<string id="gunsl_apb_up_prujina_name">
+		<text>連射速度制限機構の改良</text>
+	</string>
+	<string id="gunsl_apb_up_prujina_descr">
+		<text>連射速度制限機構の改良と、より強い撃発ばねの組み合わせにより、連射速度を上げる。</text>
+	</string>
+	<string id="gunsl_apb_up_light_mag_name">
+		<text>軽量マガジン</text>
+	</string>
+	<string id="gunsl_apb_up_light_mag_descr">
+		<text>標準マガジンを新型の軽量品に換え、銃を少し軽くする。</text>
+	</string>
+	<string id="gunsl_apb_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_apb_up_usm_rpm_descr">
+		<text>撃発機構を再調整し、一部の部品にも手を加えて連射速度を上げる。そのぶん、銃の摩耗はやや早まる。</text>
+	</string>
+	<string id="gunsl_apb_up_perevodchik_name">
+		<text>バースト制限機構</text>
+	</string>
+	<string id="gunsl_apb_up_perevodchik_descr">
+		<text>連射を3発までに制限する機構。このモードでは銃を制御しやすくなり、標的を倒すのに必要な弾数が大幅に減る。</text>
+	</string>
+	<string id="gunsl_apb_up_handle_name">
+		<text>人間工学に基づくグリップパッド</text>
+	</string>
+	<string id="gunsl_apb_up_handle_descr">
+		<text>射手の手の形や好みに合わせたグリップパッド。銃が握りやすくなり、射撃時の負担も軽くなる。</text>
+	</string>
+	<string id="gunsl_apb_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_apb_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_apb_up_usm_recoil_name">
+		<text>トリガー荷重の軽減</text>
+	</string>
+	<string id="gunsl_apb_up_usm_recoil_descr">
+		<text>反動を抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_apb_up_shell_ejector_name">
+		<text>エキストラクターの改良</text>
+	</string>
+	<string id="gunsl_apb_up_shell_ejector_descr">
+		<text>発射後に排出される薬きょうが引っ掛かる不具合を減らし、ピストルの信頼性を高める。</text>
+	</string>
+	<string id="gunsl_apb_up_zapiratel_name">
+		<text>改良型銃身閉鎖機構</text>
+	</string>
+	<string id="gunsl_apb_up_zapiratel_descr">
+		<text>銃身後端をより密に閉鎖し、気密性を高めて弾の初速を上げる。</text>
+	</string>
+	<string id="gunsl_apb_up_zatvor_balancer_name">
+		<text>ボルトのバランス調整</text>
+	</string>
+	<string id="gunsl_apb_up_zatvor_balancer_descr">
+		<text>ボルト周りの部品のバランスを調整し、発射時に銃身が照準線からずれるのを抑える。射手が感じる反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_apb_up_pokritie_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_apb_up_pokritie_descr">
+		<text>部品に特殊なコーティングを施し、銃の摩耗を大幅に抑える。</text>
+	</string>
+	<string id="gunsl_apb_up_zatvor_dispersion_name">
+		<text>ボルト機構の精密調整</text>
+	</string>
+	<string id="gunsl_apb_up_zatvor_dispersion_descr">
+		<text>ボルト機構の部品を精密にすり合わせ、がたつきを減らして命中精度を高める。</text>
+	</string>
+	<string id="gunsl_apb_up_light_details_name">
+		<text>軽量部品</text>
+	</string>
+	<string id="gunsl_apb_up_light_details_descr">
+		<text>標準部品を新しい合金を使った軽量品に換え、銃を軽くする。</text>
+	</string>
+	<string id="gunsl_apb_up_titan_details_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_apb_up_titan_details_descr">
+		<text>融点の高い新型合金を使った部品は強度が高く、銃の摩耗を抑えて信頼性を高める。</text>
+	</string>
+</string_table>

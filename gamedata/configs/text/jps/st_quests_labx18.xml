@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="labx18_inspect_level">
+		<text>地下偵察</text>
+	</string>
+	<string id="labx18_inspect_level_start_down_name">
+		<text>バンディットとラボX18に降りる</text>
+	</string>
+	<string id="labx18_inspect_level_start_down_text">
+		<text>バンディットの一団と地下のラボX18を偵察し、トゥルフリャイに報告する。</text>
+	</string>
+	<string id="labx18_map_treasure">
+		<text>ストーカーの失踪</text>
+	</string>
+	<string id="labx18_map_treasure_search_stalker_name">
+		<text>熟練のストーカーを捜す（生死不問）</text>
+	</string>
+	<string id="labx18_map_treasure_search_stalker_text">
+		<text>トゥルフリャイの話じゃ、ベテランのストーカーがラボX18のどこかで消息を絶った。ばったり出くわすかもしれない。見つかるのは遺体かもしれないが…</text>
+	</string>
+	<string id="labx18_map_treasure_check_new_location_name">
+		<text>地図に印がついた場所を調べる</text>
+	</string>
+	<string id="labx18_map_treasure_check_new_location_text">
+		<text>金持ちのストーカーの遺体から、印のついた地図が出てきた。どうもフリーダムに関係のある場所らしい。行って確かめよう。ただ、そこはバンディットの拠点の中だ…</text>
+	</string>
+	<string id="labx18_inspect_level_start_name">
+		<text>バンディットと研究所を調べる</text>
+	</string>
+	<string id="labx18_inspect_level_start_text">
+		<text>バンディットと一緒に研究所を調べよう。</text>
+	</string>
+	<string id="labx18_inspect_level_kill_monsters_name">
+		<text>ミュータントを片付ける</text>
+	</string>
+	<string id="labx18_inspect_level_kill_monsters_text">
+		<text>研究所の奥へ行くには、ミュータントを片付ける必要がある。</text>
+	</string>
+	<string id="labx18_inspect_level_speak_bandit_name">
+		<text>バンディットと話す</text>
+	</string>
+	<string id="labx18_inspect_level_speak_bandit_text">
+		<text>ミュータントに襲われてから、マソルの様子がおかしい。先へ進む前に話をしておこう。</text>
+	</string>
+	<string id="labx18_inspect_level_alone_name">
+		<text>ラボX18の全フロアを一人で調べる</text>
+	</string>
+	<string id="labx18_inspect_level_alone_one_text">
+		<text>バンディットなんかと組むんじゃなかった。俺もつくづくバカだ！あのクズども、覚えてろよ。ひと泡吹かせる手くらい見つけてやる。</text>
+	</string>
+	<string id="labx18_inspect_level_alone_two_text">
+		<text>バンディットと一緒にミュータントを片付けるべきだったな。まあ、連中なら何とかするだろう。俺は研究所を見て回るか。どのみち、あいつらがついてくるとは思えない。</text>
+	</string>
+	<string id="labx18_inspect_level_alone_three_text">
+		<text>ミュータントは片付けた。下の階がどうなってるか見てこよう。あのチンピラども、どうも怪しいし、誘ってもついてこなかっただろうな。</text>
+	</string>
+	<string id="labx18_inspect_level_kill_monster_name">
+		<text>怪物を倒す</text>
+	</string>
+	<string id="labx18_inspect_level_kill_monster_text">
+		<text>地上でみんなで倒した化け物と同じ種類みたいだ。神様、どうか一人で切り抜けさせてくれ…</text>
+	</string>
+	<string id="labx18_inspect_level_go_back_name">
+		<text>地上へ戻る</text>
+	</string>
+	<string id="labx18_inspect_level_go_back_text">
+		<text>化け物は倒した。もう上へ戻ろう。</text>
+	</string>
+	<string id="labx18_inspect_level_go_back_two_text">
+		<text>おまけにフリーダムの奴まで襲ってきやがった！今度こそ、こんなところからとっととずらかろう…</text>
+	</string>
+	<string id="labx18_inspect_level_search_corpse_name">
+		<text>正体不明の男の遺体を調べる</text>
+	</string>
+	<string id="labx18_inspect_level_search_corpse_text">
+		<text>ストーカーに襲われた。あれはフリーダムの隊員…か？遺体を調べよう。</text>
+	</string>
+	<string id="labx18_inspect_level_speak_bandit_desertir_name">
+		<text>トゥルフリャイに経緯を報告する</text>
+	</string>
+	<string id="labx18_inspect_level_speak_bandit_desertir_text">
+		<text>やっと外に出られた。トゥルフリャイに報告しに行こう。いい知らせとは言えないけどな…</text>
+	</string>
+	<string id="labx18_task_code">
+		<text>暗証番号付きの扉</text>
+	</string>
+	<string id="labx18_task_code_search_name">
+		<text>扉の暗証番号を探す</text>
+	</string>
+	<string id="labx18_task_code_search_text">
+		<text>閉まってる扉の奥に何があるか知りたい。暗証番号が見つかるかもしれない。もう少し探し回ってみよう。</text>
+	</string>
+	<string id="labx18_task_code_open_door_name">
+		<text>隣の部屋に入る</text>
+	</string>
+	<string id="labx18_task_code_open_door_text">
+		<text>暗証番号は分かった。あの扉の向こうに何があるか確かめよう。</text>
+	</string>
+</string_table>

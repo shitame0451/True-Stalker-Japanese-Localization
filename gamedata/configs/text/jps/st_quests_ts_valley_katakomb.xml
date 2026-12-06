@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="kat_primary_task">
+		<text>地下道</text>
+	</string>
+	<string id="kat_primary_task_searh_way_out_name">
+		<text>出口を見つける</text>
+	</string>
+	<string id="kat_primary_task_searh_way_out_text">
+		<text>どうにかここから出ないと。とんでもないことに巻き込まれたな…</text>
+	</string>
+	<string id="kat_primary_task_search_boss_items_name">
+		<text>崩落した村で地下の主の品を探す</text>
+	</string>
+	<string id="kat_primary_task_search_boss_items_text">
+		<text>あのストーカーの話じゃ、崩落した村に地下の主が欲しがってる物があるらしい。地下の主って、いったい何者なんだ？</text>
+	</string>
+	<string id="kat_primary_task_speak_unknown_stalker_name">
+		<text>見知らぬストーカーのところへ戻る</text>
+	</string>
+	<string id="kat_primary_task_speak_unknown_stalker_text">
+		<text>あのストーカーのところへ戻って、これからどうするか考えよう。</text>
+	</string>
+	<string id="kat_primary_task_kill_boss_name">
+		<text>地下の主を見つけて倒す</text>
+	</string>
+	<string id="kat_primary_task_kill_boss_text">
+		<text>地下の主を倒さない限り、ここからは出られない。あとは奴がどこに隠れてるか突き止めるだけだ。</text>
+	</string>
+	<string id="kat_primary_task_final_name">
+		<text>地上へ脱出する</text>
+	</string>
+	<string id="kat_primary_task_final_text">
+		<text>とんでもない化け物だった。さあ、ここからずらかろう。</text>
+	</string>
+</string_table>

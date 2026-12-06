@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="agru_diggers_robbery_search_weapon">
+		<text>捕らわれて</text>
+	</string>
+	<string id="agru_diggers_robbery_search_weapon_start_name">
+		<text>フルーツポンチの遺体のそばにある武器を探す</text>
+	</string>
+	<string id="agru_diggers_robbery_search_weapon_start_text">
+		<text>モルチクの話じゃ、アノマリーの中に遺体があって、すぐそばに武器が落ちてる。そいつを探そう。</text>
+	</string>
+	<string id="agru_diggers_robbery_search_weapon_final_name">
+		<text>モルチクに武器を渡す</text>
+	</string>
+	<string id="agru_diggers_robbery_search_weapon_final_text">
+		<text>銃を手に入れた。地上に戻ろう。</text>
+	</string>
+	<string id="agru_search_artefact">
+		<text>バザードの欲が招いた死</text>
+	</string>
+	<string id="agru_search_artefact_start_name">
+		<text>フルーツポンチでアーティファクトを探す</text>
+	</string>
+	<string id="agru_search_artefact_start_text">
+		<text>バザードはフルーツポンチにあるアーティファクトを取ろうとして死んだ。バザードの記録によれば、おとり役が慌ててバザードをアノマリーに突き飛ばし、そのあと自分も死んだらしい。妙だな。俺の探知機にはアーティファクトの反応が出ない。レッドが先に取ったのか？それとも別の理由があるのか？</text>
+	</string>
+	<string id="agru_after_stalker_help_task">
+		<text>フルーツポンチの犠牲者</text>
+	</string>
+	<string id="agru_after_stalker_help_task_start_name">
+		<text>アーティファクトと武器を回収するか、立ち去る</text>
+	</string>
+	<string id="agru_after_stalker_help_task_start_text">
+		<text>死んだストーカーの片方が持っていた探知機なら、ここの珍しいアーティファクトを見つけられそうだ。遺体の銃も拾えるとありがたい。</text>
+	</string>
+</string_table>

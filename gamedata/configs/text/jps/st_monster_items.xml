@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+<string id="mutant_boar_leg">
+	<text>ボアのひづめ</text>
+</string>
+
+<string id="mutant_boar_leg_description">
+	<text>科学者はボアのひづめを数種類の薬の原料に使う。なかでも最も一般的なのは抗放射線血清だ。</text>
+</string>
+
+<string id="mutant_dog_tail">
+	<text>犬の尾</text>
+</string>
+
+<string id="mutant_dog_tail_description">
+	<text>変異した犬の皮膚が化学物質や電気の作用に強いことは、以前から科学者の注目を集めていた。尾には脂肪の蓄積がないため、実験室での研究に最も適している。</text>
+</string>
+
+<string id="mutant_cat_tail">
+	<text>バユンの尾</text>
+</string>
+
+<string id="mutant_cat_tail_description">
+	<text>バユンは獲物を眠りに誘うことで知られている。科学者はほかのミュータントと同様に、この生物の研究にも関心を寄せている。</text>
+</string>
+
+<string id="mutant_flesh_eye">
+	<text>フレッシュの目</text>
+</string>
+
+<string id="mutant_flesh_eye_description">
+	<text>変異で肥大したフレッシュの目は、いくつもの特性を獲得した。最も有用なのは、水晶体を再生できることだ。正確な仕組みは分かっていないが、この発見は医学を一変させる可能性がある。研究用に科学者へ売れば、科学の発展に貢献できる。</text>
+</string>
+
+<string id="mutant_krovosos_jaw">
+	<text>ブラッドサッカーの触手</text>
+</string>
+
+<string id="mutant_krovosos_jaw_description">
+	<text>ブラッドサッカーの触手には特殊な分泌器官がある。そこから出る酵素は獲物の皮膚を溶かすと同時に、血液の凝固を防ぐ。科学者が酵素の構造を突き止めれば、医学の大きな進歩につながるだろう。</text>
+</string>
+
+<string id="mutant_psevdodog_tail">
+	<text>シュードドッグの尾</text>
+</string>
+
+<string id="mutant_psevdodog_tail_description">
+	<text>変異した犬の皮膚が化学物質や電気の作用に強いことは、以前から科学者の注目を集めていた。尾には脂肪の蓄積がないため、実験室での研究に最も適している。</text>
+</string>
+
+<string id="mutant_snork_leg">
+	<text>スノークの足</text>
+</string>
+
+<string id="mutant_snork_leg_description">
+	<text>スノークの足には人間の足よりも多くの腱があり、驚くほどの弾力性を備えている。スノークが並外れた跳躍を見せるのはそのためだ。</text>
+</string>
+
+</string_table>

@@ -1,0 +1,268 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="gar_treasure_1_name">
+		<text>ハッチ</text>
+	</string>
+	
+	<string id="gar_treasure_1_descr">
+		<text>ストーカーが隠し場所に行くところを尾行した。そのうちいただきに行こう。</text>
+	</string>
+	
+	<string id="gar_treasure_2_name">
+		<text>パイプの山</text>
+	</string>
+	
+	<string id="gar_treasure_2_descr">
+		<text>どこかのカモから、仲間と荷物を置いてる隠し場所を聞き出した。これでいい暮らしができるぞ！</text>
+	</string>
+	
+	<string id="gar_treasure_3_name">
+		<text>前哨基地脇の谷</text>
+	</string>
+	
+	<string id="gar_treasure_3_descr">
+		<text>間抜けが茂みで小便してる間に、バックパックをいただいた。しばらく隠しとこう。</text>
+	</string>
+	
+	<string id="gar_treasure_4_name">
+		<text>捨てられたバックパック</text>
+	</string>
+	
+	<string id="gar_treasure_4_descr">
+		<text>こんな傷じゃ逃げ切れそうにない…荷物をいくらか捨てなきゃ…</text>
+	</string>
+	
+	<string id="gar_treasure_5_name">
+		<text>岩場の十字架</text>
+	</string>
+	
+	<string id="gar_treasure_5_descr">
+		<text>ぽつんと立った十字架に、強い放射線。隠し場所にはうってつけだ。</text>
+	</string>
+	
+	<string id="gar_treasure_6_name">
+		<text>ヘリの上のバックパック</text>
+	</string>
+	
+	<string id="gar_treasure_6_descr">
+		<text>化学物質で汚れた沼の近くにヘリの墓場がある。戦利品を少し隠せそうだ。</text>
+	</string>
+	
+	<string id="gar_treasure_7_name">
+		<text>集落の近く</text>
+	</string>
+
+	<string id="gar_treasure_7_descr">
+		<text>悪いな、ヴィチカ。今は金が足りない。二人の戦利品は俺が持っていく。お前の分は次の遠出が終わったら返す。</text>
+	</string>
+	
+	<string id="gar_treasure_8_name">
+		<text>沼</text>
+	</string>
+	
+	<string id="gar_treasure_8_descr">
+		<text>うわ、昨日は監視塔がすっかりのみ込まれちまったな！俺の戦利品を隠すにはちょうどいい。</text>
+	</string>
+	
+	<string id="gar_treasure_9_name">
+		<text>配電盤</text>
+	</string>
+	
+	<string id="gar_treasure_9_descr">
+		<text>カモを襲って苦労して稼いだ物を取りに行くか。ははっ！</text>
+	</string>
+	
+	<string id="gar_treasure_10_name">
+		<text>犬小屋</text>
+	</string>
+	
+	<string id="gar_treasure_10_descr">
+		<text>バンディットがストーカーの死体をあさってた。戦利品をどこかへ運んでる。後をつけよう。</text>
+	</string>
+	
+	<string id="gar_treasure_11_name">
+		<text>クレーンの運転室</text>
+	</string>
+
+	<string id="gar_treasure_11_descr">
+		<text>くそ、またあのクズどもがついてきやがった…もう歩けない。荷物をいくらか捨てないと…</text>
+	</string>
+	
+	<string id="gar_treasure_12_name">
+		<text>隠された金庫</text>
+	</string>
+
+	<string id="gar_treasure_12_descr">
+		<text>ははっ、バンディットの見張りもザルだな。車両墓場を歩き回っても何も言われねえ。おっ、金庫がある。俺の戦利品にぴったりだ！</text>
+	</string>
+	
+	<string id="gar_treasure_13_name">
+		<text>バスの中の小箱</text>
+	</string>
+
+	<string id="gar_treasure_13_descr">
+		<text>バンディットを二人ほど始末した。そのうち一人から隠し場所の座標を手に入れた。</text>
+	</string>
+	
+	<string id="gar_treasure_14_name">
+		<text>UAZの運転席</text>
+	</string>
+	
+	<string id="gar_treasure_14_descr">
+		<text>アーティファクトを探すあいだ、バックパックは近くに置いとく。バンディットが来なきゃいいが。見つかったら俺の荷物はおしまいだ…</text>
+	</string>
+	
+	<string id="gar_treasure_15_name">
+		<text>いびつな木</text>
+	</string>
+	
+	<string id="gar_treasure_15_descr">
+		<text>ごみの山に立つ不気味な木の下。これ以上の隠し場所があるか？</text>
+	</string>
+	
+	<string id="gar_treasure_16_name">
+		<text>クレーン</text>
+	</string>
+	
+	<string id="gar_treasure_16_descr">
+		<text>格納庫の敷地でいい場所を見つけた。目立たないし、近くに仲間もいる。誰も手を出さないだろう。</text>
+	</string>
+	
+	<string id="gar_treasure_17_name">
+		<text>格納庫の金庫</text>
+	</string>
+	
+	<string id="gar_treasure_17_descr">
+		<text>くそっ、あのストーカーどもに俺たちの格納庫を取られた！金庫はまだ荒らされてないかな？</text>
+	</string>
+	
+	<string id="gar_treasure_18_name">
+		<text>がれきの中のバックパック</text>
+	</string>
+	
+	<string id="gar_treasure_18_descr">
+		<text>拠点にバックパックを隠した。誰か見つけても、手は出さないと思う。</text>
+	</string>
+	
+	<string id="gar_treasure_19_name">
+		<text>力自慢のスタッシュ</text>
+	</string>
+	
+	<string id="gar_treasure_19_descr">
+		<text>今は死んじまった仲間が、賭けで格納庫にある何かの屋根にパイプを放り上げた。俺はそのパイプに戦利品を隠した。あの頃はよかったな…</text>
+	</string>
+
+	<string id="gar_treasure_20_name">
+		<text>換気設備のスタッシュ</text>
+	</string>
+	
+	<string id="gar_treasure_20_descr">
+		<text>格納庫に何かの換気設備がくっついてる。ガラクタを置くにはよさそうだ。</text>
+	</string>
+	
+	<string id="gar_treasure_21_name">
+		<text>沼のそばの丸太</text>
+	</string>
+	
+	<string id="gar_treasure_21_descr">
+		<text>ストーカーを何人か見かけたが、一人が丸太の中に何かを隠してた。そのうちのぞいて、何もかもいただいてやる。</text>
+	</string>
+	
+	<string id="gar_treasure_22_name">
+		<text>けちのスタッシュ</text>
+	</string>
+	
+	<string id="gar_treasure_22_descr">
+		<text>昨日はずいぶん稼いだ！でも今のまま仲間のところへ行けば、あっという間に持っていかれる。やっぱり隠しておこう。</text>
+	</string>
+	
+	<string id="gar_treasure_23_name">
+		<text>格納庫のそば</text>
+	</string>
+	
+	<string id="gar_treasure_23_descr">
+		<text>森でバックパックを見つけた。武器に医薬品。いい拾い物だ。薬を見る限り、ストーカーの持ち物じゃなさそうだな。</text>
+	</string>
+	
+	<string id="gar_treasure_24_name">
+		<text>アノマリーのスタッシュ</text>
+	</string>
+	
+	<string id="gar_treasure_24_descr">
+		<text>アーティファクトを探してアノマリーを回ってたら、万一に備えて荷物を少し隠せる場所を見つけた。</text>
+	</string>
+	
+	<string id="gar_treasure_25_name">
+		<text>ごみの山</text>
+	</string>
+	
+	<string id="gar_treasure_25_descr">
+		<text>ごみの山は放射線がかなり強い。俺の荷物を欲しがっても、誰もあそこまでは入らないよな？</text>
+	</string>
+	
+	<string id="gar_treasure_26_name">
+		<text>配電盤の戦利品</text>
+	</string>
+	
+	<string id="gar_treasure_26_descr">
+		<text>何だよこのとんでもない地下道は！ここなら何を置いても平気だ。食い物は日持ちするし、弾も湿気らない。</text>
+	</string>
+	
+	<string id="gar_treasure_27_name">
+		<text>死んだストーカーの荷物</text>
+	</string>
+
+	<string id="gar_treasure_27_descr">
+		<text>バンディットのクズどもがストーカーを殺しやがった。全部あさらなかったのは幸いだ。残りは俺がもらう。</text>
+	</string>
+
+	<string id="gar_treasure_28_name">
+		<text>「炭酸水」</text>
+	</string>
+	
+	<string id="gar_treasure_28_descr">
+		<text>この地下道には何でもあるな。ソ連時代の炭酸水の自販機を何台か見つけた。あそこに少しだけ隠しておこう。</text>
+	</string>
+	
+	<string id="gar_treasure_29_name">
+		<text>盗まれたバックパック</text>
+	</string>
+	
+	<string id="gar_treasure_29_descr">
+		<text>ははっ、こんなに笑ったのは久しぶりだ。どっかの間抜けが、列車格納庫の地下にある自分の隠し場所の座標を、間違って俺に送ってきた！お前の物はもう俺の物だ！</text>
+	</string>
+	
+	<string id="gar_treasure_30_name">
+		<text>検問所の箱</text>
+	</string>
+	
+	<string id="gar_treasure_30_descr">
+		<text>サーニャ、お前の荷物は格納庫のそばの検問所に隠した。どうも仲間を信用できなくてな。治ったら取りに行け。あまりぐずぐずするなよ。</text>
+	</string>
+	
+	<string id="gar_treasure_31_name">
+		<text>宙に浮いたバックパック</text>
+	</string>
+	
+	<string id="gar_treasure_31_descr">
+		<text>みんなが寝てる間に、うちのひょうきん者のバックパックを木の上に隠した。さあ、探してもらおうか。</text>
+	</string>
+
+	<string id="gar_quest_treasure_1_name">
+		<text>クロムのスタッシュ</text>
+	</string>
+
+	<string id="gar_quest_treasure_1_descr">
+		<text>ストーカーのクロムが残したスタッシュ。中身は不明。</text>
+	</string>
+
+	<string id="gar_quest_treasure_11_name">
+		<text>過去の残り物</text>
+	</string>
+
+	<string id="gar_quest_treasure_11_descr">
+		<text>ため込んだ荷物はアノマリーのあるタンクに置いとこう。どうせ商売はつぶされたし、せっかくの荷物を不用心な場所に置くのは惜しい。</text>
+	</string>
+
+</string_table>

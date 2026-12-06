@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+<string id="ts_ui_play_close">
+	<text>閉じる</text>
+</string>
+
+<string id="ts_ui_play_audio">
+	<text>再生</text>
+</string>
+
+<string id="ts_ui_stop_audio">
+	<text>停止</text>
+</string>
+
+<string id="diary_new_record">
+	<text>新しい記録</text>
+</string>
+
+<string id="diary_start_name">
+	<text>出発</text>
+</string>
+
+<string id="diary_garbage_open_name">
+	<text>未知の世界へ</text>
+</string>
+
+</string_table>

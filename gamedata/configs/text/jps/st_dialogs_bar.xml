@@ -1,0 +1,1287 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="bar_staff_barman_idle_dialog_0_1">
+		<text>よお。</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_2">
+		<text>休みに来たのか、旅人？</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_3">
+		<text>何か要るなら遠慮なく聞け。</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_4">
+		<text>よお、どうだ？</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_5">
+		<text>よお、ストーカー。</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_6">
+		<text>装備が要るのか？</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_7">
+		<text>何か用があって来たのか？</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_8">
+		<text>飲みに来たか、買い物に来たか？</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_9">
+		<text>聞きたいことがあるか？話してみろ。</text>
+	</string>
+	<string id="bar_staff_barman_idle_dialog_0_10">
+		<text>気になることがあれば、何でも聞いてくれ。</text>
+	</string>
+	<string id="bar_arena_man_job_0">
+		<text>続けてくれ…</text>
+	</string>
+	<string id="bar_arena_man_job_11">
+		<text>初戦の相手は、お前と同じただの肉の塊だ。体を悪くしてな。残った力を全部アリーナにつぎ込む気らしい。初戦はピストルを一丁ずつだ。今のお前らにはそれで十分だろ。さあ、倒すか死ぬかだ。行け！</text>
+	</string>
+	<string id="bar_arena_man_job_111">
+		<text>やってみる。</text>
+	</string>
+	<string id="bar_arena_man_job_112">
+		<text>今はやめておく。</text>
+	</string>
+	<string id="bar_arena_man_job_12">
+		<text>前の試合で何か証明できたと思うなよ。お前はまだただの肉の塊だ。賭けてくれる奴も少ない。まともに稼ぎたいなら、何度もアリーナに出ることだ。相手も初戦を抜けてきた。しかもずいぶん早かったぞ。この試合を越えりゃ賭け金が上がる。まずは生き残ることだ。もう一度、腕を見せる気はあるか？</text>
+	</string>
+	<string id="bar_arena_man_job_121">
+		<text>始めよう。</text>
+	</string>
+	<string id="bar_arena_man_job_122">
+		<text>まだ準備ができてない。</text>
+	</string>
+	<string id="bar_arena_man_job_13">
+		<text>最初の二試合は終わったな。初めに思ったほど弱くはなかったようだ。そろそろ本物の戦いを試そう。相手は見覚えのあるバンディット二人だ。バーの近くでお前を襲った奴らだよ！そのあと、俺たちの仲間に土下座せんばかりに命乞いした。デューティーの連中は考えた末、奴らをアリーナに放り込むことにした。落とし前をつけて、クズどもを叩きのめす気はあるか？</text>
+	</string>
+	<string id="bar_arena_man_job_131">
+		<text>試合を始めてくれ！</text>
+	</string>
+	<string id="bar_arena_man_job_132">
+		<text>またあとで来る。</text>
+	</string>
+	<string id="bar_arena_man_job_14">
+		<text>これでお前を戦士と呼べるな。今までの相手に負けない強敵と戦う時が来た。相手は百戦錬磨のストーカーだ。絶対に気を抜くなよ。行くか？</text>
+	</string>
+	<string id="bar_arena_man_job_141">
+		<text>準備はいい。</text>
+	</string>
+	<string id="bar_arena_man_job_142">
+		<text>またあとで寄る。</text>
+	</string>
+	<string id="bar_arena_man_job_15">
+		<text>次は面白い試合になりそうだ。お前が引き受ければだがな。相手は実戦を知らない肉の塊が四人。楽じゃないが、お前ならいけるだろ。いい装備を渡すから、あの間抜けどもを叩きのめせ！</text>
+	</string>
+	<string id="bar_arena_man_job_151">
+		<text>ぶっ倒してやる！</text>
+	</string>
+	<string id="bar_arena_man_job_152">
+		<text>また今度だ。</text>
+	</string>
+	<string id="bar_arena_man_job_16">
+		<text>今回は厳しい戦いになる。相手はフリーダムの馬鹿どもが三人だ。破壊工作でもしに来たのか、バーへ向かってた。見ての通り企みは失敗したがな。あいつらを叩きのめす準備はいいか？</text>
+	</string>
+	<string id="bar_arena_man_job_161">
+		<text>いいぞ。</text>
+	</string>
+	<string id="bar_arena_man_job_162">
+		<text>今はやめておく。</text>
+	</string>
+	<string id="bar_arena_man_job_17">
+		<text>あと一戦勝てば決勝だ。準備はいいか？相手は完全武装した、腕利きのストーカー三人だ。引き受ける前によく考えろよ。</text>
+	</string>
+	<string id="bar_arena_man_job_171">
+		<text>引き受ける。始めよう。</text>
+	</string>
+	<string id="bar_arena_man_job_172">
+		<text>まだ準備ができてない。</text>
+	</string>
+	<string id="bar_arena_man_job_18">
+		<text>決勝だ。引き受けるならよく考えろ。何が待ってるかは、試合が始まるまで分からない。ひどい目に遭うかもしれないが、勝てばゾーン中にお前の名が知れ渡る。さあ、引き返すなら今のうちだ。どうする？</text>
+	</string>
+	<string id="bar_arena_man_job_181">
+		<text>始めよう。ここまで来て放り出す気はない。</text>
+	</string>
+	<string id="bar_arena_man_job_182">
+		<text>考える時間が欲しい。</text>
+	</string>
+	<string id="bar_arena_man_start_11">
+		<text>よお！次の試合があるぞ。</text>
+	</string>
+	<string id="bar_arena_man_start_21">
+		<text>一、二時間ぶらついてこい。アリーナの準備がまだなんだ！</text>
+	</string>
+	<string id="bar_arena_man_start_31">
+		<text>お前はもうマスターだぞ！</text>
+	</string>
+	<string id="bar_arena_man_start_41">
+		<text>お前の勝ちだ！ほら、報酬だ！</text>
+	</string>
+	<string id="bar_arena_man_start_51">
+		<text>この試合にはまだ経験が足りないぞ！</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_0_1">
+		<text>初戦はそれほど難しくなかったな。これから新しい試練が待ってる。丸一日たってから来い。死体を片づけて、一息つく時間が要るんだ。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_1_1">
+		<text>またな。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_0_2">
+		<text>うまくやったな。ほら、稼いだ分だ。また撃ち合いたくなったら、明日来い。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_1_2">
+		<text>ありがとう。またな。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_0_3">
+		<text>見事にぶっ倒したな！勝利おめでとう。ほら、報酬だ。次の試合に備えろよ！</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_1_3">
+		<text>じゃあな。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_0_4">
+		<text>シーズンも折り返しだ。お前なら決勝まで行けるかもな。ほら、報酬だ。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_1_4">
+		<text>またな。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_0_5">
+		<text>毎回観客を驚かせてくれるな。お前はまだまだ伸びるぞ！報酬を受け取れ。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_1_5">
+		<text>ありがとう。この調子でいきたいな。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_0_6">
+		<text>勝利おめでとう、ストーカー！堂々と勝ち取った賞金だ。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_1_6">
+		<text>またな。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_0_7">
+		<text>マスターの称号まであと一歩だ！報酬を受け取って、最後の試合に来い。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_1_7">
+		<text>どうも。</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_0_8">
+		<text>最高の称号、マスターを勝ち取ったぞ。おめでとう、生ける伝説！ささやかな報酬だが、これで終わりじゃないぞ！じきに誰もがお前のことを知る！</text>
+	</string>
+	<string id="bar_arena_manager_reward_dialog_1_8">
+		<text>ありがとう、アーニー！あんな戦いのあとだ、少し休んで落ち着かないと。</text>
+	</string>
+	<string id="bar_arena_manager_wait_fight_dialog_0_1">
+		<text>少し待ってくれ。次の試合の前にアリーナを片づけないと。</text>
+	</string>
+	<string id="bar_arena_manager_wait_fight_dialog_0_2">
+		<text>アリーナは今閉まってる。あとで来い。</text>
+	</string>
+	<string id="bar_arena_manager_wait_fight_dialog_0_3">
+		<text>今のところ試合の予定はない。少しぶらついてこい。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_0_1">
+		<text>止まれ。基地に入れるのは名簿に載ってる者だけだ。ストーカー、お前の名前はない。引き返せ。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_0_2">
+		<text>今は立ち入り禁止だ。戻れ、ストーカー。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_1_1">
+		<text>どうすればその名簿に載る？</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_1_2">
+		<text>まったく入れないのか？</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_2_1_1">
+		<text>地元で信用を得たら、話を聞く。まずここで暮らしてみろ。お前の価値はそれから判断する。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_2_1_2">
+		<text>一切立ち入り禁止だ。任務中だ、邪魔するな。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_2_2">
+		<text>地元で信用を得たら話を聞く。いや、待て。アックスか？この前リュベズノフ軍曹から話を聞いた。通っていい。ただ、ここで勝手な真似はするなよ！</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_3_1_1">
+		<text>じゃあな、隊長殿。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_3_1_2">
+		<text>はいはい、邪魔はしませんよ、隊長殿。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_start_dialog_3_2">
+		<text>そうか、ありがとう！俺は騒ぎを起こす気なんかないよ、隊長。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_second_dialog_0_1">
+		<text>また何の用だ？お前はここには入れないと言っただろう。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_second_dialog_0_2">
+		<text>言ったことが分からなかったか？立ち入りは禁止だ。引き返せ、ストーカー！</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_second_dialog_1_1_1">
+		<text>もう行くよ、隊長。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_second_dialog_1_1_2">
+		<text>すまなかったな、隊長。もう行く。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_second_dialog_1_2">
+		<text>そう堅いこと言うなよ、隊長。</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_second_dialog_2">
+		<text>待て、お前がアックスか？この前リュベズノフ軍曹から話を聞いた。通っていい。ただ、ここで勝手な真似はするなよ！</text>
+	</string>
+	<string id="bar_duty_base_main_post_soldier_boss_second_dialog_3">
+		<text>助かるよ！俺は騒ぎを起こす気なんかないよ、隊長。</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_0">
+		<text>こっちだ、ストーカー。急ぎの仕事で人手が要る。力を貸してくれないか？</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_1_1">
+		<text>何をすればいい？</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_1_2">
+		<text>あとで寄るよ。</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_2">
+		<text>仲間二人をガーベジの化学沼へ、アーティファクト探しにやったんだ。目当ての品が見つかったと一人から連絡があった。ところが土壇場で近くの農場からバンディットが押しかけてな。二人の身代金を要求されたきり、連絡が途絶えた。手に入れたアーティファクトだけじゃ足りなかったらしい…</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_3_1">
+		<text>まったく…バンディットも手当たり次第だな。この前も、別のストーカーの仲間を救い出すのを手伝ったばかりだ。俺に何ができる？</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_3_2">
+		<text>まったく…バンディットも手当たり次第だな。この前も、仲間をバンディットに連れ去られたストーカーに会った。奴隷扱いだったらしいな。俺に何ができる？</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_4">
+		<text>二人を助け出してほしい。俺は戦いはからきしで、普段は情報を売ってる。仲間には生きて帰ってきてほしいんだ。地元の連中は引き受けてくれない。あてはガーベジの知り合い二人だけだ。手を貸してくれるなら、一緒にバンディットの野営地へ踏み込んで皆殺しにできる。</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_5_1">
+		<text>俺もそんなに戦える方じゃない。援護に回せる奴はほかにいるか？</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_5_2">
+		<text>ほかに手はないのか？身代金を要求してるんだろ。いくらだ？</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_6_1">
+		<text>ガーベジのストーカーに連絡する。座標はこれだ。バンディットの野営地の近くで落ち合って、あのクズどもをぶっ飛ばしてくれ。礼はきちんとするよ。</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_6_2">
+		<text>身代金を出せる金はない。地元の奴らも金欠だから、借りられそうにない。バンディットを片づけるしかない。ガーベジのストーカーに連絡するから、奴らの野営地の近くで会ってくれ。礼はきちんとするよ。</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_7_1">
+		<text>分かった。何ができるか考えてみよう。</text>
+	</string>
+	<string id="bar_stalker_asshole_start_dialog_7_2">
+		<text>正直、気が進まないな…ほかを当たってくれ。</text>
+	</string>
+	<string id="bar_stalker_asshole_second_dialog_0">
+		<text>なあ、頼むよ。地元の奴は誰も手を貸してくれない。あいつらを助け出してくれ。</text>
+	</string>
+	<string id="bar_stalker_asshole_second_dialog_1_1">
+		<text>何ができるか考えてみよう…誰と会えばいいのか、座標を送ってくれ。</text>
+	</string>
+	<string id="bar_stalker_asshole_second_dialog_1_2">
+		<text>俺は抜きでやってくれ。</text>
+	</string>
+	<string id="bar_stalker_asshole_second_dialog_2">
+		<text>ほら、バンディットの野営地の近くで待ってるはずだ。礼は必ずするからな！</text>
+	</string>
+	<string id="bar_stalker_asshole_second_dialog_3">
+		<text>仲間を助け出せるようやってみるよ。</text>
+	</string>
+	<string id="bar_stalker_asshole_task_wait_dialog_0">
+		<text>それで、例の件はどうなった？</text>
+	</string>
+	<string id="bar_stalker_asshole_task_wait_dialog_1">
+		<text>心配するな。仲間は助け出す。</text>
+	</string>
+	<string id="bar_robbery_bandit_dialog_0">
+		<text>ストーカーさん、回復キットをくれ、頼む！</text>
+	</string>
+	<string id="bar_robbery_bandit_dialog_1">
+		<text>どうやってバーに入り込んだんだ、この悪党？</text>
+	</string>
+	<string id="bar_robbery_bandit_dialog_2">
+		<text>そんなのどうだっていいだろうが！</text>
+	</string>
+	<string id="bar_robbery_bandit_dialog_3">
+		<text>誰にやられた？</text>
+	</string>
+	<string id="bar_robbery_bandit_dialog_4">
+		<text>デューティーと地元のストーカーどもだ…回復キットをくれ！</text>
+	</string>
+	<string id="bar_robbery_bandit_dialog_5">
+		<text>何か隠してるな。</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_0">
+		<text>よう、気がついたか、ストーカー？</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_1">
+		<text>なんとかな。ここはどこだ？あんたは？</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_2">
+		<text>バーキープだ。ここはロストク工場の敷地、バーだ。デューティーの連中がお前を運んで来た。バンディットから助けたそうだ。詳しくは知らんから、直接聞いてくれ。すぐ近くにいる。</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_3_1">
+		<text>どのくらい気を失ってた？俺の持ち物は？</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_3_2">
+		<text>どのくらい気を失ってた？</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_4_1">
+		<text>丸一日もたってない。大した傷じゃなかったからな。注文の合間に様子を見てた。持ち物は預かってる。ほら。</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_4_2">
+		<text>丸一日もたってない。大した傷じゃなかったからな。注文の合間に様子を見てた。持ち物は、もう気づいたかもしれないが、そこの灰色の箱だ。</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_5">
+		<text>みんなには命を救ってもらった。あんたに何か恩返しできないか？</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_6">
+		<text>質問はもういい。今は何も要らないから、命の恩人に話してきな。俺はカウンターに戻らないと。</text>
+	</string>
+	<string id="bar_staff_barman_after_robbery_dialog_7">
+		<text>分かった。何か必要になったら力になるよ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_0">
+		<text>生きてたか！それで、具合はどうだ？</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_1">
+		<text>だいぶよくなった。助けてくれてありがとう。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_2">
+		<text>信じないかもしれんが、偶然だ。小便をしに格納庫の裏へ回ったら、バンディットどもの話が聞こえてな。あとは知ってる通りだ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_3">
+		<text>何が起こるか分からないもんだな。あのクズどもはどうなった？まだ生きてるのか？</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_4">
+		<text>今のところな。うちの縄張りの牢に閉じ込めた。どうするか考えてるところだ。銃殺しないにしても、アリーナに送るだろう。死ぬまで撃ち合ってもらう。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_5">
+		<text>そうか…アリーナね。志願者が金のために命がけで戦う、あのアリーナか？</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_6">
+		<text>ああ。よければ腕試ししてみるといい。初戦から手強い奴は当てられないはずだ。お前ならいけるよ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_7">
+		<text>覚えておくよ。あんたたちのために何ができる？死にかけたところを助けてもらったんだ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_8">
+		<text>実は任務のせいで手をつけられない用事がいくつかあってな。焚き火のそばで二時間休むのがやっとだ。暇な時にガーベジまでひとっ走りしてくれないか？フリーの知り合いが誕生日の贈り物をくれるそうだが、検問所でうちの仕事に首を突っ込んだとかで、バーに入れてもらえなくなったんだ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_9">
+		<text>遅くなったが、誕生日おめでとう。あんたの知り合いには心当たりがある。検問所の件もな。コルヴァロルって呼ばれてないか？</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_10">
+		<text>ああ、そいつだ。まったく、おしゃべりな奴でね…あいつも前に助けたことがあって、それで親しくなった。まあ、それは別の話だ。お前が行くと伝えておくよ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_11">
+		<text>いいとも、贈り物を受け取ってくる。あいつはどこにいる？</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_12">
+		<text>いつものようにストーカーのところで、拾ったアーティファクトを酒に変えてるよ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_after_robbery_dialog_13">
+		<text>分かった。どうせ向こうにも用がある。ガーベジまで行ってくるよ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_idle_dialog_0_1">
+		<text>よお、どうだ？</text>
+	</string>
+	<string id="bar_duty_help_soldier_idle_dialog_0_2">
+		<text>よお。</text>
+	</string>
+	<string id="bar_duty_help_soldier_idle_dialog_0_3">
+		<text>会えてうれしいぞ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_idle_dialog_1_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="bar_duty_help_soldier_idle_dialog_1_2">
+		<text>そろそろ行くよ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_idle_dialog_1_3">
+		<text>またな。</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_0">
+		<text>相変わらず忙しそうだな、軍曹。コルヴァロルから預かった物を持ってきたぞ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_1">
+		<text>何とかなるさ。何だ、見せてくれ！</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_2_1">
+		<text>なくした認識票と、このアーティファクトを渡してくれってさ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_2_2">
+		<text>この認識票をあんたに渡してくれってさ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_3_1">
+		<text>おお、あの認識票だ！ガーベジで死ぬほど飲んだときになくしてな。ありがとな。昔の戦友の物なんだ。外じゃずいぶん長いこと、何かの病気で治療を受けてる。まだ生きてるといいんだが…それに、なんてアーティファクトだ！こんな物、手に取るのは初めてだ。本当にありがとな！</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_3_2">
+		<text>おお、あの認識票だ！ガーベジで死ぬほど飲んだときになくしてな。ありがとな。昔の戦友の物なんだ。外じゃずいぶん長いこと、何かの病気で治療を受けてる。まだ生きてるといいんだが…</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_4_1">
+		<text>無駄足にならなくてよかった。改めて誕生日おめでとう！何かあったら声をかけてくれ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_4_2">
+		<text>無駄足にならなくてよかった。改めて誕生日おめでとう！また何かあったら言ってくれ。</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_5_1">
+		<text>待て。バンディットどもを基地に連れてく途中で身体検査してな。隠し場所の鍵が出てきた。どうするか考えてたんだが…お前にやろう。ストーカーから奪ったガラクタには興味ないし、デューティーは金にも困ってない。ほら、持っていけ。俺もそろそろ腰を上げて持ち場に戻らないとな。</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_5_2">
+		<text>分かった。それじゃまたな。</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_6_1">
+		<text>ありがたい。絶対見に行くよ。またな！</text>
+	</string>
+	<string id="bar_duty_help_soldier_present_dialog_6_2">
+		<text>またな、軍曹。</text>
+	</string>
+	<string id="bar_stalker_master_prisoner_reward_dialog_0">
+		<text>おや、誰かと思えば！よう、ストーカー！</text>
+	</string>
+	<string id="bar_stalker_master_prisoner_reward_dialog_1">
+		<text>よう、迷い人。どうだ、あれから立ち直れたか？</text>
+	</string>
+	<string id="bar_stalker_master_prisoner_reward_dialog_2">
+		<text>ああ、すっかり元どおりだ！改めて礼を言うよ。助け出してくれなきゃ、あそこで殺されてた。奴らはそのつもりだったからな…この借りは忘れない。ほら、ささやかな礼だが、きっと気に入る。記念に持っててくれ。</text>
+	</string>
+	<string id="bar_stalker_master_prisoner_reward_dialog_3">
+		<text>大げさだな。ストーカー仲間なら誰だってそうしたさ。それにしても、よそで見かけることはあっても、まさか自分がこの銃を手にするとは思わなかった。本当にありがとな！</text>
+	</string>
+	<string id="bar_stalker_master_prisoner_reward_dialog_4">
+		<text>礼を言うのはまだ早いぞ、ストーカー。</text>
+	</string>
+	<string id="bar_stalker_master_prisoner_reward_dialog_5">
+		<text>どういうことだ？</text>
+	</string>
+	<string id="bar_stalker_master_leader_reward_dialog_0">
+		<text>まだ渡すものがあるってことだ。ほら、このアーマースーツと、それにとても珍しくて役に立つアーティファクトだ。</text>
+	</string>
+	<string id="bar_stalker_master_leader_reward_dialog_1">
+		<text>おいおい、みんなどうしたんだ？正気か？</text>
+	</string>
+	<string id="bar_stalker_master_leader_reward_dialog_2">
+		<text>いいから、遠慮せず受け取れ。お前が自分で稼いだんだ！それに俺たちの間じゃ、お前は信用できる奴だ。何か困ったことがあったら言え。ストーカー同士の揉め事ならすぐ片づけられる。</text>
+	</string>
+	<string id="bar_stalker_master_leader_reward_dialog_3">
+		<text>何から何までありがとうよ。これで俺も少しは一目置かれるストーカーになったな！</text>
+	</string>
+	<string id="bar_stalker_master_leader_reward_dialog_4">
+		<text>信用は簡単に失うからな、相棒。気をつけろよ。</text>
+	</string>
+	<string id="bar_stalker_master_leader_reward_dialog_5">
+		<text>じゃあ、これ以上邪魔しちゃ悪いな。俺はそろそろ行くよ。</text>
+	</string>
+	<string id="bar_stalker_master_leader_reward_dialog_6">
+		<text>いつでも歓迎するぞ。達者でな！</text>
+	</string>
+	<string id="bar_stalker_master_leader_reward_dialog_7">
+		<text>じゃあな。</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_0">
+		<text>やあ、ストーカー！頼む、助けてくれ！</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_1">
+		<text>何をすればいい？</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_2">
+		<text>バーまで行けないんだ。そこらじゅうにプサイドッグがいる！仲間がもう一人、かみ殺されちまって…</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_3">
+		<text>その装備でよくここまで来たな。猟銃とピストルしかないじゃないか！</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_4">
+		<text>工場が見えるまでは順調だったんだ！もうすぐ安全な場所に着くと思ったら、犬の群れに出くわした！</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_5">
+		<text>デューティーはどうした？すぐ近くだろ。助けは来なかったのか？</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_6">
+		<text>いや。救難信号は送ったんだが、誰も来なかった。</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_7">
+		<text>駆け出しがこんな所まで来るからだ！</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_8">
+		<text>じゃあどうすればよかったんだよ？シドロヴィッチの野郎は雀の涙しか払わないし、クラッチは俺らみたいな奴に仕事をくれない。それでここまで来たんだ。アリーナも仕事もあるって聞いてな。</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_9">
+		<text>犬も撃ち倒せないお前らに、アリーナで何ができるんだ！</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_10">
+		<text>へえ！じゃあ自分でやってみろよ！こんな犬は今まで見たことないぞ！</text>
+	</string>
+	<string id="bar_green_stalker_leader_start_dialog_11">
+		<text>分かった、待ってろ。犬は俺が片づける。どうせ行き先は同じだ。</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_0">
+		<text>これはこれは！まさかこんな所で会うとはな！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_1_1">
+		<text>お前、抜け出せたのか！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_1_2">
+		<text>俺たち、知り合いだったか？</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_2_1">
+		<text>抜け出したとも！だが、お前のせいで弟が軍に撃たれたんだ、このクズ！償ってもらうぞ！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_2_2">
+		<text>そうとも言えるな。お前の軍の仲間に捕まる直前、お前がヘリから降りるのを見た。お前みたいな奴のせいで、まともな人間が死ぬって分かってるか？俺は逃げたが、弟は軍に撃たれた！お前に償ってもらうぞ！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_3">
+		<text>お前たちが軍に捕まったのは俺のせいじゃない！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_4_1">
+		<text>情報を渡せば助けるって、約束しただろうが！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_4_2">
+		<text>お前なら俺たちを助け出せたんだ、このクソ野郎！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_5_1">
+		<text>あんなわずかな情報じゃ、権限を越えて、軍に捕まるような間抜けな不法侵入者を助けるわけにはいかなかった！自分で招いたことだ。俺のせいにするな！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_5_2">
+		<text>軍に捕まるような間抜けな不法侵入者を牢から出すために、権限を越える気はない！自分で招いたことだ。俺のせいにするな！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_6">
+		<text>黙れ、このクソ野郎！</text>
+	</string>
+	<string id="bar_stalker_prisoner_leader_angry_dialog_7">
+		<text>いい加減にしろ！</text>
+	</string>
+	<string id="bar_duty_base_prison_boss_relax_dialog_0">
+		<text>目が覚めたか？</text>
+	</string>
+	<string id="bar_duty_base_prison_boss_relax_dialog_1">
+		<text>なぜ俺がここにいる？</text>
+	</string>
+	<string id="bar_duty_base_prison_boss_relax_dialog_2">
+		<text>あるストーカーから聞いた。お前は軍人で、お前のせいでそいつの兄弟が死んだそうだ。そいつはその場でお前を殺す気だったが、うちの隊員が止めた。いいか、軍人さん。バーのストーカーはみんなお前を敵だと思ってる。自分たちで裁く気だ。こっちの指示に背けば、本当にそうなるぞ。お前みたいな奴は近づいた時点で撃たれる。俺たちに撃たれずに済んだだけでも運がいい。いずれにせよ、どうするかは朝になってからだ。</text>
+	</string>
+	<string id="bar_duty_base_prison_boss_relax_dialog_3">
+		<text>誰の死にも俺は関わっていない。あいつらが軍に捕まったんだ。ゾーンへ来るときに、危険は承知だったはずだろう！</text>
+	</string>
+	<string id="bar_duty_base_prison_boss_relax_dialog_4">
+		<text>ストーカーに何をしたかなんて俺にはどうでもいい。お前は「デューティー」の縄張りに忍び込んだ軍人だ。もともと軍とは反りが合わないんだ、こんな真似をしておいて甘い扱いを期待するな。話は終わりだ、黙って座ってろ。逃げようとしたら撃つ。</text>
+	</string>
+	<string id="bar_duty_base_prison_boss_relax_dialog_5">
+		<text>分かった。</text>
+	</string>
+	<string id="bar_stalker_koval_prison_dialog_0">
+		<text>よう！</text>
+	</string>
+	<string id="bar_stalker_koval_prison_dialog_1">
+		<text>お前はここで何してる？</text>
+	</string>
+	<string id="bar_stalker_koval_prison_dialog_2">
+		<text>助けに来たんだ。うれしくないのか？</text>
+	</string>
+	<string id="bar_stalker_koval_prison_dialog_3">
+		<text>別に。</text>
+	</string>
+	<string id="bar_stalker_koval_prison_dialog_4">
+		<text>そりゃ残念だ。今バーから来たんだが、みんなお前を殺したがってる。あと一時間もここにいれば、本当に殺されるぞ。デューティーにはもう止められないし、止める気もないだろう。ほら、荷物だ。静かに抜け出すぞ！</text>
+	</string>
+	<string id="bar_stalker_koval_prison_dialog_5">
+		<text>行こう。</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_0">
+		<text>よお！</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_1">
+		<text>よお、何か用か？</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_2">
+		<text>ちょっと手を貸してもらえないかと思ってな。あんたならまともそうだ。</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_3">
+		<text>何を手伝うかによるな。</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_4">
+		<text>この前、仲間の馬鹿どもが「ファイアボール」を焚き火に放り込んだらどうなるか、試したんだ。</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_5">
+		<text>ははは！それで？</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_6">
+		<text>馬鹿野郎！笑い事じゃない！俺は友達を三人も失ったんだ！一瞬でだぞ！分かるか？</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_7">
+		<text>悪かった、考えなしだった。気を悪くしないでくれ…結局、何が起きたんだ？</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_8">
+		<text>俺も悪かった。気が立ってて、抑えが利かないんだ。それで、あいつらがアーティファクトを焚き火に放り込んだ。途端にすさまじい熱に包まれて、一瞬で黒焦げだ。火炎放射器で狙い撃ちされたみたいだった。敵にだってあんな目には遭ってほしくない。まして友達だぞ…</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_9">
+		<text>それは気の毒だった…ゲーナ、だったな。つらかったな。それで、結局何が起きたんだ？アーティファクトが熱に反応したのか、それとも焼夷弾まで焚き火に放り込んだのか？</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_10">
+		<text>どっちでもない。ポルターガイストだ。それも普通のじゃない。火を操る化け物だ！また怒鳴っちまったな？とにかく、そいつは仲間を焼くとすぐ俺に向かってきたから、バーまで逃げた。軍事倉庫へ向かう道の近くで起きたことだ。頼む。そいつを殺してくれ。</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_11">
+		<text>あっちへ行くことがあったら、やってみるよ。</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_12">
+		<text>もう一つ。デューティーの偵察隊いわく、あれは普通の炎を操るポルターガイストとは違う。どういうわけかアーティファクトから出てきたらしいんだが、そのせいなのか、あいつは増えることができるそうだ。最後に見かけた場所に行ったら、一体どころか二体はいるかもしれない。くれぐれも気をつけてくれ。あんな奴にまた誰か殺されるのはごめんだ。</text>
+	</string>
+	<string id="bar_stalker_fireball_start_dialog_13">
+		<text>分かった。やってみよう。</text>
+	</string>
+	<string id="bar_stalker_fireball_wait_dialog_0">
+		<text>どうだ、化け物どもを片づけたか？</text>
+	</string>
+	<string id="bar_stalker_fireball_wait_dialog_1_1">
+		<text>消してやったよ。火でな。炎を操るポルターガイストを。やれやれ、物理法則もあったもんじゃない。</text>
+	</string>
+	<string id="bar_stalker_fireball_wait_dialog_1_2">
+		<text>まだだ。</text>
+	</string>
+	<string id="bar_stalker_fireball_wait_dialog_2">
+		<text>いい冗談だ、相棒！ありがとう、これで安眠できるよ。いや、まだ難しいだろうが、気持ちはずいぶん楽になった…ほら、手間をかけた礼だ。絶対に焚き火に放り込むなよ！</text>
+	</string>
+	<string id="bar_stalker_fireball_wait_dialog_3">
+		<text>やらないよ、心配するな。さあ、元気を出せ。少なくとも新しい友達ができたろ。</text>
+	</string>
+	<string id="bar_stalker_fireball_idle_dialog_0">
+		<text>なあ、何か話があるか？</text>
+	</string>
+	<string id="bar_stalker_fireball_idle_dialog_1">
+		<text>特に話すようなことはないな。</text>
+	</string>
+	<string id="bar_stalker_drunk_idle_dialog_0_1">
+		<text>頭が…迎え酒がいる…</text>
+	</string>
+	<string id="bar_stalker_drunk_idle_dialog_0_2">
+		<text>うう、気持ち悪い…迎え酒でもどうだ？</text>
+	</string>
+	<string id="bar_stalker_drunk_idle_dialog_0_3">
+		<text>一杯だけ…その…付き合ってくれ…</text>
+	</string>
+	<string id="bar_stalker_drunk_start_dialog_0">
+		<text>おい、あんた大丈夫か？顔が青いぞ。</text>
+	</string>
+	<string id="bar_stalker_drunk_start_dialog_1">
+		<text>いや、最悪だ…その、俺は…金を全部ウォッカに…使っちまった…でも足りなくてな…なあ、ストーカー仲間にウォッカを買ってくれないか？仲間のよしみで頼むよ。代わりに俺が、おもひ…おもそ…面白い話をしてやるからさ…</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_0">
+		<text>ほら、一瓶だ。話を聞かせてくれ。</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_1">
+		<text>よし、まず少し飲んで、それから話す。全部話すぞ。そういや、名前は何ていうんだ？</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_2">
+		<text>アックスだ。</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_3">
+		<text>俺はサーニャ…ここじゃボトルマンって呼ばれてる。よし、知り合った記念に一杯やろう！</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_4">
+		<text>注いでくれ！</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_5">
+		<text>ああ、そうだ、話だったな。「酔っ払い」の話は聞いたことあるか？</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_6">
+		<text>聞いたことがないな。</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_7">
+		<text>そうか？じゃあ、もう一杯飲むか？</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_8">
+		<text>そうしよう。</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_9">
+		<text>かいつまんで言うと「酔っ払い」はな、一生ウォッカをこよなく愛した男だ。願望機まで行って、ウォッカの味をかんじ…かんずる…まあ、口の中にウォッカの味が欲しいって願いたかったんだ。そいつには射撃が下手くそな友達がいて、そっちは腕を上げたいと願うつもりだった。で、たどり着いてウォッカの味を願ったら、願望機はそいつをいつまでも酔ったままにしちまった。友達は「最高の命中精度」を願った。さて…何が起きたと思う？</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_10">
+		<text>まともに撃てるようになったのか？</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_11">
+		<text>なるかよ！誰の命中精度を上げたいか言わなかったせいで、願望機は酔っ払いの方を百発百中にしたんだ。帰ってきてから「酔っ払い」と呼ばれ、腕の立つ射手になってゾーンの中心へ行った。めでたしめでたし。まあとにかく、もう一杯やろう。</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_12">
+		<text>へえ、ほかにも面白い話を知ってるか？</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_13">
+		<text>噂じゃ、このロストク工場のどこかに「酔っ払い」の隠し場所があってな。そこには、その、ウォッカが山ほどと、何かのアーティファクトもある…たぶん。</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_14">
+		<text>どの辺か知らないか？</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_15">
+		<text>軍事倉庫への出口の近くだと思うが、俺は絶対行かないぞ。あそこは怖いからな！</text>
+	</string>
+	<string id="bar_stalker_drunk_task_dialog_16">
+		<text>分かった、すぐ戻るよ…</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_0">
+		<text>兄弟、助けてくれ…</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_1">
+		<text>誰が兄弟だ？あれは何だったんだ？</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_2">
+		<text>全部話すから、助けるって約束してくれ。</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_3">
+		<text>約束はできない。どうせお前に選択肢はないよ。</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_4">
+		<text>なら…分かった。シックルって呼ばれてる友達と組んで、人をだましてたんだ。俺がいろんな話をして、最後に秘密の隠し場所の話をする。ストーカーが興味を持って、戦利品がありそうな場所へ行く。そこでシックルが気絶させて、身ぐるみをはぐってわけさ。</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_5">
+		<text>バーで身ぐるみをはいでたのに、まだ捕まってないのか？</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_6">
+		<text>バーでは初めてだ…今まではダークバレーやガーベジやアグロプロムでストーカーをだました…</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_7">
+		<text>どうして仲間は死んでるんだ？</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_8">
+		<text>少し口論になって、あいつが俺に傷を負わせた。お前から奪った物を全部持って、俺をここに捨てていく気だった。だから撃って…殺したんだ。</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_9">
+		<text>いい友達を持ったもんだな。</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_10">
+		<text>痛くてたまらない！なあ、回復キットをくれ、頼む…あとでアーティファクトの「ジェリーフィッシュ」を隠した場所も教えるから。</text>
+	</string>
+	<string id="bar_stalker_drunk_final_dialog_11">
+		<text>考えとく。</text>
+	</string>
+	<string id="bar_stalker_drunk_medkit_dialog_0">
+		<text>回復キットを…頼む…</text>
+	</string>
+	<string id="bar_stalker_drunk_medkit_dialog_1_1">
+		<text>ほら、回復キットだ。この先もストーカーをだまし続けてたら、頭に弾をぶち込まれて穴に放り込まれるぞ。</text>
+	</string>
+	<string id="bar_stalker_drunk_medkit_dialog_1_2">
+		<text>お前をどうするか、まだ決めてない。</text>
+	</string>
+	<string id="bar_stalker_drunk_medkit_dialog_2">
+		<text>ありがとう、本当にありがとう、ストーカー！「ジェリーフィッシュ」を隠した場所に印をつけたよ。こんなことは二度としない！少しだけ休ませてくれ。</text>
+	</string>
+	<string id="bar_stalker_drunk_medkit_dialog_3">
+		<text>とっとと失せろ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_0">
+		<text>何の用だ？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_1">
+		<text>何があったんだ、ストーカー？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_2">
+		<text>何を見てそう思った？俺は絶好調だ。つまみが切れたくらいでな。ひとっ走り買ってきてくれたら、一緒に飲もう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_3">
+		<text>何もないのに誰かの冥福を祈ったりはしないだろ。何があったんだ？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_4">
+		<text>ああ、そのことか。ううむ…</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_5">
+		<text>そう、今日だけの大サービスだ！少なくとも、あんたの話を親身に聞く相手がここにいる。話してみろ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_6">
+		<text>気の毒な奴が一人いてな。細くて長い首だからグースと呼ばれてた。灰色のガチョウが一羽、白いのが一羽ってな…とにかく、金が必要だったらしい。外の世界で何かあったそうだ。本人によれば、身内の誰かが入院したんだと。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_7">
+		<text>続けてくれ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_8">
+		<text>それで、みんなに金を貸してくれって頼んだ。でも誰も信じなかった。分かるだろ。今は人をだます奴がどこにでもいる。信じた奴がいたとしても、返す前にどこかで死なないって保証があるか？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_9">
+		<text>そりゃもっともだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_10">
+		<text>話の腰を折らないのももっともだろ。それに礼儀ってもんだ。まだ話は終わってない。で、コブラがグースに声をかけた。アーティファクト探しのおとり役をやれってな。グースの取り分はヤンターの科学者に売ってやると約束した。あいつ一人じゃ、どうやってもヤンターまでたどり着けないからな。それで探索に行って、なかなかのアーティファクトを手に入れた。アノマリーから取り出したのはグースだ。役立たずじゃなかったってことさ。少し鍛えれば、まともなストーカーになれただろうな。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_11">
+		<text>それからコブラがグースをだましたのか？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_12">
+		<text>その通り。じきに、グースが金を工面しようとしてた外の世界の身内は亡くなったと分かった。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_13">
+		<text>悲しい話だな。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_14">
+		<text>まったくだ。金が間に合えば、グースの身内は生きてたかもしれない。正直、そうとも言い切れないがな。こっちの医療事情もあるし、外の世界では新しいウイルスが出たそうだ。望みは薄かったと思う。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_15">
+		<text>そうだな。ウイルスは変異が速く、ワクチンもまだない。感染を止めるために、みんなをいつまでも家に閉じ込めておけるわけじゃない。世界中が止まっちまう。経済も産業も生産も、大変なことになる。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_16">
+		<text>ほら、お前もよく分かってる。とにかくグースは散々だ。身内を亡くした上に金までだまし取られて、悔しくて首でもつりそうなくらい参ってる。自力で金を稼ぐのは無理だ。あの探索の装備に注ぎ込んだから、へそくりもない。今は一文なしだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_17">
+		<text>呆れたストーカー仲間だな！誰もあいつを助けようとは思わないのか？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_18">
+		<text>慈善団体じゃないんだ。ここはゾーンだぞ。一番親しい仲間しか信用しない。自分しか信用しない奴だっている。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_19">
+		<text>あんたらのことはよく分かった。コブラって何者だ？俺が話してみようか？説得すればグースの取り分を返すかもしれない。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_20">
+		<text>やめとけ。考えるだけ無駄だ。コブラはひどく危険なストーカーだ。邪魔した奴は冷酷に、残忍なやり方で片づける。それで周りに同じようなろくでなしが集まった。気に入られたくて機嫌を取ってる連中だ。お前と話が通じるとは思えない。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_21">
+		<text>そんなふうに言って怖くないか？本当なら、あんたも奴に…</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_22">
+		<text>殺されるって？まさか。俺は見た目ほど単純じゃない。それにそこまでのことは言ってない。俺みたいな一匹狼の言葉に傷つくようじゃ、何のリーダーだよ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_23">
+		<text>デューティーは、コブラがろくでなしを集めてストーカーから金をだまし取っても放ってるのか？この件は知ってるはずだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_24">
+		<text>黙認するしかないんだ。コブラは危険な分、役にも立つ。アーティファクト探しは息抜きだ。本業じゃ、デューティーが目をつけた相手を始末する。誰も引き受けないような仕事を、一人で手早く片づける。だからコブラなんだ。消せば、汚れ仕事を任せられる奴を失う。そもそも簡単には消せない。デューティーの特殊部隊十人に匹敵する腕だ。だから奴絡みの厄介事には目をつぶる。役に立つうちは安泰さ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_25">
+		<text>じゃあ何でグースに声をかけたんだ？あんたの話じゃ、経験なんてほとんどないだろ。修羅場を知ってる奴を連れていく方が手っ取り早い。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_26">
+		<text>面白がってただけさ。アノマリーで死んでも構わない。腕利きの探索員がいるから仕事は済む。グースはバー中の客に借金を頼んでた。コブラは手下に見張らせ、グースが来る前に窮状を知った。独自のつてで何があったかまで調べたそうだ。頼みに来たグースに、時間がない、金が要る、助けられるのは自分だけだと迫った。グースも迷った。噂を聞けば、一番頼みたくない相手だからな。でもよほど深刻だったらしい。結局引き受けて…続きは知ってるな。コブラに「これで清算だ」と言われ、抗議したら袋叩きにされて外に放り出された。誰かが拾って医者の所に運んだ。命に別状はないそうだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_27">
+		<text>クソ野郎が…</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_28">
+		<text>お前こそ言葉には気をつけろ。お前の後ろに有力者はいないだろう。急に消えても誰も気づかないぞ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_29">
+		<text>グースは今どこにいる？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_30">
+		<text>居場所は知らないが、アリーナに出ると決めたらしい。すぐ金を稼ぐ方法はそれだけだと思ったんだ。俺に言わせれば片道切符だがね。今夜、コシチェイと初戦だ。危険でしぶといし、容赦もしない。仲間と長い探索に出て、ほかは全員死んだのに、一人で物資もなくデューティーの検問まで戻ったそうだ。奴らは仰天した。目の前に生きた骸骨が立ってたんだからな。どうしてあんなにやせたかは知らん。ストレスって説もある。もっともらしいが、それだけとは思えない。力を与える代わりに、持ち主の体を食うアーティファクトだってあるからな…俺はグースが負ける方に賭けた。倍率は低いが、ビール一瓶と軽い夕飯代にはなる。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_31">
+		<text>グースはまだ生きてるのに、もう弔い酒を飲んでるのか？どうしてあいつが負ける方に賭けた？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_32">
+		<text>何が不思議なんだ？戦いはからきし、銃の腕もいまいちだ。探索で一度いい仕事をしただけで、すご腕にはなれない。今日が命日なのは目に見えてる。酒は…気の毒だからだ。それだけさ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_33">
+		<text>気の毒なら、なぜ助けないんだ？コブラもあんたに手出しできないくらいなら、ただの役立たずじゃないんだろ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_34">
+		<text>挑発して、腰抜けだとでも言いたいのか？今の俺が本調子じゃなくて助かったな。普段ならそんな口を利かれたら殴ってるぞ。はあ…じゃあお前があいつを救ってやれよ、英雄さん。そもそも俺にどうしろってんだ？かわいそうだからって貯金を全部渡すのか？代わりにアリーナに出るのか？それに、気の毒だとは思うが、俺には赤の他人だ。あいつのために危険を冒す気はない。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_start_dialog_35">
+		<text>もういい、勝手にしろ。</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_0">
+		<text>よお、精が出るな！グースってストーカーを知ってるか？</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_1">
+		<text>よう。グースなら有名だ。あんな有名になり方は、俺ならごめんだがな。何の用だ？</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_2">
+		<text>個人的な用だ。</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_3">
+		<text>不思議なもんだよ。今まで誰も、いないも同然に扱ってたのに、急にみんな探し回りやがる！</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_4">
+		<text>で、知ってるのか？</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_5">
+		<text>二日ほど、ここじゃ見てないな。</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_6">
+		<text>どこにいそうか分かるか？最後にどこにいたかでもいい。</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_7">
+		<text>どっちも分からん。一日中ここにいて、入ってくる放浪者をいちいち見てる暇はないからな。ただ…今いる場所なら分かる。</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_8">
+		<text>何だ？もったいぶるなよ。</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_9">
+		<text>もうここに来たも同然だ。</text>
+	</string>
+	<string id="bar_staff_barman_stalker_goose_dialog_10">
+		<text>おいこら、勝手に手を出すな…</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_0">
+		<text>おや、見ない顔だな。よお、ストーカー。</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_1">
+		<text>よう、グース。</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_2">
+		<text>ああ、どうも。どうして俺を知ってる？</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_3">
+		<text>100ラッズ・バーじゃ悪い噂で有名だ。</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_4">
+		<text>残念ながらな…それで、からかいに来たのか？</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_5">
+		<text>いや、あんたを助けに来た。</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_6">
+		<text>無理だと思う。誰にもできないよ。母さんが急に何かのウイルスに感染して死んだ。医者は何もできなかった。俺がそばにいれば、助かる見込みがあったかも分からない…ゾーンになんか来るべきじゃなかった！そばにいたら何かできたかもしれない。最後に会った時のことを覚えてる。ひどいけんかになって…もう二度と顔も見たくないと言っちまったんだ…</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_7">
+		<text>つらかったな。</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_8">
+		<text>今は飯を買う金さえない。ストーカーは誰も手を貸してくれない。分かるよ。俺みたいな負け犬と関わりたい奴なんていない。コブラもさ…もう十分助けたって言って、口も利かない。あとはアリーナで戦うしかないんだ。運が向くかもしれないだろ？人を殺すどころか、武器だってろくに握ったことがないけどな。</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_9">
+		<text>無茶だ！あんたは兵士じゃないだろ！</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_10">
+		<text>分かってるよ。でも、もうどうでもいいんだ。今日死のうが生きようが構わない。全部失った。もう一人にしてくれ、頼む。</text>
+	</string>
+	<string id="bar_stalker_goose_start_dialog_11">
+		<text>気持ちは分かる…</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_0">
+		<text>また来たぞ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_1">
+		<text>おう、来たか。何の用だ、ストーカー？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_2">
+		<text>コブラにはどこで会える？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_3">
+		<text>本気か！？死にたいのか？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_4">
+		<text>いや、酒が頭に回って、幻でも見てるんだろ。俺は夢だよ。あんたが見てる幻さ…</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_5">
+		<text>冗談がうまいな。まあ、警告はしたからな。お前が死んでも泣かないぞ。気を悪くするなよ？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_6">
+		<text>何とか生き延びるさ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_7">
+		<text>アリーナの隣の部屋に陣取ってるよ。行ってこい。俺はお前の冥福も祈って飲むとするよ、このイカれ野郎。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_second_dialog_8">
+		<text>飲みすぎるなよ。幻覚が出るぞ。</text>
+	</string>
+	<string id="bar_stalker_pribluda_start_dialog_0">
+		<text>どこ行く気だ？</text>
+	</string>
+	<string id="bar_stalker_pribluda_start_dialog_1">
+		<text>コブラに話がある。グースの件だ。</text>
+	</string>
+	<string id="bar_stalker_pribluda_start_dialog_2">
+		<text>おいおい、あいさつもなしか。どこから湧いて出た、坊や？</text>
+	</string>
+	<string id="bar_stalker_pribluda_start_dialog_3">
+		<text>お前が気にすることじゃない、下っ端。通せ。</text>
+	</string>
+	<string id="bar_stalker_pribluda_start_dialog_4">
+		<text>威勢がいいな。そんな口を利いて、喉をかき切られるか頭を撃たれて、溝で見つかるのが怖くないのか？</text>
+	</string>
+	<string id="bar_stalker_pribluda_start_dialog_5">
+		<text>自分がその溝に転がってるかもとは思わないのか？</text>
+	</string>
+	<string id="bar_stalker_pribluda_start_dialog_6">
+		<text>不死身のつもりか？それとも誰に何を言っていいかも分からねえのか？グースの話なら通っていい。妙な真似を一つでもしたら蜂の巣にするからな。顔は覚えたぞ、ピエロ。せいぜい後ろに気をつけろ。いつ俺が現れるか分からないからな。</text>
+	</string>
+	<string id="bar_stalker_pribluda_start_dialog_7">
+		<text>もう聞き飽きたよ。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_0">
+		<text>話はよく聞かせてもらおう。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_1">
+		<text>あんたに用がある。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_2">
+		<text>礼儀ってものを知らないのか？まあ、ストーカーに何を期待しても無駄か…それで、何の用で来た？</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_3">
+		<text>グースってストーカーの件だ。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_4">
+		<text>あいつに頼まれたのか？</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_5">
+		<text>いや、バーで別のストーカーからあいつのことを聞いた。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_6">
+		<text>差し支えなければ、誰に聞いた？</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_7">
+		<text>どうでもいいことだ。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_8">
+		<text>確かにどうでもいいか。じゃあ、お前が知ってる話につけ足そう。あいつの母親は普通の病院にいたが、そこじゃろくな治療ができなかった。俺は急いで、もっと腕のいい医者と新しい設備がある私立病院を探した。とんでもない額を要求されたよ。治療費は一日三千ドルだ。だからグースをおとり役としてアーティファクト探しに雇った。成功すれば奴にも取り分があった。最初のうちはそれで足りただろう。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_9">
+		<text>なぜそこまでしたんだ？</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_10">
+		<text>俺も似たような目に遭ってどん底にいた時、見返りも求めず助けてくれた奴がいたからだ。慈善家には程遠いが、その恩返しであの若造を支えて、チャンスをやろうと思ったんだ。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_11">
+		<text>じゃあ、なんで金をだまし取った？</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_12">
+		<text>どういう意味だ？</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_13">
+		<text>あいつの仕事の分の金を払ってないだろ。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_14">
+		<text>何か勘違いしてるな、ストーカー。俺にまだ借りがあるのはグースだ。探索の取り分じゃ、借りを返しきれなかった。あいつの母親の治療に、取り分をはるかに超える金をつぎ込んだ。きっちり全額返してもらえる自信は、あの時も今もない。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_15">
+		<text>バーの連中はグースに飯の一つもおごらない。それなのに、あんたは見ず知らずの奴に大金を出して、返ってきたらそれでいいって？腹を満たせる程度の手助けすら誰もしない中で、冷酷な賞金稼ぎのあんただけが助けたわけか。じゃあ、取り分を求めてきたグースを寄ってたかって殴ったことも否定するのか？人をだます上に、嘘までつくんだな。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_16">
+		<text>俺の家に乗り込んで、嘘と裏切りで責め立てるのか？話してたら疲れてきたよ。少し眠ってろ。</text>
+	</string>
+	<string id="bar_stalker_snake_start_dialog_17">
+		<text>何だと？</text>
+	</string>
+	<string id="bar_stalker_pribluda_kill_dialog_0">
+		<text>背後に気をつけろって言ったよな、坊や。俺に悪態をついたのは間違いだった。コブラに対してもな。</text>
+	</string>
+	<string id="bar_stalker_pribluda_kill_dialog_1">
+		<text>また言ってやるよ。その面がひどく気に入らないんだ。コブラの方もあとで片づける。</text>
+	</string>
+	<string id="bar_stalker_pribluda_kill_dialog_2">
+		<text>銃を向けられてその口を利くのか？膝を撃ち抜かれたら、どんな声が出るか見てやろう…</text>
+	</string>
+	<string id="bar_stalker_pribluda_kill_dialog_3">
+		<text>おい間抜け、銃で狙われる気分はどうだ？後頭部がむずむずするか？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_salvation_dialog_0">
+		<text>どうやら生きてるな？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_salvation_dialog_1">
+		<text>あんたか。間に合ったな、ありがとう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_salvation_dialog_2">
+		<text>貸し借りはあとだ。今はコブラをどうにかしないと。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_salvation_dialog_3">
+		<text>そのコブラだ。あんたが言ったような奴には見えなかった。グースの金をだまし取ったことも否定してたぞ。むしろずいぶん助けたって言ってたが。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_salvation_dialog_4">
+		<text>人を操るのがうまいと言わなかったか？でなきゃ、どうやってデューティーと対等に話して、契約が気に入らなければ条件まで突きつけられる？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_salvation_dialog_5">
+		<text>確かめよう。</text>
+	</string>
+	<string id="bar_arena_manager_goose_dialog_0">
+		<text>どうも。グースって呼ばれてるストーカーのことを聞きたい。</text>
+	</string>
+	<string id="bar_arena_manager_goose_dialog_1">
+		<text>ああ、首の長い奴か？一回戦で死んだよ。相手がコシチェイだったからな。そいつはじきに優勝賞品を懸けて決勝に出る…気の毒だが、友達に勝ち目はなかった。</text>
+	</string>
+	<string id="bar_arena_manager_goose_dialog_2">
+		<text>一度話しただけだよ。でも、気の毒にな。このところつらいことばかりだったらしい。</text>
+	</string>
+	<string id="bar_arena_manager_goose_dialog_3">
+		<text>気の毒に思うが、本人も覚悟の上だった。そうだ、お前に書き置きを残したぞ。直接手渡せって言ってた。</text>
+	</string>
+	<string id="bar_arena_manager_goose_dialog_4">
+		<text>渡してくれ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_0">
+		<text>グースは死んだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_1">
+		<text>その気があっても、あいつとお前を同時に助けるのは無理だった。選ぶしかなかったんだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_2">
+		<text>グースが残した書き置きに全部書いてあった…何でコブラのことで嘘をついた？バーであんたが言ってたことは、何一つやってないじゃないか。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_3">
+		<text>分かった、説明する。分かってくれるといいが。お前は新顔だからコブラに近づきやすかった。奴はよそ者を簡単には近づけない。だが、多額の借金を抱えた駆け出しの話をしに来たなら別だ。俺が嘘をついたのは、確実にお前をコブラの所へ行かせるためだ。誰のために飲んでるか気になったお前は、人を見捨てないまともな奴だと思った。正解だったよ！だから正義のために動く理由を足してやった。コブラがグースを助けたことも、グースが借金を返せずアリーナに出る羽目になったことも知っていたら、お前はコブラに会いに行ったか？他人の重荷を背負うなんて立派だが、相手はそれに見合うほど感謝すると思うか？俺はそう思わないね。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_4">
+		<text>たぶん、あんたの言う通りだ。あの条件をのんだのはグースだ。ほかに選択肢はなかったにしてもな。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_5">
+		<text>予想通りの返事だ。それで、思った通りになった。お前たちは口論して、名を汚されたコブラはお前を気絶させ、殺そうとした。でもバーの中じゃ奴でもやらない。だから遠くに運ばせ、そこで始末するよう命じたんだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_6">
+		<text>それだけやっといて、助けた借りがあると言う気か？俺をおとりに使ったんだぞ！</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_7">
+		<text>ああ。だが今は相棒だ。心配するな、報酬は出す。多少は危険な賭けだったからな。いい経験にもなっただろう。知らない奴を簡単に信じなくなる。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_8">
+		<text>多少危険だと！？至近距離で撃ち殺されかけたんだぞ！</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_9">
+		<text>騒ぐなよ。生きてるし、ほぼ無傷だろ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_10">
+		<text>この野郎…何のためにこんな芝居を打った？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_11">
+		<text>今のは聞かなかったことにするよ。要は、コブラが予定より早くバーの隠れ家を出たってことさ。お前が消えたことで疑われたくない。デューティーは自分らの縄張りの治安には厳しく、勝手な処刑を許さない。コブラは一流の戦士だが、この地で処罰を下すのは自分たちだけだと示すためなら、奴でも切り捨てる。コブラには大事な会合が控えてる。時間がきっちり決まってて遅刻は許されないから、出発を遅らせるわけにもいかなかった。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_12">
+		<text>この大嘘つき。デューティーはコブラの悪事に目をつぶるって言ったじゃないか。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_13">
+		<text>お前が信じたんだから、褒められたと思っとくよ。俺のおかげでコブラは手下を一人失った。少しは戦力が落ちたってわけだ。今は連中とダークバレーへ向かってる。会合はそこである。途中で捕まえられるぞ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_14">
+		<text>前から一人でできたんじゃないのか？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_15">
+		<text>今は二人だから勝ち目は倍だ。それに一人のコブラは捕まえられない。だが、連中と行くなら一番足の遅い奴に合わせるしかない。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_16">
+		<text>コブラと何があった？何をされたんだ？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_17">
+		<text>友達を殺された。お前の装備を取りに行こう。たぶんバーの隠れ家にある。そのあと奴を追う。お前も来るよな？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_18">
+		<text>ああ。案内してくれ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_19">
+		<text>いや、装備は一人で取りに行ってくれ。俺は南の検問所の先で待つ。俺にも準備が要るからな。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_goose_death_dialog_20">
+		<text>分かった。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_to_garbage_dialog_0_1">
+		<text>準備はいいか？もう奴らの足跡を見つけた。まだ新しいから、そう遠くには行ってない。急ごう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_to_garbage_dialog_0_2">
+		<text>なあ、あのクズどもを見失った。少し後で来てくれ。その間に自分の用を済ませてこい。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_to_garbage_dialog_1_1">
+		<text>案内してくれ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_to_garbage_dialog_1_2_1">
+		<text>まだ準備ができてない。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_to_garbage_dialog_1_2_2">
+		<text>分かった。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_to_garbage_dialog_1_3">
+		<text>了解だ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_prepare_attack_dialog_0">
+		<text>着いた。近くの低地にいる。ダークバレーに入る前に休憩を取ったようだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_prepare_attack_dialog_1">
+		<text>何人だ？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_prepare_attack_dialog_2">
+		<text>検問所の一人も入れて全部で六人だった。ここには五人いることになる。だがコブラがいるから、十五人と思った方がいい。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_prepare_attack_dialog_3">
+		<text>で、作戦は？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_prepare_attack_dialog_4">
+		<text>お前は横から入り、木のそばで待機。俺がグレネードを投げる。爆発したら生き残りを片づけよう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_prepare_attack_dialog_5">
+		<text>先にコブラと話す。とどめはそのあとだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_prepare_attack_dialog_6">
+		<text>奴が生き残ってたらな。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_prepare_attack_dialog_7">
+		<text>始めよう。</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_0">
+		<text>これで終わりみたいだな…</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_1">
+		<text>思ったほどの悪党じゃなかったな。だけど後ろから殴って気絶させて、撃ち殺すために運ばせたのはやりすぎだ。</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_2">
+		<text>その通りだ。その場で片づければ手間が省けた。</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_3">
+		<text>クロームを知ってるか？</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_4">
+		<text>知ってるとも。奴の下で働いてるのか？</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_5">
+		<text>俺は誰の下でも働かない。もとはグースのことで会いに来たんだ。もう死んだがな。クロームから、お前があいつをだまして殴ったと聞いた。</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_6">
+		<text>奴の仕業なら驚くことはない。</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_7">
+		<text>お前の手下が俺を検問所の先に運び、撃とうとした時、クロームが間に合った。お前に友達を殺されたそうだ。グースは助けたが、俺を脅した上にクロームの友達を殺した。だから今、お前は地面で血を流してる。じきに死ぬぞ。</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_8">
+		<text>奴の友達をなぜ殺したか知ってるか？知らないか。なら聞け。声を張る気はないからよく聞けよ。奴の友達はホイップっていう、腐りきったストーカーだった。高価なアーティファクトのために、待ち伏せしてストーカーの一団を皆殺しにした。だがその一人が死ぬ前に、何のアーティファクトのために殺されたかネットワークに流した。数日後、驚いたことにホイップはそのアーティファクトをサハロフに売った。ちょうどデューティーが移動ラボを守っていて、ペトレンコに報告した。それで俺にホイップを始末する依頼が回ってきたんだ。俺は理由もなく人を殺さない。</text>
+	</string>
+	<string id="bar_stalker_snake_wounded_dialog_9">
+		<text>さよならだ、コブラ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_dialog_0">
+		<text>生きてるか？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_dialog_1">
+		<text>満足か？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_dialog_2">
+		<text>ああ。友達の仇を討てた。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_dialog_3_1">
+		<text>あんたの友達はアーティファクト目当てでストーカーの一団を撃ち殺した。知ってるのか？まるでドブネズミだ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_dialog_3_2">
+		<text>残念だ。結局、コブラと話せなかった。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_dialog_4_1">
+		<text>そんなふうに言うな。あいつは間違ったことをしたが、それでも友達だ。何度も俺を救ってくれたし、俺のためなら何でも犠牲にする覚悟があった。手伝ってくれてありがとう。俺の隠し場所をPDAに送る。全部持っていけ。俺はそろそろ行くよ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_dialog_4_2">
+		<text>今はもう大したことじゃない。手伝ってくれてありがとう。俺の隠し場所をPDAに送る。全部持っていけ。俺はそろそろ行くよ。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_dialog_5">
+		<text>じゃあな、ストーカー。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_idle_dialog_0_1">
+		<text>で、何の用だ？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_idle_dialog_0_2">
+		<text>何か用か？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_idle_dialog_0_3">
+		<text>聞こうか。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_idle_dialog_0_1_friend">
+		<text>やあ、ストーカー。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_idle_dialog_0_2_friend">
+		<text>よお。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_idle_dialog_0_3_friend">
+		<text>どうした？</text>
+	</string>
+	<string id="bar_stalker_goose_idle_dialog_0_1">
+		<text>はあ…</text>
+	</string>
+	<string id="bar_stalker_goose_idle_dialog_0_2">
+		<text>やれやれ…</text>
+	</string>
+	<string id="bar_stalker_goose_idle_dialog_0_3">
+		<text>こういう運命なんだろうな…</text>
+	</string>
+	<string id="bar_stalker_goose_idle_dialog_1_1">
+		<text>何か手を考えよう。</text>
+	</string>
+	<string id="bar_stalker_goose_idle_dialog_1_2">
+		<text>落ち込むな。きっとうまくいく。</text>
+	</string>
+	<string id="bar_stalker_goose_idle_dialog_1_3">
+		<text>気を落とすなよ。まずは体を治せ。</text>
+	</string>
+</string_table>

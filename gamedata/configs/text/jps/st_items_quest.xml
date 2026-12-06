@@ -1,0 +1,370 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="jup_a9_conservation_info">
+		<text>書き込みのある書類</text>
+	</string>
+	<string id="jup_a9_conservation_info_desc">
+		<text>В бумагах говорится о том, что согласно распоряжению начальника Первого отдела путепровод «Припять-1» после запечатывания транспортного шлюза заполнили углекислым газом с некой примесью. Персоналу при этом предписывалось использовать костюмы химзащиты с замкнутой системой дыхания.</text>
+	</string>
+	<string id="jup_a9_delivery_info">
+		<text>「製品62号」の納入に関する手紙</text>
+	</string>
+	<string id="jup_a9_delivery_info_desc">
+		<text>«В связи с аномальными явлениями транспортировка изделия №62 по открытой местности невозможна. В данных условиях требуется задействовать подземный путепровод Припять-1. Схема доставки и последующей консервации путепровода направлена в Первый отдел».</text>
+	</string>
+	<string id="jup_a9_evacuation_info">
+		<text>命令書入りのファイル</text>
+	</string>
+	<string id="jup_a9_evacuation_info_desc">
+		<text>В документах говорится про эвакуацию производственного комплекса с территории завода «Юпитер» в подземные лаборатории. Обсуждение этого вопроса должно было состояться в лабораторном корпусе.</text>
+	</string>
+	<string id="jup_a9_losses_info">
+		<text>納入日程表</text>
+	</string>
+	<string id="jup_a9_losses_info_desc">
+		<text>«График поставок «изделия №62»: 14.07 - 20 (двадцать) единиц, 1 (одна) повреждена; 21.07 - 32 (тридцать две) единицы, 2 (две) повреждены; 28.07 - 26 (двадцать шесть) единиц, 1 (одна) повреждена. Докладная о проценте потерь при перевозке направлена в администрацию завода. Копия направлена в ремонтный цех».</text>
+	</string>
+	<string id="jup_a9_meeting_info">
+		<text>ノートの切れ端</text>
+	</string>
+	<string id="jup_a9_meeting_info_desc">
+		<text>Итог заседания: всем подразделениям сосредоточиться на деятельности по эвакуации производственного комплекса изделия №62.</text>
+	</string>
+	<string id="jup_a9_power_info">
+		<text>当直日誌</text>
+	</string>
+	<string id="jup_a9_power_info_desc">
+		<text>«18:30 - Завершена герметизация всех секций «П-1». 19:00 - Завершена герметизация дверей железнодорожного шлюза. 19:45 - Двери транспортного шлюза закрыты. Для приведения механизма дверей шлюза потребовалось включение вспомогательного генератора ввиду запланированного обесточивания путепровода. 20:00 - Хим. цех начал закачку газа в путепровод. 22:00 - Работы по консервации путепровода завершены. Вся документация направлена в Первый отдел».</text>
+	</string>
+	<string id="jup_a9_way_info">
+		<text>地下通路の見取り図</text>
+	</string>
+	<string id="jup_a9_way_info_desc">
+		<text>Схема путепровода «Припять-1». По схеме видно, что он проходит под городом Припять. На схеме есть две пометки: «1. Запечатать двери транспортного шлюза» и «2. Использовать газ из цеха хим. соединений для консервации путепровода».</text>
+	</string>
+	<string id="jup_b1_half_artifact">
+		<text>変質した絶縁体</text>
+	</string>
+	<string id="jup_b1_half_artifact_descr">
+		<text>Этот предмет некогда был электрическим изолятором. Теперь он почти превратился в артефакт, отличающийся нестабильными свойствами. Скорее всего, именно он был источником переменного пси-излучения.</text>
+	</string>
+	<string id="jup_b200_tech_materials_acetone">
+		<text>松やにの缶</text>
+	</string>
+	<string id="jup_b200_tech_materials_acetone_descr">
+		<text>はんだ付けに使う松やにの缶。ゾーンでは珍しい。壊れた品はたいてい、破片を絶縁テープでつないで済ませるからだ。</text>
+	</string>
+	<string id="jup_b200_tech_materials_capacitor">
+		<text>コンデンサのパック</text>
+	</string>
+	<string id="jup_b200_tech_materials_capacitor_descr">
+		<text>コンデンサのパック。コンデンサ自体はゾーンでもそれほど珍しくないが、これらに表示されている静電容量は非常に大きく、何に使うのか見当もつかない。</text>
+	</string>
+	<string id="jup_b200_tech_materials_textolite">
+		<text>テキストライト基板</text>
+	</string>
+	<string id="jup_b200_tech_materials_textolite_descr">
+		<text>テキストライトはプリント基板の土台になる材料。手つかずの板を見た電子工作好きの気分は、まっさらな紙を前にした作家のそれに近い。</text>
+	</string>
+	<string id="jup_b200_tech_materials_transistor">
+		<text>トランジスタの箱</text>
+	</string>
+	<string id="jup_b200_tech_materials_transistor_descr">
+		<text>電気振動を発生、変換、増幅できる高品質の半導体部品、トランジスタの箱。万が一ゾーンに迷い込んだ無線技術者がいれば、これ以上ないほど喜ぶだろう。</text>
+	</string>
+	<string id="jup_b200_tech_materials_wire">
+		<text>銅線の束</text>
+	</string>
+	<string id="jup_b200_tech_materials_wire_descr">
+		<text>銅は優れた導体であり、価値の高い非鉄金属でもある。ゾーンにあった銅は1990年代半ばにはすべて探し出され、スクラップとして売られた。そのため、このような銅線はめったに手に入らない。</text>
+	</string>
+	<string id="jup_b209_monster_scanner">
+		<text>ミュータント検出スキャナー</text>
+	</string>
+	<string id="jup_b209_monster_scanner_descr">
+		<text>Комплекс из сканера аномальной активности, датчика присутствия мутантов (ограниченного радиуса действия) и блока записи. Прибор снабжён автоматическим выключателем, который срабатывает после накопления определённого количества данных.</text>
+	</string>
+	<string id="jup_b47_jupiter_products_info">
+		<text>管理文書</text>
+	</string>
+	<string id="jup_b47_jupiter_products_info_descr">
+		<text>Папка с документами, в которых содержится сугубо административная информация. Согласно последней, в связи с приказом из центральной лаборатории техническая документация по некоему «изделию №62» была передана в испытательный цех.</text>
+	</string>
+	<string id="jup_b47_merc_pda">
+		<text>ブラックのPDA</text>
+	</string>
+	<string id="jup_b47_merc_pda_desc">
+		<text>Среди немногочисленных сообщений одно привлекает особое внимание благодаря прозвищу отправителя - Шакал. «Мой человек в НИИ порекомендует вас главе экспедиции. Тому придётся взять твоих ребят на охрану бункера, это здорово облегчит задачу. Помни: заказчик хочет, чтобы никакой информации о работе объектов с индексом «X» в руки учёным не попало. Если просочится хоть что-то, мы за пределами Зоны не жильцы. Не подведи меня, Чёрный».</text>
+	</string>
+	<string id="jup_b9_blackbox">
+		<text>ブラックボックス</text>
+	</string>
+	<string id="jup_b9_blackbox_descr">
+		<text>«Чёрный ящик», уцелевший при падении вертолёта «Скат-1». В нём должна содержаться зашифрованная информация о последних минутах полёта.</text>
+	</string>
+	<string id="pri_a25_explosive_charge_descr">
+		<text>Пластиковая взрывчатка стандартного армейского образца. Оснащена пятисекундным таймером-замедлителем.</text>
+	</string>
+	<string id="pri_a25_explosive_name">
+		<text>Взрывчатка с таймером</text>
+	</string>
+	<string id="st_af_quest_b14_twisted">
+		<text>変質した操舵輪</text>
+	</string>
+	<string id="st_device_flash_snag">
+		<text>スナッグのPDA</text>
+	</string>
+	<string id="st_device_flash_snag_descr">
+		<text>PDAには地図が入っている。小さな駅の近くに印があり、どう見ても隠し場所だ。ほかには画質の悪いエロ写真が2枚ほどある。</text>
+	</string>
+	<string id="st_device_pda_port_bandit_leader">
+		<text>バンディットのPDA</text>
+	</string>
+	<string id="st_device_pda_port_bandit_leader_descr">
+		<text>PDAの最後のメッセージ。「あのスナッグを捕まえて、ここに引きずってこい。あいつとは話をつけなきゃならねえ。どこにいようが探し出せ。抵抗するなら痛めつけてやれ。以上。サルタン」</text>
+	</string>
+	<string id="st_device_pda_zat_b5_dealer_desc">
+		<text>モーガンの取引相手の情報と、武器の調達元だったデューティーの秘密倉庫の座標が入っている。武器は傭兵に流れていた。サルタンという人物との接触記録もある。足がつかないよう、モーガンは倉庫の場所をフリーダムに渡すことにし、グリフと呼ばれる傭兵の共犯者に任せるはずだった。倉庫が開くとデューティーに知らせるセンサーについての記述もあり、停止できるのはモーガン本人だけだという。この情報にはデューティーもフリーダムも関心を示すはずだ。</text>
+	</string>
+	<string id="st_device_pda_zat_b5_dealer_name">
+		<text>モーガンのPDA</text>
+	</string>
+	<string id="st_jup_b10_notes_01_desc">
+		<text>古い書類の裏に書かれたメモ。「ゴースト、俺の荷物を持っていく。ライフルは特に助かった。あれがないと片腕をもがれたようなもんだ。代わりにドクターからもらった医薬品一式を置いていく。俺の足取りを追っていた傭兵は罠にはめたから、薬はもう要らない…といいが。これからファングに会いに行く。デコーダーを組み上げたそうだ。間に合うなら、いつもの場所で会おう。ストレロク」</text>
+	</string>
+	<string id="st_jup_b10_notes_01_name">
+		<text>ゴースト宛てのメモ</text>
+	</string>
+	<string id="st_jup_b10_notes_02_desc">
+		<text>方眼紙に書かれたメモ。「ストレロク、念のため2台目のデコーダーはプリピャチの俺たちの隠し場所に置いてきた。これからゴーストとアグロプロムに向かう。余分な装備はここに置いていくから、何かあれば全部持っていってくれ。幸運を！ ファング」</text>
+	</string>
+	<string id="st_jup_b10_notes_02_name">
+		<text>ストレロク宛てのメモ</text>
+	</string>
+	<string id="st_jup_b10_notes_03_desc">
+		<text>古い書類の裏に書かれたメモ。「ファング、もう待てない。奴らが群れになって追ってきてる。石棺へは一人で行く。幸運のお守り代わりの銃は置いていく。弾がまるで手に入らない。俺が戻らなかったらゴーストに渡して、大事にしろと伝えてくれ。いい銃なんだ。じゃあな！ ストレロク」</text>
+	</string>
+	<string id="st_jup_b10_notes_03_name">
+		<text>ファング宛てのメモ</text>
+	</string>
+	<string id="st_jup_b10_ufo_memory_2_desc">
+		<text>無人偵察機から回収したメモリーモジュール。ノビコフがロックを解除したことで、偵察機が収集した情報にアクセスできるようになった。3基の無線ビーコンの方位も含まれている。</text>
+	</string>
+	<string id="st_jup_b10_ufo_memory_2_name">
+		<text>メモリーモジュール（ロック解除済み）</text>
+	</string>
+	<string id="st_jup_b10_ufo_memory_desc">
+		<text>無人偵察機から回収したメモリーモジュール。機体の墜落後も機能しているが、ロックがかかっている。</text>
+	</string>
+	<string id="st_jup_b10_ufo_memory_name">
+		<text>メモリーモジュール（ロック中）</text>
+	</string>
+	<string id="st_jup_b205_sokolov_note_desc">
+		<text>古い警備シフト表。下部に「1421」の4桁が見える。古い書き込みに重ねて、マーカーでこう書かれている。「V. I. ソコロフ中尉。ヘリコプターの墜落を受け、退避地点B205へ移動。2日経過しても退避は実施されず、同地点での待機継続は危険と判断した。退避地点を離れ、調査隊の移動ラボへ向かう。ラボは退避地点の北東に位置する」</text>
+	</string>
+	<string id="st_jup_b205_sokolov_note_name">
+		<text>ソコロフのメモ</text>
+	</string>
+	<string id="st_jup_b206_plant_desc">
+		<text>アノマリーで変質した林に生えていた植物。立ち入ると木々はかなり攻撃的に反応したが、この植物自体には今のところ危険な性質は見られない。</text>
+	</string>
+	<string id="st_jup_b206_plant_name">
+		<text>アノマリー植物</text>
+	</string>
+	<string id="st_jup_b207_merc_pda_with_contract_desc">
+		<text>PDAが最後に受信したのはモーガンからのメッセージ。要するに、デグチャレフというストーカーの殺害依頼だ。写真が数枚添付され、末尾には関連情報をすべて消去するよう指示がある。</text>
+	</string>
+	<string id="st_jup_b207_merc_pda_with_contract_name">
+		<text>傭兵のPDA</text>
+	</string>
+	<string id="st_jup_b32_scanner_device_desc">
+		<text>アーティファクト検出器、バッテリー、強力な送信機を一つの筐体に収めている。アノマリーを走査し、発生したアーティファクトの数と種類を調べるための装置。取得した情報はすべて科学者の移動ラボに自動送信される仕組みだ。</text>
+	</string>
+	<string id="st_jup_b32_scanner_device_name">
+		<text>アノマリー活動スキャナー</text>
+	</string>
+	<string id="st_jup_b46_duty_founder_pda_desc">
+		<text>PDAの最後の記録は音声だ。\n「どっちへ行っても、同じ場所に戻っちまう。この忌々しい霧…いつまでたっても慣れない…チェプルノイは消えたきりだ。変だな。出口を見つけたのか？\n6日目、水はもうない…大佐はおかしくなった。二人を撃ち殺して、自分の額にも一発…残ったのは俺だけだ。このクソったれなアノマリーに、一人きり…俺もどうして司令部との通信を切ったんだ！迎えに来てもらえたのかもな。退役して、別荘で釣りでもしていれば、デューティーなんか存在しなかった…どう転んだか、ちょっと気になるな！だが、もうどうでもいい。タチェンコ大尉はとうの昔に死んだ…デューティーのタチェンコ将軍も、もうすぐ逝く。まったく、天のツンドラへ…獲物がいくらでもいるところへな…因果応報ってやつだ」\n銃声がして、録音が途切れる。</text>
+	</string>
+	<string id="st_jup_b46_duty_founder_pda_name">
+		<text>タチェンコ将軍のPDA</text>
+	</string>
+	<string id="st_lx8_service_instruction_descr">
+		<text>「製品62号」の使用方法を記した説明書。狙いをつける際に偏差射撃や風の補正は不要と強調している。有効射程内ではこうした要素を無視できるためだ。\nこの書類を部外者の手に渡してはならない。SBUの分析官が間違いなく関心を持つ。</text>
+	</string>
+	<string id="st_lx8_service_instruction_name">
+		<text>「製品62号」の取扱説明書</text>
+	</string>
+	<string id="st_pri_a19_american_experiment_info_descr">
+		<text>地球の反対側の標的にプサイ場を向ける実験について、詳細がノートに記されている。カリブ海の船上にいた科学者たちは信号を受信したが、波形に乱れがあった。まるで何者かが手を加えたかのように、変調が不可解な形でゆがんでいた。検討中の仮説の一つは、ヌースフィア理論が正しく、その影響でゆがみが生じたとするものだ。\nこの書類を部外者の手に渡してはならない。SBUの分析官が間違いなく関心を持つ。</text>
+	</string>
+	<string id="st_pri_a19_american_experiment_info_name">
+		<text>実験記録のノート</text>
+	</string>
+	<string id="st_pri_a19_lab_x10_info_descr">
+		<text>アンテナの技術仕様と予測値との差について記した文書。裏面の記載から、ラボX10で作成された書類だと分かる。\nこの書類を部外者の手に渡してはならない。SBUの分析官が間違いなく関心を持つ。</text>
+	</string>
+	<string id="st_pri_a19_lab_x10_info_name">
+		<text>エミッター「レインボー」の主要仕様</text>
+	</string>
+	<string id="st_pri_a19_lab_x16_info_descr">
+		<text>研究の副次的な成果として、生物が指向性のあるプサイ放射を発生させる能力を持つと判明したことが記されている。ラボX16では研究の過程で生体放射装置、事実上の巨大な脳が培養された。\nこの書類を部外者の手に渡してはならない。SBUの分析官が間違いなく関心を持つ。</text>
+	</string>
+	<string id="st_pri_a19_lab_x16_info_name">
+		<text>研究文書</text>
+	</string>
+	<string id="st_pri_a19_lab_x18_info_descr">
+		<text>ラボX18から送られてきた生体試料の研究報告。試料は強さの異なる情報場にさらされた。報告書は、この照射が引き起こした生物の変異を詳しく記している。\nこの書類を部外者の手に渡してはならない。SBUの分析官が間違いなく関心を持つ。</text>
+	</string>
+	<string id="st_pri_a19_lab_x18_info_name">
+		<text>試料の研究報告書</text>
+	</string>
+	<string id="st_pri_a19_lab_x7_info_descr">
+		<text>研究班の異動と、研究資料一式のラボX7への移管を記した文書。新しい研究所ではヌースフィアの影響を調べる。研究班の構成員はN. A. レベデフ、E. F. カランチャ、V. I. ススロフ。\nこの書類を部外者の手に渡してはならない。SBUの分析官が間違いなく関心を持つ。</text>
+	</string>
+	<string id="st_pri_a19_lab_x7_info_name">
+		<text>異動命令書</text>
+	</string>
+	<string id="st_pri_b306_envoy_pda_desc">
+		<text>PDAの最後の記録。「設備のある6階で非常用発電機を見つけた。どうにか動きそうなところまで直すのに2時間もかかった。試しに動かしたいが、セルビンから、本人が人を連れてくるまでは何もするなと言われている」</text>
+	</string>
+	<string id="st_pri_b306_envoy_pda_name">
+		<text>バルチュクのPDA</text>
+	</string>
+	<string id="st_pri_b35_lab_x8_key_desc">
+		<text>赤い磁気式キーカード。片面に「X8」と記されている。</text>
+	</string>
+	<string id="st_pri_b35_lab_x8_key_name">
+		<text>赤いキーカード「X8」</text>
+	</string>
+	<string id="st_pri_b36_monolith_hiding_place_pda_desc">
+		<text>PDAには意味不明な記録が多いが、目を引く一文がある。「モノリスは耳を傾ける者に語りかけた。余った装備を集め、異教徒の目に触れぬ場所に納め、そこにその印を付けよ、と。苦難の時が訪れれば、偉大なるモノリスの声を聞く者はその知恵にあずかるであろう…私はモノリスの意志を兄弟たちに伝え、物資を納める場所を示した…」</text>
+	</string>
+	<string id="st_pri_b36_monolith_hiding_place_pda_name">
+		<text>モノリス兵のPDA</text>
+	</string>
+	<string id="st_toolkit_1_desc">
+		<text>「少年技師」の工具セット。細かい作業には向かないが、工具がまるで足りないゾーンでは、倹約家の技術者の役に立つかもしれない。</text>
+	</string>
+	<string id="st_toolkit_1_name">
+		<text>粗作業用工具</text>
+	</string>
+	<string id="st_toolkit_2_desc">
+		<text>なかなか上等な工具セット。熟練の職人が自分の使いやすいものを選び抜いたらしい。年月を経ても、どの工具も状態はよい。</text>
+	</string>
+	<string id="st_toolkit_2_name">
+		<text>精密作業用工具</text>
+	</string>
+	<string id="st_toolkit_3_desc">
+		<text>装備の微調整に使うプロ向けの工具セット。箱の表示によると東ドイツ製。ほとんどの調整・校正作業に必要な道具がそろっている。</text>
+	</string>
+	<string id="st_toolkit_3_name">
+		<text>校正用工具</text>
+	</string>
+	<string id="st_zat_a23_access_card">
+		<text>古い磁気式キーカード</text>
+	</string>
+	<string id="st_zat_a23_access_card_descr">
+		<text>カルダンが持っていた磁気式キーカード。「製品62号」の試験が行われた作業場に入るために使われていた。</text>
+	</string>
+	<string id="st_zat_a23_gauss_rifle_docs">
+		<text>「製品62号」の技術文書</text>
+	</string>
+	<string id="st_zat_a23_gauss_rifle_docs_descr">
+		<text>電磁式装置の動作原理と主要仕様を記した文書。\nメモが挟まっている。「文書は中央研究所（X8）に返却すること。私は手が離せないから、自分で届けてくれ。ユビレイヌイ生活サービス会館では磁気カードを使い、エレベーターで地下2階まで降りる。その先は自分で何とかしてくれ。アクセスカードを同封する。\nN. レベデフ」\nこの書類を部外者の手に渡してはならない。SBUの分析官が間違いなく関心を持つ。</text>
+	</string>
+	<string id="st_zat_a23_labx8_key_name">
+		<text>黄色いキーカード「X8」</text>
+	</string>
+	<string id="st_zat_b12_documents_1">
+		<text>第562号命令</text>
+	</string>
+	<string id="st_zat_b12_documents_2">
+		<text>第423号内部指令</text>
+	</string>
+	<string id="st_zat_b12_key_1">
+		<text>鍵「A」</text>
+	</string>
+	<string id="st_zat_b12_key_1_descr">
+		<text>「A」の印が付いた、ごく普通の鍵。</text>
+	</string>
+	<string id="st_zat_b12_key_2">
+		<text>鍵「Б」</text>
+	</string>
+	<string id="st_zat_b12_key_2_descr">
+		<text>「Б」の印が付いた、ごく普通の鍵。</text>
+	</string>
+	<string id="st_zat_b20_noah_pda_desc">
+		<text>音声記録の一つでは、声がひときわ興奮している。「ああ、そこにいやがったか、クソミュータントども！上に登ったくらいでノアが手を出せなくなると思ったか？へへっ！北の農場の近くに俺専用の通り道があるって、知らねえようだな…これでおしまいだ、クソども！」</text>
+	</string>
+	<string id="st_zat_b20_noah_pda_name">
+		<text>ノアのPDA</text>
+	</string>
+	<string id="st_zat_b40_notebook_desc">
+		<text>ノートパソコンの受信箱には迷惑メールが山ほどあるが、重要の印が付いたものは一通だけだ。\n「廃棄物処理施設に拠点を設けろ。今回の件に関わる者は全員、そちらに向かう。ブラックは待つな。部下を連れてジュピター・プラントで別の任務にあたる。軍はゾーン上空の飛行を見合わせた。連中に邪魔されることはない。ストーカーがプリピャチへの道を見つけたらガイドを送り、現地で依頼人の部下を待つ。研究所の場所はそいつらが教えてくれる。\nジャッカル」</text>
+	</string>
+	<string id="st_zat_b40_notebook_name">
+		<text>傭兵のノートパソコン</text>
+	</string>
+	<string id="st_zat_b40_pda_1_desc">
+		<text>最後の受信メッセージ。\n「今はどこかの古い作業場のそばで足止めを食ってる。そっちへの道を調べさせるため、先に二人送った。依頼人の使いが現れるまではここで待つ。こっちの方が明らかに空気がいい。\nクリーバー」</text>
+	</string>
+	<string id="st_zat_b40_pda_1_name">
+		<text>傭兵フックのPDA</text>
+	</string>
+	<string id="st_zat_b40_pda_2_name">
+		<text>傭兵リッジのPDA</text>
+	</string>
+	<string id="st_zat_b57_gas_desc">
+		<text>神経をまひさせる危険な化学物質を入れたボンベ。</text>
+	</string>
+	<string id="st_zat_b57_gas_name">
+		<text>「ペリンB3」のガスボンベ</text>
+	</string>
+	<string id="zat_b33_safe_container_desc">
+		<text>Ящик заперт, в него вмонтирован весьма хитрый замок. Судя по весу и грохоту при встряхивании, внутри что-то есть.</text>
+	</string>
+	<string id="zat_b33_safe_container_name">
+		<text>Стальной ящик</text>
+	</string>
+	<string id="zat_b39_joker_pda_description">
+		<text>Запись в КПК: «Теперь я уверен, что артефакт не внизу! Он должен быть на самом дереве! Кажется, на него можно забраться с холма. Теперь главное, чтобы там не было монстров. Эх, жаль, после ссоры с Карданом и Баржой пришлось переться сюда одному.... Зато как притащу я артефакт, до них дойдёт, кого надо было слушать!»</text>
+	</string>
+	<string id="zat_b39_joker_pda_name">
+		<text>КПК Шутника</text>
+	</string>
+	<string id="zat_b44_barge_pda_desc">
+		<text>В последней записи на КПК чувствуется обида: «Кардан - алкаш старый! Как набухается, зад от стула оторвать не может - ну да, как же: «Тут надо получше осмотреться»... придурок! Ещё и на нас с Шутником наехал - молодые мы, типа, слишком, ни черта не сечём... х-хе!.. А Шутник тоже хорош: обиделся, схватил рюкзак и - фьють! - с концами. Пока я Кардана успокаивал, свалил в неизвестном направлении. А мне что теперь, со старым идиотом бухать? И водка эта - дерьмо, пфу... А так классно всё начиналось!»</text>
+	</string>
+	<string id="zat_b44_barge_pda_name">
+		<text>КПК Баржи</text>
+	</string>
+	<string id="zat_b22_medic_pda_desc">
+		<text>Запись №12. Исследования скоро закончатся... В лагере уже начинают что-то подозревать. Глухарь договорился с Данилой идти на кровососов... Интересно, когда они догадаются?.. Нужно отсортировать банки с кровью: узнать, которые из них заражены, и спрятать оставшиеся... Кто-то идёт!..
+Запись №13... возможно, последняя. Всё наперекос! Сначала этот любопытный идиот-охотник, а теперь и Глухарь. Наивно рассчитывать, что всё сойдёт мне с рук. За мной придут. Впрочем... какая, в сущности, разница? Гемоглобинозависимость скоро съест меня. Лучше пусть застрелят - это лучше, чем умирать от болезни...</text>
+	</string>
+	<string id="zat_b22_medic_pda">
+		<text>トレマーのPDA</text>
+	</string>
+	<string id="st_zat_b12_documents_1_descr">
+		<text>極秘。第1施設防衛参謀長R. Yu. ディデンコによる第562号命令。\n第423化学防護部隊はB103区画からA19区画に移動し、実戦に極めて近い条件下で化学混合物「ペリンB3」の野外試験を実施せよ。試験責任者は部隊長P. P. スラヴィン大佐。輸送と警備の責任者は副部隊長K. S. ヴァロフ中佐。</text>
+	</string>
+	<string id="st_zat_b12_documents_2_descr">
+		<text>極秘。P. P. スラヴィン大佐による指令。\n本指令に従い、第423化学防護部隊の要員に以下の事項を周知すること。\n1. 化学混合物「ペリンB3」の容器の鍵は、P. P. スラヴィン大佐（鍵A）とK. S. ヴァロフ中佐（鍵Б）が管理する。\n2. 車列は先頭から、副部隊長車、護衛車8号、装甲兵員輸送車1号、輸送車1号、装甲兵員輸送車3号、護衛車2号、部隊長P. P. スラヴィンの車両の順とする。\n指令の写しはK. S. ヴァロフ中佐とR. B. ナザレンコ上級中尉に渡すこと。</text>
+	</string>
+	<string id="st_zat_a23_labx8_key_descr">
+		<text>黄色い磁気式キーカード。片面に「X8」と記されている。\n秘密研究所に入れるカードのため、部外者の手に渡してはならない。</text>
+	</string>
+	<string id="st_jup_b202_bandit_pda">
+		<text>サルタンの使いのPDA</text>
+	</string>
+	<string id="st_jup_b202_bandit_pda_descr">
+		<text>PDAが最後に送ったのは音声メッセージだ。「サルタン、あの腐れ野郎を捕まえたぜ！たっぷり痛い目に遭わせてやった！仲間に偽物をつかませるとどうなるか、あのクソ野郎も当分忘れねえだろうよ！」</text>
+	</string>
+	<string id="st_af_quest_b14_twisted_descr">
+		<text>もとはしゅんせつ船の操舵輪だったものが、半ばアーティファクトに変わっている。珍しい品だが、強く光って弱い放射を出す以外に目立った特徴はない。</text>
+	</string>
+	<string id="st_zat_b40_pda_2_desc">
+		<text>受信メッセージ。\n「武器の話はついた。あの欲深い野郎が、自分の派閥の物資を俺たちに売るそうだ。値段はまあ安いが、ジュピター・プラントまで出向く必要がある。\nグリフ」</text>
+	</string>
+</string_table>

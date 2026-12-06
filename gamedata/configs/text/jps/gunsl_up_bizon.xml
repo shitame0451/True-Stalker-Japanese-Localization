@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_bizon_up_mag_shnek_name">
+		<text>耐摩耗ヘリカル機構</text>
+	</string>
+	<string id="gunsl_bizon_up_mag_shnek_descr">
+		<text>ヘリカル給弾機構を分解し、耐摩耗性の高い部品に換える。作動の信頼性が大幅に上がり、不発も減る。</text>
+	</string>
+	<string id="gunsl_bizon_up_mag_lock_name">
+		<text>給弾機構の改良</text>
+	</string>
+	<string id="gunsl_bizon_up_mag_lock_descr">
+		<text>給弾機構を改良し、弾が送られなかったり、送り込みの途中で斜めに詰まったりする不具合を減らす。</text>
+	</string>
+	<string id="gunsl_bizon_up_pokritie_reliability_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_bizon_up_pokritie_reliability_descr">
+		<text>標準部品を高強度合金製に換え、銃の耐摩耗性を高めて寿命を延ばす。</text>
+	</string>
+	<string id="gunsl_bizon_up_rail_name">
+		<text>マウントレール</text>
+	</string>
+	<string id="gunsl_bizon_up_rail_descr">
+		<text>ハンドガードにレールを取り付け、各種タクティカル装備を装着できるようにする。</text>
+	</string>
+	<string id="gunsl_bizon_up_light_tsevie_name">
+		<text>軽量ハンドガード</text>
+	</string>
+	<string id="gunsl_bizon_up_light_tsevie_descr">
+		<text>標準のハンドガードを軽量品に換え、銃を少し軽くする。</text>
+	</string>
+	<string id="gunsl_bizon_up_laser_name">
+		<text>レーザー照準器</text>
+	</string>
+	<string id="gunsl_bizon_up_laser_descr">
+		<text>狙った着弾点を光で示すため、素早く照準を合わせやすい。相手をひるませる効果もある。タクティカルライトと併用できる。</text>
+	</string>
+	<string id="gunsl_bizon_up_flash_name">
+		<text>タクティカルライト</text>
+	</string>
+	<string id="gunsl_bizon_up_flash_descr">
+		<text>遠くまで狭い範囲を照らすライト。夜間の探索や暗い屋内の捜索・掃討に欠かせない。レーザー照準器と併用できる。</text>
+	</string>
+	<string id="gunsl_bizon_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_bizon_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_bizon_up_handle_name">
+		<text>人間工学に基づくグリップ</text>
+	</string>
+	<string id="gunsl_bizon_up_handle_descr">
+		<text>射手の手の形に合わせて特注したグリップ。右手で握りやすくなる。</text>
+	</string>
+	<string id="gunsl_bizon_up_nakladka_name">
+		<text>バットプレートパッド</text>
+	</string>
+	<string id="gunsl_bizon_up_nakladka_descr">
+		<text>射手が感じる発射時の反動を和らげる。</text>
+	</string>
+	<string id="gunsl_bizon_up_barrel_bullet_speed_name">
+		<text>ライフリングピッチの変更</text>
+	</string>
+	<string id="gunsl_bizon_up_barrel_bullet_speed_descr">
+		<text>弾の初速が上がり、想定した弾道からそれにくく、目標への到達も早くなる。長距離射撃に有効。</text>
+	</string>
+	<string id="gunsl_bizon_up_barrel_dispersion_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_bizon_up_barrel_dispersion_descr">
+		<text>弾のばらつきを抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_bizon_up_barrel_9x19_name">
+		<text>口径変更</text>
+	</string>
+	<string id="gunsl_bizon_up_barrel_9x19_descr">
+		<text>より強力な9x19mm弾に対応させるための大がかりな改造。使用するのはBizonのあまり出回っていない別仕様向けに工場で製造された、新品の純正部品のみだ（どんな経路でゾーンに入ってくるのかは気にしないこと）。仕上がりはメーカーの基準に完全に準拠しており、手製の改造にありがちな欠点もない。9x19mm弾は全長が長いため、改造後の装弾数は53発になる。</text>
+	</string>
+	<string id="gunsl_bizon_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_bizon_up_usm_rpm_descr">
+		<text>撃発機構に手を加えて連射速度を上げるが、信頼性はやや下がる。</text>
+	</string>
+	<string id="gunsl_bizon_up_usm_recoil_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_bizon_up_usm_recoil_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_bizon_up_shell_ejector_name">
+		<text>改良型エキストラクター</text>
+	</string>
+	<string id="gunsl_bizon_up_shell_ejector_descr">
+		<text>排きょう機構に手を加え、発射済みの薬きょうが引っ掛かる不具合を減らす。</text>
+	</string>
+	<string id="gunsl_bizon_up_zatvor_balancer_name">
+		<text>ボルトのバランス調整</text>
+	</string>
+	<string id="gunsl_bizon_up_zatvor_balancer_descr">
+		<text>ボルト周りの部品のバランスを調整し、発射時に銃身が照準線からずれるのを抑える。</text>
+	</string>
+	<string id="gunsl_bizon_up_zatvor_prujina_name">
+		<text>ばねの交換</text>
+	</string>
+	<string id="gunsl_bizon_up_zatvor_prujina_descr">
+		<text>ボルト周りの部品がより速く元の位置に戻るようになり、連射速度がいくらか上がる。</text>
+	</string>
+	<string id="gunsl_bizon_up_light_details_name">
+		<text>軽合金製部品</text>
+	</string>
+	<string id="gunsl_bizon_up_light_details_descr">
+		<text>標準部品を軽合金製に換え、銃を大幅に軽量化する。</text>
+	</string>
+</string_table>

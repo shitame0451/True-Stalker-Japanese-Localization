@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_colt1911_up_patronnik_accuracy_name">
+		<text>薬室の精密調整</text>
+	</string>
+	<string id="gunsl_colt1911_up_patronnik_accuracy_descr">
+		<text>がたつきをなくして気密性を高め、命中精度を向上させる。</text>
+	</string>
+	<string id="gunsl_colt1911_up_barrel_sil_name">
+		<text>消音器用ねじ付き銃身</text>
+	</string>
+	<string id="gunsl_colt1911_up_barrel_sil_descr">
+		<text>消音器を取り付けられるよう、ねじ付きの延長銃身に交換する。</text>
+	</string>
+	<string id="gunsl_colt1911_up_shell_ejector_name">
+		<text>エキストラクターの改良</text>
+	</string>
+	<string id="gunsl_colt1911_up_shell_ejector_descr">
+		<text>発射後に排出される薬きょうが引っ掛かる不具合を減らす。</text>
+	</string>
+	<string id="gunsl_colt1911_up_titan_details_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_colt1911_up_titan_details_descr">
+		<text>融点の高い新型合金を使った部品は強度が高く、銃の摩耗を抑えて信頼性を高める。</text>
+	</string>
+	<string id="gunsl_colt1911_up_light_details_name">
+		<text>軽量部品</text>
+	</string>
+	<string id="gunsl_colt1911_up_light_details_descr">
+		<text>標準部品を新しい合金を使った軽量品に換え、銃を軽くする。</text>
+	</string>
+	<string id="gunsl_colt1911_up_usm_accuracy_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_colt1911_up_usm_accuracy_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_colt1911_up_light_mag_handle_name">
+		<text>軽量グリップ</text>
+	</string>
+	<string id="gunsl_colt1911_up_light_mag_handle_descr">
+		<text>銃をいくらか軽くする。</text>
+	</string>
+	<string id="gunsl_colt1911_up_big_mag_name">
+		<text>大容量マガジン</text>
+	</string>
+	<string id="gunsl_colt1911_up_big_mag_descr">
+		<text>標準マガジンを、内部構造の効率化によって装弾数をわずかに増やした新型に換える。</text>
+	</string>
+	<string id="gunsl_colt1911_up_zatvor_reliability_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_colt1911_up_zatvor_reliability_descr">
+		<text>銃の部品に保護コーティングを施し、寿命を延ばす。</text>
+	</string>
+	<string id="gunsl_colt1911_up_zatvor_rpm_name">
+		<text>高速復座機構</text>
+	</string>
+	<string id="gunsl_colt1911_up_zatvor_rpm_descr">
+		<text>連射速度が上がるが、そのぶん銃の摩耗もやや早まる。</text>
+	</string>
+	<string id="gunsl_colt1911_up_recoil_compensation_system_name">
+		<text>反動軽減機構</text>
+	</string>
+	<string id="gunsl_colt1911_up_recoil_compensation_system_descr">
+		<text>スイス製の複雑な機構を銃の内部に組み込む。ボルトと逆方向に動き、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="gunsl_colt1911_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_colt1911_up_usm_rpm_descr">
+		<text>撃発機構を再調整し、一部の部品にも手を加えて連射速度を上げる。そのぶん、銃の摩耗はやや早まる。</text>
+	</string>
+	<string id="gunsl_colt1911_up_usm_recoil_name">
+		<text>トリガー荷重の軽減</text>
+	</string>
+	<string id="gunsl_colt1911_up_usm_recoil_descr">
+		<text>反動を抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_colt1911_up_barrel_speed_name">
+		<text>ライフリングピッチを変更した銃身</text>
+	</string>
+	<string id="gunsl_colt1911_up_barrel_speed_descr">
+		<text>銃腔のライフリングピッチを変え、弾の初速を上げて着弾のばらつきを抑える。</text>
+	</string>
+	<string id="gunsl_colt1911_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_colt1911_up_barrel_accuracy_descr">
+		<text>弾のばらつきを抑え、集弾性と命中精度を高める。</text>
+	</string>
+	<string id="gunsl_colt1911_up_bullet_hit_power_name">
+		<text>弾道不安定化機構</text>
+	</string>
+	<string id="gunsl_colt1911_up_bullet_hit_power_descr">
+		<text>弾が相手の体に不規則な角度で入り、傷口が大きく乱れる仕掛け。命中精度と集弾性はやや落ちるが、それを補って余りある損傷を与える。</text>
+	</string>
+	<string id="gunsl_colt1911_up_zatvor_recoil_name">
+		<text>ボルトのバランス調整</text>
+	</string>
+	<string id="gunsl_colt1911_up_zatvor_recoil_descr">
+		<text>ボルト周りの部品のバランスを調整し、発射時に銃身が照準線からずれるのを抑える。射手が感じる反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_colt1911_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_colt1911_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+</string_table>

@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="pda_btn_encyclopedia">
+		<text>資料集</text>
+	</string>
+
+	<string id="pda_btn_encyclopedia_hint">
+		<text>読む</text>
+	</string>
+
+	<string id="pda_new_article">
+		<text>新しいメモ</text>
+	</string>
+
+	<string id="pda_new_info">
+		<text>情報</text>
+	</string>
+
+	<string id="pda_new_note">
+		<text>新しい記事</text>
+	</string>
+
+	<string id="pda_chapter">
+		<text>カテゴリ</text>
+	</string>
+
+	<string id="encyclopedia_locations">
+		<text>地点</text>
+	</string>
+
+	<string id="encyclopedia_weapons">
+		<text>武器</text>
+	</string>
+
+	<string id="encyclopedia_characters">
+		<text>人物</text>
+	</string>
+
+	<string id="encyclopedia_mutants">
+		<text>ミュータント図鑑</text>
+	</string>
+
+	<string id="notes_tasks">
+		<text>タスク関連</text>
+	</string>
+
+	<string id="notes_records">
+		<text>記録</text>
+	</string>
+
+	<string id="encyclopedia_password">
+		<text>暗証番号・パスワード</text>
+	</string>
+
+	<string id="encyclopedia_letter">
+		<text>記録</text>
+	</string>
+
+	<string id="encyclopedia_map">
+		<text>印の付いた地図</text>
+	</string>
+
+	<string id="encyclopedia_record">
+		<text>録音</text>
+	</string>
+
+	<string id="encyclopedia_other">
+		<text>その他</text>
+	</string>
+
+	<string id="encyclopedia_weapon_cold">
+		<text>近接武器</text>
+	</string>
+
+	<string id="encyclopedia_weapon_pistol">
+		<text>ピストル</text>
+	</string>
+
+	<string id="encyclopedia_weapon_submachine">
+		<text>サブマシンガン</text>
+	</string>
+
+	<string id="encyclopedia_weapon_shotgun">
+		<text>ショットガン</text>
+	</string>
+
+	<string id="encyclopedia_weapon_assault">
+		<text>アサルトライフル</text>
+	</string>
+
+	<string id="encyclopedia_weapon_sniper">
+		<text>スナイパーライフル</text>
+	</string>
+
+	<string id="encyclopedia_weapon_heavy">
+		<text>重火器</text>
+	</string>
+
+	<string id="encyclopedia_weapon_grenade">
+		<text>グレネード</text>
+	</string>
+
+	<string id="pda_btn_encyclopedia_title">
+		<text>資料集</text>
+	</string>
+
+</string_table>

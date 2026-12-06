@@ -1,0 +1,459 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gar_mishgan_corpse">
+		<text>嫌な出会い</text>
+	</string>
+	<string id="gar_mishgan_corpse_start_name">
+		<text>ミシュガンの行方を突き止める</text>
+	</string>
+	<string id="gar_mishgan_corpse_start_text">
+		<text>くそっ…思い切り頭を殴りやがって。あの馬鹿、一人で車両墓場へ仲間を助けに行く気らしい…とんでもないことをしでかす前に、様子を見に行こう。</text>
+	</string>
+	<string id="gar_find_local_trader">
+		<text>ガーベジのトレーダー</text>
+	</string>
+	<string id="gar_find_local_trader_start_name">
+		<text>ストーカーの拠点で仕事を探す</text>
+	</string>
+	<string id="gar_find_local_trader_text_good">
+		<text>ミシュガンの話じゃ、いちばん近いストーカーの野営地は格納庫にある。顔を出して、地元のトレーダーに仕事がないか聞いてみよう。</text>
+	</string>
+	<string id="gar_find_local_trader_text_bad">
+		<text>さて、これからどうするか。いちばん近くのストーカーの野営地を探して、トレーダーに仕事をもらえないか聞いてみるか。</text>
+	</string>
+	<string id="gar_wait_trader_name">
+		<text>クラッチの手が空くまで待つ</text>
+	</string>
+	<string id="gar_wait_trader_text">
+		<text>トレーダーは用事で手が離せないから、少し待ってくれとシューターに言われた。その辺をぶらついてるうちに、誰かから仕事をもらえるかもしれない。</text>
+	</string>
+	<string id="gar_speak_trader_name">
+		<text>クラッチと話す</text>
+	</string>
+	<string id="gar_speak_trader_text">
+		<text>辺りをひと回りしてきたし、そろそろトレーダーの手も空いた頃だろう。</text>
+	</string>
+	<string id="gar_mishgan_attack_bandits">
+		<text>捕らわれた仲間</text>
+	</string>
+	<string id="gar_mishgan_distract_bandits_start_name">
+		<text>バンディットの注意をそらす</text>
+	</string>
+	<string id="gar_mishgan_distract_bandits_start_text">
+		<text>ミシュガンが背後に回る間、どうにかバンディットの注意をそらさないと。</text>
+	</string>
+	<string id="gar_mishgan_kill_bandits_name">
+		<text>残りのバンディットを倒す</text>
+	</string>
+	<string id="gar_mishgan_kill_bandits_text">
+		<text>まだ数人残ってる。捕まった仲間の見張りだろう。</text>
+	</string>
+	<string id="gar_mishgan_task_final_speak_name">
+		<text>ミシュガンと話す</text>
+	</string>
+	<string id="gar_mishgan_task_final_speak_text">
+		<text>激しい戦いだった。ミシュガンと話そう。</text>
+	</string>
+	<string id="gar_mishgan_defence_kladbishe_name">
+		<text>バンディットの増援を撃退するか逃げる</text>
+	</string>
+	<string id="gar_mishgan_defence_kladbishe_text">
+		<text>くそっ、バンディットの増援が来る！どうにかしないと。</text>
+	</string>
+	<string id="gar_inspect_level">
+		<text>周辺を調べる</text>
+	</string>
+	<string id="gar_inspect_level_text">
+		<text>トレーダーの手が空くまで、辺りを歩いてみよう。面白いものが見つかるかもしれない。</text>
+	</string>
+	<string id="gar_inspect_level_forest_name">
+		<text>森</text>
+	</string>
+	<string id="gar_inspect_level_forest_text">
+		<text>トレーダーの手が空くまで、少しぶらついてみよう。何か面白いものが見つかるかもしれない。手始めにガーベジの外れにある小さな森に寄るか。</text>
+	</string>
+	<string id="gar_inspect_level_baraholka_name">
+		<text>フリーマーケット</text>
+	</string>
+	<string id="gar_inspect_level_baraholka_text">
+		<text>トレーダーの手が空くまで、少しぶらついてみよう。面白いもんや使えそうなもんが見つかるかもしれない。地図じゃ格納庫の近くに廃墟がある。見に行くか。</text>
+	</string>
+	<string id="gar_inspect_level_dolg_zastava_name">
+		<text>デューティーの前哨基地</text>
+	</string>
+	<string id="gar_inspect_level_dolg_zastava_text">
+		<text>トレーダーの手が空くまで、その辺を歩いてみよう。何か面白いものが見つかるかもしれない。ガーベジの北にデューティーの検問所があるそうだ。まだあの連中に会ったことはないし、顔を出して、できれば仕事ももらいたい。</text>
+	</string>
+	<string id="spend_desertir">
+		<text>脱走兵</text>
+	</string>
+	<string id="spend_desertir_start_name">
+		<text>脱走兵をユロクのところまで案内する</text>
+	</string>
+	<string id="spend_desertir_start_text">
+		<text>ユロクに仕事を回すことにした。あの兵隊は、報酬は弾むって言ってたな。</text>
+	</string>
+	<string id="dyatlov_zastava_secret">
+		<text>ジャトロフの前哨基地の謎</text>
+	</string>
+	<string id="gar_dyatlov_zastava_start_name">
+		<text>前哨基地の指揮官と話す</text>
+	</string>
+	<string id="gar_dyatlov_zastava_start_text">
+		<text>デューティーの前哨基地で妙なことが起きてると、指揮官から聞いた。時間ができたら来てくれってさ。</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_name">
+		<text>深夜0時を過ぎたら前哨基地を見張る</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_text">
+		<text>デューティーの前哨基地で、どうにも気味の悪いことが起きてるらしい。何が起きてるのか確かめよう。</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_speak_leader_name">
+		<text>指揮官と話す</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_speak_leader_text">
+		<text>なんだ今のは！ぞっとしたぞ。前哨基地で妙なことが起きてるのは本当だった。見たことも聞いたことも、指揮官に全部話そう。</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_speak_stalkers_name">
+		<text>夜の異変についてストーカーに聞く</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_speak_stalkers_text">
+		<text>あの異変の謎を解くなら、まずは聞き込みだ。この辺の連中が何か手掛かりを知ってるかもしれない。</text>
+	</string>
+	<string id="gar_dyatlov_zastava_find_corvalol_name">
+		<text>コルヴァロルと呼ばれるストーカーを捜す</text>
+	</string>
+	<string id="gar_dyatlov_zastava_find_corvalol_text">
+		<text>デューティーの前哨基地で何が起きてるのか、コルヴァロルなら手掛かりを知ってるかもしれない。聞き込みで会ったストーカーによると、フリーマーケットの先の空き地でアーティファクトを探してるそうだ。</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_find_unknown_soldier_name">
+		<text>正体不明のデューティー隊員を捜す</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_find_unknown_soldier_text">
+		<text>デューティーの誰かが、ストーカーに真相を探られると困るらしい。そいつが誰なのか突き止めないと。俺は指揮官の頼みで動いてる。向こうもおおっぴらには脅せないだろうから、こっちから探るしかないな。ジャトロフなら何か知ってるはずだ。</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_speak_aver_name">
+		<text>アヴェリャノフと話す</text>
+	</string>
+	<string id="gar_dyatlov_zastava_secret_speak_aver_text">
+		<text>行方不明になったデューティーの隊員を最後に見た男に話を聞こう。怪現象とのつながりはまだ分からないが、聞いてみる価値はある。</text>
+	</string>
+	<string id="gar_dolg_zastava_inspect_forest_name">
+		<text>ガルーシキンが失踪した場所へ向かう</text>
+	</string>
+	<string id="gar_dolg_zastava_inspect_forest_text">
+		<text>アヴェリャノフはやけにピリピリして、すぐにかっとなった。普段からああだとは思えない。何か隠してるな。コルヴァロルを脅したのも、ほぼ間違いなくあいつだ。ガルーシキンが失踪した森に行ってみよう。何か残ってるかもしれない。</text>
+	</string>
+	<string id="gar_dolg_zastava_scene_forest_speak_dyatlov_name">
+		<text>何が起きたか指揮官に伝える</text>
+	</string>
+	<string id="gar_dolg_zastava_scene_forest_speak_dyatlov_text">
+		<text>行方不明だったデューティー隊員は井戸の底にいた。殺したのは同じ部隊の連中だ！あいつの昇進がよほど気に入らなかったらしい。ジャトロフにすべて話そう。</text>
+	</string>
+	<string id="gar_dolg_zastava_search_aver_name">
+		<text>アヴェリャノフに追いつく</text>
+	</string>
+	<string id="gar_dolg_zastava_search_aver_text">
+		<text>アヴェリャノフは前哨基地を出たが、PDAの信号はまだガーベジで拾える。逃げた奴に追いつかないと。</text>
+	</string>
+	<string id="gar_dolg_zastava_search_in_forest_name">
+		<text>森へ向かう</text>
+	</string>
+	<string id="gar_dolg_zastava_search_in_forest_text">
+		<text>アヴェリャノフは森に入った。追いつかないと。</text>
+	</string>
+	<string id="gar_dolg_zastava_final_speak_name">
+		<text>アヴェリャノフの失踪をジャトロフに報告する</text>
+	</string>
+	<string id="gar_dolg_zastava_final_speak_text">
+		<text>どうやら報いを受けたらしい。アヴェリャノフはもういない。前哨基地の指揮官に報告しよう。</text>
+	</string>
+	<string id="gar_dolg_zastava_final_speak2_name">
+		<text>アヴェリャノフの死をジャトロフに報告する</text>
+	</string>
+	<string id="gar_dolg_zastava_final_speak2_text">
+		<text>片付いた。あとはジャトロフに報告するだけだ。</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task">
+		<text>デューティーへの協力</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_main_name">
+		<text>農場のバンディットを始末する</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_main_text">
+		<text>森の近くの農場からバンディットを排除してくれと、ジャトロフに頼まれた。引き受ければデューティーの連中にも評判も上がるだろう。</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_dyatlov_talk_name">
+		<text>ジャトロフに報告する</text>
+	</string>
+	<string id="gar_duty_bandits_kill_task_dyatlov_talk_text">
+		<text>前哨基地の指揮官に、もう部下を農場へ送っていいと伝えよう。</text>
+	</string>
+	<string id="kill_tonnel_bandits">
+		<text>ガーベジのトンネル</text>
+	</string>
+	<string id="gar_kill_tonnel_bandits_start_name">
+		<text>バンディットを始末する</text>
+	</string>
+	<string id="gar_kill_tonnel_bandits_start_text">
+		<text>ガーベジの鉄道トンネルにバンディットが居座っている。片付けないと。</text>
+	</string>
+	<string id="gar_kill_tonnel_bandits_reward_name">
+		<text>報酬を受け取りに戻る</text>
+	</string>
+	<string id="gar_kill_tonnel_bandits_reward_text">
+		<text>片付いた。報酬を取りに戻ろう。</text>
+	</string>
+	<string id="speak_gamzat">
+		<text>地元の医者</text>
+	</string>
+	<string id="gar_speak_gamzat_start_name">
+		<text>ガムザトに会う</text>
+	</string>
+	<string id="gar_speak_gamzat_start_text">
+		<text>クラッチの話じゃ、ガムザトって医者が仕事を回してくれるらしい。まずは会いに行ってみるか。病人の便器を片づける仕事なんかじゃなきゃいいけど。</text>
+	</string>
+	<string id="gar_gamzat_task_hunt">
+		<text>危険な遠出</text>
+	</string>
+	<string id="gar_medic_hunt_ready_name">
+		<text>準備ができたらガムザトに知らせる</text>
+	</string>
+	<string id="gar_medic_hunt_ready_text">
+		<text>ガムザトが手を貸してほしいそうだ。厄介で相当危ない仕事だが、その分、報酬は弾むらしい。</text>
+	</string>
+	<string id="gar_medic_hunt_go_bloodsucker_name">
+		<text>ブラッドサッカーをガムザトのところまでおびき出す</text>
+	</string>
+	<string id="gar_medic_hunt_go_bloodsucker_text">
+		<text>ガムザトが麻酔弾を当てられるように、慎重にブラッドサッカーをおびき出そう。</text>
+	</string>
+	<string id="restore_health_task">
+		<text>負傷</text>
+	</string>
+	<string id="gar_restore_health_task_start_name">
+		<text>体調を整える</text>
+	</string>
+	<string id="gar_restore_health_task_start_text">
+		<text>あんな目に遭ったんだ、少し落ち着こう。こんなとき、何をすれば気が晴れる？買い物に決まってる！ちょうど金も入ったし、トレーダーのところで新しい装備を見てみるか。</text>
+	</string>
+	<string id="go_to_darkvalley">
+		<text>ダークバレー</text>
+	</string>
+	<string id="gar_go_to_darkvalley_start_name">
+		<text>アーティファクトを取りに行く</text>
+	</string>
+	<string id="gar_go_to_darkvalley_start_text">
+		<text>この先はまだ行ったことのない土地だ！クラッチに頼まれたケースを受け取って、ついでに谷の周りを見て回ろう。何かお宝が見つかるかもしれない。</text>
+	</string>
+	<string id="gar_go_to_darkvalley_speak_bandit_leader_name">
+		<text>バンディットのリーダーからアーティファクト入りのケースを受け取る</text>
+	</string>
+	<string id="gar_go_to_darkvalley_speak_bandit_leader_text">
+		<text>クラッチに、ダークバレーまでひとっ走りしてくれと頼まれた。アーティファクト入りのケースは、バンディットの頭が持ってる。</text>
+	</string>
+	<string id="gar_go_to_darkvalley_wait_trader_name">
+		<text>クラッチが戻るのを待ってケースを渡す</text>
+	</string>
+	<string id="gar_go_to_darkvalley_wait_trader_text">
+		<text>クラッチはガーベジを離れてる。戻ったら無線で知らせるってさ。</text>
+	</string>
+	<string id="to_meet_stalker_messenger">
+		<text>連絡役</text>
+	</string>
+	<string id="gar_to_meet_stalker_messenger_start_name">
+		<text>ミィスラフに会う</text>
+	</string>
+	<string id="gar_to_meet_stalker_messenger_start_text">
+		<text>シューターが、仲間のミィスラフを訪ねろと言ってた。仕事の詳しいことは、そいつに聞けばいい。</text>
+	</string>
+	<string id="task_for_stalker_messenger">
+		<text>魅力的な提案</text>
+	</string>
+	<string id="gar_task_for_stalker_messenger_start_name">
+		<text>シューターと話す</text>
+	</string>
+	<string id="gar_task_for_stalker_messenger_start_text">
+		<text>シューターが俺に何か持ちかけたいらしい。</text>
+	</string>
+	<string id="meet_stalkers_for_agroprom_case">
+		<text>暗証番号を求めて</text>
+	</string>
+	<string id="gar_meet_stalkers_for_agroprom_case_start_name">
+		<text>ストーカーたちに会う</text>
+	</string>
+	<string id="gar_meet_stalkers_for_agroprom_case_one_text">
+		<text>ミィスラフから、ディガーを抜けた知り合い三人の手掛かりをもらった。誰かが金庫の暗証番号を知ってるかもしれない。テイルはガーベジのどこか。ミチャイはアグロプロム、バリンはコルドンだそうだ。</text>
+	</string>
+	<string id="gar_meet_stalkers_for_agroprom_case_two_text">
+		<text>ミィスラフの遺体に、ディガーを抜けた仲間三人の情報があった。ディガーの拠点はアグロプロムで、最近手に入れたケースはそこの金庫にある。三人のうち誰かが暗証番号を知ってるかもしれない。テイルはガーベジのどこか、ミチャイはアグロプロム、バリンはコルドンだ。</text>
+	</string>
+	<string id="known_stalker_messenger">
+		<text>死んだ連絡役</text>
+	</string>
+	<string id="gar_known_stalker_messenger_start_name">
+		<text>ミィスラフの遺体を調べる</text>
+	</string>
+	<string id="gar_known_stalker_messenger_start_text">
+		<text>シューターに会えと言われたミィスラフは死んでいた。仕事の手掛かりが残ってないか、遺体を調べよう。</text>
+	</string>
+	<string id="gar_start_speak_dolg">
+		<text>デューティーの前哨基地</text>
+	</string>
+	<string id="gar_start_speak_dolg_start_name">
+		<text>部隊の指揮官に会う</text>
+	</string>
+	<string id="gar_start_speak_dolg_start_text">
+		<text>デューティーの連中は面白そうだな。顔を出せば、何か新しい話が聞けるかもしれない。うまくいけば仕事にもありつけそうだ。</text>
+	</string>
+	<string id="gar_case_final_task">
+		<text>帰還</text>
+	</string>
+	<string id="gar_case_final_task_start_name">
+		<text>クラッチにケースを渡す</text>
+	</string>
+	<string id="gar_case_final_task_start_text">
+		<text>ダークバレーじゃずいぶん骨が折れたが、ケースは手に入った。トレーダーに渡して報酬をもらおう。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts">
+		<text>怪物使い</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_start_name">
+		<text>ガムザトと話す</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_start_text">
+		<text>用事が済んだら顔を出してくれと、ガムザトに頼まれた。あのブラッドサッカー狩りが、今度はどんな話を持ちかけてくるのやら。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_go_medic_home_name">
+		<text>ガムザトの隠れ家へ向かう</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_go_medic_home_text">
+		<text>ガムザトから新しい仕事だ。今度はミュータントから逃げ回らずに済むと言ってた。隠れ家で落ち合おう。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_start_task_name">
+		<text>ブラインドドッグのいる空き地へ向かう</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_start_task_text">
+		<text>ガムザトが、ミュータントの攻撃性を抑える研究の話をしてくれた。アーティファクトでおとなしくさせられるらしい。犬にも効くか試してみよう。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_task_kill_monsters_name">
+		<text>ミュータントを撃退する</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_task_kill_monsters_text">
+		<text>アーティファクトは効かなかった。あとはミュータントを相手にやり合うしかない。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_final_speak_name">
+		<text>ガムザトと話す</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_final_speak_text">
+		<text>どうやら撃退できたみたいだ…ガムザトと話そう。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_search_treasure_name">
+		<text>ガムザトの隠れ家から記録を持ち出す</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_search_treasure_text">
+		<text>ガムザトは最期に、自分の記録をアグロプロムの研究施設にいるドゥビニンへ届けてくれと頼んだ。まずは隠れ家から回収しないと。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_kill_bloodsucker_name">
+		<text>ブラッドサッカーを倒すか見逃す</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_kill_bloodsucker_text">
+		<text>アーティファクトが効いてるうちにブラッドサッカーを倒した方がいい。すぐ近くに野営地もある。危険の芽は摘んでおこう。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_go_to_agroprom_name">
+		<text>ガムザトの研究記録を研究施設に届ける</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_go_to_agroprom_text">
+		<text>ガムザトは死んだ…実験は思うようにはいかなかった。約束どおり、記録はアグロプロムの研究施設に届けよう。</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_speak_task_scientist_name">
+		<text>ドゥビニンに会う</text>
+	</string>
+	<string id="gar_stalker_medic_artefacts_speak_task_scientist_text">
+		<text>ドゥビニンから連絡が来た。研究施設の近くを探そう。</text>
+	</string>
+	<string id="gar_drunk_medic_start_task">
+		<text>新しい医者</text>
+	</string>
+	<string id="gar_drunk_medic_start_task_start_name">
+		<text>サーニャを訪ねる</text>
+	</string>
+	<string id="gar_drunk_medic_start_task_start_text">
+		<text>サーニャはどうやらストーカーの拠点までたどり着いたらしい。顔を出して、落ち着けたか聞いてみよう。</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task">
+		<text>頼み事</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task_speak_duty_name">
+		<text>デューティーから医薬品を手に入れる</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task_speak_duty_text">
+		<text>新しい医者が医薬品を必要としてる。デューティーに聞いてみよう。余ってる分を売ってくれるかもしれない。</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task_kill_boars_name">
+		<text>周辺のミュータントを一掃する</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task_kill_boars_text">
+		<text>近くのイノシシの群れを始末すれば、医薬品を分けてくれるとデューティーが約束した。</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task_kill_go_back_name">
+		<text>ジャトロフのところへ戻る</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task_kill_go_back_text">
+		<text>イノシシは始末した。ジャトロフのところへ報酬を受け取りに戻ろう。</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task_final_speak_name">
+		<text>サーニャに医薬品を届ける</text>
+	</string>
+	<string id="gar_drunk_medic_supplies_task_final_speak_text">
+		<text>意外にも、デューティーから医薬品を手に入れられた。サーニャに届けよう。</text>
+	</string>
+	<string id="gar_start_bar_task">
+		<text>バー</text>
+	</string>
+	<string id="gar_start_bar_task_go_lchanger_name">
+		<text>新しい地域を訪ねる</text>
+	</string>
+	<string id="gar_start_bar_task_go_lchanger_text">
+		<text>ジャトロフの部隊に手を貸したおかげで、あの有名なバーに行けるようになった。ストーカーがいちばん集まるところだ。デューティーの縄張りだから、行儀よくしないとな。向こうじゃゆっくり休めるし、仕事も見つかるらしい。</text>
+	</string>
+	<string id="gar_military_task">
+		<text>軍事倉庫へ</text>
+	</string>
+	<string id="gar_military_task_start_name">
+		<text>バーに向かう</text>
+	</string>
+	<string id="gar_military_task_start_text">
+		<text>教授が消えた日にアグロプロムで目撃された連中とよく似た一団が、軍事倉庫の周辺で目撃された。コヴァリからの情報だ。裏が取れるかはまだ分からないが、今はこれが唯一の手掛かりだ。軍事倉庫へはバーを通る。あそこでは慎重に動こう。</text>
+	</string>
+	<string id="gar_start_bar_task_go_military_name">
+		<text>バーを通り抜ける</text>
+	</string>
+	<string id="gar_start_bar_task_go_military_text">
+		<text>バーでは目立たないように動く。軍の人間は、ここでは歓迎されない。</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_task">
+		<text>特別注文</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_task_name">
+		<text>注文品の到着を待つ</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_task_text">
+		<text>ヴィチカ・ステパクが注文品を手に入れるまで待とう。\n到着予定:</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_task_one_day">
+		<text>24時間</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_task_two_days">
+		<text>48時間</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_task_item">
+		<text>注文品:</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_task_ready_name">
+		<text>注文品を受け取る</text>
+	</string>
+	<string id="gar_stalker_nimble_wait_order_task_ready_text">
+		<text>ヴィチカ・ステパクから注文品が届いたと連絡が来た。受け取りに行こう:</text>
+	</string>
+</string_table>

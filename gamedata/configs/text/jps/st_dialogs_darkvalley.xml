@@ -1,0 +1,1479 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="val_bandits_garbage_dialog_0">
+		<text>こんなところに何の用だ、坊主？</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_1_1">
+		<text>いや、ちょっと散歩してるだけだ…</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_1_2">
+		<text>散歩ならよそでやれ、カモ野郎。ここに用はねえだろ！</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_1_3">
+		<text>分かった、分かった。もう行くよ。</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_1_4">
+		<text>うるせえよ！</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_1">
+		<text>クラッチに言われて、あんたらのボスに会いに来た。荷物を受け取るんだ。</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_2">
+		<text>ああ、分かった。金をよこせば通っていいぞ。</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_3">
+		<text>何の金だよ？トレーダーからそんな話は聞いてないぞ。</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_4">
+		<text>俺が今言ってる。金を出せば通してやる。払いたくねえなら回り道しろ。好きにしな。</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_5">
+		<text>回り道はどこだ？</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_6">
+		<text>知るかよ。俺の知ったことか。</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_7">
+		<text>分かったよ。回り道は自分で探す。拠点に着いたら、お前らがボスの仕事を邪魔してるって本人に言っとくぞ。</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_8">
+		<text>おい、何をそんなに息巻いてんだ？通れよ、何もしねえから。脅すのはなしにしようぜ。</text>
+	</string>
+	<string id="val_bandits_garbage_dialog_2_9">
+		<text>分かった。通るぞ。</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_0">
+		<text>何の用だ？</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_1">
+		<text>よう。クラッチの使いだ。荷物を取りに来た。</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_2">
+		<text>新顔か？よく聞け。ここは俺たちの拠点で、お前は客だ。忘れるな。ここで暴れるなよ。分かったか？</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_3">
+		<text>分かった。ケースを受け取ったらすぐ帰る。</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_4">
+		<text>金が先だ。</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_5_1">
+		<text>ほら。</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_5_2">
+		<text>金が足りない。すぐ戻るよ。</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_6">
+		<text>もう用は済んだだろ。とっとと帰れ。用もねえのにこの辺をうろつくなよ。</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_7">
+		<text>分かった。もう行く。</text>
+	</string>
+	<string id="val_bandits_base_leader_dialog_case_two_0">
+		<text>金は持ってきたか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_0">
+		<text>何うろついてんだ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_1">
+		<text>通りかかっただけだ。もう行くよ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_2">
+		<text>びびってんのか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_3">
+		<text>なんでだ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_4">
+		<text>脚が震えそうだぞ。漏らすなよ！何をそんなに緊張してんだ？俺たちがバンディットだからって、ここで締め上げられるとでも思ったか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_5">
+		<text>正直に言えば、あんたら相手じゃ用心した方がいいと思ってる。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_6">
+		<text>まあ、間違っちゃいねえが、びびるなよ。これからガーベジのトレーダーの使いで荷物を運ぶんだろ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_7">
+		<text>今のところはな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_8">
+		<text>そうか。実はな…ちょっと仕事があって、仲間を集めてる。あのトレーダーが荷物を任せるくらいだ。あんた、なかなかやるんだろ。一枚かまないか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_9">
+		<text>どんな仕事だ？押し込み、カツアゲ、強盗とか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_10">
+		<text>おい、ガーベジのバンディットどもと一緒にすんなよ！あいつらは見境がねえ。俺たちはもう少し話が通じるぜ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_11">
+		<text>で、どんな仕事なんだ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_12">
+		<text>ある場所を調べるために仲間を集めてる。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_13">
+		<text>どこだ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_14">
+		<text>近くに廃工場があるのを知ってるか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_15_1">
+		<text>いや、聞いたことないな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_15_2">
+		<text>そばを通ったことならある。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_16_1">
+		<text>すぐ近くだ。ラボX18の入口があってな。前は俺たちがそこを押さえて、廃研究所をうろつくストーカーから金を巻き上げてた。ちょっとした稼ぎだったよ。それが、ある朝だ。向こうの仲間に様子を聞こうと無線を入れたのに、返事がねえ。光熱放射の後だし無線の調子が悪いんだろうって、二人ほど様子を見にやった。1時間して戻ってきたら、二人とも息を切らして真っ青だ。何があったって聞いたら、「みんな死んでぶら下がってた」って言うんだよ。何か吸ったのか？ぶら下がってたって何だ？って聞き返したさ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_16_2">
+		<text>なら、ラボX18の入口があるって話は聞いたことあるだろ。前は俺たちがそこを押さえて、廃研究所をうろつくストーカーから金を巻き上げてた。ちょっとした稼ぎだったよ。それが、ある朝だ。向こうの仲間に様子を聞こうと無線を入れたのに、返事がねえ。光熱放射の後だし無線の調子が悪いんだろうって、二人ほど様子を見にやった。1時間して戻ってきたら、二人とも息を切らして真っ青だ。何があったって聞いたら、「みんな死んでぶら下がってた」って言うんだよ。何か吸ったのか？ぶら下がってたって何だ？って聞き返したさ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_17">
+		<text>それで、何て言ったんだ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_18">
+		<text>二人とも息が落ち着いてから話しだしたよ。工場に着いたら物音一つしねえ。中に入ると仲間は全員死んでて、そこら中に転がってた。屋根の梁にぶら下がってる奴もいれば、壁に掛かってる奴もいる。まるで誰かがクリスマスツリーの飾りみてえに吊ったみたいだってさ。すぐには信じられなくて、俺も一人で見に行った。門までしか近づかなかったが、確かに様子がおかしい。何があったか分からねえし、人を集めて調べようと拠点に戻ったんだ。ところが噂がもう広まってて、あそこは行くなってことになってた。何を言っても誰もついてこねえ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_19">
+		<text>まいったな…で、誰か集まったのか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_20">
+		<text>3人だ。お前が来るなら、出発だ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_21">
+		<text>俺の取り分は？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_22">
+		<text>金は払う。4000ルーブルならある。厄介なことになったら、後で上乗せするよ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_23">
+		<text>分かった、引き受ける。いつ出発する？</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_24">
+		<text>工場の近くに仲間を待たせてる。そこまで行って合流したら、工場に向かうぞ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_25_1">
+		<text>分かった。じゃあ行こう。</text>
+	</string>
+	<string id="val_bandits_base_desertir_quest_dialog_25_2">
+		<text>今すぐか？片付けたい用事がある。先に行ってくれ。後で追いつく。</text>
+	</string>
+	<string id="val_bandits_base_desertir_angry_dialog_0">
+		<text>ちくしょう、どこをほっつき歩いてた？ここで待ちくたびれたぞ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_angry_dialog_1_1">
+		<text>準備はいい。行こう。</text>
+	</string>
+	<string id="val_bandits_base_desertir_angry_dialog_1_2">
+		<text>もう少し待っててくれ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_0">
+		<text>いやあ、いい散歩だったな！</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_1">
+		<text>まいったぜ！何なんだ、あの化け物は？</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_2">
+		<text>知るかよ！普通のポルターガイストには全然見えねえ。皮膚の色まで違ったぞ。どこから出てきたんだ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_3">
+		<text>地下への入口があるって自分で言ってたろ。そこから出てきたんじゃないか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_4">
+		<text>知らねえが、あり得るな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_5">
+		<text>あいつ、子を作れない奴だといいな。もう子どもがいるなんてのもごめんだ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_6">
+		<text>そこは確かめておきたいね。近くにあんな化け物が住んでたら、ここで商売はできねえ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_7">
+		<text>地下への入口を爆破してふさげばいい。簡単だろ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_8">
+		<text>じゃあ何のためにここを一掃したんだよ？通路をふさいだら誰も来ねえ。金を取る相手がいなくなるだろ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_9">
+		<text>ストーカーが地下道に興味を持つとは思わなかった。面白いもんなんてあるのか？ダチから聞いた話じゃ、ラボX18は何年も前に見つかってたらしい。その間に全部持ち去られたんじゃないのか。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_10">
+		<text>悪く思うなよ。もっと場数を踏んでると思ったが、そんなことも知らねえのか。ここはただの地下道じゃねえ。廃研究所だ。いくら持ち出されてたって、面白いものはまだ山ほど残ってるかもしれねえぞ。地下で高く売れるアーティファクトが見つかるって話、聞いたことあるか？俺はただの言い伝えじゃねえと思う。いつも地下に潜ってたストーカーが一人いてな。大金を払ってまで何度も来るんだ。元が取れなきゃそんなことしねえだろ？ただ、最後に潜ったきり戻ってこなかった。死んだんだろうな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_11">
+		<text>まあ、俺には関係ない話だ。これで俺の仕事は済んだか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_12">
+		<text>言ったことは守る。働いてくれたんだ、約束の金は持ってけ。用があったらまた寄りな。お前に回す仕事くらい、いつだって見つかる。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_13">
+		<text>ありがとな。じゃあ、商売がうまくいくといいな！</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_14">
+		<text>お前もな！一つだけ忠告だ。告げ口してご機嫌取りしてると思わないでくれよ。モンゴルとまだ取引するなら、何でもその場で確かめな。あいつには用心しろ。今日、手を貸してくれた礼だ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_15">
+		<text>どういう意味だ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_16">
+		<text>言ったとおりだ。あいつにとっちゃ、お前みたいなストーカーをカモにするなんて朝飯前だ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_final_quest_dialog_17">
+		<text>忠告ありがとな。じゃあな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_idle_dialog_0">
+		<text>おっ、化け物退治の専門家じゃねえか！何のご用で？</text>
+	</string>
+	<string id="val_bandits_base_desertir_idle_dialog_two_0">
+		<text>よう、何が要る？</text>
+	</string>
+	<string id="val_bandits_base_desertir_idle_dialog_three_0">
+		<text>何か分かったか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_idle_dialog_three_1_0">
+		<text>まだ大したことは分かっちゃいない。</text>
+	</string>
+	<string id="val_bandits_base_desertir_idle_dialog_four_0">
+		<text>ぐずぐずするな。薬をもらって、あのクソどもの飯に混ぜるんだ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_idle_dialog_four_1">
+		<text>もう行く。</text>
+	</string>
+	<string id="val_bandits_base_desertir_idle_dialog_three_1_1">
+		<text>入口の情報を手に入れたが、先に確かめに行くよ。</text>
+	</string>
+	<string id="val_bandits_base_leader_angry_dialog_0">
+		<text>どういうことだ？ケースの中にアーティファクトが入ってないぞ！</text>
+	</string>
+	<string id="val_bandits_base_leader_angry_dialog_1">
+		<text>あ？調子こいてんのか？</text>
+	</string>
+	<string id="val_bandits_base_leader_angry_dialog_2">
+		<text>こっちは金を払った。トレーダーの金だ。なのに、あんたらは約束を守ってない。ケースにアーティファクトが入ってないぞ。</text>
+	</string>
+	<string id="val_bandits_base_leader_angry_dialog_3">
+		<text>てめえの頭には何も入ってねえのか、マヌケ野郎。アーティファクト入りのケースは確かに渡した。トレーダーまで届けられなかったのはてめえの責任だろうが。今までどこをほっつき歩いてた？こういうブツはその場で確かめるもんだぞ、青二才。どうせ売り払って飲んじまったくせに、今さら俺に因縁つけやがって。ぶちのめしてやりたいところだが、トレーダーと揉めるわけにもいかねえ。さっさと失せろ！</text>
+	</string>
+	<string id="val_bandits_base_leader_angry_dialog_4">
+		<text>だが、そのアーティファクトが要るんだ。</text>
+	</string>
+	<string id="val_bandits_base_leader_angry_dialog_5">
+		<text>いいだろう。5万持ってこい、揃えてやる。</text>
+	</string>
+	<string id="val_bandits_base_leader_angry_dialog_6">
+		<text>分かったよ…</text>
+	</string>
+	<string id="val_bandits_base_leader_idle_dialog_0">
+		<text>何だ、ストーカー？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_0">
+		<text>よう、俺だ。前に言ってた仕事、まだあるか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_1">
+		<text>ああ、もちろんだ。この場所でやりたいことがいくつかあってな。仕事なら山ほどある。で、なんでガーベジに帰らねえんだ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_2">
+		<text>手短に言えば、モンゴルのことはあんたの言うとおりだった。それで仕事が欲しい。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_3">
+		<text>あいつの話はいい。ここだけの話、もううんざりでな。手を切りたいんだ。ただ、荒立てずにやらなきゃならねえ。拠点にはあいつの仲間が大勢いる。本人に余計なことを漏らしてみろ。俺たちなんか一発で消されるぞ。まあ、独り言だ。仕事の話をしよう。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_4">
+		<text>先に言っとくが、殺しの仕事はしない。フリーストーカーに手を出す気もないぞ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_5">
+		<text>最初からそんなことは頼まねえよ。要るなら俺たちが自分でやる。お前に回せる仕事は他にもある。取り分もやる。大金持ちにはなれねえが、食うには困らない。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_6">
+		<text>興味はある。だが、何を引き受けるのか、もう少し知っておきたい。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_7">
+		<text>まずは俺たちが抱えてる問題を片付けたい。地下に奴らの巣がないか確かめるんだ。うちから二人行かせる。様子を見るだけでいい。あの化け物みたいな奴を見たら、すぐ逃げろ。これ以上仲間は失いたくねえ。俺たちは地上のことを片付けておく。ほら、入口の鍵だ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_8">
+		<text>分かった。偵察だけなら引き受けよう。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_idle_0">
+		<text>研究所へ行ってこい！</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_idle_1">
+		<text>ああ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_0">
+		<text>やっと戻ったか！何かあったんじゃないかと思ったぞ。何か分かったか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_1">
+		<text>似たような化け物に出くわした。どうにか始末したよ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_2">
+		<text>何で一人なんだ？仲間はどこだ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_3">
+		<text>フリーダムの奴がいた。どうやって入ったか知らないが、いきなりこっちに襲いかかってきたんだ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_4">
+		<text>フリーダムだと？俺たちはずっとここにいたし、誰も通しちゃいねえ！中で何が起きたんだよ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_5">
+		<text>信じないならこのPDAを見てくれ。そいつの死体から見つけた。予備の入口があるって書いてある。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_6">
+		<text>おかしいな…ほかに入口があるなんて聞いたことねえ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_7">
+		<text>だが、そいつは重装備で入り込んで、隠し場所の地図を探してた。あんたが言ってた金持ちのストーカーも同じことをしてたらしい。死体を見つけたんだ。何度も地下に来てた理由がようやく分かったよ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_8">
+		<text>何の地図だ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_9">
+		<text>ほら、見てくれ。あのストーカーが持ってた地図だ。フリーダムがダークバレーにいた頃の隠し場所に印がついてる。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_10">
+		<text>妙だな。そんな場所は聞いたこともねえし、しかもうちの拠点の真下じゃねえか。モンゴルだって知りゃしねえよ。で、仲間はどうした？助からなかったのか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_11">
+		<text>別れて探してたんだ。戻ったときには、フリーダムの奴が二人の死体をあさってたよ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_12">
+		<text>惜しい奴らだった。お前はよくやったよ。化け物を片付けたし、面白い情報まで持ってきた。俺の話はまだ有効だ。うちの仲間に入らないか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_13">
+		<text>やめとくよ。悪く取らないでくれ。バンディットの一員になるのはちょっとな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_14">
+		<text>気にしなくていい。無理にとは言ってねえし、また協力しようってだけだ。仕事があればきっちり金は払う。殺しは頼まないと約束するよ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_15">
+		<text>どのみち何日かはダークバレーにいることになる。仕事があるなら助かるよ。引き受けよう。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_16">
+		<text>そりゃいい。で、まずフリーダムの奴が通った研究所の隠し入口をできるだけ調べたい。ふさがないまま誰かに知られたら、俺らの商売はおしまいだ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_17">
+		<text>何か考えはあるのか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_18">
+		<text>放棄された豚舎にストーカーがいる。俺たちより前からここにいる連中だし、この辺は俺たちより詳しい。あいつらなら何か知ってるかもな。お前は評判もいいし、お前が聞きに行くのがよさそうだ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_job_dialog_final_19">
+		<text>分かった。行ってみるよ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_0">
+		<text>なあ、いい銃が欲しくないか？ヤンターで誰かの隠し場所を開けたら、新品同様のガウスガンが入ってた。たった1500ルーブルで譲る！弾はないし、金がどうしても要るんだ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_1">
+		<text>うさんくさい話だな。遠慮しとくよ。実は別の用で来たんだ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_2">
+		<text>銃を買ってくれたら、話は聞く。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_3">
+		<text>銃なんか持ってないだろ。何を言ってるんだ？</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_4">
+		<text>だが、お前は1500ルーブルくらい持ってるだろ。金を出せば、話はそこからだ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_5_1">
+		<text>ほら。まったく、がめついな。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_5_2">
+		<text>くそっ、今は持ち合わせがない…</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_6_1">
+		<text>そう来なくちゃな。で、何の用だ？</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_6_2">
+		<text>金ができたら来い。金も出さずに他の奴に話しかけても無駄だぞ。俺から伝えとくからな。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_7_1">
+		<text>ラボX18に隠し入口があるのは間違いない。どこにあるか知りたいんだ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_7_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_8">
+		<text>それを知って、何に使うんだ？</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_9">
+		<text>バンディットにぼったくられてさ！回り道を見つけて、戦利品を取りに行けるようにしたいんだ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_10">
+		<text>あそこはガラクタしかないぞ。何を探すつもりだ？</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_11">
+		<text>ガラクタかどうかは見る人次第だろ。古い機材を探してるんだ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_12">
+		<text>そういうことか。だが、そんな入口がどこにあるか知らねえ。初めて聞いたよ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_13">
+		<text>いい商売だな！「知らねえ」の一言で金を取るとは。大物になるぜ！</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_14">
+		<text>そう熱くなるな。クラムジーに聞け。たき火の近くにいる。何か知ってるはずだ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_start_15">
+		<text>分かった。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_two_0">
+		<text>で、金は持ってきたか？</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_two_1_1">
+		<text>ほら、持ってけ。</text>
+	</string>
+	<string id="val_stalker_base_sentence_dialog_two_1_2">
+		<text>まだだ。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_0_1">
+		<text>何の用だ？目障りだ、失せろ。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_0_2">
+		<text>邪魔だ。よそで用事を済ませてくれ。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_0_3">
+		<text>何うろついてんだ？どっか行けよ。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_0_4">
+		<text>話なら聞くぞ。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_0_5">
+		<text>話せ。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_0_6">
+		<text>何か用か？</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_1_1">
+		<text>ずいぶん気が立ってるな。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_1_2">
+		<text>よう、クラムジーか？あんたに聞けば分かるかもしれないって言われてきた。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_2">
+		<text>俺だよ。何の話だ？</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_3">
+		<text>ラボX18の隠し入口を探してる。あのバンディットども、通行料をふんだくりやがる。あそこは使いたくないんだ。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_4">
+		<text>すまねえが、俺もタダじゃ教えられない。今はそんな余裕がなくてな。俺たちだって、この辺のバンディットにはさんざん痛い目に遭わされてる。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_5">
+		<text>情報と引き換えに何が欲しい？あんたらのところで、もうガウスガンは買ったんだけどな…</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_6">
+		<text>金はいらねえ。代わりに手を貸してくれ。場数を踏んだストーカーに見えるし、あんたならできると思う。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_7">
+		<text>何をすればいいんだ？</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_8">
+		<text>豚舎から200メートルほどのところにフォールトってアノマリーがある。そばで面白いアーティファクトを見たが、どうやっても取れなかった。しまいには頭が痛くなって帰ったんだ。妙な場所だよ。前はあんなことはなかった。お前なら取れるかもしれない。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_start_dialog_9">
+		<text>アーティファクトを取るのには慣れてる。行って試してみるよ。だが、情報をくれないなら俺のものだぞ。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_wait_dialog_0">
+		<text>アーティファクトはどうだ？</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_wait_dialog_1">
+		<text>まだ取れてない。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_final_dialog_0">
+		<text>いつまでうろついてんだ？アーティファクトは取れたか？</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_final_dialog_1">
+		<text>ほら、アーティファクトだ。あんな妙な目に遭ったのは初めてだよ…</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_final_dialog_2">
+		<text>おお、変わった代物だな…何があった？顔が真っ青だぞ。怖くて漏らしてきたか？</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_final_dialog_3">
+		<text>取ろうとするたびに、何メートルか先へ逃げるんだ。そのうち幽霊みたいなストーカーまで現れて、しまいにはコントローラーに似た化け物どもに襲われたよ…</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_final_dialog_4">
+		<text>あそこがおかしいと思ったのは、やっぱり気のせいじゃなかったか。で、その後は？</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_final_dialog_5">
+		<text>化け物を片付けたら目の前がかすんでな。気がついたら朝だった。あいつらは影も形もなくて、アーティファクトだけがおとなしく目の前に転がってた…</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_final_dialog_6">
+		<text>まいったな…俺も前にあそこでひどく頭が痛くなって、元に戻るまで何時間かかかったよ。よし、約束どおり、入口のおおよその位置をPDAに送る。気をつけろ。中は化け物だらけだからな。</text>
+	</string>
+	<string id="val_stalker_base_quest_stalker_final_dialog_7">
+		<text>ありがとな。またな。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_0">
+		<text>ようやく来たか！</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_1">
+		<text>何があった？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_2">
+		<text>お前が見つけたフリーダムの隠し場所の地図、俺たちでも考えてみたんだ。誰にも気づかれず、騒ぎも起こさずに中身をいただく手がある。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_3">
+		<text>盗むってどういうことだ？モンゴルは？あんたらのボスに拠点の地下に物資があると伝えて、普通に取り出すもんだと思ってた。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_4">
+		<text>あいつとは縁を切った。もうあの一味の仲間じゃない。これからは自分たちだけでやる。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_5">
+		<text>そうか。後で揉めないのか？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_6">
+		<text>ないだろうな。仲間を増やしたから、モンゴルが何か考えても、そう簡単に俺たちの野営地は取れない。そもそもあいつは手を出さねえよ。そこは間違いない。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_7">
+		<text>だがどうやって誰も殺さず、静かに隠し場所をあさるんだ？拠点には20人くらいいるぞ！</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_8">
+		<text>知恵を絞るんだよ。お前にも手を貸してもらう。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_9">
+		<text>何で俺なんだ？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_10">
+		<text>実際、モンゴルの一味と仕事してるからさ。お前が拠点にいても不自然じゃない。見限って出た俺たちが今さら顔を出せば、さすがに怪しまれるだろ。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_11">
+		<text>それで、どんな計画なんだ？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_12">
+		<text>よく聞け。知り合いの科学者が、ある薬を売ってくれる。拠点の奴らをみんな眠らせて、ぐっすり寝てる間に隠し場所の中身を盗むんだ。どうだ？天才的だろ？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_13">
+		<text>怪しいな。どうやってそんなことをやる気だ？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_14">
+		<text>簡単さ。あの拠点には何か月もいたから、何でも知ってる。炊事場の飯に薬を混ぜれば、食った連中は寝る。飯を食わねえ奴は、銃床で顔をぶん殴ればいい。誰にしてやられたか、誰にも分からねえよ。礼はきちんと払う。今まで報酬でお前を困らせたことがあるか？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_15">
+		<text>ないな…ここで稼いだ金で装備も買えたしな。何をすればいい？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_16">
+		<text>科学者に会って薬を買ったら拠点へ行け。そこで誰にも気づかれず粉を混ぜる。あとは俺たちでやる。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_17">
+		<text>引き受ける。あいつらには借りがある。ただし、条件がある。フリーダムの隠し物資は要らない。モンゴルが持ってる物が一つ欲しいんだ。取り戻すのを手伝ってくれるなら一緒にやる。</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_18">
+		<text>お前ならそう言うと思ったよ！もちろん、そっちの件も手を貸す。欲しいもんは取り返せるさ。さて、仕事の話だ。俺は仲間に準備させて、段取りを話しておく。隠し場所の扉が普通に開けられなかった時のために、爆薬も持ってこなきゃならん。その間に、科学者のところへ行け。ちょうど仕事でダークバレーに来てる。金を渡すから薬を買ってくれ。それから拠点に行く。そこではくれぐれも気をつけろ。誰にも何か混ぜるところを見られるなよ。奴らが眠ったら、俺たちが入って隠し場所をあさる。分かったか？</text>
+	</string>
+	<string id="val_bandit_desertir_bandit_alarm_message_dialog_19">
+		<text>分かった。行ってくる！</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_0">
+		<text>はい？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_1">
+		<text>どうも。品物を受け取りに来た。話は通ってるはずだけど。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_2">
+		<text>ああ、どうも。来ると聞いていたよ。これが荷物だ。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_3">
+		<text>そちらは護衛か？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_4">
+		<text>もちろん。護衛なしで施設の職員が外へ出ることはないからね。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_5">
+		<text>拠点からずいぶん離れたところで、何をしてるんだ？拠点はアグロプロムだよな？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_6">
+		<text>そうだ。急ぎで測定しないといけないものがあってね。あいにく上が回せる雇われストーカーが一人もいなかった。こういうときは私たちがやるしかないんだ。もっとも、私はこういう現地調査が好きでね。ラボでの仕事の合間に息抜きも必要だ。ただ、今日の仕事は少し骨が折れそうだが。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_7">
+		<text>何か問題でも？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_8">
+		<text>珍しいアノマリーが発生したんだ。めったに現れないから、詳しく調べておきたくてね。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_9">
+		<text>見た目は普通のエレクトロだけど…</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_10">
+		<text>この辺りにはエレクトロがいくつもある。気になるのは、これが沼のそば、それも化学系アノマリーの近くにできたことだ。互いにどんな影響を及ぼすのか知りたい。その過程で新しいアーティファクトが生まれるかもしれない。スキャナーをできるだけ中心に置きたいんだが、アノマリーに阻まれて近づけない。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_11">
+		<text>横から設置するのは無理か？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_12">
+		<text>できる。ただ、そうなると得られるデータの精度が怪しくなるな。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_13_1">
+		<text>俺が試してみようか？エレクトロはボルトを投げ込めば放電させられるって聞いたんだ。うまくいくかもしれない。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_13_2">
+		<text>分かった。うまくいくといいな。俺はそろそろ行くよ。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_14">
+		<text>それは本当に助かる。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_first_dialog_15">
+		<text>やってみるよ。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_idle_dialog_0_1">
+		<text>こんにちは。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_idle_dialog_0_2">
+		<text>はい？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_idle_dialog_1_1">
+		<text>じゃあ、また。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_idle_dialog_1_2">
+		<text>では、また。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_wait_scaner_dialog_0">
+		<text>うまくいっているか？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_wait_scaner_dialog_1">
+		<text>今やってる。ちょっと待ってくれ。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_final_scaner_dialog_0">
+		<text>できたようだね！</text>
+	</string>
+	<string id="val_scientist_smart_scientist_final_scaner_dialog_1">
+		<text>いやあ、苦労したよ。スキャナー、あの位置で大丈夫か？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_final_scaner_dialog_2">
+		<text>申し分ない！助かったよ。今すぐ渡せる報酬がないから、ぜひ研究施設まで来てくれ。来週は植生研究部門にいる。そこで声をかけてくれないか？頼みたい仕事があるんだ。もちろん、報酬は払うよ。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_final_scaner_dialog_3">
+		<text>畑でも耕すのか？</text>
+	</string>
+	<string id="val_scientist_smart_scientist_final_scaner_dialog_4">
+		<text>ははは。君ほどのストーカーにスコップは似合わないだろう。もっとふさわしい仕事を探そう。</text>
+	</string>
+	<string id="val_scientist_smart_scientist_final_scaner_dialog_5">
+		<text>ありがとう。じゃあ、また。</text>
+	</string>
+	<string id="val_bandits_base_barmen_kitchen_dialog_0">
+		<text>ここで何をしてる？</text>
+	</string>
+	<string id="val_bandits_base_barmen_kitchen_dialog_1">
+		<text>その、ガーベジのトレーダーに雇われててな。荷物を取りに来たんだ。</text>
+	</string>
+	<string id="val_bandits_base_barmen_kitchen_dialog_2">
+		<text>それは分かってる。なんで拠点の中をうろついてんだ？何か探りでも入れてんのか？</text>
+	</string>
+	<string id="val_bandits_base_barmen_kitchen_dialog_3">
+		<text>いや…どう言えばいいか。今ちょっと金欠で、腹が減っててな。炊事場が見えたし、いい匂いがしたから、何か食えないかと思ったんだ。</text>
+	</string>
+	<string id="val_bandits_base_barmen_kitchen_dialog_4">
+		<text>ははは、図太い奴だな。分かった。1時間くらいしたら来い。飯くらい食わせてやるよ、この宿なし。その間は邪魔するなよ。</text>
+	</string>
+	<string id="val_bandits_base_barmen_kitchen_dialog_5">
+		<text>晩飯は何なんだ？</text>
+	</string>
+	<string id="val_bandits_base_barmen_kitchen_dialog_6">
+		<text>来りゃ分かる。とりあえず、とっとと行け。</text>
+	</string>
+	<string id="val_bandits_base_barmen_kitchen_dialog_7">
+		<text>じゃあな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_0">
+		<text>何か分かったか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_1">
+		<text>やることはやったよ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_2">
+		<text>もうか？よくやった！何も問題なかったか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_3">
+		<text>たぶんな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_4">
+		<text>たぶんって何だ？本当に大丈夫か？</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_5">
+		<text>バンディットの一人に見つかった。炊事場の飯に粉を混ぜたところは見られてない。</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_6">
+		<text>そこが一番大事だ。よし、隠し場所へは2時間くらいしたら向かうぞ。拠点の向かいのガソリンスタンドにうちの奴がいる。気づかれないよう見張らせてるから、合図が来たら出発だ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_7">
+		<text>爆薬はどうなった？</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_8">
+		<text>それよりいい話だ。扉の開け方が分かった。吹っ飛ばす必要はねえ。爆薬は別の仕事に使うぞ。</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_9">
+		<text>どんな仕事だ？</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_10">
+		<text>お前が見つけた、研究所へのもう一つの入口だよ。ゾーンじゃ噂が広まるのが早い。じきに誰もが知るだろうし、ふさいでおいた方がいい。時間のあるうちにやってくれ。ほら、爆薬だ。あの入口をきっちり吹っ飛ばしてくれ。こっちで手が要るときは連絡する。</text>
+	</string>
+	<string id="val_bandits_base_desertir_dynamite_dialog_11">
+		<text>分かった。行ってくる。</text>
+	</string>
+	<string id="val_bandits_base_desertir_ready_dialog_0">
+		<text>全員そろったな。</text>
+	</string>
+	<string id="val_bandits_base_desertir_ready_dialog_1">
+		<text>どうだ？準備はできてるか？</text>
+	</string>
+	<string id="val_bandits_base_desertir_ready_dialog_2">
+		<text>奴らみんな、ぐっすり寝てやがる！起きてる奴がいたら、そいつの運が悪いだけだ。用心しろよ。時間はあまりない。手早く片付けるぞ。さあ、行こう！</text>
+	</string>
+	<string id="val_bandits_base_desertir_ready_dialog_3">
+		<text>行こう。</text>
+	</string>
+	<string id="val_bandit_desertir_treasure_start_dialog_0">
+		<text>いいか！俺たちが扉を何とかする間に、お前は欲しいもんを探してこい。念のため、俺の仲間を一人つける。済んだら急いで戻ってこい。いいな？</text>
+	</string>
+	<string id="val_bandit_desertir_treasure_start_dialog_1">
+		<text>分かった。すぐ行く。</text>
+	</string>
+	<string id="val_bandit_desertir_treasure_start_dialog_2">
+		<text>待て。この前、あのバカどもがストーカーを一人、地下に閉じ込めた。確かミュートって呼ばれてたな。俺もバンディットとつるんでるが、あいつらのやること全部に賛成してるわけじゃねえ。何をされるか分かったもんじゃない。通りがかりに、できたら様子を見てくれ。助け出せるかもしれねえ。ただ、時間がねえから手短にな！</text>
+	</string>
+	<string id="val_bandit_desertir_treasure_start_dialog_3_1">
+		<text>ストーカー仲間を見捨てるわけにもいかないな。やってみるよ。じゃあ行く。</text>
+	</string>
+	<string id="val_bandit_desertir_treasure_start_dialog_3_2">
+		<text>そいつはもう自由の身だ。心配しなくていい。じゃあ行くよ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_11">
+		<text>よう、あんた！カラス撃ちでもどうだ？</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_111">
+		<text>やってみるか。</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_1111">
+		<text>よし。遊びで撃つか、金を賭けるか、記録を狙うかだ。どれがいい？</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_112">
+		<text>いや、気が乗らない。</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_1121">
+		<text>好きにしな。何かあったら、いつでもここにいるよ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_21">
+		<text>約束どおり、ほら、お前の取り分だ。インチキなしだ。で、まだ撃ちたいか？</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_31">
+		<text>誰だって運が悪いことはある。もう一度やってみるか？</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_41">
+		<text>どこ行ってたんだよ？柵の外で何を撃とうとお前の勝手だが、ここでルールどおりに撃ってみたくないか？</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_51">
+		<text>話は後だ。今も時間は減ってんだぞ、分かってるか？</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_511">
+		<text>分かった。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_0">
+		<text>金を賭ける。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_1">
+		<text>いいねえ、その言葉が聞きたかった！ルールは説明しなくていいよな？</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_11">
+		<text>ああ。さっさと撃とう。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_111">
+		<text>任せとけ！さて、1分で何羽落とせると思う？</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_111111">
+		<text>いいぞ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_1111111">
+		<text>よしきた。銃を用意しな。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_11111111">
+		<text>ああ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_111112">
+		<text>そんなに金は持ってない。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_1111121">
+		<text>じゃあ、手持ちの金で賭けられる数にしとくか？</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_11111211">
+		<text>ああ、別の羽数にする。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_11111212">
+		<text>いや、興味がなくなった。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_111112121">
+		<text>それなら遊びで撃つか？記録を狙ってもいいが、そっちはかなり金がかかるぞ。どうする？</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_12">
+		<text>いや、やっぱり聞かせてくれ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_121">
+		<text>金を賭けるのが一番面白いぜ。まず1分で何羽落とすか言ってくれ。金を賭けたら始めだ。言ったとおりにやれたら、賭け金に同じ額を上乗せして返す。できなきゃ全部俺のもんだ。狙う羽数が多いほど賭け金も上がるからな。</text>
+	</string>
+	<string id="val_bandit_bookmaker_money_13">
+		<text>なんだかやる気がなくなったよ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_questions_0">
+		<text>基本のルールは何かあるのか？</text>
+	</string>
+	<string id="val_bandit_bookmaker_questions_1">
+		<text>ほとんどない。俺が時間を計る。準備して、合図で撃ち始めろ。1分で決めた数を落とせたら大したもんだ。撃ち方は好きにしろ。ただし、柵の外に出たら終わりだ。で、どうする？遊びか、賭けか、記録狙いか？</text>
+	</string>
+	<string id="val_bandit_bookmaker_quit_0">
+		<text>どれも気が乗らないな。</text>
+	</string>
+	<string id="val_bandit_bookmaker_quit_1">
+		<text>好きにしな。何かあったら、いつでもここにいるよ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_0">
+		<text>記録を狙う。</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_11">
+		<text>始めよう。</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_1111">
+		<text>よし、乗った。</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_11111">
+		<text>さあ、チャンピオンの器か見せてもらおうか！</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_1112">
+		<text>やりたいけど、金がない。</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_11121">
+		<text>もっと気軽な手もある。普通に金を賭けるか、ただ遊びで撃つか。どうする？</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_1113">
+		<text>やっぱり…やめとく。</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_12">
+		<text>ルールをもう一度教えてくれ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_121">
+		<text>こいつは腕自慢向けだ。今の記録を抜けると思ったら、記録に見合う金を賭けな。本当に抜けたら賭け金の倍を返す。おまけにチャンピオンの称号までつく。大したもんだろ？抜けなきゃ賭け金は俺のもんだ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_record_13">
+		<text>やっぱり…やめとく。</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_0">
+		<text>遊びで撃つ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_1">
+		<text>練習ってわけだな？ルールは分かるか？</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_11">
+		<text>ああ。もう撃とう。</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_111">
+		<text>いいぞ。じゃあ、カラスを何羽落とせそうだ？</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_11111">
+		<text>よし。さあ、銃を出せ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_111111">
+		<text>ああ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_21">
+		<text>いや。教えてくれ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_211">
+		<text>遊びってのは、金をもらう気はないときだ。練習とか、憂さ晴らしとかさ。1分でカラスを何羽落とすか決めて、やってみるだけだ。</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_31">
+		<text>気が変わった。</text>
+	</string>
+	<string id="val_bandit_bookmaker_training_311">
+		<text>構わねえよ。金を賭けるか、記録を狙うかならまだできる。どうする？</text>
+	</string>
+	<string id="val_bandit_bookmaker_hello_61">
+		<text>いい腕だな！それなら金を賭けてもいけるぞ。で、もう一回撃ちたいか？</text>
+	</string>
+	<string id="val_bandits_commentators_11">
+		<text>くそっ、上下二連で撃つと羽が飛び散るな！すげえや…</text>
+	</string>
+	<string id="val_bandits_commentators_111">
+		<text>ゴホン…俺はそろそろ行こうかな。</text>
+	</string>
+	<string id="val_bandits_commentators_12">
+		<text>おい、あんたも鳥が嫌いか？遠慮すんなよ。ここにゃそういう奴が大勢いる！</text>
+	</string>
+	<string id="val_bandits_commentators_13">
+		<text>何突っ立ってんだ？さっさと撃ち落とせ。血まみれの肉片をそこら中にぶちまけるんだ！</text>
+	</string>
+	<string id="val_bandits_trader_start_dialog_0">
+		<text>あんたの話を聞かせてくれ。</text>
+	</string>
+	<string id="val_bandits_trader_start_dialog_1">
+		<text>俺はソ連の頃から商売してた！「いまいましい転売屋」ってやつさ。でかい取引で足がついて、たっぷり刑を食らった。刑期はきっちり務めたが、ムショじゃ盗人に顔もつないだ。出てからはそいつらの盗品を買い取ってた。3年でまた捕まって、次に出たらソ連なんて2年も前に潰れてた。新しいやり方になじめず、小銭を稼ぐうちにすっかり貧乏になった。そこへゾーンができたのさ。飛んできてみりゃ昔とほとんど同じで、俺が商売するにはうってつけだ！最初はガーベジで仲間とつるんでたが、そのうちこっちへ移った。ボスを二人も見送ったよ。モンゴルを見るとヨーガを思い出す。油断ならねえ奴だ。あいつも最初のボスと同じ末路をたどる気がするぜ。</text>
+	</string>
+	<string id="val_bandits_trader_start_dialog_2">
+		<text>ありがとう。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_0_1">
+		<text>おい、カモ野郎、とっとと行け！どこの馬の骨かも分からん奴を拠点に入れて、責任なんか取れねえ。正面から行け。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_0_2">
+		<text>おい、入口を間違えてるぞ。正面へ回れ。お前みたいなゴミのせいで面倒はごめんだ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_0_3">
+		<text>失せろ、この浮浪者！ボスに会いたいなら正門から行け。ここは仲間しか通れない。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_0_4">
+		<text>消えろよ、カモ野郎。こっちが手を出す前にな。ボスに会うなら正門へ行け。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_0_5">
+		<text>ストーカーども、怖いもの知らずになりやがって！ここに何の用だ？この入口はよそ者には閉めてる。正面へ行け！</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_1_1">
+		<text>落ち着け。もう行くよ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_1_2">
+		<text>見なかったことにしてくれよ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_1_3">
+		<text>もう行く。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_1_4">
+		<text>分かった、行くよ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_1_phrase_1_5">
+		<text>分かったよ。そういきり立つな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_0_1">
+		<text>おい、よそ者。何をうろついてんだ？ボスに会うなら反対へ回れ。ここはうちの幹部しか通さねえ。分かったか？</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_0_2">
+		<text>カモ野郎、脚が無事なうちに失せろ！俺たちの縄張りに入るなら正面からだ。まあ、入れてもらえればだがな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_0_3">
+		<text>回れ右して、来た道を戻れよ、ストーカー。モンゴルに会うなら反対から入れ。ここはよそ者お断りだ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_0_4">
+		<text>とっとと行け。何じろじろ見てんだ？話があるならボスに言え。会いたきゃ反対側に回るんだな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_0_5">
+		<text>失せろ、ストーカー。今はお前に構ってられねえ。モンゴルに用があるなら、ガソリンスタンド側からしか入れない。うちの連中に身ぐるみはがされなきゃな。へへっ！</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_1_1">
+		<text>お邪魔したな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_1_2">
+		<text>こりゃ失礼。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_1_3">
+		<text>分かった、分かった。もう行く。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_1_4">
+		<text>今行くところだ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_2_phrase_1_5">
+		<text>じゃあな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_0_1">
+		<text>おい、よそ者。俺の機嫌がいいうちに引き返して、とっとと失せろ！モンゴルに用があるなら右へ進んで正門から入れ。ここはよそ者を通さねえ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_0_2">
+		<text>カモ野郎、どっか行った方がいい。うっかり殺されかねえぞ。どうしてもボスに会いたきゃ、正面にいる連中と話をつけろ。いいな？</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_0_3">
+		<text>とっとと消えろ、ストーカー！交渉だの何だのは正面に行け。いちいち俺の邪魔をすんな。分かったか？</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_0_4">
+		<text>何うろついてんだ、野良犬。ボスに会いに来たのか？なら正面へ行け。話は俺じゃなく、そこの連中に通せ。失せろ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_0_5">
+		<text>怖いもの知らずか、ストーカー？一人でうろつける場所じゃねえぞ。脚が無事なうちに失せろ！モンゴルに用があるなら正面の連中に言え。機嫌がよけりゃ通すだろ。さあ、消えろ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_1_1">
+		<text>今、引き返すよ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_1_2">
+		<text>俺はここに来なかった。そういうことで。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_1_3">
+		<text>はいはい、もう行くよ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_1_4">
+		<text>もう行くよ。熱くなるな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_dialog_3_phrase_1_5">
+		<text>今行く。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_0">
+		<text>待てよ、カモ野郎。まさか、うちのボスに会いに来たのか？なら金を出してもらうぞ！</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_1_1">
+		<text>そんな約束はしてない。トレーダーのアーティファクトを受け取りに来たんだ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_1_2">
+		<text>通りかかっただけだ。もう行く。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_2">
+		<text>約束がどうとか言ってる場合じゃねえ。うちの連中が放射線のきつい場所を抜けて遠出するんだが、薬が足りねえ。抗放射線薬を10個持ってくりゃ、アーティファクトは持ってっていい。約束は守るよ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_3_1">
+		<text>ほら、抗放射線薬だ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_3_2">
+		<text>俺だって抗放射線薬が足りないんだが…</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_4_1">
+		<text>何だ、その気になりゃできるじゃねえか。通っていいぞ。ほかの奴にも、お前に絡むなと伝えとく。さあ、急げよ！</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_4_2">
+		<text>そうだな…別の手もある。抗放射線薬の代わりに4000ルーブルほど払ってもいいし、放射線を取り除くアーティファクトを持ってきてもいい。抗放射線薬を探すなら、豚舎の連中に聞いてみろ。俺たちはあいつらと仲が悪いからな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_5_1">
+		<text>はいはい、行くよ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_5_2_1">
+		<text>はあ、ほら。抗放射線薬だ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_5_2_2">
+		<text>金だ。受け取れ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_5_2_3">
+		<text>ほら、アーティファクトだ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_first_dialog_5_2_4">
+		<text>分かった。何か手がないか探してみる…</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_0">
+		<text>おい、そんなに急いでどこへ行く、間抜け。うちのボスのところか？勝手には通さねえ。ちょっと仕事をしてもらうぞ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_1_1">
+		<text>そもそも、そんな約束はしてない。アーティファクトを受け取りたいだけだ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_1_2">
+		<text>通りかかっただけだ。見なかったことにしてくれ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_2">
+		<text>ストーカー同士の約束なんか知ったことか。抗放射線薬を10個持ってきたら、話を聞いてやる。近いうちにうちの部隊が遠出する。放射能が強いのに、薬が足りないんだ。持ってきたらアーティファクトは受け取っていい。人の物はいらねえからな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_3_1">
+		<text>ほら、抗放射線薬だ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_3_2">
+		<text>俺だって薬の手持ちは心もとないんだが…</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_4_1">
+		<text>いいぞ、あんなに渋ってたのにな！さあ通れ。仲間にも、お前には手を出すなって伝えとく。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_4_2">
+		<text>ほかにも手はある。抗放射線薬の代わりに4000ルーブルほど払うか、放射線を取り除くアーティファクトを持ってくるかだ。もちろん、薬を手に入れてくれるのが一番だ。豚舎の連中は薬に困ってないはずだが、俺たちはあいつらと仲が悪くてな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_5_1">
+		<text>ありがとな。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_5_2_1">
+		<text>分かったよ。ほら、抗放射線薬だ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_5_2_2">
+		<text>金で勘弁してくれ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_5_2_3">
+		<text>アーティファクトを持ってけ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_task_second_dialog_5_2_4">
+		<text>分かった。何か手を考えるよ。</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_search_task_first_dialog_0">
+		<text>頼んだもんは手に入ったか？</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_search_task_second_dialog_0">
+		<text>で、抗放射線薬は見つかったか？</text>
+	</string>
+	<string id="val_bandits_base_passage_lock_search_task_dialog_none">
+		<text>まだだ…</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_0">
+		<text>ストーカー！まさか、仲間が来てくれるとは！</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_1">
+		<text>あんた、何者だ？どうしてここに？</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_2">
+		<text>ミュートって呼ばれてる。バーの手前、デューティーの検問所のすぐそばでバンディットにやられた。クソどもめ！あんな穴だらけの上着を着た雑魚に、この俺がやられるなんて、ベテランの名折れだよ…何もかも取り上げられて、このクソみてえなセーターを着せられた。高かった防具も、とっくにどっかに売り払ったんだろうな…今じゃこの格子の向こうで、日に日に弱ってくばかりだ。</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_3_1">
+		<text>あんたがブルートの仲間のミュートか？あいつら、あんたを捜してるぞ！</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_3_2">
+		<text>そうか…こんなこともあるんだな…どれくらいここにいるんだ？</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_4_1">
+		<text>驚いたな、世間は狭い！ああ、あいつの仲間だよ。だが今はその話をしてる時じゃない。ここから出るのを手伝ってくれないか？もう3週間目なんだぞ！</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_4_2">
+		<text>もう3週間目だよ。この湿っぽい地下室に閉じ込められたままだ。出るのを手伝ってくれ、ストーカー！</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_5">
+		<text>どう助けたらいいか分からんな。バンディットに信用されてるわけでもない…</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_6">
+		<text>頼む、何か考えてくれよ！上で見張ってるクズは一人だけだ。</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_7_1">
+		<text>そう簡単には出られないよ。機会が来たら助ける。約束する。</text>
+	</string>
+	<string id="val_stalker_prisoner_start_dialog_7_2">
+		<text>ちょうど、ちょっとした仕掛けで全員眠るはずなんだ…助け出してみるよ。待ってろ。</text>
+	</string>
+	<string id="val_bandits_base_prison_watcher_angry_dialog_0">
+		<text>あのバカと一緒に牢に放り込まれる前に、とっとと行け！</text>
+	</string>
+	<string id="val_bandits_base_prison_watcher_angry_dialog_1">
+		<text>分かった、分かった。もう行く。</text>
+	</string>
+	<string id="val_stalker_prisoner_idle_dialog_0_1">
+		<text>牢を開けてくれ、ストーカー！操作パネルは壁にある！</text>
+	</string>
+	<string id="val_stalker_prisoner_idle_dialog_0_2">
+		<text>ストーカー、ここから出してくれ！</text>
+	</string>
+	<string id="val_stalker_prisoner_idle_dialog_0_3">
+		<text>なあ、このクソったれな牢を開けてくれ、頼む！</text>
+	</string>
+	<string id="val_stalker_prisoner_idle_dialog_1_1">
+		<text>落ち着け。今開ける。</text>
+	</string>
+	<string id="val_stalker_prisoner_idle_dialog_1_2">
+		<text>待ってくれ。すぐ開けるよ。</text>
+	</string>
+	<string id="val_stalker_prisoner_idle_dialog_1_3">
+		<text>待ってろ。</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_0">
+		<text>なあ、本当にありがとう！あんたがいなかったら…</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_1">
+		<text>シャバに戻れてよかったな！</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_2">
+		<text>脱走する手を何度も考えたよ。この臭い牢でくたばって、ミュートもおしまいかと思ってたら、あんたが来てくれたんだ！</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_3_1">
+		<text>ここから出よう。装備がなくても、行ける場所はあるのか？</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_3_2">
+		<text>あんたがミュートだったんだな！仲間が捜してるぞ。コルドンで会った。ブルートの部隊だろ？</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_4_1">
+		<text>もちろんだ！バーに行って、ブルートや仲間たちに会うよ。ずいぶん長いこと会ってない気がする…ただ、コルドンに用があるから先に寄る。どのみちダークバレーからバーに抜けるには、バンディットが邪魔で通れねえしな。</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_4_2">
+		<text>世間は狭いとは何度も思ったが、またか…ああ、あいつらは俺の仲間だ。コルドンにいたのか？もうバーに向かっただろうし、俺もそっちへ行く。ただ、その前にコルドンに用があってな。どうせダークバレーから直接バーへは、バンディットが邪魔で通れねえし。</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_5_1">
+		<text>気持ちは分かる。俺も似た目に遭ったが、ここまでひどいのはさすがになかったよ。</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_5_2">
+		<text>いったいどうして捕まったんだ？</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_6_1">
+		<text>なあ、バーへ来いよ。いつも荒廃領域寄りのデューティーの検問所の向こうに集まってる。いい物をたっぷり隠してあるから、記念にその中から何か渡すよ。来てくれたら俺も仲間も喜ぶぜ！</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_6_2">
+		<text>軍事倉庫へ向かってた。バーの手前、デューティーの検問所まであと少しってところで、バンディットの雑魚に囲まれてな。恥ずかしい話だが、どうにもならなかった。まあ、忘れてくれ。バーへ来ないか？いつも荒廃領域寄りのデューティーの検問所の向こうに集まってる。いい物をたっぷり隠してある。記念に何か渡すから来てくれよ。俺も仲間も喜ぶぜ！</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_7">
+		<text>必ず行くよ。</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_8">
+		<text>待てよ、そもそもどうやって入ってきたんだ？上はどうなってる？バンディットは？</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_9">
+		<text>話せば長い。とにかく、バンディットはぐっすり寝てる。起きる前にずらかった方がいい。</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_10">
+		<text>じゃあ、気をつけてな。バーで会おう。</text>
+	</string>
+	<string id="val_stalker_prisoner_final_dialog_11">
+		<text>またな。</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_0">
+		<text>よう。荷物は持ってきたか？</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_1">
+		<text>よう。ずいぶん気が立ってるな。荷物はないけど、このPDAならある。</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_2">
+		<text>PDAを拾った現場には何があった？</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_3">
+		<text>死体がいくつも転がってた…撃ち合いがあったらしい。ミュータントにストーカー、傭兵もいた。どうも最初はミュータントを撃って、その後は人間同士で撃ち合ったみたいだ。</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_4">
+		<text>そうか…いや、何が分かったんだ？荷物はなく、死体は山ほど。で、お前がいる。そもそも、どうしてあそこにいた？</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_5">
+		<text>連中からSOSが入って、クラッチの指示で行ったんだ。</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_6">
+		<text>この役立たずどもが！まあいい。ほら、ありがたい救助屋さん。PDAのささやかな礼だ。</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_7">
+		<text>ありがとよ。ご丁寧にどうも。</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_8">
+		<text>茶化すな、ストーカー。どうしても荷物を見つけなきゃならねえ。お前はどうせ暇だろうし、金も要るだろ。それに今さら他を当たってる暇はない。よく聞け。万が一のときの予備の合流地点がある。何かあったときは、荷を運んでた一団はそこに向かうはずだった。俺の部下を一人つける。援護させるから、現地を調べて報告しろ。</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_9">
+		<text>分かった。あんたが部下を連れて行けばいいんじゃないか？</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_10">
+		<text>教えてやろう。連中の一部がここに戻るかもしれないから、俺はここを離れられねえんだ。話は終わりだ。うちのグリーニャをつける。</text>
+	</string>
+	<string id="val_composer_task_stalker_leader_start_dialog_11">
+		<text>選択の余地はなさそうだな。分かった、そいつと散歩してくる。</text>
+	</string>
+	<string id="val_composer_task_stalker_follower_final_dialog_0">
+		<text>悪いな、ストーカー。お前については、はっきり指示を受けてるんだ。</text>
+	</string>
+	<string id="val_composer_task_stalker_follower_final_dialog_1">
+		<text>そういうことか…なんでこんなところまで歩かせたんだ？あの場で始末すりゃよかっただろ。来ただけ無駄だったな…</text>
+	</string>
+	<string id="val_composer_task_stalker_follower_final_dialog_2">
+		<text>無駄じゃねえよ。野営地に誰もいないか、確かめる必要はあった。道中は、お前を先に歩かせりゃアノマリーが分かったしな。</text>
+	</string>
+	<string id="val_composer_task_stalker_follower_final_dialog_3">
+		<text>クソ野郎ども！</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_0">
+		<text>何をぽかんとしてる？さっさと起きろよ。礼ぐらい言ってみてもいいんだぜ。へへっ！</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_1">
+		<text>ありがとう…あんた、誰だ？</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_2">
+		<text>誰だ誰だって、サンタクロースだよ。俺はクラスターって呼ばれてる。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_3">
+		<text>クラスターだと？あんた、どうして…何してるんだ？</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_4">
+		<text>どうして、何してるって、取り調べかよ！いいか、俺は筋を通す男で、横暴な真似は嫌いだ。困ってる奴がいたら助けるだろ。そのうち自分にも返ってくる。そう思わねえか？</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_5">
+		<text>そんなご立派なバンディットには初めて会ったよ。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_6">
+		<text>おい、今のは失礼だろ！クラスターはまともな男で、無茶は嫌いだって言ってんだよ。大物気取りでもなけりゃ、カモでもねえ。分かったか？</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_7">
+		<text>分かった、分かった。ただ、バンディットの格好で人助けするお人よしなんて、そうそう信じられるもんじゃない。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_8">
+		<text>お前が何を信じようが知るかよ。椅子でも何でも信じてろ。ただ、お前の命を助けたのはクラスターだ。だから、まあ…お返しに一つ頼みがあるってことだ。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_9">
+		<text>やっぱりな。何をしてほしい？</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_10">
+		<text>いいか。今はヴィジアをやれる状況じゃねえ。誰が後ろについてるかも分からん。かといって、ここにもいられねえ。じきにお前を連れてきた奴を迎えに来るぞ。どう転んでも、もうお前はあいつらに狙われてる。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_11">
+		<text>分かってるよ。でも、あんたには何の得がある、クラスター？俺と一緒に殺されるぞ！</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_12">
+		<text>あのストーカーどもが箱を運んでた場所で、何があったか俺は見た。ヴィジア本人が慌ててるんだ。箱の中にはよっぽどのお宝が入ってる。勘だけどな。お前を消そうとしたのは、そいつのことを知られたくねえからだろ。知ってる奴が少なけりゃ、余計な騒ぎもおしゃべりも減る。おまけに一人分の取り分は増える。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_13">
+		<text>俺はそんなもん欲しいとも言ってないぞ。で、あんたは何を持ちかけてるんだ？</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_14">
+		<text>どうしても箱を見つけるんだ。向こうのお宝は俺たちのものになる。一人で持ち出すのは無理だから、助けたお返しに手伝ってくれ。それに、大体どこに行けばいいかは分かってる。見つけ次第、心当たりのある奴らに会いにいく。分かったか？</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_15">
+		<text>分かった。どこへ行けばいい？</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_16">
+		<text>ガーベジだ。お前が来る前に、ストーカーの死体からPDAを一つ失敬した。向こうに俺のちょっとした隠し場所がある。そのPDAを読まないと。あれこれあって、まだ何も見てねえんだ。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_start_dialog_17">
+		<text>行こう。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_info_dialog_0">
+		<text>あんたの話を聞かせてくれ。</text>
+	</string>
+	<string id="val_composer_task_bandit_savior_info_dialog_1">
+		<text>へへ、まともな奴は自分のことをぺらぺらしゃべらねえもんだ。縁起が悪いだろ！</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_0">
+		<text>うわっ、びっくりしたじゃねえか！</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_1">
+		<text>よう。一ついいか？あんたは誰で、何をしてるんだ？</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_2">
+		<text>ふう、心臓が止まるかと思った。ああ、どうも、旅の人。まったく疲れたよ。ちょっとした機械を作ってるんだが、部品が一つ足りなくてね…いや、二つか。俺はハープーン。ねえ、手を貸してくれないか？礼は弾むよ。</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_3">
+		<text>力になってもいいが、何を作ろうとしてるのか気になるな。</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_4">
+		<text>ラジオ受信機。正確には、それに似たもっと強力なものだよ。それを作るのにラジオ本体と、あと照明器具が要るんだ。</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_5">
+		<text>照明は何に使うんだ？</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_6">
+		<text>信号を強くするには電気が要るだろ？ほら、機械がこんなにある。こいつらを使って発電機も作るつもりでね。それに使う照明器具が足りないんだ。</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_7">
+		<text>まあ、いいだろう。でも裏があるんじゃないか？礼は弾むって言ってたよな。</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_8">
+		<text>ああ、裏はある。手に入る場所は知ってる。照明もラジオも、廃研究所の入口にある車庫を探せばいい。ガラクタや古い電子機器が山ほどあるはずだ。ただ、お前の前に若い奴を一人行かせたんだが、戻ってこない。仕事を放り出したのかもしれないし…何かあったのかもしれない。</text>
+	</string>
+	<string id="val_stalker_technic_task_start_dialog_9">
+		<text>分かった。何とかしてみる。でも約束はできないからな。</text>
+	</string>
+	<string id="val_stalker_technic_task_idle_dialog_0_1_1">
+		<text>何か見つかったか？</text>
+	</string>
+	<string id="val_stalker_technic_task_idle_dialog_0_2_1">
+		<text>捜し物はどうだ？</text>
+	</string>
+	<string id="val_stalker_technic_task_idle_dialog_0_3_1">
+		<text>どうだ、うまくいってるか？</text>
+	</string>
+	<string id="val_stalker_technic_task_idle_dialog_1_1_1">
+		<text>まだ探してるところだ。</text>
+	</string>
+	<string id="val_stalker_technic_task_idle_dialog_1_2_1">
+		<text>まだ何も見つけてない。</text>
+	</string>
+	<string id="val_stalker_technic_task_idle_dialog_1_3_1">
+		<text>何か見つかったら知らせるよ。</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_0">
+		<text>よう。見ない顔だな。何か用か？</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_1">
+		<text>よう。ちょっと聞きたいことがある。あんたらは何者だ？</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_2">
+		<text>妙なこと聞くな。ちょっと間抜けな質問でもある。俺たちはこの辺にいるストーカーの集まりさ。今じゃここに住みついてるって方が近いか。アーティファクトを拾って、売って稼ぐ。みんなと一緒だよ。俺はマグって呼ばれてる。</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_3">
+		<text>分かった。あのハープーンは誰だ？どんな奴なんだ？</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_4">
+		<text>最初からうちにいる。悪い奴じゃないが、自分のことは話したがらない。うちでは技術屋みたいなもんだ。</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_5">
+		<text>秘密主義だから、ああやって離れて暮らしてるのか？</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_6">
+		<text>少し違うな。俺らがいると集中できないって言うんだ。で、筋金入りの一匹狼を気取ってる。</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_7">
+		<text>昔からあんたらと一緒だったのか？</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_8">
+		<text>いや。昔、ある派閥があったんだ。名前は忘れたが、研究をやってた。そこが解散して、偶然俺たちと知り合った。知ってるのはだいたいそれだけだ。</text>
+	</string>
+	<string id="val_stalker_technic_friend_task_start_dialog_9">
+		<text>そうか。じゃあ、そろそろ行くよ。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_0">
+		<text>持ってきたか？お前は無事か？先に行かせた奴はどうだった？</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_1">
+		<text>ほら、頼まれたガラクタだ。行方不明の奴はもう捜さなくていい。ブラッドサッカーに食われて、あそこに転がってる。それより、あんたに聞きたいことがある。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_2">
+		<text>聞いてくれ。ああ、報酬が先だな。金を取っといてくれ。使い道はあるだろ。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_3">
+		<text>ありがとな。で、聞きたいのはさ、取ってくるだけの仕事にどうしてこんな大金を出すんだ？</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_4">
+		<text>まず、礼は弾むって言ったろ。それから…まあ、ばれたか。照明器具は受信機に使うんじゃない。俺はちょっとした収集家でね。機械でもガラクタでも、いろいろ集めてる。こいつはその中でも滅多に手に入らない品なんだ。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_5">
+		<text>分かった。そこは俺には関係ないな。他にも何かあるか？何か探してほしいものとか。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_6">
+		<text>金が欲しくなったか？分かるよ。ちょっと考えさせてくれ。一つあるにはある。だが、今はその話をしたくないんだ…</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_7">
+		<text>何か秘密でもあるのか？</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_8">
+		<text>まあ、そんなところだ。こっちの用が済んだら、またここに来てくれ。合図するから、連絡はつくようにしといてくれよ。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_9">
+		<text>分かった。気になる言い方だな。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_10">
+		<text>その時は引き受けてよかったと思うよ。</text>
+	</string>
+	<string id="val_stalker_technic_task_reward_dialog_11">
+		<text>またな。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_0">
+		<text>ああ、お前か。実はな…</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_1">
+		<text>とぼけるな。妙な真似もするなよ。ピューマだって精いっぱいやったんだ。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_2">
+		<text>変なことをするつもりはなかったよ。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_3">
+		<text>豚舎で何をした？あんたは何者だ？収集家じゃないことは分かってる。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_4">
+		<text>そうだ。話さなけりゃ、俺は死ぬってことか？</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_5">
+		<text>そのとおりだ。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_6">
+		<text>俺はクリアスカイの一兵卒だった。機械いじりが好きで、技術屋のノビコフに教わった。知らねえだろうけどな。ある日、指揮官と助手の話を立ち聞きした。「プサイ放射」「C-コンシャスネス」「ストレロク」って言葉が出てな。解散後の噂じゃ、指揮官は元C-コンシャスネスの職員だった。俺も携帯型プサイ装置を作れないかと思ったよ。すごい武器になるだろ？折よく小さなストーカー集団が人を募ってて、考えた末に加わった。ここに落ち着いて、うってつけの場所だと気づいたよ。そして今日、歴史に残る日が来た。あの偉大な連中の仕事を継ぐのさ。ストーカーどもがああなったのはそのためだ。ピューマは目撃者を消すために雇った。お前のことだよ。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_7">
+		<text>説明どうも。で、あんたはどうやって生き延びた？</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_8">
+		<text>ヘルメットさ、坊や。それが肝だよ。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_9">
+		<text>持ち歩くつもりだったって？あんたが作ったのを見たぞ。あんなにでかいのに。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_10">
+		<text>今さらどうでもいいだろ。今度は俺が聞くよ。これからどうする？</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_11_1">
+		<text>答えは分かるだろ。あんたにとって俺は邪魔な目撃者だ。こっちもあんたを信用する理由がない。背を向けた途端に撃たれないって保証もな。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_11_2_1">
+		<text>こうする。今すぐあの機械を止めろ。これ以上誰も巻き込まれないようにな。いや、俺の目の前で吹っ飛ばしてもらう。秘密は守るよ。面倒はごめんだ。ただし、次に会ったらあんたの正体をみんなに知らせる。俺に何かあれば、ここの仲間がしかるべき相手に伝えてくれる。分かったか？</text>
+	</string>
+	<string id="val_stalker_technic_task_final_first_dialog_11_2_2">
+		<text>聞きたいことは全部聞いた。あんたのプサイ装置も壊しておいた。ここはおとなしく別れよう。またどこかで会ったら撃ち殺すぞ。</text>
+	</string>
+	<string id="val_stalker_technic_task_final_second_dialog_0">
+		<text>はあ…</text>
+	</string>
+	<string id="val_stalker_technic_task_final_second_dialog_1">
+		<text>何が「はあ」だ。生きてるだけありがたいと思え！俺じゃなきゃとっくに撃ち殺されてるぞ！もうお別れだ。お互い顔も知らないってことでいいな。</text>
+	</string>
+	<string id="val_bandits_base_bandits_idle_dialog_0_1">
+		<text>何をじろじろ見てんだ？</text>
+	</string>
+	<string id="val_bandits_base_bandits_idle_dialog_0_2">
+		<text>おい、何の用だよ、カモ野郎？</text>
+	</string>
+	<string id="val_bandits_base_bandits_idle_dialog_0_3">
+		<text>邪魔だ、サル野郎！</text>
+	</string>
+	<string id="val_bandits_base_bandits_idle_dialog_0_4">
+		<text>そんな顔すんな。ぶっかけてやりたくなるだろうが。</text>
+	</string>
+	<string id="val_bandits_base_bandits_idle_dialog_0_5">
+		<text>熱湯の小便をしたことはあるか？ねえか？今すぐ俺の前から消えなきゃ、嫌でもすることになるぞ、この出来損ない。</text>
+	</string>
+</string_table>

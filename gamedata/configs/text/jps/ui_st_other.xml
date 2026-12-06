@@ -1,0 +1,516 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="Btn_Cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="Btn_No">
+		<text>いいえ</text>
+	</string>
+	<string id="Btn_OK">
+		<text>OK</text>
+	</string>
+	<string id="Btn_Yes">
+		<text>はい</text>
+	</string>
+	<string id="btn_close">
+		<text>閉じる</text>
+	</string>
+	<string id="bad">
+		<text>悪い</text>
+	</string>
+	<string id="enemy">
+		<text>敵対</text>
+	</string>
+	<string id="excellent">
+		<text>最高</text>
+	</string>
+	<string id="experienced">
+		<text>熟練者</text>
+	</string>
+	<string id="friendly">
+		<text>友好</text>
+	</string>
+	<string id="global_map">
+		<text>ゾーンマップ</text>
+	</string>
+	<string id="good">
+		<text>良い</text>
+	</string>
+	<string id="indifferent">
+		<text>無関心</text>
+	</string>
+	<string id="master">
+		<text>マスター</text>
+	</string>
+	<string id="mm_mp_pda_hunt">
+		<text>PDAボーナス</text>
+	</string>
+	<string id="mp_only_one_voting">
+		<text>一度に実施できる投票は1件です</text>
+	</string>
+	<string id="neutral">
+		<text>中立</text>
+	</string>
+	<string id="novice">
+		<text>ルーキー</text>
+	</string>
+	<string id="st_game">
+		<text>ゲーム</text>
+	</string>
+	<string id="st_item_used">
+		<text>使用済み</text>
+	</string>
+	<string id="st_level">
+		<text>レベル</text>
+	</string>
+	<string id="st_loading_ai_objects">
+		<text>AIオブジェクトを読み込み中</text>
+	</string>
+	<string id="st_loading_alife_simulator">
+		<text>サーバー: A-Lifeシミュレーションを読み込み中</text>
+	</string>
+	<string id="st_loading_cform">
+		<text>オブジェクトの形状データを読み込み中</text>
+	</string>
+	<string id="st_loading_details">
+		<text>ディテールオブジェクトを読み込み中</text>
+	</string>
+	<string id="st_loading_geometry">
+		<text>ジオメトリを読み込み中</text>
+	</string>
+	<string id="st_loading_saved_game">
+		<text>セーブデータを読み込み中</text>
+	</string>
+	<string id="st_loading_sectors_portals">
+		<text>セクターとポータルを読み込み中</text>
+	</string>
+	<string id="st_loading_shaders">
+		<text>シェーダーを読み込み中</text>
+	</string>
+	<string id="st_loading_spatial_db">
+		<text>空間データベースを読み込み中</text>
+	</string>
+	<string id="st_loading_textures">
+		<text>テクスチャを読み込み中</text>
+	</string>
+	<string id="st_mp_direct_ip">
+		<text>IPアドレスを直接指定</text>
+	</string>
+	<string id="st_no_active_task">
+		<text>進行中のタスクはありません</text>
+	</string>
+	<string id="st_no_active_task_upper">
+		<text>進行中のタスクはありません</text>
+	</string>
+	<string id="st_not_enough_money">
+		<text>所持金が足りない</text>
+	</string>
+	<string id="st_not_enough_money_npc">
+		<text>相手の所持金が足りない</text>
+	</string>
+	<string id="st_opening_stream">
+		<text>ストリームを開いています</text>
+	</string>
+	<string id="st_prefetching_objects">
+		<text>オブジェクトをキャッシュ中</text>
+	</string>
+	<string id="st_rubles">
+		<text>ルーブル</text>
+	</string>
+	<string id="st_rubles_short">
+		<text>ルーブル</text>
+	</string>	
+	<string id="st_server_connecting">
+		<text>サーバー: 接続中</text>
+	</string>
+	<string id="st_server_starting">
+		<text>サーバー: 起動中</text>
+	</string>
+	<string id="st_validating_cdkey">
+		<text>CDキーを確認中</text>
+	</string>
+	<string id="st_video">
+		<text>グラフィック</text>
+	</string>
+	<string id="terrible">
+		<text>最悪</text>
+	</string>
+	<string id="ui_inv_repair">
+		<text>修理する</text>
+	</string>
+	<string id="ui_st_cant_run_r2">
+		<text>このPCではレンダラー2を起動できません</text>
+	</string>
+	<string id="ui_st_community">
+		<text>派閥</text>
+	</string>
+	<string id="ui_st_conn_cdkey_disabled">
+		<text>接続エラー: CDキーが利用停止されています。サポートにお問い合わせください。</text>
+	</string>
+	<string id="ui_st_conn_cdkey_in_use">
+		<text>接続エラー: このCDキーは使用中です</text>
+	</string>
+	<string id="ui_st_conn_cdkey_invalid">
+		<text>接続エラー: CDキーが正しくありません</text>
+	</string>
+	<string id="ui_st_conn_invalid_host">
+		<text>接続エラー: ホストが正しくありません</text>
+	</string>
+	<string id="ui_st_conn_invalid_pass">
+		<text>接続エラー: パスワードが違います</text>
+	</string>
+	<string id="ui_st_conn_new_patch">
+		<text>新しいパッチがあります。\nバージョン: %s\n%s\n今すぐダウンロードしますか？</text>
+	</string>
+	<string id="ui_st_conn_no_new_patch">
+		<text>新しいパッチはありません</text>
+	</string>
+	<string id="ui_st_conn_rejected_server">
+		<text>接続エラー: サーバー側で接続が切断されました</text>
+	</string>
+	<string id="ui_st_conn_sess_full">
+		<text>接続エラー: サーバーが満員です</text>
+	</string>
+	<string id="ui_st_conn_version_differs">
+		<text>接続エラー: バージョンが異なります</text>
+	</string>
+	<string id="ui_st_connecting_to_masterserver">
+		<text>マスターサーバーに接続中</text>
+	</string>
+	<string id="ui_st_days">
+		<text>日</text>
+	</string>
+	<string id="ui_st_error">
+		<text>エラー</text>
+	</string>
+	<string id="ui_st_error_loading">
+		<text>ロードエラー</text>
+	</string>
+	<string id="ui_st_file_exist_owerwrite_q">
+		<text>同名のファイルが既にあります。上書きしますか？</text>
+	</string>
+	<string id="ui_st_file_name_is_empty">
+		<text>ファイル名が入力されていません</text>
+	</string>
+	<string id="ui_st_hours">
+		<text>時間</text>
+	</string>
+	<string id="ui_st_kicked_by_battleye">
+		<text>BattlEyeにより切断されました:</text>
+	</string>
+	<string id="ui_st_kicked_by_server">
+		<text>切断されました。理由: </text>
+	</string>
+	<string id="ui_st_leave">
+		<text>離れる</text>
+	</string>
+	<string id="ui_st_load_game_confirm">
+		<text>ゲームをロードすると、未保存のデータが失われます。続けますか？</text>
+	</string>
+	<string id="ui_st_mins">
+		<text>分</text>
+	</string>
+	<string id="ui_st_months">
+		<text>か月</text>
+	</string>
+	<string id="ui_st_opponent_items">
+		<text>バックパック</text>
+	</string>
+	<string id="ui_st_params">
+		<text>性能</text>
+	</string>
+	<string id="ui_st_patch_download_error">
+		<text>パッチをダウンロードできません。</text>
+	</string>
+	<string id="ui_st_patch_download_success">
+		<text>パッチをダウンロードしました。インストールしますか？</text>
+	</string>
+	<string id="ui_st_price">
+		<text>価格</text>
+	</string>
+	<string id="ui_st_rank">
+		<text>ランク</text>
+	</string>
+	<string id="ui_st_relation">
+		<text>関係</text>
+	</string>
+	<string id="ui_st_reputation">
+		<text>評判</text>
+	</string>
+	<string id="ui_st_secs">
+		<text>秒</text>
+	</string>
+	<string id="ui_st_boost_sec">
+		<text>秒</text>
+	</string>
+	<string id="ui_st_select_one_map">
+		<text>マップを1つ以上選択してください</text>
+	</string>
+	<string id="ui_st_take_all">
+		<text>すべて取る</text>
+	</string>
+	<string id="ui_st_time_remains">
+		<text>残り</text>
+	</string>
+	<string id="ui_st_voting_disabled">
+		<text>投票は無効です</text>
+	</string>
+	<string id="ui_st_want_to_leave_game_q">
+		<text>ゲームから退出しますか？</text>
+	</string>
+	<string id="ui_total_price">
+		<text>合計</text>
+	</string>
+	<string id="very_bad">
+		<text>とても悪い</text>
+	</string>
+	<string id="very_good">
+		<text>とても良い</text>
+	</string>
+	<string id="veteran">
+		<text>ベテラン</text>
+	</string>
+	<string id="ui_st_inv_repair">
+		<text>修理</text>
+	</string>
+	<string id="ui_repair_button_hint">
+		<text>選んだアイテムを修理</text>
+	</string>
+	<string id="st_key_notbinded">
+		<text>…</text>
+	</string>
+	<string id="st_save_uni_travel_generic">
+		<text>地域内を移動</text>
+	</string>
+	<string id="st_save_uni_travel_zat_to_jup">
+		<text>ザトンからヤニフへ</text>
+	</string>
+	<string id="st_save_uni_travel_zat_to_pri">
+		<text>ザトンからプリピャチへ</text>
+	</string>
+	<string id="st_save_uni_travel_jup_to_zat">
+		<text>ヤニフからザトンへ</text>
+	</string>
+	<string id="st_save_uni_travel_jup_to_pri">
+		<text>ヤニフからプリピャチへ</text>
+	</string>
+	<string id="st_save_uni_travel_pri_to_zat">
+		<text>プリピャチからザトンへ</text>
+	</string>
+	<string id="st_save_uni_travel_pri_to_jup">
+		<text>プリピャチからヤニフへ</text>
+	</string>
+	<string id="st_save_uni_pri_to_labx8">
+		<text>переход из Припяти в X8</text>
+	</string>
+	<string id="st_save_uni_labx8_to_pri">
+		<text>переход из X8 в Припять</text>
+	</string>
+	<string id="st_save_uni_surge_start">
+		<text>光熱放射</text>
+	</string>
+	<string id="st_save_zat_a1_game_start">
+		<text>начало игры</text>
+	</string>
+	<string id="st_save_zat_a2_reached_skadovsk">
+		<text>прибытие на «Скадовск»</text>
+	</string>
+	<string id="st_save_jup_b9_searched_heli_1">
+		<text>исследован «Скат-1»</text>
+	</string>
+	<string id="st_save_zat_b100_searched_heli_2">
+		<text>исследован «Скат-2»</text>
+	</string>
+	<string id="st_save_zat_b28_searched_heli_3">
+		<text>исследован «Скат-3»</text>
+	</string>
+	<string id="st_save_jup_b8_searched_heli_4">
+		<text>исследован «Скат-4»</text>
+	</string>
+	<string id="st_save_zat_b101_searched_heli_5">
+		<text>исследован «Скат-5»</text>
+	</string>
+	<string id="st_save_zat_b18_noah_showed_teleport">
+		<text>путь на плато</text>
+	</string>
+	<string id="st_save_jup_b217_arrived_to_jup">
+		<text>прибытие на «Янов»</text>
+	</string>
+	<string id="st_save_jup_a9_got_underpass_docs">
+		<text>найден путь в Припять</text>
+	</string>
+	<string id="st_save_jup_b15_drunk_with_zulu">
+		<text>к отряду примкнул Зулус</text>
+	</string>
+	<string id="st_save_jup_a10_gonna_return_debt">
+		<text>возврат долга Вано</text>
+	</string>
+	<string id="st_save_jup_b218_vano_in_squad">
+		<text>к отряду примкнул Вано</text>
+	</string>
+	<string id="st_save_jup_b206_got_anomalous_plant">
+		<text>взято аномальное растение</text>
+	</string>
+	<string id="st_save_jup_b218_sokolov_in_squad">
+		<text>к отряду примкнул Соколов</text>
+	</string>
+	<string id="st_save_jup_b218_strider_in_squad">
+		<text>к отряду примкнул Бродяга</text>
+	</string>
+	<string id="st_save_jup_b218_travel_jup_to_pas">
+		<text>отряд собран</text>
+	</string>
+	<string id="st_save_pas_b400_underpass_start">
+		<text>прибытие в путепровод</text>
+	</string>
+	<string id="st_save_uni_travel_pas_to_pri">
+		<text>выход в Припять</text>
+	</string>
+	<string id="st_save_pri_a16_arrived_to_pri">
+		<text>найдены военные</text>
+	</string>
+	<string id="st_save_pri_a17_hospital_start">
+		<text>захват неизвестного оружия</text>
+	</string>
+	<string id="st_save_pri_a20_found_dead_recon">
+		<text>найдена разведгруппа</text>
+	</string>
+	<string id="st_save_pri_a18_met_reinforcement">
+		<text>прибыло подкрепление</text>
+	</string>
+	<string id="st_save_pri_a18_searched_antenna">
+		<text>исследована «антенна»</text>
+	</string>
+	<string id="st_save_pri_a21_approached_mad_sentry">
+		<text>найден пропавший часовой</text>
+	</string>
+	<string id="st_save_pri_a21_killed_controller">
+		<text>убит контролёр возле часового</text>
+	</string>
+	<string id="st_save_zat_a23_entered_test_center">
+		<text>вход в испытательный цех</text>
+	</string>
+	<string id="st_save_zat_a23_got_gauss_docs">
+		<text>найдена документация на гаусс-пушку</text>
+	</string>
+	<string id="st_save_pri_a22_found_dead_squad">
+		<text>найден погибший боец</text>
+	</string>
+	<string id="st_save_pri_a25_gonna_place_explosive">
+		<text>вход в детский сад</text>
+	</string>
+	<string id="st_save_pri_a25_freed_medic">
+		<text>спасён военный медик</text>
+	</string>
+	<string id="st_save_pri_a28_talked_with_ssu">
+		<text>установлена связь с командованием</text>
+	</string>
+	<string id="st_save_pri_a28_evacutaion_start">
+		<text>プリピャチからの避難開始</text>
+	</string>
+	<string id="st_save_pri_a28_evacuation_end">
+		<text>避難用ヘリに到達</text>
+	</string>
+	<string id="st_save_uni_zone_to_reality">
+		<text>ゾーンを離れる</text>
+	</string>
+	<string id="st_save_jup_b209_placed_mutant_scanner">
+		<text>датчик присутствия мутантов</text>
+	</string>
+	<string id="st_save_jup_a12_gave_artefact_for_hostage">
+		<text>выкуплен заложник</text>
+	</string>
+	<string id="st_save_jup_a12_met_with_liberators">
+		<text>освобождение заложника</text>
+	</string>
+	<string id="st_save_jup_b6_arrived_to_ash_heap">
+		<text>замеры аномалии «Пепелище»</text>
+	</string>
+	<string id="st_save_jup_b6_arrived_to_fen">
+		<text>замеры аномалии «Плавни»</text>
+	</string>
+	<string id="st_save_zat_b38_met_with_grouse">
+		<text>логово кровососов</text>
+	</string>
+	<string id="st_save_jup_b19_arrived_to_kopachy">
+		<text>отправка в Копачи</text>
+	</string>
+	<string id="st_save_zat_b40_warned_by_mercs">
+		<text>подход к станции переработки отходов</text>
+	</string>
+	<string id="st_save_zat_b7_met_with_robbers">
+		<text>наезд на сталкеров</text>
+	</string>
+	<string id="st_save_zat_b33_got_container">
+		<text>найден контейнер в тайнике</text>
+	</string>
+	<string id="st_save_zat_b106_arrived_to_chimera_lair">
+		<text>охота на химеру</text>
+	</string>
+	<string id="st_save_jup_b16_passed_labyrinth">
+		<text>найден «Оазис»</text>
+	</string>
+	<string id="st_save_pri_b35_ready_to_snipe">
+		<text>начало операции «Один выстрел»</text>
+	</string>
+	<string id="st_save_jup_b1_entered_railroad_tunnel">
+		<text>поиск источника пси-излучения</text>
+	</string>
+	<string id="st_save_jup_b47_got_admin_docs">
+		<text>административные документы</text>
+	</string>
+	<string id="st_save_zat_b103_warned_by_mercs">
+		<text>подход к цехам подстанции</text>
+	</string>
+	<string id="st_save_zat_b5_met_with_others">
+		<text>сделка возле лесничества</text>
+	</string>
+	<string id="st_save_jup_b207_arrived_to_duty_depot">
+		<text>склад «Долга»</text>
+	</string>
+	<string id="st_save_zat_b14_got_altered_wheel">
+		<text>найден источник странного свечения</text>
+	</string>
+	<string id="st_save_pri_b301_arrived_to_help_zulu">
+		<text>найден Зулус</text>
+	</string>
+	<string id="st_save_zat_b42_arrived_to_controler_lair">
+		<text>опасная пещера</text>
+	</string>
+	<string id="ui_st_upgrade">
+		<text>修理・改造</text>
+	</string>
+	<string id="ui_st_buy">
+		<text>買う</text>
+	</string>
+	<string id="ui_st_sell">
+		<text>売る</text>
+	</string>
+	<string id="ui_st_trade">
+		<text>取引</text>
+	</string>
+	<string id="ui_st_exit_hint">
+		<text>ウィンドウを閉じる ($$ACTION_USE$$)</text>
+	</string>
+	<string id="ui_st_trade_hint">
+		<text>取引画面を開く</text>
+	</string>
+	<string id="ui_st_upgrade_hint">
+		<text>修理・改造画面を開く</text>
+	</string>
+	<string id="ui_st_history_hint">
+		<text>会話履歴を表示</text>
+	</string>
+	<string id="ui_st_take_all_hint">
+		<text>すべて自分のバックパックに移す ($$ACTION_SPRINT_TOGGLE$$)</text>
+	</string>
+	<string id="ui_st_buy_hint">
+		<text>選んだアイテムを買う</text>
+	</string>
+	<string id="ui_st_sell_hint">
+		<text>選んだアイテムを売る</text>
+	</string>
+	<string id="st_save_pri_a28_evacuation_heli">
+		<text>避難用ヘリが離陸</text>
+	</string>
+</string_table>

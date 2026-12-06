@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="kat_unknown_stalker_wounded_dialog_0">
+		<text>うっ、くそ…</text>
+	</string>
+	<string id="kat_unknown_stalker_wounded_dialog_1">
+		<text>おい！無事か？</text>
+	</string>
+	<string id="kat_unknown_stalker_wounded_dialog_2">
+		<text>助けてくれ…ひでえ具合だ…</text>
+	</string>
+	<string id="kat_unknown_stalker_wounded_dialog_3">
+		<text>何をすればいい？どうしたら助かる？</text>
+	</string>
+	<string id="kat_unknown_stalker_wounded_dialog_4">
+		<text>傷に包帯を巻いてくれ！血がどんどん出てるんだ！</text>
+	</string>
+	<string id="kat_unknown_stalker_wounded_dialog_5">
+		<text>今やるよ。ちょっと我慢しろ。</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_0">
+		<text>うう…</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_1">
+		<text>少しは楽になったか？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_2">
+		<text>死にはしねえよ…あいつを見たか？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_3">
+		<text>誰を？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_4">
+		<text>地下の主だよ！この近くにいる。逃げてる途中で鉄の棒が刺さっちまったんだ。</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_5">
+		<text>誰のだか分からない声がいくつか聞こえた。あれが地下の主なのか？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_6">
+		<text>そいつだ。</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_7">
+		<text>何者なんだ？その前に、あんたはどうやってここへ？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_8">
+		<text>アーティファクトを拾ってたら穴があってな。入ってみたら頭がくらくらして、この地下道で迷っちまった。ここが何なのかも、どうやったら出られるのかもさっぱりだ。もうどれだけ出口を探してるか分からねえ。あんたは？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_9">
+		<text>バンディットとの撃ち合いに巻き込まれてな。がむしゃらに逃げて、気がついたらここにいた…とにかく出ないと！妙な場所だよ。ラボX18の札をつけたゾンビ化した連中もいるし、あの声まで聞こえる。で、地下の主って何者なんだ？どうしてそう呼んでる？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_10">
+		<text>ここで迷ってるうちに、誰がここを仕切ってるか嫌ってほど思い知らされたからさ。あいつ、俺を外に出す気はねえんだ！殺す気ならとっくに殺されてる。どうも、もてあそばれてるみたいでな…</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_11">
+		<text>どうすればいいんだ？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_12">
+		<text>なあ、ストーカーの死体を見つけたんだ。俺たちと同じように、ここに閉じ込められたらしい。そいつの遺書に…</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_13">
+		<text>そいつに何があった？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_14">
+		<text>自分で自分を撃ったんだ。耐えられなかったんだろう。で、遺書にはこうあった。地下の主が、ある品を持ってきたら外へ出してやると言ったらしい。ところがなぜか、その品までたどり着けなかった。それに、地下の主は昔この辺りに住んでた普通の人間らしい。こんなことをやる奴が本当に人間かって話だけどな…</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_15">
+		<text>何を欲しがってるんだ？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_16">
+		<text>小さな袋か何かだ。中身は分からない。この忌々しい地下道のどこかにある。見つけて渡して、ここからとっとと出ようぜ！</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_17">
+		<text>賛成だ。で、どこを捜す？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_18">
+		<text>この辺はもう一通り見た。近くに地上の村の一部が落ちてきた場所がある。袋はその辺にあると思う。</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_19">
+		<text>じゃあ、そこに行くか？</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_20">
+		<text>俺は無理だ。血がやっと止まったばかりで、休まないと。まだ頭も回らないし、あそこはアノマリーだらけだ。行けば確実に引っかかる。待つのが嫌なら一人で行ってくれ。</text>
+	</string>
+	<string id="kat_unknown_stalker_dialog_21">
+		<text>これ以上ここにいる気はない。一人で行くよ。ここで待っててくれ。</text>
+	</string>
+	<string id="kat_unknown_stalker_wait_dialog_0">
+		<text>どうだ、手に入ったか？</text>
+	</string>
+	<string id="kat_unknown_stalker_wait_dialog_1_1">
+		<text>ああ。つい我慢できずに書き置きまで読んだ。少し事情が見えてきたよ。</text>
+	</string>
+	<string id="kat_unknown_stalker_wait_dialog_1_2">
+		<text>まだだ。</text>
+	</string>
+	<string id="kat_unknown_stalker_wait_dialog_2">
+		<text>読まなきゃよかったのに…</text>
+	</string>
+	<string id="kat_unknown_stalker_wait_dialog_3">
+		<text>何だって？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_0">
+		<text>あの書き置きは読まない方がよかったのにな。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_1">
+		<text>どういうことだ？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_2">
+		<text>まだ分からないのか？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_3">
+		<text>ふざけんなよ。俺を殴ったのはあんたか？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_4">
+		<text>逃がしてやるつもりだったが、お前は知りたがりすぎた。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_5">
+		<text>何が何だか分からない…あんたが…全部やったのか？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_6">
+		<text>そうだ、俺が地下の主だ。ここに入った奴をどうするかは俺が決める。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_7">
+		<text>あんたに何をしたっていうんだ。言われた物は持ってきた。そういう約束だっただろ？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_8">
+		<text>余計なことを知られたくなかったが、もうお前に選択肢はない。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_9">
+		<text>どうする気だ？自分を撃った奴と同じ目に遭わせるのか？それとも、あんたが指を鳴らしただけで死んだバンディットどもみたいに？あんた、何者なんだ？何がそんなに憎いんだ？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_10">
+		<text>みんなストーカーのおかげさ。お前たちはゾーンの子だ。お前たちがゾーンを養い、そのゾーンが俺をこんな姿にした。ゾーンと、自分たちの研究のためなら何だって踏みにじる欲深い科学者どもがな。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_11">
+		<text>何があったんだ？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_12">
+		<text>俺たちはここで平穏に暮らしてた。そこに腐ったお上の連中が来て、勝手に研究を始めたんだ。俺たちのすぐ目の前に研究所を造って、そのうち村から人が消え始めた。当然、いい気はしなかったよ。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_13">
+		<text>ここで暮らしてたのか？86年の事故で全員避難したと思ってた。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_14">
+		<text>故郷を捨てられる奴ばかりじゃねえ。何百人もここに残った。俺たちの小さな村もそうだ。放射線なんか気にせず、穏やかに暮らせたはずだ。あの、いわゆる頭のいい連中が来るまではな。奴らはこっそり地下に研究所つきのバンカーを造り、気づいた奴は片っ端から連れていった…連中がどうなったか、俺にも自分が連れていかれるまで分からなかった。ひどいことをされたよ。おぞましい実験で死んだ奴も、自分で命を絶った奴もいた…何だか分からない醜い生き物に変えられた奴もな。地獄だった。俺もこのざまだ。あの臭い研究所の外には妻と娘がいたんだぞ。クズどもは俺たちの家に押しかけ、仲間を連れ去り、俺たちを獣に変えたんだ。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_15">
+		<text>普通の人に見えるけどな…</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_16">
+		<text>これは俺の姿じゃない。お前の頭の中にしかない姿だ。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_17">
+		<text>何かできることがまだあるんじゃないか？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_18">
+		<text>もうどうにもならない。今一番の望みは、娘の写真をもう一度見て、娘が残した返事を読むことだ。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_19">
+		<text>気の毒に…本当に。俺が娘さんを捜して、あんたの返事を届けようか？</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_20">
+		<text>死んだと思わせておけばいい。ありもしない希望を持たせたくない。お前にもな。生きて出られるなんて思うなよ、このクズ！お呼びでもない所に首を突っ込む物知り顔の連中がいなきゃ、何もかもうまくいってたんだ。じゃあ、元気でな、死人。</text>
+	</string>
+	<string id="kat_unknown_stalker_final_dialog_21">
+		<text>やれるもんならやってみろ！</text>
+	</string>
+</string_table>

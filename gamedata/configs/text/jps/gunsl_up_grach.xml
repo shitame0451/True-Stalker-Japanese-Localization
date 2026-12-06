@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_grach_up_light_ramka_name">
+		<text>軽量フレーム</text>
+	</string>
+	<string id="gunsl_grach_up_light_ramka_descr">
+		<text>標準フレームを軽量品に換え、信頼性やほかの性能を損なわずに銃を軽くする。</text>
+	</string>
+	<string id="gunsl_grach_up_rail_name">
+		<text>マウントレール</text>
+	</string>
+	<string id="gunsl_grach_up_rail_descr">
+		<text>タクティカル装備を取り付けられるようにする。</text>
+	</string>
+	<string id="gunsl_grach_up_flashlaser_name">
+		<text>複合タクティカルモジュール</text>
+	</string>
+	<string id="gunsl_grach_up_flashlaser_descr">
+		<text>狭い範囲を照らすタクティカルライトとレーザー照準器を一体化。特に夜間に役立つ。</text>
+	</string>
+	<string id="gunsl_grach_up_hard_ramka_name">
+		<text>フレームの補強</text>
+	</string>
+	<string id="gunsl_grach_up_hard_ramka_descr">
+		<text>フレームを補強し、銃の寿命を延ばす。</text>
+	</string>
+	<string id="gunsl_grach_up_body_reliability_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_grach_up_body_reliability_descr">
+		<text>部品に特殊なコーティングを施し、銃の摩耗を大幅に抑える。</text>
+	</string>
+	<string id="gunsl_grach_up_barrel_sil_name">
+		<text>消音器用ねじ付き銃身</text>
+	</string>
+	<string id="gunsl_grach_up_barrel_sil_descr">
+		<text>消音器を取り付けられるよう、ねじ付きの延長銃身に交換する。</text>
+	</string>
+	<string id="gunsl_grach_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_grach_up_barrel_accuracy_descr">
+		<text>弾のばらつきを抑え、集弾性と命中精度を高める。</text>
+	</string>
+	<string id="gunsl_grach_up_barrel_speed_name">
+		<text>ライフリングピッチを変更した銃身</text>
+	</string>
+	<string id="gunsl_grach_up_barrel_speed_descr">
+		<text>銃腔のライフリングピッチを変え、弾の初速を上げて着弾のばらつきを抑える。</text>
+	</string>
+	<string id="gunsl_grach_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_grach_up_usm_rpm_descr">
+		<text>撃発機構を再調整し、一部の部品にも手を加えて連射速度を上げる。そのぶん、銃の摩耗はやや早まる。</text>
+	</string>
+	<string id="gunsl_grach_up_usm_recoil_name">
+		<text>トリガー荷重の軽減</text>
+	</string>
+	<string id="gunsl_grach_up_usm_recoil_descr">
+		<text>反動を抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_grach_up_int_bulletspeed_name">
+		<text>薬室の気密性向上</text>
+	</string>
+	<string id="gunsl_grach_up_int_bulletspeed_descr">
+		<text>発射時の銃身内圧を高め、弾の初速を上げる。</text>
+	</string>
+	<string id="gunsl_grach_up_int_recoil_name">
+		<text>反動軽減機構</text>
+	</string>
+	<string id="gunsl_grach_up_int_recoil_descr">
+		<text>スイス製の複雑な機構を銃の内部に組み込む。ボルトと逆方向に動き、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="gunsl_grach_up_zatvor_recoil_name">
+		<text>ボルトのバランス調整</text>
+	</string>
+	<string id="gunsl_grach_up_zatvor_recoil_descr">
+		<text>ボルト周りの部品のバランスを調整し、発射時に銃身が照準線からずれるのを抑える。射手が感じる反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_grach_up_zatvor_rpm_name">
+		<text>高速復座機構</text>
+	</string>
+	<string id="gunsl_grach_up_zatvor_rpm_descr">
+		<text>連射速度が上がるが、そのぶん銃の摩耗もやや早まる。</text>
+	</string>
+	<string id="gunsl_grach_up_zatvor_zapiratel_name">
+		<text>改良型銃身閉鎖機構</text>
+	</string>
+	<string id="gunsl_grach_up_zatvor_zapiratel_descr">
+		<text>がたつきや隙間を最小限に抑え、銃身内圧を高めて弾の初速を上げる。</text>
+	</string>
+	<string id="gunsl_grach_up_patronnik_accuracy_name">
+		<text>薬室の精密調整</text>
+	</string>
+	<string id="gunsl_grach_up_patronnik_accuracy_descr">
+		<text>気密性を高め、命中精度を向上させる。</text>
+	</string>
+	<string id="gunsl_grach_up_handle_name">
+		<text>ゴム張りグリップ</text>
+	</string>
+	<string id="gunsl_grach_up_handle_descr">
+		<text>銃を握りやすくし、射撃時の負担を軽減する。</text>
+	</string>
+	<string id="gunsl_grach_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_grach_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_grach_up_light_mag_name">
+		<text>軽量マガジン</text>
+	</string>
+	<string id="gunsl_grach_up_light_mag_descr">
+		<text>標準マガジンを軽量品に換え、銃全体を少し軽くする。</text>
+	</string>
+	<string id="gunsl_grach_up_light_details_name">
+		<text>軽合金製部品</text>
+	</string>
+	<string id="gunsl_grach_up_light_details_descr">
+		<text>主要部品を軽合金製に換え、ほかの性能をほとんど落とさずに銃を軽くする。</text>
+	</string>
+	<string id="gunsl_grach_up_titan_details_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_grach_up_titan_details_descr">
+		<text>融点の高い新型合金を使った部品は強度が高く、銃の摩耗を抑えて信頼性を高める。</text>
+	</string>
+	<string id="gunsl_grach_up_barrel_recoil_name">
+		<text>反動軽減装置</text>
+	</string>
+	<string id="gunsl_grach_up_barrel_recoil_descr">
+		<text>反動軽減装置を内蔵した銃身により、射手が感じる反動を抑える。</text>
+	</string>
+</string_table>

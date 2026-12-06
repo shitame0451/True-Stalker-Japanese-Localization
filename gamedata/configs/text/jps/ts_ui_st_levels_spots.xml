@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+<string id="st_stalker_esc_army_base_smart">
+	<text>コルドン（軍の検問所）</text>
+</string>
+
+<string id="st_stalker_esc_village_smart">
+	<text>コルドン（村）</text>
+</string>
+
+<string id="st_stalker_esc_dogs_smart">
+	<text>コルドン（小さな沼）</text>
+</string>
+
+<string id="st_stalker_esc_kutek_smart">
+	<text>コルドン（エレクトロのトンネル）</text>
+</string>
+
+<string id="st_stalker_esc_bandit_smart">
+	<text>コルドン（ダークバレーへのトンネル）</text>
+</string>
+
+<string id="st_stalker_esc_banda_smart">
+	<text>コルドン（トレーラー脇）</text>
+</string>
+
+<string id="st_stalker_esc_polter_smart">
+	<text>コルドン（アノマリーのある沼地）</text>
+</string>
+
+<string id="st_stalker_esc_scientists_smart">
+	<text>コルドン（道の向こう）</text>
+</string>
+
+<string id="st_stalker_esc_logovo_smart">
+	<text>コルドン（ミュータントの巣穴）</text>
+</string>
+
+<string id="st_stalker_esc_nora_monsters_smart">
+	<text>コルドン（巣穴の近く）</text>
+</string>
+
+<string id="st_stalker_esc_atp_smart">
+	<text>コルドン（車両基地）</text>
+</string>
+
+<string id="st_stalker_esc_bandits_car_smart">
+	<text>コルドン（ガーベジ方面の検問所付近）</text>
+</string>
+
+<string id="st_stalker_esc_tushkano_smart">
+	<text>コルドン（オオネズミの巣）</text>
+</string>
+
+<string id="st_stalker_esc_mflesh_smart">
+	<text>コルドン（フレッシュの巣）</text>
+</string>
+
+<string id="st_stalker_esc_boars_most_smart">
+	<text>コルドン（ボアの巣）</text>
+</string>
+
+<string id="st_stalker_esc_bridge_zone_smart">
+	<text>コルドン（橋）</text>
+</string>
+
+<string id="st_stalker_gar_kladbishe">
+	<text>ガーベジ（車両墓場）</text>
+</string>
+
+<string id="st_stalker_gar_stalker_base">
+	<text>ガーベジ（ストーカーの拠点）</text>
+</string>
+
+<string id="st_stalker_gar_mishgan_smart">
+	<text>ガーベジ（コルドンへの通路付近）</text>
+</string>
+
+<string id="st_stalker_gar_dolg_zastava">
+	<text>ガーベジ（デューティーの前哨基地）</text>
+</string>
+
+<string id="st_stalker_gar_desertir_smart">
+	<text>ガーベジ（フリーマーケット）</text>
+</string>
+
+<string id="st_stalker_gar_jurok_smart">
+	<text>ガーベジ（コルドンへの通路付近2）</text>
+</string>
+
+<string id="st_stalker_gar_dogs_desertir">
+	<text>ガーベジ（バス停）</text>
+</string>
+
+<string id="st_stalker_gar_ambush">
+	<text>ガーベジ（中央道路）</text>
+</string>
+
+<string id="st_stalker_gar_corvalol">
+	<text>ガーベジ（フリーマーケットの裏）</text>
+</string>
+
+<string id="st_stalker_gar_forest_scene">
+	<text>ガーベジ（森）</text>
+</string>
+
+<string id="st_stalker_gar_tushkano_indoor">
+	<text>ガーベジ（格納庫の地下）</text>
+</string>
+
+<string id="st_stalker_gar_boars_smart">
+	<text>ガーベジ（ボアの巣）</text>
+</string>
+
+<string id="st_stalker_gar_pseudodogs_smart">
+	<text>ガーベジ（犬の巣）</text>
+</string>
+
+<string id="st_stalker_gar_flesh_smart">
+	<text>ガーベジ（フレッシュの巣）</text>
+</string>
+
+<string id="st_stalker_gar_zombie_forest">
+	<text>ガーベジ（森2）</text>
+</string>
+
+<string id="st_stalker_gar_tonnel_bandits">
+	<text>ガーベジ（バンディットのトンネル）</text>
+</string>
+
+<string id="st_stalker_agr_diggers">
+	<text>アグロプロム（ディガーの拠点）</text>
+</string>
+
+<string id="st_stalker_agr_pseudogiant">
+	<text>アグロプロム（シュードジャイアントの巣）</text>
+</string>
+
+<string id="st_esc_village_smart_name">
+	<text>村</text>
+</string>
+
+<string id="st_stalker_esc_sim_1">
+	<text>農場に行く。あそこは休憩するのにちょうどいいんだ。</text>
+</string>
+
+<string id="st_esc_sim_1_name">
+	<text>農場</text>
+</string>
+
+<string id="st_stalker_esc_stalkers_most_smart">
+	<text>橋の近くにある放棄された家に行く。あそこならゆっくり休める。</text>
+</string>
+
+<string id="st_esc_stalkers_most_smart_name">
+	<text>放棄された家</text>
+</string>
+
+</string_table>

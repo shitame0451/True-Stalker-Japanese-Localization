@@ -1,0 +1,627 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_bar_main_post_soldier_agit_1">
+		<text>おい 新入り\nデューティーに入らないか！</text>
+	</string>
+	<string id="st_bar_main_post_soldier_agit_2">
+		<text>ストーカー 基地の中で\n勝手な真似をするなよ</text>
+	</string>
+	<string id="st_bar_main_post_soldier_agit_3">
+		<text>いいか 俺たちのルールを守れば\n誰もお前に手は出さない</text>
+	</string>
+	<string id="st_bar_main_post_soldier_boss_threat_1">
+		<text>止まれ！よそ者は\n立ち入り禁止だ！</text>
+	</string>
+	<string id="st_bar_main_post_soldier_boss_threat_2">
+		<text>止まれ！\nよそ者は立ち入り禁止だ！</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_1_1">
+		<text>まさか殺してねえだろうな？</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_1_2">
+		<text>気を失ってるぞ…</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_2_1">
+		<text>よし 格納庫に運ぼう</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_2_2">
+		<text>用心しろよ\nこの先はデューティーの検問所だ</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_3">
+		<text>で こいつを\nどうするんだよ？</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_4">
+		<text>やりすぎじゃないか？</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_5_1">
+		<text>さっさとずらかって\n来た道を戻ろうぜ</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_5_2">
+		<text>フェンスを越えてきたんだ\n帰りも同じように越えればいい</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_6_1">
+		<text>くそっ こりゃまずいぞ</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_6_2">
+		<text>やべえって！</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_7_1">
+		<text>くそったれ！</text>
+	</string>
+	<string id="st_bar_robbery_bandit_1_phrase_7_2">
+		<text>おい あの…みんな 頼むから撃つな！</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_1">
+		<text>死なねえよ\nこんな豆鉄砲じゃカラスくらいしか撃てねえ</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_2_1">
+		<text>決まってんだろ…\n戦利品を奪って証拠を消す</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_2_2">
+		<text>こいつを始末して\n遠くへ捨ててこよう</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_3_1">
+		<text>目を覚ましたら\nそこらじゅうに触れ回るぞ</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_3_2">
+		<text>騒ぎになってもいいのか？</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_4_1">
+		<text>どうして始めたか\n忘れたらしいな</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_4_2">
+		<text>もっと戦利品がいるんだ</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_4_3">
+		<text>この間抜け一人じゃ\nビール代にしかならねえ</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_4_4">
+		<text>こいつを始末して 何日かしたら\nまた誰かを捕まえる</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_5">
+		<text>ぐずぐずすんな　やるぞ\n金と服を取ってずらかる</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_6_1">
+		<text>くそ マジで撃つな！</text>
+	</string>
+	<string id="st_bar_robbery_bandit_2_phrase_6_2">
+		<text>話せば分かるだろ！</text>
+	</string>
+	<string id="st_bar_robbery_duty_help_soldier_1_phrase_1">
+		<text>まさかここで\nバンディットに会うとはな</text>
+	</string>
+	<string id="st_bar_robbery_duty_help_soldier_1_phrase_2">
+		<text>片づけるしかないな！</text>
+	</string>
+	<string id="st_bar_robbery_duty_help_soldier_2_phrase">
+		<text>始末してやる！</text>
+	</string>
+	<string id="st_subtitles_bar_duty">
+		<text>デューティー隊員</text>
+	</string>
+	<string id="st_bar_robbery_duty_help_1">
+		<text>全員 前進！</text>
+	</string>
+	<string id="st_bar_robbery_duty_help_2">
+		<text>敵と接触　合流しろ！</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_dogs_compl_1">
+		<text>バーへ向かう途中で\n犬どもを撃ち倒したんだ</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_dogs_compl_2">
+		<text>ゾーンの脅威から\n世の中を守ったんだぞ</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_dogs_compl_3">
+		<text>俺たちに何か\n報酬はないのか？</text>
+	</string>
+	<string id="st_bar_main_post_soldier_dogs_compl">
+		<text>なら報酬だ　バーキープに言え\n店のおごりで二杯くらい飲ませてくれる</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_no_meet_1">
+		<text>行けよ　うろちょろすんな</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_no_meet_2">
+		<text>なあ ほっといてくれ</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_no_meet_3">
+		<text>おい 俺に構うな</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_no_meet_4">
+		<text>放っといてくれ\nあんたと話したくない</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_no_meet_5">
+		<text>もういい！さっさと行け</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_no_meet_6">
+		<text>なんでそんなにしつこいんだ？\nあんたと話したくないんだよ！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_talk_with_drunk_stalker">
+		<text>まあ 落ち着け\nほら 一本やる　休んでろ</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_start_go">
+		<text>よし 行くぞ　静かにな</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_see_duty">
+		<text>巡回兵だ！茂みへ 急げ！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_bush_angry_1">
+		<text>茂みだ 間抜け　走れ！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_bush_angry_2">
+		<text>早くこっちへ！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_projectors_info_1">
+		<text>出口は一つしかない</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_projectors_info_2">
+		<text>照明を落として 見張りに気づかれずに抜けないと</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_projectors_info_3">
+		<text>スイッチは隣の建物だ</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_go_fast">
+		<text>急いだ方がいい　もうじきお前がいないのに気づくぞ！</text>
+	</string>
+	<string id="st_bar_prison_task_soldier_drunk_stalker_talk_1">
+		<text>おい間抜け\n誰としゃべってるんだ？</text>
+	</string>
+	<string id="st_bar_prison_task_soldier_drunk_stalker_talk_2_1">
+		<text>よし 酔っ払い\n朝まで留置場行きだ</text>
+	</string>
+	<string id="st_bar_prison_task_soldier_drunk_stalker_talk_2_2">
+		<text>話はそれからだ</text>
+	</string>
+	<string id="st_bar_prison_task_soldier_1_second_post_talk_1">
+		<text>大尉殿 お茶はいかがですか？</text>
+	</string>
+	<string id="st_bar_prison_task_soldier_1_second_post_talk_2">
+		<text>すぐ持ってきます！</text>
+	</string>
+	<string id="st_bar_prison_task_soldier_2_second_post_talk_1">
+		<text>いや\nコーヒーならもらおう</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_1_projector_comment">
+		<text>何だこりゃ？</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_projector_comment_1">
+		<text>言っただろ\n投光器が落ちるって</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_projector_comment_2">
+		<text>直せって頼んだだろうが！</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_projector_comment_3">
+		<text>配線を見てこい</text>
+	</string>
+	<string id="st_bar_prison_task_drunk_stalker_thanx">
+		<text>おお 気が利くな\nありがとよ！</text>
+	</string>
+	<string id="st_bar_prison_task_drunk_stalker_see_duty">
+		<text>休んでるだけだよ</text>
+	</string>
+	<string id="st_bar_prison_task_drunk_stalker_monolog_1">
+		<text>クソ バーキープが\n酒を一本も売ってくれねえ</text>
+	</string>
+	<string id="st_bar_prison_task_drunk_stalker_monolog_2">
+		<text>アーティファクトをあんなに持ってったのに</text>
+	</string>
+	<string id="st_bar_prison_task_drunk_stalker_monolog_3">
+		<text>ケチりやがって</text>
+	</string>
+	<string id="st_bar_prison_task_actor_search">
+		<text>囚人が逃げた！捜せ　まだ遠くへは行ってない！</text>
+	</string>
+	<string id="st_bar_prison_stalker_song">
+		<text>誰もが夢見る 時の英雄に 神の炎の火花になることを…</text>
+	</string>
+	<string id="st_bar_duty_base_prison_boss_stalker_song_reaction">
+		<text>おい 黙れ！何を歌い出すんだ</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_1_check_light_1_1">
+		<text>見ろよ ふたが開いてる！</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_1_check_light_1_2">
+		<text>水気でも入ったんじゃないか？</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_1_check_light_1_3">
+		<text>閉め忘れたかもな</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_1_check_light_2">
+		<text>くそったれ\nどこがショートしたんだか…</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_1_check_light_3_1">
+		<text>いや 隊長は今日は\n来ないから心配するな</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_1_check_light_3_2">
+		<text>昨日バーで\n変なもん食ったらしくて</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_1_check_light_3_3">
+		<text>今日はその 便所じゅうに\nクソぶちまけてたんだ</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_check_light_1_1">
+		<text>じゃあお前が直せ 間抜け！</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_check_light_1_2">
+		<text>お前らはいつもこうだ</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_check_light_2_1">
+		<text>さっさと動け！</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_check_light_2_2">
+		<text>隊長が来たら\nこっぴどく叱られるぞ！</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_check_light_3_1">
+		<text>ほら さっさと\n動け！</text>
+	</string>
+	<string id="st_bar_prison_task_projector_soldier_2_check_light_3_2">
+		<text>ビビって漏らす目に遭わせるぞ…</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_main_post_compl">
+		<text>よし 先へ行こう！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_hello_1">
+		<text>よう 隊長</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_hello_2">
+		<text>さて 今度は俺が\nあんたを助ける番だ</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_light_angry_1">
+		<text>照明を落とせ　何をもたついてる？</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_light_angry_2">
+		<text>ぐずぐずするな　照明を落とせ！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_light_angry_3">
+		<text>早くしろ　照明を切れ！</text>
+	</string>
+	<string id="st_bar_green_stalker_leader_need_help">
+		<text>なあ 力を貸してくれ！\n怪物がうじゃうじゃいるんだ！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_duty_start_1">
+		<text>奴らがそっちへ行くぞ　どこかに隠れろ</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_duty_start_2">
+		<text>隙ができたら そこから飛び出せ</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_quickly">
+		<text>急げ　行くぞ！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_duty_see_actor">
+		<text>くそっ　もうおしまいだ！</text>
+	</string>
+	<string id="st_bar_prison_task_drunk_stalker_go_prison">
+		<text>行こう 隊長　行こうぜ</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_long_dist_1">
+		<text>何をトロトロしてる　動け！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_long_dist_2">
+		<text>遅れるな！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_long_dist_3">
+		<text>ほら ついてこい！</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_actor_fail">
+		<text>自分で抜け出せ　もう知らん</text>
+	</string>
+	<string id="st_bar_prison_task_stalker_koval_death_cc">
+		<text>［苦しそうにせき込む］</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_lose_1">
+		<text>勝負あり！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_lose_2">
+		<text>このストーカーの前じゃ\n駆け出しはひとたまりもなかった！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_lose_3">
+		<text>死体をアリーナから出せ\n次の試合に出る奴がいるぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_ready_1">
+		<text>今日アリーナで戦うのは\n新鮮な肉の塊が二つだ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_ready_2">
+		<text>どちらか一人がまもなく\n犬の餌になる</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_ready_3">
+		<text>勝利を祝ってバーで飲めるのは\n一人だけだ</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_ready_4">
+		<text>始めよう！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_win_1">
+		<text>勝負あり！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_win_2">
+		<text>勝者は\n火の洗礼を受けたぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_win_3">
+		<text>またここで\nこいつを見られそうだな！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_1_win_4">
+		<text>そうだろ 若いの？</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_lose_1">
+		<text>やっちまったな！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_lose_2">
+		<text>この負け犬は\n二戦目でもうやられた！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_lose_3">
+		<text>ずいぶん短い活躍だったな</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_lose_4">
+		<text>肉をアリーナから片づけろ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_ready_1">
+		<text>シーズンは続くぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_ready_2">
+		<text>今日戦うのは\n新入りでもマスターでもない！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_ready_3">
+		<text>どちらも\n一戦勝ち抜いてきた</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_ready_4">
+		<text>だが それが何だってんだ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_ready_5">
+		<text>どちらか一人は必ず負ける</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_ready_6">
+		<text>始め！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_win_1">
+		<text>くたばるところを見たか？</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_win_2">
+		<text>アックスがまた勝ったぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_win_3">
+		<text>さあ こいつが\n三戦目に出てくれば</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_win_4">
+		<text>本当に腕のいい\nストーカーかどうか分かる！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_2_win_5">
+		<text>ただのまぐれかもしれないぞ？</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_lose_1">
+		<text>なんてこった\n無法者が勝ちやがった！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_lose_2">
+		<text>バンディットが次の試合に進む</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_lose_3">
+		<text>すべての試合に勝てば\n自由の身だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_ready_1">
+		<text>次の試合だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_ready_2">
+		<text>おなじみのストーカーを相手に\n二人組の犯罪者が戦うぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_ready_3">
+		<text>この二人はアックスの戦利品を\n奪う寸前だったが</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_ready_4">
+		<text>バーの近くで勇敢な\nデューティーの分隊に捕まった</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_ready_5">
+		<text>ストーカーの\n名誉をかけた一戦だ</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_ready_6">
+		<text>仲間から奪った報いを受けさせろ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_win_1">
+		<text>勝負あり！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_win_2">
+		<text>バンディットの二人組は\nアリーナを去って</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_win_3">
+		<text>墓場に直行だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_3_win_4">
+		<text>ヤクでイカれたクズどもに\n他に何を期待した？</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_4_lose_1">
+		<text>名を伏せた選手が\n第五戦に進む！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_4_lose_2">
+		<text>アックスの死体は\nチョルノービリの虫の餌だ</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_4_ready_1">
+		<text>バンディットのクズどもはもういない！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_4_ready_2">
+		<text>今日はアックスが\n手練れの戦士と対決する</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_4_ready_3">
+		<text>対戦相手は\n名前を伏せることを希望した</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_4_ready_4">
+		<text>さあ 始めよう！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_4_win_1">
+		<text>決まった！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_4_win_2">
+		<text>この若いストーカーは\nなんて冷静なんだ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_lose_1">
+		<text>まあ こうなるだろ？</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_lose_2">
+		<text>腕利きの戦士でさえ\n一対四ではまず勝てない</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_lose_3">
+		<text>肉をアリーナから片づけろ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_ready_1">
+		<text>異例の一戦だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_ready_2">
+		<text>アックスは四人のストーカーに\n挑む度胸を見せた！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_ready_3">
+		<text>この駆け出したちは\n一対一を避け</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_ready_4">
+		<text>四人で腕利き一人に挑む！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_ready_5">
+		<text>連戦連勝の男に\n数の差が通用するかな？</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_win_1">
+		<text>信じられない！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_win_2">
+		<text>一対四で勝利だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_5_win_3">
+		<text>このストーカーは\n特殊部隊に入るべきだったな！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_lose_1">
+		<text>やれやれ</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_lose_2">
+		<text>決勝に向かってたはずが\nたどり着いたのは自分の墓場だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_lose_3">
+		<text>まあいい　この先も\n面白い試合は山ほどある！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_ready_1">
+		<text>シーズンは着々と\n決勝に近づいているぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_ready_2">
+		<text>今日はアックスが\nフリーダムの分隊と対決する！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_ready_3">
+		<text>こいつらは\n先に消えたバンディットと同じく</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_ready_4">
+		<text>バーの手前で\nデューティーの兵士に捕まった</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_ready_5">
+		<text>ストーカーには厳しい一戦だろう</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_ready_6">
+		<text>始め！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_win_1">
+		<text>勝つたびに\n目の前の光景が信じられなくなる！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_win_2">
+		<text>ストーカーがまた勝ったぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_win_3">
+		<text>大差をつけての勝利だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_6_win_4">
+		<text>次は何をやらかすのか\n見当もつかん！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_lose_1">
+		<text>だめだった</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_lose_2">
+		<text>決勝まで届かなかった</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_lose_3">
+		<text>何人ものストーカーがこいつに望みをかけてたのにな…</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_ready_1">
+		<text>準決勝だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_ready_2">
+		<text>出場者はみんな\n決勝まであと一歩だ</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_ready_3">
+		<text>これは見ものだぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_ready_4">
+		<text>ぐずぐずせずに始めよう！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_win_1">
+		<text>まるで歯が立たなかった！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_win_2">
+		<text>勝者は決勝へ進む\nただし 一筋縄ではいかないぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_win_3">
+		<text>アックスが次の試合まで\n生きていたら</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_7_win_4">
+		<text>すごい見ものが\n待ってるぞ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_lose_1">
+		<text>こうなるとは思ってたよ</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_lose_2">
+		<text>アリーナの歴史で最後の関門を\n突破したストーカーは一人だけだ</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_lose_3">
+		<text>マークド・ワンだ\n奴に並ぶ者はいない</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_lose_4">
+		<text>死体をアリーナから片づけろ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_ready_1">
+		<text>決勝戦だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_ready_2">
+		<text>アックスは何が待ってるかも知らずに\nこの勝負を引き受けた！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_ready_3">
+		<text>怖いもの知らずのストーカーが\n今シーズンをどう締めくくるか見てみよう</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_ready_4">
+		<text>始め！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_win_1">
+		<text>いやあ 見事だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_win_2">
+		<text>勝者に栄光あれ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_win_3">
+		<text>アリーナの新マスターをたたえろ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_win_4">
+		<text>かつてマークド・ワンが見せたような\n見事な勝利だ！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_win_5">
+		<text>アックスは実力でこの称号を勝ち取った！</text>
+	</string>
+	<string id="st_bar_arena_manager_fight_8_win_6">
+		<text>おめでとう マスターストーカー！</text>
+	</string>
+	<string id="st_bar_stalker_fireball_wait_actor_1">
+		<text>ああ くそっ…</text>
+	</string>
+	<string id="st_bar_stalker_fireball_wait_actor_2">
+		<text>ああ くそ…誰か手を貸してくれたらな…</text>
+	</string>
+	<string id="st_bar_stalker_fireball_wait_actor_3">
+		<text>ちくしょう…</text>
+	</string>
+	<string id="st_bar_stalker_google_chrome_start_phrase">
+		<text>さあ もう一杯手向けよう　いいストーカーだった</text>
+	</string>
+	<string id="st_bar_stalker_pribluda_kill_phrase">
+		<text>ぶっ殺すぞ クソ野郎！</text>
+	</string>
+	<string id="st_bar_security_1_see_actor">
+		<text>通れ　止まるな</text>
+	</string>
+	<string id="st_bar_security_2_see_actor">
+		<text>行けよ ストーカー</text>
+	</string>
+	<string id="st_bar_security_barmen_security_use_1">
+		<text>ここは立ち入り禁止だ！</text>
+	</string>
+	<string id="st_bar_security_barmen_security_use_2">
+		<text>バーキープと話せ</text>
+	</string>
+	<string id="st_bar_security_barmen_security_use_3">
+		<text>止まれ！今はここに入れない</text>
+	</string>
+</string_table>

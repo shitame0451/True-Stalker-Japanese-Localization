@@ -1,0 +1,549 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_pda_name_kutek">
+		<text>クチョークのPDA</text>
+	</string>
+	<string id="st_pda_descr_kutek">
+		<text>クチョークという通称のストーカーのPDA。最後に記録されたタスクは「トンネルでアーティファクトを見つける」。</text>
+	</string>
+	<string id="st_corpse_racia_name">
+		<text>無線機</text>
+	</string>
+	<string id="st_corpse_racia_descr">
+		<text>まずまずの性能の軍用無線機。半径30km以内の交信を受信できる。</text>
+	</string>
+	<string id="st_dynamite">
+		<text>ダイナマイト</text>
+	</string>
+	<string id="st_fanat_dinamit_desc">
+		<text>8kgのダイナマイト。どんな巣穴だろうと、跡形もなく吹き飛ばすには十分だ。</text>
+	</string>
+	<string id="st_pda_name_elevator_corpse">
+		<text>スチョーパ・ブリガンドのPDA</text>
+	</string>
+	<string id="st_pda_desc_elevator_corpse">
+		<text>中身のないPDA。目ぼしいものはない。</text>
+	</string>
+	<string id="st_esc_scientists_task_device_name">
+		<text>科学者の装置</text>
+	</string>
+	<string id="st_esc_scientists_task_device_text">
+		<text>用途不明の装置。コルドンへ野外調査に来た科学者たちのものらしい。</text>
+	</string>
+	<string id="trader_notebook_name">
+		<text>商人のノートパソコン</text>
+	</string>
+	<string id="trader_notebook_text">
+		<text>ミハリチが使えるように直した、シドロヴィッチのノートパソコン。</text>
+	</string>
+	<string id="car_benz_name">
+		<text>携行缶</text>
+	</string>
+	<string id="car_benz_text">
+		<text>ガソリンが少なくとも半分は入っている携行缶。</text>
+	</string>
+	<string id="st_pda_name_mishgan">
+		<text>ミシュガンのPDA</text>
+	</string>
+	<string id="st_pda_descr_mishgan">
+		<text>ミシュガンというストーカーのPDA。ルーキー村へ届けてほしいという最近の記録が残っている。</text>
+	</string>
+	<string id="st_dictophone">
+		<text>ボイスレコーダー</text>
+	</string>
+	<string id="st_dictophone_descr">
+		<text>ボイスレコーダー。</text>
+	</string>
+	<string id="st_diggers_case_name">
+		<text>書類ケース</text>
+	</string>
+	<string id="st_diggers_case_descr">
+		<text>頑丈な作りを見るに、何か重要な書類が入っていそうだ。</text>
+	</string>
+	<string id="st_diggers_box_key">
+		<text>鍵</text>
+	</string>
+	<string id="st_diggers_box_key_descr">
+		<text>ディガーの拠点にある箱とパネルを開ける鍵。</text>
+	</string>
+	<string id="st_bandits_case_name">
+		<text>商人のケース</text>
+	</string>
+	<string id="st_bandits_case_descr">
+		<text>商人クラッチに渡すアーティファクトが入ったケース。</text>
+	</string>
+	<string id="st_bandits_case_new_descr">
+		<text>商人クラッチに渡すアーティファクトが入ったケース。今度こそ中身は石ころじゃない。</text>
+	</string>
+	<string id="st_freedom_map_treasure_name">
+		<text>PDAの地図</text>
+	</string>
+	<string id="st_freedom_map_treasure_descr">
+		<text>フリーダムの隠し場所と、何らかの記録が入ったPDAの位置を示す地図。</text>
+	</string>
+	<string id="st_labx18_freedom_stalker_pda_name">
+		<text>フリーダム隊員のPDA</text>
+	</string>
+	<string id="st_labx18_freedom_stalker_pda_descr">
+		<text>「やあ、サーニャ。今はダークバレーの近くにいるそうだな。特別に頼みたいことがある。昔の拠点にある物資倉庫の場所を記した地図を探してくれ。たぶんラボX18の隠し場所にある。お前も知っている別の入り口を使え。正面はバンディットが押さえている。気づかれない方がいい。無理を言っているのは分かっているし、しかも一人で行かせることになる。だが、お前も分かるだろう。新しい装備があって困ることはない。あとは見つけるだけだ。頼んだぞ！」</text>
+	</string>
+	<string id="mutant_chimera_clow">
+		<text>キメラの爪</text>
+	</string>
+	<string id="mutant_chimera_clow_description">
+		<text>一見ごく普通のキメラの爪。よく調べると、怪しげな黄色い物質で覆われている。</text>
+	</string>
+	<string id="mutant_burer_hand">
+		<text>ブーラーの手</text>
+	</string>
+	<string id="mutant_burer_hand_description">
+		<text>ブーラーの手はさまざまな性質を獲得しているが、特に有用なのが高い放射線耐性だ。詳しい仕組みはまだ明らかになっていない。科学者に売れば、研究に貢献できる。</text>
+	</string>
+	<string id="mutant_zombie_hand">
+		<text>ゾンビの手</text>
+	</string>
+	<string id="mutant_zombie_hand_description">
+		<text>昆虫に寄生されたゾンビの手。昆虫との奇妙な共生関係によってゾンビのゲノムが変化しており、科学者は特に関心を寄せている。</text>
+	</string>
+	<string id="mutant_tushkano_head">
+		<text>オオネズミの頭</text>
+	</string>
+	<string id="mutant_tushkano_head_description">
+		<text>オオネズミは非常に賢い。科学者は、小さな脳にどうやって膨大な情報を収めているのか、その仕組みを調べている。脳から薬を作ってゾーンの外に運び出しているが、具体的に何を作っているのかはストーカーには分からない。</text>
+	</string>
+	<string id="mutant_poltergeist_eye">
+		<text>ポルターガイストの目</text>
+	</string>
+	<string id="mutant_poltergeist_eye_description">
+		<text>科学者が何のために欲しがるのかは誰も知らないが、高値で買い取ってくれる。</text>
+	</string>
+	<string id="mutant_controller_hand">
+		<text>コントローラーの手</text>
+	</string>
+	<string id="mutant_controller_hand_description">
+		<text>コントローラーはプサイ能力を持つ。離れていれば脅しやさまざまな幻覚を見せる程度だが、近づくと傷を負わせてくる。科学者はその力が手に宿ると考えているが、まだ調べ尽くされてはいない。</text>
+	</string>
+	<string id="mutant_giant_hand">
+		<text>シュードジャイアントの手</text>
+	</string>
+	<string id="mutant_giant_hand_description">
+		<text>どんな性質があるかは科学者がまだ明かしていない。ただ、高値で買い取ってくれる。</text>
+	</string>
+	<string id="st_wpn_groza_nimble_broken_descr">
+		<text>大容量マガジンを備えた5.45x39mm口径の特製OTs-14 Groza。大がかりな修理が必要。</text>
+	</string>
+	<string id="st_box_money">
+		<text>札束</text>
+	</string>
+	<string id="st_gar_trader_money_descr">
+		<text>商人クラッチの金。ダークバレーのバンディットに渡す必要がある。</text>
+	</string>
+	<string id="st_wpn_ak74u_fanat_broken_descr">
+		<text>AKS-74Uの近代化型であるAKS-74UM。45発入りの大容量マガジンと光学照準器用のマウントを備える。大がかりな修理が必要。</text>
+	</string>
+	<string id="st_af_ice_task_name">
+		<text>未知のアーティファクト</text>
+	</string>
+	<string id="st_af_ice_task_descr">
+		<text>由来不明のアーティファクト。性質はまだ調べられていない。放射線を放つ。</text>
+	</string>
+	<string id="st_af_soul_task_name">
+		<text>未知のアーティファクト</text>
+	</string>
+	<string id="st_af_soul_task_two_name">
+		<text>スターウォート</text>
+	</string>
+	<string id="st_af_soul_task_descr">
+		<text>ドゥビニン教授がアノマリー内でほかのアーティファクトを変異合成して作った人工アーティファクト。</text>
+	</string>
+	<string id="st_val_bandit_desertir_money_descr">
+		<text>科学者ドゥビニンに渡す金。</text>
+	</string>
+	<string id="st_val_scientist_package">
+		<text>怪しい薬の袋</text>
+	</string>
+	<string id="st_val_scientist_package_descr">
+		<text>科学者ドゥビニンから受け取った袋。眠気を引き起こす何らかの物質が入っている。</text>
+	</string>
+	<string id="st_val_scientist_scaner">
+		<text>アノマリースキャナー</text>
+	</string>
+	<string id="st_val_scientist_scaner_descr">
+		<text>科学者ドゥビニンの装置。アノマリー内に設置する必要がある。</text>
+	</string>
+	<string id="st_val_bandits_explosive">
+		<text>爆薬</text>
+	</string>
+	<string id="st_val_bandits_explosive_descr">
+		<text>バンディットの爆薬。ラボX18の第2入口を封鎖するのに使う。</text>
+	</string>
+	<string id="st_kat_boss_notes">
+		<text>主の書き置き</text>
+	</string>
+	<string id="st_kat_boss_notes_descr">
+		<text>地下の主の書き置き。どうやら娘に宛てて残したものらしい。</text>
+	</string>
+	<string id="st_gar_stalker_medic_docs">
+		<text>ガムザトの研究記録</text>
+	</string>
+	<string id="st_gar_stalker_medic_docs_descr">
+		<text>ガムザトフ教授の研究記録を収めたファイル。数式や化学反応の連鎖を描いた図、さまざまな装置の構想など、専門家でなければ分からない内容ばかりだ。この厚さからすると、ガムザトフは相当な時間と労力を費やしたようだ。</text>
+	</string>
+	<string id="st_agru_corpse_pda">
+		<text>バザードのPDA</text>
+	</string>
+	<string id="st_agru_corpse_pda_descr">
+		<text>バザードと呼ばれるストーカーのPDA。何か情報が入っているかもしれない。</text>
+	</string>
+	<string id="st_agr_scientists_base_pass">
+		<text>通行証</text>
+	</string>
+	<string id="st_agr_scientists_base_pass_descr">
+		<text>アグロプロムの科学者拠点への通行証。ドゥビニン教授が発行した。</text>
+	</string>
+	<string id="st_agr_scientists_base_scanner">
+		<text>スキャナー</text>
+	</string>
+	<string id="st_agr_scientists_base_scanner_descr">
+		<text>ドゥビニン教授から渡された観測装置。ノヴォシェペリチ周辺に設置する必要がある。</text>
+	</string>
+	<string id="st_gar_duty_supplies">
+		<text>医薬品</text>
+	</string>
+	<string id="st_gar_duty_supplies_descr">
+		<text>ガーベジのデューティー前哨基地の指揮官から受け取った医薬品。</text>
+	</string>
+	<string id="nsp_half_artefact">
+		<text>コンクリートチャンク</text>
+	</string>
+	<string id="nsp_half_artefact_descr">
+		<text>かつては建物の壁の一部だった。今はほぼアーティファクトに変わっており、性質が不安定だ。変動するプサイ放射の発生源は、おそらくこれだったのだろう。</text>
+	</string>
+	<string id="st_nsp_suicide_stalker_notes">
+		<text>カイトの書き置き</text>
+	</string>
+	<string id="st_nsp_suicide_stalker_notes_descr">
+		<text>「無理だ。もうこんなのは耐えられない！あいつらが追ってくる。俺の中にいるみたいだ！ここで暮らすのはもう限界だ。あいつらは俺をここから出してくれない。どうやら道は一つしかない。死ね！俺もお前らと一緒に死んでやる！」</text>
+	</string>
+	<string id="st_nsp_village_letter">
+		<text>フェレットの書き置き</text>
+	</string>
+	<string id="st_nsp_village_letter_descr">
+		<text>「五つの影…誰のもとにもやって来る…」</text>
+	</string>
+	<string id="st_nsp_village_suicide_leader_letter">
+		<text>ユスタスの書き置き</text>
+	</string>
+	<string id="st_nsp_village_suicide_leader_letter_descr">
+		<text>「手遅れになる前に逃げろ！」</text>
+	</string>
+	<string id="st_nsp_masters_flashback_ruck_item">
+		<text>荷物入りのバックパック</text>
+	</string>
+	<string id="st_nsp_masters_flashback_ruck_item_descr">
+		<text>ノヴォシェペリチ周辺で活動するマスターストーカーたちの荷物。かなりのお宝だ。</text>
+	</string>
+	<string id="st_nsp_soldier_polter_treasure_key">
+		<text>金庫の鍵</text>
+	</string>
+	<string id="st_nsp_soldier_polter_treasure_key_descr">
+		<text>見つけた場所のすぐそばにあった金庫の鍵らしい。</text>
+	</string>
+	<string id="st_nsp_soldier_polter_treasure_compass">
+		<text>コンパス</text>
+	</string>
+	<string id="st_nsp_soldier_polter_treasure_compass_descr">
+		<text>妙なコンパス。かなり古い品らしい。少なくとも21世紀のものじゃない。</text>
+	</string>
+	<string id="st_nsp_soldier_polter_treasure_notes">
+		<text>兵士の記録</text>
+	</string>
+	<string id="st_nsp_soldier_polter_treasure_notes_descr">
+		<text>バス停で目にした光景について、いくつかの疑問に答えてくれる兵士の記録。</text>
+	</string>
+	<string id="nsp_final_scientific_task_artefact">
+		<text>変成アーティファクト</text>
+	</string>
+	<string id="nsp_final_scientific_task_artefact_descr">
+		<text>「コンクリートチャンク」と「スターウォート」の2つを掛け合わせて作った変成アーティファクト。</text>
+	</string>
+	<string id="st_nsp_artefact_container">
+		<text>コンテナ</text>
+	</string>
+	<string id="st_nsp_artefact_container_descr">
+		<text>ごく普通のコンテナ。変成アーティファクトを入れ、どこかに埋める必要がある。</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_device_pda">
+		<text>グリークのPDA</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_device_pda_descr">
+		<text>巨大イノシシの巣で遺体が見つかった、グリークと呼ばれるハンターのPDA。</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar">
+		<text>ギター</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_descr">
+		<text>6弦のクラシックギター。ゾーンでも探すのにそれほど苦労はしない。持っているストーカーは多い。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_pda">
+		<text>PDA</text>
+	</string>
+	<string id="st_yan_bunker_info_item_pda_descr">
+		<text>科学者の移動ラボで見つけたPDA。データは解読しなければ読めない。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_pc_hard_1">
+		<text>ハードディスク</text>
+	</string>
+	<string id="st_yan_bunker_info_item_pc_hard_1_descr">
+		<text>ヤンターの移動ラボのコンピューターから取り外したハードディスクの一つ。データはおそらく、そのままでは読めない。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_pc_hard_2">
+		<text>ハードディスク</text>
+	</string>
+	<string id="st_yan_bunker_info_item_pc_hard_2_descr">
+		<text>長い年月を経て傷んだハードディスク。ヤンターの移動ラボのコンピューターから取り出したものなので、データは暗号化されているはずだ。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_notebook">
+		<text>ノートパソコン</text>
+	</string>
+	<string id="st_yan_bunker_info_item_notebook_descr">
+		<text>科学者の移動ラボで見つけたノートパソコン。データを取り出すには、少なくとも充電が必要だ。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_flash">
+		<text>フラッシュドライブ</text>
+	</string>
+	<string id="st_yan_bunker_info_item_flash_descr">
+		<text>ごく普通のフラッシュドライブ。コンピューターが手に入ったら、中のデータを読んでみよう。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_docs_1">
+		<text>サハロフのノート</text>
+	</string>
+	<string id="st_yan_bunker_info_item_docs_1_descr">
+		<text>サハロフ教授がヤンターの移動ラボで働いていた頃の記録をまとめた分厚いノート。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_docs_2">
+		<text>補給記録</text>
+	</string>
+	<string id="st_yan_bunker_info_item_docs_2_descr">
+		<text>ヤンターの移動ラボに届けられた食料や装備品の情報を記した書類。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_docs_3">
+		<text>メモ入りのファイル</text>
+	</string>
+	<string id="st_yan_bunker_info_item_docs_3_descr">
+		<text>ヤンター湖一帯で最近形成されたアノマリーの調査について触れたメモが入っている。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_docs_4">
+		<text>発注リスト</text>
+	</string>
+	<string id="st_yan_bunker_info_item_docs_4_descr">
+		<text>科学者が研究に必要とするアーティファクトの一覧。見つかりそうな場所も記されている。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_scientist_boss_notes">
+		<text>サハロフの書き置き</text>
+	</string>
+	<string id="st_yan_bunker_info_item_scientist_boss_notes_descr">
+		<text>ラボ一帯で起きていたことについて、サハロフが最後に残した記録らしい。</text>
+	</string>
+	<string id="st_yan_bunker_info_item_scientist_notes">
+		<text>クルグロフの記録</text>
+	</string>
+	<string id="st_yan_bunker_info_item_scientist_notes_descr">
+		<text>クルグロフ教授が残したさまざまな記録。</text>
+	</string>
+	<string id="st_yan_collect_info_angar_scientist_pda">
+		<text>シュミヒンのPDA</text>
+	</string>
+	<string id="st_yan_collect_info_solo_zombie_pda">
+		<text>ゴンチャロフのPDA</text>
+	</string>
+	<string id="st_yan_collect_info_lab_zombie_scientist_pda">
+		<text>シシンのPDA</text>
+	</string>
+	<string id="st_yan_collect_info_scientists_pda_descr">
+		<text>ヤンター湖一帯で働いていた科学者の一人が持っていたPDA。データは暗号化されている。</text>
+	</string>
+	<string id="st_yan_labx16_fly_stalker_corp_pda">
+		<text>ユーリンのPDA</text>
+	</string>
+	<string id="st_yan_labx16_fly_stalker_corp_pda_descr">
+		<text>ヤンター湖一帯で活動していたストーカーの一人が持っていたPDA。</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_1_pda">
+		<text>ブロシキンのPDA</text>
+	</string>
+	<string id="st_yan_labx16_second_task_scientist_corp_2_pda">
+		<text>プロホロフのPDA</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_pda">
+		<text>オスタペンコのPDA</text>
+	</string>
+	<string id="st_yan_labx16_second_task_soldier_corp_pda_descr">
+		<text>X16施設の警備員の一人が持っていたPDA。</text>
+	</string>
+	<string id="st_yan_labx16_brainlab_key">
+		<text>制御室の鍵</text>
+	</string>
+	<string id="st_yan_labx16_brainlab_key_descr">
+		<text>X16施設を警備していた兵士の遺体から見つかった鍵。</text>
+	</string>
+	<string id="st_yan_bunker_zombie_scientist_pda">
+		<text>スィチャノフのPDA</text>
+	</string>
+	<string id="st_gar_corvalol_duty_friend_token">
+		<text>認識票</text>
+	</string>
+	<string id="st_gar_corvalol_duty_friend_token_descr">
+		<text>デューティー隊員の認識票。どうやらリュベズノフ軍曹のものらしい。</text>
+	</string>
+	<string id="st_bar_help_duty_treasure_key">
+		<text>鍵</text>
+	</string>
+	<string id="st_bar_help_duty_treasure_key_descr">
+		<text>バーの敷地内でリュベズノフ軍曹がバンディットの所持品を調べた際に見つけた、連中の隠し場所の鍵。</text>
+	</string>
+	<string id="st_agr_tonnel_scientist_remains_item">
+		<text>科学者の遺骨</text>
+	</string>
+	<string id="st_agr_tonnel_scientist_remains_item_descr">
+		<text>アグロプロムのトンネルで見つかった科学者の遺骨。身元を特定するには、研究施設に鑑定を依頼する必要がある。</text>
+	</string>
+	<string id="st_mil_army_base_sky_device">
+		<text>無線受信機</text>
+	</string>
+	<string id="st_mil_army_base_sky_device_descr">
+		<text>半径数km以内のさまざまな信号を受信し、解読する装置。</text>
+	</string>
+	<string id="st_mil_actor_psy_helm">
+		<text>プサイヘルメット</text>
+	</string>
+	<string id="st_mil_actor_psy_helm_descr">
+		<text>サハロフ教授の設計図をもとに、腕の立つストーカーが作り直して調整したプサイ放射防護用の試作機。</text>
+	</string>
+	<string id="st_mlab_door_pass_card">
+		<text>アクセスカード</text>
+	</string>
+	<string id="st_mlab_door_pass_card_descr">
+		<text>研究所の下層階に入るためのカード。</text>
+	</string>
+	<string id="st_mlab_door_pass_elite_card">
+		<text>アクセスカード</text>
+	</string>
+	<string id="st_mlab_door_pass_elite_card_descr">
+		<text>研究所で許可を受けた者だけが入れる部屋のカード。</text>
+	</string>
+	<string id="st_water_bottle">
+		<text>ミネラルウォーター</text>
+	</string>
+	<string id="st_water_bottle_descr">
+		<text>きれいなミネラルウォーター。ゾーンには清浄な水源がないので、外から運び込んだものを使うしかない。</text>
+	</string>
+	<string id="st_batteries">
+		<text>乾電池</text>
+	</string>
+	<string id="st_batteries_descr">
+		<text>ごく普通の単3形乾電池。ヘッドランプやその他の機器の電源に使える。</text>
+	</string>
+	<string id="st_gar_composer_task_merc_pda">
+		<text>傭兵のPDA</text>
+	</string>
+	<string id="st_gar_composer_task_merc_pda_descr">
+		<text>ストーカーの一団の遺体のそばで見つかった傭兵のPDA。</text>
+	</string>
+	<string id="st_gar_composer_task_stalker_pda">
+		<text>ストーカーのPDA</text>
+	</string>
+	<string id="st_gar_composer_task_stalker_pda_descr">
+		<text>ガーベジでストーカーたちが命を落とした現場から、バンディットのクラスターが見つけたPDA。</text>
+	</string>
+	<string id="st_labx18_rakoffka_stalker_pda">
+		<text>リーマーの古いPDA</text>
+	</string>
+	<string id="st_labx18_rakoffka_stalker_pda_descr">
+		<text>ラボX18の内部で見つかった、リーマーと呼ばれるストーカーのPDA。記録を1件閲覧できる。</text>
+	</string>
+	<string id="st_nuts">
+		<text>ピーナッツ「グリゴレシェク」</text>
+	</string>
+	<string id="st_nuts_descr">
+		<text>「塩味のピーナッツは、ゾーンでも外の世界でも人気のおつまみです。密封容器なので持ち運びに便利。開封後も付属のプラスチック製のふたで保存でき、そのままお召し上がりいただけます。原材料にアレルギーのある方は、お召し上がりの際にご注意ください。」</text>
+	</string>
+	<string id="st_olives">
+		<text>ブラックオリーブ「パトロノフ」</text>
+	</string>
+	<string id="st_olives_descr">
+		<text>「種入りブラックオリーブ『パトロノフ』の濃厚な味わい。海塩入りの漬け汁が実の中まで染み込み、独特の風味を引き出します。どんなストーカーにも欠かせない一品。大粒で、油分を含んだ柔らかな舌触りは、塩漬け食品が苦手な方にもおすすめです。」</text>
+	</string>
+	<string id="st_vegetables">
+		<text>ミックス野菜「Ap-Pronduelle」</text>
+	</string>
+	<string id="st_vegetables_descr">
+		<text>「軽やかで遊び心あふれる、本場イタリア風のミックス野菜『Ap-Pronduelle』！缶を開けるだけで地中海の味を楽しめます。パンを添え、SChS エナジードリンクと一緒にどうぞ。」</text>
+	</string>
+	<string id="st_sardines">
+		<text>イワシのオイル漬け</text>
+	</string>
+	<string id="st_sardines_descr">
+		<text>「おいしく香り豊かで、体にも良い小魚を大きな缶に。姿のままのイワシを特製のスパイスマリネに漬け込み、きりっとした酸味を利かせました。個性的な味わいを好む方におすすめです。最高品質の魚と天然素材だけを使用しています。」</text>
+	</string>
+	<string id="st_cheese">
+		<text>プロセスチーズ「スクラトフ・ドヴォリク」</text>
+	</string>
+	<string id="st_cheese_descr">
+		<text>「伝説のメーカーが贈る、伝説のプロセスチーズ！上質なハードチーズに、新鮮な低温殺菌クリームを加えて作りました。ゾーンができた初期から親しまれてきた味と上質な原材料で、15年にわたりスクラトフ・ドヴォリク工場の看板商品であり続けています。」</text>
+	</string>
+	<string id="st_cringe_bread">
+		<text>クリム・ボジャノヴィチのパン</text>
+	</string>
+	<string id="st_cringe_bread_descr">
+		<text>丸いパン。香りはラム酒入りのケーキみたいだが、味はたぶんタバコの灰だ。これよりひどいのはパイナップルのピザくらいだろう。</text>
+	</string>
+	<string id="st_val_stalker_technic_radio">
+		<text>ラジオ受信機</text>
+	</string>
+	<string id="st_val_stalker_technic_radio_descr">
+		<text>ゾーンで見つけた普通のラジオ受信機。使えるかどうかは、これから確かめるしかない。</text>
+	</string>
+	<string id="st_val_stalker_technic_light">
+		<text>電気ランプ</text>
+	</string>
+	<string id="st_val_stalker_technic_light_descr">
+		<text>今にも壊れそうな電気ランプ。使えるか確かめるには、電源につなぐ必要がある。</text>
+	</string>
+	<string id="st_val_stalker_technic_task_merc_pda">
+		<text>ピューマのPDA</text>
+	</string>
+	<string id="st_val_stalker_technic_task_merc_pda_descr">
+		<text>傭兵の遺体から見つけたPDA。「依頼人より」と印の付いたメッセージを1件閲覧できる。</text>
+	</string>
+	<string id="st_val_stalker_technic_psy_helm">
+		<text>プサイヘルメット</text>
+	</string>
+	<string id="st_val_stalker_technic_psy_helm_descr">
+		<text>プサイ放射から着用者を守るらしい。ただ、あまり当てにはできない。あり合わせの部品で急ごしらえしたのが一目で分かる。</text>
+	</string>
+	<string id="st_bar_stalker_goose_note">
+		<text>グースの書き置き</text>
+	</string>
+	<string id="st_bar_stalker_goose_note_descr">
+		<text>ストーカーのグースが死んだ後、アーニーが渡してくれた書き置き。</text>
+	</string>
+	<string id="st_kat_duty_squad_soldier_leader_pda">
+		<text>タチェンコ将軍のPDA</text>
+	</string>
+	<string id="st_kat_duty_squad_soldier_leader_pda_descr">
+		<text>デューティーの理念を打ち立てた創設者で、初代指導者のタチェンコ将軍が所持していたPDA。記録を1件閲覧できる。</text>
+	</string>
+	<string id="st_esc_actor_stalker_sos_task_pda">
+		<text>アックスのPDA</text>
+	</string>
+	<string id="st_esc_actor_stalker_sos_task_pda_descr">
+		<text>SOS信号を送り続けている、アックスと呼ばれるストーカーのPDA。最後の記録には、傭兵から身を隠そうとしたことが書き残されている。</text>
+	</string>
+	<string id="st_esc_actor_stalker_sos_task_key">
+		<text>個人用保管箱の鍵</text>
+	</string>
+	<string id="st_esc_actor_stalker_sos_task_key_descr">
+		<text>アックスと呼ばれるストーカーの個人用保管箱を開ける鍵。</text>
+	</string>
+</string_table>

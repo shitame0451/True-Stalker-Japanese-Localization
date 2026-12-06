@@ -1,0 +1,444 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_tab_tasks">
+		<text>タスク</text>
+	</string>
+	<string id="st_tab_map">
+		<text>マップ</text>
+	</string>
+	<string id="st_tab_inventory">
+		<text>インベントリ</text>
+	</string>
+	<string id="st_tab_notes">
+		<text>メモ</text>
+	</string>
+	<string id="st_tab_encyclopedia">
+		<text>ガイド</text>
+	</string>
+	<string id="st_tab_history">
+		<text>履歴</text>
+	</string>
+	<string id="Time">
+		<text>時間</text>
+	</string>
+	<string id="actor">
+		<text>ローナー</text>
+	</string>
+	<string id="army">
+		<text>ミリタリー</text>
+	</string>
+	<string id="bandit">
+		<text>バンディット</text>
+	</string>
+	<string id="trader">
+		<text>トレーダー</text>
+	</string>
+	<string id="dolg">
+		<text>デューティー</text>
+	</string>
+	<string id="ecolog">
+		<text>科学者</text>
+	</string>
+	<string id="hunter">
+		<text>ハンター</text>
+	</string>
+	<string id="unknown">
+		<text>不明</text>
+	</string>
+	<string id="filter_secondary_tasks_text">
+		<text>サブタスク</text>
+	</string>
+	<string id="filter_treasures_text">
+		<text>スタッシュ</text>
+	</string>
+	<string id="freedom">
+		<text>フリーダム</text>
+	</string>
+	<string id="killer">
+		<text>傭兵</text>
+	</string>
+	<string id="missions_list">
+		<text>タスク一覧</text>
+	</string>
+	<string id="monolith">
+		<text>モノリス</text>
+	</string>
+	<string id="monster">
+		<text>ミュータント</text>
+	</string>
+	<string id="month_april">
+		<text>4月</text>
+	</string>
+	<string id="month_august">
+		<text>8月</text>
+	</string>
+	<string id="month_december">
+		<text>12月</text>
+	</string>
+	<string id="month_february">
+		<text>2月</text>
+	</string>
+	<string id="month_january">
+		<text>1月</text>
+	</string>
+	<string id="month_july">
+		<text>7月</text>
+	</string>
+	<string id="month_june">
+		<text>6月</text>
+	</string>
+	<string id="month_march">
+		<text>3月</text>
+	</string>
+	<string id="month_may">
+		<text>5月</text>
+	</string>
+	<string id="month_november">
+		<text>11月</text>
+	</string>
+	<string id="month_october">
+		<text>10月</text>
+	</string>
+	<string id="month_september">
+		<text>9月</text>
+	</string>
+	<string id="pda_btn_close">
+		<text>PDAを閉じる</text>
+	</string>
+	<string id="pda_btn_logs">
+		<text>メッセージ履歴</text>
+	</string>
+	<string id="pda_btn_logs_hint">
+		<text>メッセージ履歴を表示</text>
+	</string>
+	<string id="pda_btn_quests">
+		<text>周辺マップ</text>
+	</string>
+	<string id="pda_btn_quests_hint">
+		<text>ゾーンのマップとタスク一覧を表示</text>
+	</string>
+	<string id="pda_btn_ranking">
+		<text>統計</text>
+	</string>
+	<string id="pda_btn_ranking_hint">
+		<text>個人の統計を表示</text>
+	</string>
+	<string id="pda_cur_time">
+		<text>現在の時刻:</text>
+	</string>
+	<string id="pda_date_filter">
+		<text>日付で絞り込む</text>
+	</string>
+	<string id="pda_filter_news">
+		<text>ニュースを表示</text>
+	</string>
+	<string id="pda_filter_talk">
+		<text>会話を表示</text>
+	</string>
+	<string id="pda_legend_caption">
+		<text>凡例</text>
+	</string>
+	<string id="pda_stat_1">
+		<text>ゾーン滞在時間:</text>
+	</string>
+	<string id="pda_stat_2">
+		<text>光熱放射をしのいだ回数:</text>
+	</string>
+	<string id="pda_stat_3">
+		<text>完了したタスク数:</text>
+	</string>
+	<string id="pda_stat_4">
+		<text>倒したミュータント数:</text>
+	</string>
+	<string id="pda_stat_5">
+		<text>倒したストーカー数:</text>
+	</string>
+	<string id="pda_stat_6">
+		<text>発見したアーティファクト数:</text>
+	</string>
+	<string id="pda_stat_7">
+		<text>発見したスタッシュ数:</text>
+	</string>
+	<string id="pda_stat_favorite_weapon">
+		<text>愛用の武器</text>
+	</string>
+	<string id="pda_stat_mutant_killed">
+		<text>倒した中で最強のミュータント</text>
+	</string>
+	<string id="st_location">
+		<text>現在地:</text>
+	</string>
+	<string id="st_target">
+		<text>目標</text>
+	</string>
+	<string id="st_ui_pda_legend_additional_task">
+		<text>サブタスク</text>
+	</string>
+	<string id="st_ui_pda_legend_enemies">
+		<text>敵対</text>
+	</string>
+	<string id="st_ui_pda_legend_friends">
+		<text>友好</text>
+	</string>
+	<string id="st_ui_pda_legend_leader">
+		<text>派閥のリーダー</text>
+	</string>
+	<string id="st_ui_pda_legend_main_task">
+		<text>メインタスク</text>
+	</string>
+	<string id="st_ui_pda_legend_neutrals">
+		<text>中立</text>
+	</string>
+	<string id="st_ui_pda_legend_scout">
+		<text>ガイド</text>
+	</string>
+	<string id="st_ui_pda_legend_secrets">
+		<text>スタッシュ</text>
+	</string>
+	<string id="st_ui_pda_legend_squad">
+		<text>部隊の指揮官</text>
+	</string>
+	<string id="st_ui_pda_legend_trader">
+		<text>トレーダー</text>
+	</string>
+	<string id="stalker">
+		<text>ローナー</text>
+	</string>
+	<string id="ui_logs_center_caption">
+		<text>メッセージ履歴</text>
+	</string>
+	<string id="ui_map_btn_center">
+		<text>プレイヤーを中央に表示</text>
+	</string>
+	<string id="ui_map_btn_down">
+		<text>下へ移動</text>
+	</string>
+	<string id="ui_map_btn_left">
+		<text>左へ移動</text>
+	</string>
+	<string id="ui_map_btn_legend">
+		<text>凡例を表示</text>
+	</string>
+	<string id="ui_map_btn_right">
+		<text>右へ移動</text>
+	</string>
+	<string id="ui_map_btn_up">
+		<text>上へ移動</text>
+	</string>
+	<string id="ui_map_btn_zmreset">
+		<text>最大まで縮小</text>
+	</string>
+	<string id="ui_map_btn_zoom_in">
+		<text>拡大</text>
+	</string>
+	<string id="ui_map_btn_zoom_out">
+		<text>縮小</text>
+	</string>
+	<string id="ui_ranking_center_caption">
+		<text>実績</text>
+	</string>
+	<string id="ui_task_btn_focus_center">
+		<text>タスクの地点を中央に表示</text>
+	</string>
+	<string id="ui_task_btn_focus_center2">
+		<text>タスクの地点を中央に表示</text>
+	</string>
+	<string id="zombied">
+		<text>ゾンビ化ストーカー</text>
+	</string>
+	<string id="zoom_in_btn_hint">
+		<text>拡大</text>
+	</string>
+	<string id="zoom_out_btn_hint">
+		<text>縮小</text>
+	</string>
+	<string id="st_ui_pda_legend_vip">
+		<text>重要人物</text>
+	</string>
+	<string id="st_ui_pda_legend_mechanic">
+		<text>技術者</text>
+	</string>
+	<string id="st_ui_pda_legend_medic">
+		<text>医師</text>
+	</string>
+	<string id="st_ui_pda_legend_smuggler">
+		<text>密輸業者</text>
+	</string>
+	<string id="ui_pda_secondary_task">
+		<text>進行中のタスク</text>
+	</string>
+	<string id="ui_show_second_task_wnd">
+		<text>タスク一覧の表示を切り替え</text>
+	</string>
+	<string id="st_ui_pda_actor_box">
+		<text>個人用ボックス</text>
+	</string>
+	<string id="zaton">
+		<text>ザトン</text>
+	</string>
+	<string id="jupiter">
+		<text>ジュピター周辺</text>
+	</string>
+	<string id="pripyat">
+		<text>プリピャチ</text>
+	</string>
+	<string id="jupiter_underground">
+		<text>プリピャチ第一地下道</text>
+	</string>
+	<string id="labx8">
+		<text>ラボX8</text>
+	</string>
+	<string id="filter_primary_objects_text">
+		<text>地点</text>
+	</string>
+	<string id="filter_quest_npcs_text">
+		<text>重要な対象</text>
+	</string>
+	<string id="st_ui_pda_legend_primary_objects">
+		<text>地点</text>
+	</string>
+	<string id="st_jup_b32_has_af">
+		<text>スキャナーが検出したアーティファクト:</text>
+	</string>
+	<string id="st_jup_b32_no_af">
+		<text>スキャナーはアーティファクトを検出していません</text>
+	</string>
+	<string id="st_ui_pda_secret">
+		<text>スタッシュ</text>
+	</string>
+	<string id="st_ui_pda_sleep_place">
+		<text>寝場所</text>
+	</string>
+	<string id="st_actor_global_treasure">
+		<text>個人用ボックス</text>
+	</string>
+	<string id="st_user_spot">
+		<text>自分のマーカー</text>
+	</string>
+	<string id="st_ui_global_map_task_position">
+		<text>%c[info_orange][V] %c[info_title]現在のタスクを表示</text>
+	</string>
+	<string id="st_ui_global_map_task_position_h">
+		<text>%c[info_orange][V] 現在のタスクを表示</text>
+	</string>
+	<string id="st_ui_global_map_actor_position">
+		<text>%c[info_orange][C] %c[info_title]現在地を中央に表示</text>
+	</string>
+	<string id="st_ui_global_map_actor_position_h">
+		<text>%c[info_orange][C] 現在地を中央に表示</text>
+	</string>
+	<string id="st_ui_global_map_toggle_spots">
+		<text>%c[info_orange][X] %c[info_title]マーカーの表示を切り替え</text>
+	</string>
+	<string id="st_ui_global_map_toggle_spots_h">
+		<text>%c[info_orange][X] マーカーの表示を切り替え</text>
+	</string>
+	<string id="st_ui_global_map_toggle">
+		<text>%c[info_orange][SPACE] %c[info_title]地域マップ</text>
+	</string>
+	<string id="st_ui_global_map_toggle_h">
+		<text>%c[info_orange][SPACE] 地域マップ</text>
+	</string>
+	<string id="st_ui_global_map_place_spot_hint">
+		<text>%c[info_orange][右クリック] %c[info_title]マーカーを追加／削除</text>
+	</string>
+	<string id="st_ui_global_map_filter_main_task">
+		<text>メイン\nタスク</text>
+	</string>
+	<string id="st_ui_global_map_filter_second_task">
+		<text>サブ\nタスク</text>
+	</string>
+	<string id="st_ui_global_map_filter_location">
+		<text>地点</text>
+	</string>
+	<string id="st_ui_global_map_filter_unknown_location">
+		<text>未探索の\n地点</text>
+	</string>
+	<string id="st_ui_global_map_filter_base">
+		<text>ストーカーの\n拠点</text>
+	</string>
+	<string id="st_ui_global_map_filter_lair">
+		<text>ミュータントの\n巣</text>
+	</string>
+	<string id="st_ui_global_map_filter_spot">
+		<text>自分の\nマーカー</text>
+	</string>
+	<string id="st_ui_global_map_filter_bought_treasure">
+		<text>購入済みの\nスタッシュ</text>
+	</string>
+	<string id="st_ui_global_map_filter_dead_man_treasure">
+		<text>死者の\nスタッシュ</text>
+	</string>
+	<string id="st_ui_global_map_filter_level_changer">
+		<text>別の地域への\n通路</text>
+	</string>
+	<string id="st_ui_global_map_filter_level_changer_underground">
+		<text>地下への\n入口</text>
+	</string>
+	<string id="st_ui_global_map_filter_level_changer_disabled">
+		<text>閉鎖された\n通路</text>
+	</string>
+	<string id="st_ui_global_map_filter_actor_box">
+		<text>個人用\nスタッシュ</text>
+	</string>
+	<string id="st_ui_global_map_filter_sleep">
+		<text>寝る\n場所</text>
+	</string>
+	<string id="st_ui_global_map_filter_trader">
+		<text>トレーダー</text>
+	</string>
+	<string id="st_ui_global_map_filter_technic">
+		<text>技術者</text>
+	</string>
+	<string id="st_ui_global_map_filter_medic">
+		<text>医師</text>
+	</string>
+	<string id="st_ui_global_map_filter_smuggler">
+		<text>密輸業者</text>
+	</string>
+	<string id="st_ui_global_map_filter_dialog">
+		<text>会話できる\n相手</text>
+	</string>
+	<string id="st_ui_global_map_filter_actor">
+		<text>自分</text>
+	</string>
+	<string id="st_ui_global_map_filter_radioactive_anomaly">
+		<text>放射線\n汚染区域</text>
+	</string>
+	<string id="st_ui_global_map_filter_gravi_anomaly">
+		<text>重力\nアノマリー</text>
+	</string>
+	<string id="st_ui_global_map_filter_chemical_anomaly">
+		<text>化学\nアノマリー</text>
+	</string>
+	<string id="st_ui_global_map_filter_psy_anomaly">
+		<text>プサイ\n放射</text>
+	</string>
+	<string id="st_ui_global_map_filter_burn_anomaly">
+		<text>熱\nアノマリー</text>
+	</string>
+	<string id="st_ui_global_map_filter_electric_anomaly">
+		<text>電気\nアノマリー</text>
+	</string>
+	<string id="st_ui_global_map_filter_zone">
+		<text>捜索\n範囲</text>
+	</string>
+	<string id="st_ui_global_map_filter_scanner">
+		<text>スキャナー</text>
+	</string>
+	<string id="st_ui_global_map_filter_kill_target">
+		<text>排除\n対象</text>
+	</string>
+	<string id="st_ui_global_map_filter_neutral_npc">
+		<text>中立</text>
+	</string>
+	<string id="st_ui_global_map_filter_friend_npc">
+		<text>友好</text>
+	</string>
+	<string id="st_ui_global_map_filter_enemy_npc">
+		<text>敵対</text>
+	</string>
+	<string id="st_ui_global_map_filter_dead_man">
+		<text>死体</text>
+	</string>
+</string_table>

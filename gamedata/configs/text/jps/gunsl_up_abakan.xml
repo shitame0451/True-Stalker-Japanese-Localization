@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_abakan_up_barrel_otkat_name">
+		<text>滑らかな銃身後退</text>
+	</string>
+	<string id="gunsl_abakan_up_barrel_otkat_descr">
+		<text>反動が一度に集中しないため、長めの連射でも銃を制御しやすくなる。</text>
+	</string>
+	<string id="gunsl_abakan_up_barrel_bullet_speed_name">
+		<text>ライフリングピッチの変更</text>
+	</string>
+	<string id="gunsl_abakan_up_barrel_bullet_speed_descr">
+		<text>弾の初速が上がることで、弾は想定した弾道からそれにくくなり、目標にも早く到達する。長距離射撃に有効。</text>
+	</string>
+	<string id="gunsl_abakan_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_abakan_up_barrel_accuracy_descr">
+		<text>弾のばらつきを抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_abakan_up_barrel_compensator_name">
+		<text>改良型マズルブレーキ</text>
+	</string>
+	<string id="gunsl_abakan_up_barrel_compensator_descr">
+		<text>マズルブレーキを改良し、反動を大幅に抑える。</text>
+	</string>
+	<string id="gunsl_abakan_up_body_reliability_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_abakan_up_body_reliability_descr">
+		<text>標準部品を高強度合金製に換え、銃の耐摩耗性を高める。</text>
+	</string>
+	<string id="gunsl_abakan_up_grip_name">
+		<text>人間工学に基づくグリップ</text>
+	</string>
+	<string id="gunsl_abakan_up_grip_descr">
+		<text>右手で握りやすくなる。</text>
+	</string>
+	<string id="gunsl_abakan_up_knife_name">
+		<text>銃剣</text>
+	</string>
+	<string id="gunsl_abakan_up_knife_descr">
+		<text>標準の6X5銃剣を取り付け、接近戦にも使えるようにする。</text>
+	</string>
+	<string id="gunsl_abakan_up_lightdetails_name">
+		<text>軽合金製部品</text>
+	</string>
+	<string id="gunsl_abakan_up_lightdetails_descr">
+		<text>標準部品を軽合金製に換え、銃を大幅に軽量化する。</text>
+	</string>
+	<string id="gunsl_abakan_up_podacha_name">
+		<text>給弾機構の改良</text>
+	</string>
+	<string id="gunsl_abakan_up_podacha_descr">
+		<text>給弾機構を改良し、弾が送られない、斜めに詰まるといった給弾不良を減らす。</text>
+	</string>
+	<string id="gunsl_abakan_up_mag45_black_name">
+		<text>大容量マガジン（黒・45発）</text>
+	</string>
+	<string id="gunsl_abakan_up_mag45_black_descr">
+		<text>戦闘中の再装填が減り、生き残る可能性が高まる。</text>
+	</string>
+	<string id="gunsl_abakan_up_mag45_brown_name">
+		<text>大容量マガジン（茶・45発）</text>
+	</string>
+	<string id="gunsl_abakan_up_mag45_brown_descr">
+		<text>戦闘中の再装填が減り、生き残る可能性が高まる。</text>
+	</string>
+	<string id="gunsl_abakan_up_mag60_name">
+		<text>大容量マガジン（60発）</text>
+	</string>
+	<string id="gunsl_abakan_up_mag60_descr">
+		<text>一度の連射で、さらに多くの敵をあの世に送れる。</text>
+	</string>
+	<string id="gunsl_abakan_up_tilnik_name">
+		<text>改良型バットプレート</text>
+	</string>
+	<string id="gunsl_abakan_up_tilnik_descr">
+		<text>肩の形に合わせたゴム張りのバットプレートを取り付け、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="gunsl_abakan_up_stock_weight_name">
+		<text>軽量ストック</text>
+	</string>
+	<string id="gunsl_abakan_up_stock_weight_descr">
+		<text>銃が軽くなるぶん、探索の際に弾薬を多めに持っていったり、アーティファクトをもう一つ携行したりできる。</text>
+	</string>
+	<string id="gunsl_abakan_up_usilenie_korobki_name">
+		<text>ボルト周りの補強</text>
+	</string>
+	<string id="gunsl_abakan_up_usilenie_korobki_descr">
+		<text>ボルト機構が摩耗や損傷に強くなり、銃の信頼性が高まる。</text>
+	</string>
+	<string id="gunsl_abakan_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_abakan_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_abakan_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_abakan_up_usm_rpm_descr">
+		<text>撃発機構に手を加えて連射速度を上げるが、信頼性はやや下がる。</text>
+	</string>
+	<string id="gunsl_abakan_up_usm_accuracy_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_abakan_up_usm_accuracy_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_abakan_up_zatvor_balancer_name">
+		<text>ボルトのバランス調整</text>
+	</string>
+	<string id="gunsl_abakan_up_zatvor_balancer_descr">
+		<text>ボルト周りの部品のバランスを調整し、発射時に銃身が照準線からずれるのを抑える。射撃中の作動不良も起きにくくなる。</text>
+	</string>
+</string_table>

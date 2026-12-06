@@ -1,0 +1,870 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="esc_task_actor_treasure">
+		<text>スタッシュ</text>
+	</string>
+	<string id="esc_task_actor_treasure_start_name">
+		<text>置いておいた荷物を回収する</text>
+	</string>
+	<string id="esc_task_actor_treasure_start_text">
+		<text>ついこの間、隠し場所に荷物を置いてきた。まだ残っているといいけどな。</text>
+	</string>
+	<string id="esc_trader_take_job">
+		<text>最初の仕事</text>
+	</string>
+	<string id="esc_trader_take_job_start_name">
+		<text>トレーダーと話す</text>
+	</string>
+	<string id="esc_trader_take_job_start_text">
+		<text>ユロクとしこたま飲んじまった。こういう飲み方はそろそろやめよう。仕事を探さないと。シドロヴィッチのところへ行こう。</text>
+	</string>
+	<string id="esc_trader_search_collector_arts">
+		<text>新たな探索</text>
+	</string>
+	<string id="esc_trader_search_collector_arts_start_name">
+		<text>アーティファクトの回収役を探す</text>
+	</string>
+	<string id="esc_trader_search_collector_arts_start_text">
+		<text>コルドンを歩き回るのは久しぶりだ。昔の勘を取り戻すとするか。シドロヴィッチにアーティファクトの回収役を探してくれと頼まれた。トレーダーの話では、橋の下のエレクトロだらけのトンネルに向かったらしい。</text>
+	</string>
+	<string id="esc_trader_search_collector_arts_pda_taken_name">
+		<text>回収役の死をシドロヴィッチに伝える</text>
+	</string>
+	<string id="esc_trader_search_collector_arts_pda_taken_text">
+		<text>アーティファクトの回収役の死体を見つけた。シドロヴィッチに知らせよう。</text>
+	</string>
+	<string id="esc_trader_search_collector_arts_go_back_name">
+		<text>回収役の「死」をシドロヴィッチに伝えるか、密告する</text>
+	</string>
+	<string id="esc_trader_search_collector_arts_go_back_text">
+		<text>回収役はトレーダーに多額の借金をしていて、誰かの死体を使って自分の死を偽装することにしたらしい…どうしたものか。</text>
+	</string>
+	<string id="esc_find_art_kutek">
+		<text>エレクトロのトンネル</text>
+	</string>
+	<string id="esc_find_art_kutek_start_name">
+		<text>アノマリーからアーティファクトを取る</text>
+	</string>
+	<string id="esc_find_art_kutek_start_text">
+		<text>回収役の記録によると、トンネルに何かアーティファクトがあるらしい。確かめてみよう。</text>
+	</string>
+	<string id="arts_for_trader">
+		<text>アーティファクト調達</text>
+	</string>
+	<string id="trader_arts_inspect_first_anomaly_name">
+		<text>一つ目のアノマリーでアーティファクトを探す</text>
+	</string>
+	<string id="trader_arts_inspect_second_anomaly_name">
+		<text>二つ目のアノマリーでアーティファクトを探す</text>
+	</string>
+	<string id="trader_arts_inspect_third_anomaly_name">
+		<text>三つ目のアノマリーでアーティファクトを探す</text>
+	</string>
+	<string id="trader_arts_inspect_anomalies_text">
+		<text>アーティファクトを持ち帰れば、1個ごとにいくらか金を出してくれるとシドロヴィッチが約束した。今の俺には金がどうしても必要だ。早くゾーンの奥へ行きたい。トレーダーから借りたベアー検出器を使うとしよう。</text>
+	</string>
+	<string id="arts_for_trader_back_name">
+		<text>シドロヴィッチのところへ戻る</text>
+	</string>
+	<string id="fatalities_army">
+		<text>アノマリーの犠牲者</text>
+	</string>
+	<string id="fatalities_army_start_name">
+		<text>兵士たちが死んだ場所を調べる</text>
+	</string>
+	<string id="fatalities_army_start_text">
+		<text>俺たちを追ってきた兵士たちがアノマリーで命を落としたとユロクから連絡があった。何かめぼしい物を持っているかもしれない。確認してみよう。</text>
+	</string>
+	<string id="esc_mechanic_night_polters">
+		<text>奇妙な光</text>
+	</string>
+	<string id="esc_mechanic_night_polters_wait_night_name">
+		<text>夜になるのを待つ</text>
+	</string>
+	<string id="esc_mechanic_night_polters_wait_night_text">
+		<text>ミハリチがアーティファクトだと睨んでいる夜の光の正体を確かめるには、夜更けまで待つ必要がある。念のため、真夜中を過ぎた頃に様子を見に行こう。</text>
+	</string>
+	<string id="mechanic_go_check_anomaly_name">
+		<text>アノマリーへ向かう</text>
+	</string>
+	<string id="mechanic_go_check_anomaly_text">
+		<text>そろそろアノマリーへ向かって、技術者が言っていたアーティファクトを探してみよう。</text>
+	</string>
+	<string id="mechanic_kill_polters_name">
+		<text>ポルターガイストを倒すか、引き返す</text>
+	</string>
+	<string id="mechanic_kill_polters_text">
+		<text>あの光はアーティファクトじゃなかった。夜になるとアノマリーにポルターガイストが現れるんだ。以前の探索で、ユロクがこの不気味な化け物の写真を見せてくれたことがある。人を誘うような光の正体はこいつらだったらしい…</text>
+	</string>
+	<string id="mechanic_squad_polters_death_name">
+		<text>ミハリチにポルターガイストのことを報告する</text>
+	</string>
+	<string id="mechanic_squad_polters_death_text">
+		<text>アノマリーで見たことを、ミハリチに全部話そう。</text>
+	</string>
+	<string id="esc_fanat_logovo_start">
+		<text>昔なじみ</text>
+	</string>
+	<string id="esc_fanat_logovo_start_dlg_name">
+		<text>ファナティックと話す</text>
+	</string>
+	<string id="esc_fanat_logovo_start_dlg_text">
+		<text>トレーダーによると、ファナティックが助けを必要としているかもしれない。今の俺には金がどうしても必要だ。</text>
+	</string>
+	<string id="esc_fanat_logovo">
+		<text>ミュータントの巣</text>
+	</string>
+	<string id="logovo_take_dinamit_name">
+		<text>ダイナマイトを手に入れる</text>
+	</string>
+	<string id="logovo_take_dinamit_text">
+		<text>ファナティックと仲間たちが現場へ向かっている間に、ダイナマイトを取ってこいと頼まれた。機関車の近くを探せばあるらしい。</text>
+	</string>
+	<string id="logovo_go_marker_name">
+		<text>目的地へ向かう</text>
+	</string>
+	<string id="logovo_go_marker_text">
+		<text>ファナティックから巣の座標を受け取った。向こうで仲間たちと待っているはずだ。急ごう。</text>
+	</string>
+	<string id="logovo_put_dinamit_name">
+		<text>ダイナマイトを仕掛ける</text>
+	</string>
+	<string id="logovo_put_dinamit_text">
+		<text>俺がダイナマイトを仕掛ける間、ファナティックたちが援護してくれる。神様、頼むぞ。</text>
+	</string>
+	<string id="logovo_speak_fanat_name">
+		<text>ファナティックと話す</text>
+	</string>
+	<string id="logovo_speak_fanat_text">
+		<text>派手に吹っ飛んだな。そろそろファナティックから報酬をいただこう。</text>
+	</string>
+	<string id="esc_actor_repair_ar">
+		<text>初めてのライフル</text>
+	</string>
+	<string id="esc_actor_repair_ar_start_name">
+		<text>技術者と話す</text>
+	</string>
+	<string id="esc_actor_repair_ar_start_text">
+		<text>ファナティックが報酬に自分の古いAKをくれた。まだ十分使えるらしいが、撃てるように整備してもらわないと。</text>
+	</string>
+	<string id="esc_actor_repair_ar_wait_name">
+		<text>技術者が修理を終えるのを待つ</text>
+	</string>
+	<string id="esc_actor_repair_ar_wait_text">
+		<text>AKの修理が終わったらミハリチが連絡してくれるはずだ。それまでは別の用事でも片付けておこう。</text>
+	</string>
+	<string id="esc_actor_repair_ar_final_name">
+		<text>技術者からAKを受け取る</text>
+	</string>
+	<string id="esc_actor_repair_ar_final_text">
+		<text>ミハリチから作業が終わったと連絡が入った。銃を取りに行こう。</text>
+	</string>
+	<string id="fanat_friend_quest">
+		<text>借金</text>
+	</string>
+	<string id="fanat_friend_quest_start_name">
+		<text>ストーカーから金を取り立てる</text>
+	</string>
+	<string id="fanat_friend_quest_start_text">
+		<text>ヴォフカ・ブロークンの話では、金を踏み倒した野郎は製粉所のあたりにいるらしい。借金の8000ルーブルを取り立ててやらないと。</text>
+	</string>
+	<string id="fanat_friend_quest_vibil_name">
+		<text>ヴォフカに金を渡す</text>
+	</string>
+	<string id="fanat_friend_quest_vibil_text">
+		<text>なかなか食えない野郎だったが、とにかく金は手に入った。あとは届けるだけだ。</text>
+	</string>
+	<string id="esc_trader_take_job_second">
+		<text>コルドンでの仕事</text>
+	</string>
+	<string id="esc_trader_take_job_2_start_name">
+		<text>シドロヴィッチと話す</text>
+	</string>
+	<string id="esc_trader_take_job_2_start_text">
+		<text>なんだってんだ、またベロベロになるまで飲んじまった。頭が割れそうに痛い！よし、もう本当に酒はやめだ。シドのところへ仕事をもらいに行こう。こんな調子じゃいつまで経ってもガーベジまでたどり着けない…</text>
+	</string>
+	<string id="esc_defence_village">
+		<text>村への襲撃</text>
+	</string>
+	<string id="esc_defence_village_start_name">
+		<text>ミュータントを撃退する</text>
+	</string>
+	<string id="esc_defence_village_start_text">
+		<text>くそっ、どこから湧いて出たんだ！？あのクソ学者どもと変な装置のせいに違いない！</text>
+	</string>
+	<string id="esc_defence_village_tech_name">
+		<text>技術者のところへ戻る</text>
+	</string>
+	<string id="esc_defence_village_tech_text">
+		<text>襲撃は撃退した。ミュータントを引き寄せるあの装置が一体何なのか、確かめないとな…</text>
+	</string>
+	<string id="esc_technic_device_atp_task">
+		<text>スーツの調達</text>
+	</string>
+	<string id="esc_technic_device_atp_task_start_name">
+		<text>車両基地に科学者の装置を設置する</text>
+	</string>
+	<string id="esc_technic_device_atp_task_start_text">
+		<text>車両基地のバンディットのキャンプに科学者の装置を仕掛けてくれとミハリチに頼まれた。報酬にスーツをくれるそうだ。</text>
+	</string>
+	<string id="esc_technic_device_atp_task_final_name">
+		<text>ミハリチのところへ戻る</text>
+	</string>
+	<string id="esc_technic_device_atp_task_final_text">
+		<text>仕事は終わった。約束のスーツを受け取りにミハリチのところへ戻ろう。</text>
+	</string>
+	<string id="esc_trader_fail_speak_jurok">
+		<text>頼れる親友</text>
+	</string>
+	<string id="esc_trader_fail_speak_jurok_start_name">
+		<text>ユロクと話す</text>
+	</string>
+	<string id="esc_trader_fail_speak_jurok_start_text">
+		<text>トレーダーの仕事は当分これで終わりだ。ユロクのところへ行ってみよう。この辺りで頼れる知り合いはあいつしかいない。もう酔いが醒めて、何か知恵を貸してくれるといいんだが…</text>
+	</string>
+	<string id="travel_task_provodnik">
+		<text>ガイドの仕事</text>
+	</string>
+	<string id="travel_task_provodnik_go_tonnel_name">
+		<text>トンネルへ向かう</text>
+	</string>
+	<string id="travel_task_provodnik_go_tonnel_text">
+		<text>ユロクのやつ、ずいぶん飲んだな。まあいい、代わりにルーキーを案内すれば金になる。行くなら朝早くだ。また前みたいなことになったらたまらん…</text>
+	</string>
+	<string id="travel_task_provodnik_go_village_name">
+		<text>ルーキーを村まで案内する</text>
+	</string>
+	<string id="travel_task_provodnik_go_village_text">
+		<text>あいつら、なんか変だな…まあいい。村まで送って金をもらったら、装備を買いそろえてガーベジに出発だ。</text>
+	</string>
+	<string id="travel_robbery_speak">
+		<text>強盗</text>
+	</string>
+	<string id="travel_robbery_speak_start_name">
+		<text>村へ戻る</text>
+	</string>
+	<string id="travel_robbery_speak_start_text">
+		<text>金を稼ぐどころかこのざまだ…あのクソ野郎ども、どこに行きやがった？俺の荷物は？ユロクのところに行こう…</text>
+	</string>
+	<string id="travel_robbery_task">
+		<text>盗まれた荷物</text>
+	</string>
+	<string id="travel_robbery_task_grabitely_name">
+		<text>泥棒を見つける</text>
+	</string>
+	<string id="travel_robbery_task_grabitely_text">
+		<text>ゾーンに来たばかりでもう泥棒かよ！見つけたらただじゃおかないぞ。ユロクは製粉所か農場を探せと言っていたな。</text>
+	</string>
+	<string id="travel_robbery_task_items_name">
+		<text>荷物を取り戻す</text>
+	</string>
+	<string id="travel_robbery_task_items_text">
+		<text>よかった、荷物は無事だ！あいつら、まだ売っ払ってなかったんだな…</text>
+	</string>
+	<string id="travel_robbery_task_go_back_name">
+		<text>ユロクのところへ戻る</text>
+	</string>
+	<string id="travel_robbery_task_go_back_text">
+		<text>泥棒どもの件は片付いた。ユロクに拳銃を返しに行こう。</text>
+	</string>
+	<string id="go_to_garbage">
+		<text>未知への恐れ</text>
+	</string>
+	<string id="go_to_garbage_start_name">
+		<text>ガーベジへ向かう</text>
+	</string>
+	<string id="go_to_garbage_start_text">
+		<text>退屈なコルドンでの用事はようやく終わった。これで知らない土地を見て回れる！怖くもあるけど、コルドンの先に広がるゾーンをこの目で見たい。そろそろ行くか。</text>
+	</string>
+	<string id="trader_notebook_task">
+		<text>ちょっとした仕事</text>
+	</string>
+	<string id="trader_notebook_go_technic_name">
+		<text>トレーダーのノートPCを受け取る</text>
+	</string>
+	<string id="trader_notebook_go_technic_text">
+		<text>シドのやつ、あの不器用な手でノートPCを壊してしまったらしい。今、技術者のところに預けてあるから取りに行かないと。</text>
+	</string>
+	<string id="trader_notebook_go_trader_name">
+		<text>ノートPCをシドロヴィッチに届ける</text>
+	</string>
+	<string id="trader_notebook_go_trader_text">
+		<text>ミハリチがノートPCを直してくれた。これでトレーダーも古いPCを使わずに済むな。届けてやろう。</text>
+	</string>
+	<string id="stalker_car_benzin_task">
+		<text>割のいい話</text>
+	</string>
+	<string id="stalker_car_benzin_task_go_village_name">
+		<text>技術者のところへガソリンを取りに行く</text>
+	</string>
+	<string id="stalker_car_benzin_task_go_village_text">
+		<text>ある男が道の真ん中でほぼ新品の車を見つけた。自分は車を見張っているから、ガソリンを取ってきてほしいそうだ。</text>
+	</string>
+	<string id="stalker_car_benzin_task_go_car_name">
+		<text>ストーカーにガソリン缶を届ける</text>
+	</string>
+	<string id="stalker_car_benzin_task_go_car_text">
+		<text>なんでこんなくだらないことを引き受けてしまったんだ？おまけに1000ルーブルも取られた…せめて報酬で元が取れればいいけどな。</text>
+	</string>
+	<string id="help_stalker_car">
+		<text>仲間の危機</text>
+	</string>
+	<string id="help_stalker_name">
+		<text>ストーカーを助ける</text>
+	</string>
+	<string id="help_stalker_text">
+		<text>ストーカーがバンディットに襲われて助けを求めてる。見捨てるわけにはいかない。</text>
+	</string>
+	<string id="visit_stancia">
+		<text>夢</text>
+	</string>
+	<string id="visit_stancia_start_name">
+		<text>チョルノービリ原発を訪れる</text>
+	</string>
+	<string id="visit_stancia_start_text">
+		<text>くそっ、あんな話ばかり聞いてたら、そりゃゾーンの中心に行きたくもなる。アーティファクトに願望機だぞ！</text>
+	</string>
+	<string id="esc_trader_job">
+		<text>トレーダーの仕事</text>
+	</string>
+	<string id="esc_task_for_trailer">
+		<text>行方不明のストーカー</text>
+	</string>
+	<string id="esc_task_for_trailer_search_stalker_name">
+		<text>キリューハの足取りを追う</text>
+	</string>
+	<string id="esc_task_for_trailer_search_stalker_text">
+		<text>パックというストーカーから、行方不明の友達をできれば捜してほしいと頼まれた。橋の向こうのどこかにいるかもしれない。</text>
+	</string>
+	<string id="esc_task_for_trailer_follow_the_sounds_name">
+		<text>助けを呼ぶ声を追う</text>
+	</string>
+	<string id="esc_task_for_trailer_follow_the_sounds_text">
+		<text>製粉所の方から助けを呼ぶ声がする。確かめに行こう。</text>
+	</string>
+	<string id="esc_task_for_trailer_kill_flesh_name">
+		<text>奇妙なフレッシュを倒す</text>
+	</string>
+	<string id="esc_task_for_trailer_kill_flesh_text">
+		<text>製粉所にしゃべるフレッシュがいるらしい。大勢のストーカーが死んだのも、どうやらあいつのせいだ。</text>
+	</string>
+	<string id="esc_task_for_trailer_help_stalker_name">
+		<text>生き残ったストーカーを助ける</text>
+	</string>
+	<string id="esc_task_for_trailer_help_stalker_text">
+		<text>製粉所で何があったのか、生き残ったストーカーに聞こう。安全な場所まで連れていけるといいが。</text>
+	</string>
+	<string id="esc_task_for_trailer_start_village_name">
+		<text>村に応援を求める</text>
+	</string>
+	<string id="esc_task_for_trailer_start_village_text">
+		<text>仲間が死んだことも含め、何があったのかパックに伝えよう。その先はそれから決める。</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_ready_name">
+		<text>準備ができたらパックに知らせる</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_ready_text">
+		<text>準備ができたらパックに声をかけよう。あの奇妙なフレッシュどもを片付けに行く。</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_start_name">
+		<text>フレッシュの群れを倒す</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_start_text">
+		<text>製粉所でやられたストーカーたちの仇を取る時が来た。神様、頼むぜ…</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_surge_name">
+		<text>トンネルで光熱放射をやり過ごす</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_surge_text">
+		<text>こんな時に来やがって！急いでトンネルに逃げ込まないと…</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_surge_defence_name">
+		<text>トンネルで持ちこたえる</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_surge_defence_text">
+		<text>あいつら、よりによって光熱放射の最中に追ってきたらしい。ここから先には通さない。</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_go_village_name">
+		<text>村へ戻る</text>
+	</string>
+	<string id="esc_task_for_trailer_attack_go_village_text">
+		<text>ひどい目に遭ったが、どうにか切り抜けた。村へ戻ろう。少し休まないとな。</text>
+	</string>
+	<string id="esc_repair_nimble_rifle">
+		<text>特別なOTs-14 "Storm"</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_go_technic_name">
+		<text>ミハリチに修理を相談する</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_go_technic_text">
+		<text>まさか、こんな銃が手に入るなんてな！ただ、状態はひどいもんだ。ミハリチに相談しよう。</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_search_technic_materials_name">
+		<text>ミハリチに頼まれた材料を集める</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_search_technic_materials_text">
+		<text>ミハリチはOTs-14 "Storm"の修理代を金で受け取るのを断り、代わりに材料を集めてくれと言ってきた。ガーベジの格納庫の下の地下通路を探せばいいらしい。見つけたものは全部持ち帰ろう。</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_final_technic_materials_name">
+		<text>ミハリチに材料を渡す</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_final_technic_materials_text">
+		<text>ようやく頼まれたガラクタがそろった。銃を取りに戻ろう。</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_wait_time_name">
+		<text>技術者が修理を終えるのを待つ</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_wait_time_text">
+		<text>ライフルの修理が終わったらミハリチが知らせてくれる。それまでは別の用事を片付けておこう。</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_take_name">
+		<text>武器を受け取る</text>
+	</string>
+	<string id="esc_repair_nimble_rifle_take_text">
+		<text>ミハリチから修理が終わったと連絡が来た。待ちに待った銃を取りに行こう。</text>
+	</string>
+	<string id="esc_village_new_meet">
+		<text>旧友たち</text>
+	</string>
+	<string id="esc_village_new_meet_start_name">
+		<text>ユロクに会う</text>
+	</string>
+	<string id="esc_village_new_meet_start_text">
+		<text>コルドンにはずいぶん来ていなかったな。この辺りが懐かしくなってきたところだ。ダチのユロクから、話があるからルーキー村に寄ってくれと言われた。</text>
+	</string>
+	<string id="esc_strange_things">
+		<text>奇妙な出来事</text>
+	</string>
+	<string id="esc_strange_things_speak_fanat_name">
+		<text>ファナティックと話す</text>
+	</string>
+	<string id="esc_strange_things_speak_fanat_text">
+		<text>ユロクが心配そうに、何か問題が起きたと言っていた。ファナティックに何があったか聞いてみよう。</text>
+	</string>
+	<string id="esc_strange_things_start_go_name">
+		<text>傭兵の野営地へ向かう</text>
+	</string>
+	<string id="esc_strange_things_start_go_text">
+		<text>ファナティックの話じゃ、傭兵の一団がルーキー村のストーカーを3人殺したらしい。夜明けに連中の野営地へ向かい、落とし前をつける。</text>
+	</string>
+	<string id="esc_strange_things_attack_mercs_name">
+		<text>傭兵を襲撃する</text>
+	</string>
+	<string id="esc_strange_things_attack_mercs_text">
+		<text>仲間が傭兵の野営地を襲撃するのを手伝おう。</text>
+	</string>
+	<string id="esc_strange_things_attack_speak_fanat_name">
+		<text>ファナティックと話す</text>
+	</string>
+	<string id="esc_strange_things_attack_speak_fanat_text">
+		<text>傭兵は野営地から跡形もなく消えていた。ファナティックがどう考えているのか聞いてみよう。</text>
+	</string>
+	<string id="esc_jurok_drunk_task">
+		<text>相変わらず</text>
+	</string>
+	<string id="esc_jurok_drunk_task_start_name">
+		<text>たき火を囲んでユロクと飲む</text>
+	</string>
+	<string id="esc_jurok_drunk_task_start_text">
+		<text>この前の酒がやっと抜けたばかりなのに、また飲みに誘われた。昔なじみの誘いだし断ることもない。ほかにやることもないしな。</text>
+	</string>
+	<string id="esc_scientists_task">
+		<text>尾行</text>
+	</string>
+	<string id="esc_scientists_task_start_name">
+		<text>検問所へ忍び寄る</text>
+	</string>
+	<string id="esc_scientists_task_start_text">
+		<text>シドロヴィッチに科学者の尾行を頼まれた。そろそろ連中が検問所に着く頃だ。</text>
+	</string>
+	<string id="esc_scientists_task_wait_alarm_name">
+		<text>警戒が解かれるまで待つ</text>
+	</string>
+	<string id="esc_scientists_task_wait_alarm_text">
+		<text>見つかった…撃ち合いは避けた方がいい。ほとぼりが冷めるまで少し待とう。村でひと眠りでもするか？</text>
+	</string>
+	<string id="esc_scientists_task_jobs_cancel_name">
+		<text>調査中止をシドロヴィッチに伝える</text>
+	</string>
+	<string id="esc_scientists_task_jobs_cancel_text">
+		<text>撃ち合いが始まったせいで、軍は科学者との現地調査を中止した。しばらくはここに近づかないだろうな。</text>
+	</string>
+	<string id="esc_scientists_task_follow_the_scientists_name">
+		<text>科学者の尾行</text>
+	</string>
+	<string id="esc_scientists_task_follow_the_scientists_text">
+		<text>気づかれないように科学者の後をつけて、コルドンに何の用があるのか確かめよう。</text>
+	</string>
+	<string id="esc_scientists_task_make_decision_name">
+		<text>どうするか決める</text>
+	</string>
+	<string id="esc_scientists_task_make_decision_text">
+		<text>くそったれ！何とか切り抜けないと。このままシドロヴィッチに失敗を報告したら、信用は丸つぶれだ。兵隊を片付けて、科学者に目的を聞き出すか？心臓がバクバクしてる！</text>
+	</string>
+	<string id="esc_scientists_task_talk_scientist_name">
+		<text>科学者と話す</text>
+	</string>
+	<string id="esc_scientists_task_talk_scientist_text">
+		<text>とんでもないことをしてしまった…兵隊は死んだ。ここまでやらかしたんだ、科学者と話してみよう…</text>
+	</string>
+	<string id="esc_scientists_task_check_corpses_name">
+		<text>科学者の遺体を調べる</text>
+	</string>
+	<string id="esc_scientists_task_check_corpses_text">
+		<text>こうなった以上、科学者の死体を調べよう。何か面白いものが見つかるかもしれない。</text>
+	</string>
+	<string id="esc_scientists_task_fail_speak_trader_name">
+		<text>シドロヴィッチのところへ戻る</text>
+	</string>
+	<string id="esc_scientists_task_fail_speak_trader_text">
+		<text>科学者の装置は手に入った。現地調査が行われないことをシドロヴィッチに伝えよう。</text>
+	</string>
+	<string id="esc_scientiscts_task_fly_village_compl_name">
+		<text>トレーダーのところへ戻る</text>
+	</string>
+	<string id="esc_scientiscts_task_fly_village_compl_text">
+		<text>科学者の尾行は終わった。シドロヴィッチに詳しい話をして、報酬を受け取ろう。</text>
+	</string>
+	<string id="esc_scientiscts_task_fly_village_scene_cancel_name">
+		<text>パックの情報をシドロヴィッチに伝える</text>
+	</string>
+	<string id="esc_scientiscts_task_fly_village_scene_cancel_text">
+		<text>パックと呼ばれているストーカーが、科学者と軍が車両基地の先の浮遊する村に何か装置を設置したと、みんなに話していた。トレーダーに伝えよう。</text>
+	</string>
+	<string id="esc_technic_scientists_device_task">
+		<text>技術者の依頼</text>
+	</string>
+	<string id="esc_technic_scientists_device_task_start_name">
+		<text>科学者の装置をミハリチに持っていく</text>
+	</string>
+	<string id="esc_technic_scientists_device_task_start_text">
+		<text>ミハリチに科学者の装置を持ってきてくれと頼まれた。技術者の興味を引く何かがあるのかもしれない。</text>
+	</string>
+	<string id="esc_technic_scientists_device_task_teleports_go_name">
+		<text>テレポートを通って科学者の装置を手に入れる</text>
+	</string>
+	<string id="esc_technic_scientists_device_task_teleports_go_text">
+		<text>テレポートに入るのは初めてだ…バラバラにならなきゃいいけど。まあ、あの頭でっかちは平気で行き来してたしな。装置にたどり着ける正しい経路を見つけよう。</text>
+	</string>
+	<string id="esc_technic_scientists_device_task_final_talk_name">
+		<text>ミハリチに科学者の装置を渡す</text>
+	</string>
+	<string id="esc_technic_scientists_device_task_final_talk_text">
+		<text>あの機械は手に入った。技術者に届けよう。礼はするって言ってたな。</text>
+	</string>
+	<string id="esc_technic_scientists_device_task_fly_village_cancel_take_device_name">
+		<text>アノマリーの村で科学者の装置を手に入れる</text>
+	</string>
+	<string id="esc_technic_scientists_device_task_fly_village_cancel_take_device_text">
+		<text>テレポートに入るのは初めてだ…バラバラにならなきゃいいけど。まあ、科学者もどうにか往復できたんだ。装置にたどり着ける正しい経路を見つけよう。</text>
+	</string>
+	<string id="esc_sweep_task">
+		<text>一掃</text>
+	</string>
+	<string id="esc_sweep_task_kill_dogs_name">
+		<text>トンネル付近のミュータントを始末する</text>
+	</string>
+	<string id="esc_sweep_task_kill_dogs_text">
+		<text>エレクトロのあるトンネルの近くで、化け物を始末してくれとシドロヴィッチに頼まれた。</text>
+	</string>
+	<string id="esc_sweep_task_final_talk_name">
+		<text>報酬を受け取りに戻る</text>
+	</string>
+	<string id="esc_sweep_task_final_talk_text">
+		<text>化け物は片付けた。シドロヴィッチのところへ報酬を取りに行こう。</text>
+	</string>
+	<string id="find_the_missing_stalker">
+		<text>コルドンの熟練者たち</text>
+	</string>
+	<string id="esc_find_the_missing_stalker_start_name">
+		<text>ミュートと呼ばれるストーカーを捜す</text>
+	</string>
+	<string id="esc_find_the_missing_stalker_start_text">
+		<text>コルドンのストーカーたちの仲間が行方不明になった。軍事倉庫へ偵察に出たらしい。あっちへ行くことがあれば、何か聞き出せないか当たってみよう。</text>
+	</string>
+	<string id="esc_find_the_missing_stalker_help_name">
+		<text>ミュートを救い出す</text>
+	</string>
+	<string id="esc_find_the_missing_stalker_help_text">
+		<text>ブルートの仲間のミュートがバンディットに捕まった。なんとか牢から出してやらないと…</text>
+	</string>
+	<string id="esc_find_the_missing_stalker_take_reward_name">
+		<text>バーでストーカーたちと会う</text>
+	</string>
+	<string id="esc_find_the_missing_stalker_take_reward_text">
+		<text>バンディットに捕まってたミュートを助け出した。脱出祝いをしようって、バーに誘われた。</text>
+	</string>
+	<string id="esc_find_the_missing_stalker_take_second_reward_name">
+		<text>ブルートのところへ戻る</text>
+	</string>
+	<string id="esc_find_the_missing_stalker_take_second_reward_text">
+		<text>なぜかダークバレーにいたブルートの仲間を助け出した。ミュートは、仲間も俺に会えば喜ぶから脱出祝いをやろうと言ってた。顔を出してみるか。</text>
+	</string>
+	<string id="esc_visit_trader_task">
+		<text>よそ者</text>
+	</string>
+	<string id="esc_visit_trader_task_talk_with_leader_name">
+		<text>検問所の指揮官と話す</text>
+	</string>
+	<string id="esc_visit_trader_task_talk_with_leader_text">
+		<text>捜査を進めるには、まず検問所の指揮官に話を聞こう。今はどんな情報でも手掛かりになり得る。</text>
+	</string>
+	<string id="esc_visit_trader_task_talk_with_prison_stalkers_name">
+		<text>拘束中のストーカーを尋問する</text>
+	</string>
+	<string id="esc_visit_trader_task_talk_with_prison_stalkers_text">
+		<text>シドロヴィッチを訪ねる前に、検問所に拘束されている連中から話を聞いておこう。捜しているストーカーについて何か知っているかもしれない。</text>
+	</string>
+	<string id="esc_visit_trader_task_start_name">
+		<text>ストーカーの服に着替える</text>
+	</string>
+	<string id="esc_visit_trader_task_start_text">
+		<text>軍服でルーキー村に行けば、ストーカーを挑発するようなものだ。検問所の指揮官によれば、不法侵入者からの押収品が山ほどあるらしい。合う服を探そう。さもなければ裸で行くしかない。</text>
+	</string>
+	<string id="esc_visit_trader_task_go_name">
+		<text>シドロヴィッチと話す</text>
+	</string>
+	<string id="esc_visit_trader_task_go_text">
+		<text>アックスというストーカーについてシドロヴィッチに聞こう。拘束されていた男の話が本当なら、地元の連中にはその通称で知られている。</text>
+	</string>
+	<string id="esc_first_actor_bridge_task">
+		<text>ストーカーの足取り</text>
+	</string>
+	<string id="esc_first_actor_bridge_task_start_name">
+		<text>崩れた橋へ向かう</text>
+	</string>
+	<string id="esc_first_actor_bridge_task_start_text">
+		<text>シドロヴィッチはストーカーについて何も語らなかったが、居場所だけは正確に教えた。あの男に一杯食わされたのか、それとも何か裏があるのか。</text>
+	</string>
+	<string id="esc_first_actor_bridge_task_fail_name">
+		<text>コルドンで手掛かりを探す</text>
+	</string>
+	<string id="esc_first_actor_bridge_task_fail_text">
+		<text>この格好ではシドロヴィッチまでたどり着けなかった。地元の連中も口を閉ざしたままだ。ストーカーの手掛かりは自力で探すしかない。コルドンの奥へ行けば、誰かが何か教えてくれるかもしれない。</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task">
+		<text>窮地の科学者</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task_start_name">
+		<text>ガーベジへ向かう</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task_start_text">
+		<text>高価な機材を持ったままバンディットに捕まった科学者を救出するよう、大佐に頼まれた。なぜ護衛もつけずに出かけたんだ？</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task_help_name">
+		<text>科学者を救出する</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task_help_text">
+		<text>ガーベジに着いた。厄介事に巻き込まれた科学者を助け出す。</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task_kill_bandits_name">
+		<text>バンディットを倒してコヴァリを救出する</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task_kill_bandits_text">
+		<text>救出対象の科学者はコヴァリだった。新型検出器を持っていたところをバンディットに捕まったらしい。大佐の商売もいよいよ度を越してきた。それでも助けるしかない。</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task_talk_name">
+		<text>コヴァリと話す</text>
+	</string>
+	<string id="esc_scientist_in_trouble_task_talk_text">
+		<text>バンディットは片付いた。この「科学者」にいくつか聞いておこう。</text>
+	</string>
+	<string id="esc_composer_task">
+		<text>古参の面々</text>
+	</string>
+	<string id="esc_composer_task_talk_with_gar_trader_name">
+		<text>クラッチと話す</text>
+	</string>
+	<string id="esc_composer_task_talk_with_gar_trader_text">
+		<text>クラッチから急ぎの話があると連絡があった。都合がつき次第、顔を出そう。</text>
+	</string>
+	<string id="esc_composer_task_start_name">
+		<text>ストーカーの一団と会う</text>
+	</string>
+	<string id="esc_composer_task_start_text">
+		<text>クラッチの知り合いのストーカーたちが連絡をよこした場所を見てきてくれと頼まれた。どんな仕事を持ちかけるつもりだったのか、確かめよう。</text>
+	</string>
+	<string id="esc_composer_task_actor_check_corpses_name">
+		<text>死亡現場の調査</text>
+	</string>
+	<string id="esc_composer_task_actor_check_corpses_text">
+		<text>一団は全滅だ。現場と死体を調べて、何か手掛かりを探そう。</text>
+	</string>
+	<string id="esc_composer_task_meet_merc_leader_name">
+		<text>ヴィジアに会う</text>
+	</string>
+	<string id="esc_composer_task_meet_merc_leader_text">
+		<text>傭兵のPDAを拾った。ヴィジアという人物の手掛かりが入っている。連中の規定では、拾ったPDAは俺が隊長に届けることになっているらしい。座標を見る限り、向かう先はダークバレーだ。</text>
+	</string>
+	<string id="esc_composer_task_check_spare_seat_name">
+		<text>予備の合流地点を調べる</text>
+	</string>
+	<string id="esc_composer_task_check_spare_seat_text">
+		<text>ヴィジアに、部下と一緒に予備の合流地点を調べてこいと言われた。事情はさっぱりだが、断れる状況じゃなかった。あのうさんくさい連中なら、その場で俺を殺しかねない…</text>
+	</string>
+	<string id="esc_composer_task_check_bandit_savior_treasure_name">
+		<text>クラスターの隠し場所にあるPDAを読む</text>
+	</string>
+	<string id="esc_composer_task_check_bandit_savior_treasure_text">
+		<text>クラスターはストーカーたちが死んだ現場でPDAを見つけたが、尾行されていないことを確かめるため、ひとまず隠し場所に置いてきたらしい。今はほとぼりも冷めたし、見に行って何か使えそうな情報を探そう。</text>
+	</string>
+	<string id="esc_composer_task_check_bandit_savior_treasure_compl_name">
+		<text>クラスターと話す</text>
+	</string>
+	<string id="esc_composer_task_check_bandit_savior_treasure_compl_text">
+		<text>ストーカーのPDAを読んで、面白いことが見えてきた。これからどう動くか、クラスターと話そう。</text>
+	</string>
+	<string id="esc_composer_task_find_survivors_name">
+		<text>生き残ったストーカーを捜して事情を聞く</text>
+	</string>
+	<string id="esc_composer_task_find_survivors_text">
+		<text>ヴィジアの手下に銃を突きつけられたところを、クラスターってバンディットに助けられた。次はストーカーたちが運んでた荷物の情報を、何でもいいから集めよう。クラスターが死体から拾ったPDAに、仲間の一人の居場所が載ってる。そこへ行って詳しい話を聞こう。</text>
+	</string>
+	<string id="esc_composer_task_wait_time_name">
+		<text>スムィシロフの指示を待つ</text>
+	</string>
+	<string id="esc_composer_task_wait_time_text">
+		<text>スムィシロフという教授が、俺にもクラスターにも正体の分からない装置を遠隔で調整している。どうやら相当危ない代物だ。この装置の周囲を守りながら、次の指示を待とう。</text>
+	</string>
+	<string id="esc_composer_task_talk_after_attack_name">
+		<text>クラスターと話す</text>
+	</string>
+	<string id="esc_composer_task_talk_after_attack_text">
+		<text>襲撃を退け、スムィシロフから次の指示も受けた。今後どう動くかクラスターと相談して、バーディーという見知らぬ奴をどうするか決めよう。</text>
+	</string>
+	<string id="esc_composer_task_get_to_the_fork_name">
+		<text>分岐点まで行く</text>
+	</string>
+	<string id="esc_composer_task_get_to_the_fork_text">
+		<text>ガーベジに向かう途中で、装置を誰に渡すか決めないと。スムィシロフか、それともまだ顔を合わせていないトゥロフの一味か。</text>
+	</string>
+	<string id="esc_composer_task_wait_to_garbage_name">
+		<text>今後の方針を決める</text>
+	</string>
+	<string id="esc_composer_task_wait_to_garbage_text">
+		<text>分岐点に着いた。装置をトゥロフとスムィシロフのどちらに渡すか、ここで決めないと。</text>
+	</string>
+	<string id="esc_composer_task_controler_kill_name">
+		<text>コントローラーを倒して測定する</text>
+	</string>
+	<string id="esc_composer_task_controler_kill_text">
+		<text>コントローラーがいる場所のすぐ近くで放射を測定するようトゥロフに言われた。まずはコントローラーを倒さないと。</text>
+	</string>
+	<string id="esc_composer_task_controler_kill_complete_name">
+		<text>トゥロフのところへ戻る</text>
+	</string>
+	<string id="esc_composer_task_controler_kill_complete_text">
+		<text>どうにかコントローラーを倒して、測定もできた。トゥロフのところへ戻ろう。</text>
+	</string>
+	<string id="esc_composer_task_visit_scientist_genius_name">
+		<text>スムィシロフに会う</text>
+	</string>
+	<string id="esc_composer_task_visit_scientist_genius_text">
+		<text>-</text>
+	</string>
+	<string id="esc_composer_task_visit_trader_name">
+		<text>シドロヴィッチからプサイ防護薬一式を受け取る</text>
+	</string>
+	<string id="esc_composer_task_visit_trader_text">
+		<text>スムィシロフにプサイ防護薬が必要らしい。シドロヴィッチとは話がついているから、あとは俺が取りに行くだけだ。</text>
+	</string>
+	<string id="esc_composer_task_drugs_complete_name">
+		<text>スムィシロフに薬を届ける</text>
+	</string>
+	<string id="esc_composer_task_drugs_complete_text">
+		<text>トレーダーは快くプサイ防護薬一式を渡してくれた。スムィシロフのところへ向かおう。</text>
+	</string>
+	<string id="esc_composer_task_scientist_wait_actor_name">
+		<text>スムィシロフに報告</text>
+	</string>
+	<string id="esc_composer_task_scientist_wait_actor_text">
+		<text>スムィシロフが出発を待っている。早く用事を済ませて、トゥロフのところへ向かおう。</text>
+	</string>
+	<string id="esc_composer_task_visit_scientist_boss_final_name">
+		<text>トゥロフのところへ向かう</text>
+	</string>
+	<string id="esc_composer_task_visit_scientist_boss_final_text">
+		<text>-</text>
+	</string>
+	<string id="esc_stalker_liar_task">
+		<text>珍しいアーティファクト</text>
+	</string>
+	<string id="esc_stalker_liar_task_wait_name">
+		<text>ゴバーとアーティファクトを探しに行く</text>
+	</string>
+	<string id="esc_stalker_liar_task_wait_text">
+		<text>村にいるゴバーというストーカーが、線路の土手の向こうで珍しいアーティファクトを見たと言っていた。一緒に行って、本当かどうか確かめよう。</text>
+	</string>
+	<string id="esc_stalker_liar_task_take_artefact_name">
+		<text>アーティファクトを手に入れる</text>
+	</string>
+	<string id="esc_stalker_liar_task_take_artefact_text">
+		<text>ゴバーについていって、あいつが言ってたアーティファクトを手に入れよう。</text>
+	</string>
+	<string id="esc_stalker_liar_task_artefact_talk_name">
+		<text>ゴバーにアーティファクトを見せる</text>
+	</string>
+	<string id="esc_stalker_liar_task_artefact_talk_text">
+		<text>ゴバーの話は本当だった。農場の向こうで珍しいアーティファクトが見つかった。あいつと話そう。</text>
+	</string>
+	<string id="esc_stalker_liar_task_artefact_wait_trade_name">
+		<text>ゴバーがアーティファクトを売るのを待つ</text>
+	</string>
+	<string id="esc_stalker_liar_task_artefact_wait_trade_text">
+		<text>仕事は終わった。ゴバーは用事を片付けてアーティファクトを売り、取り分を渡せるようになったら連絡するそうだ。</text>
+	</string>
+	<string id="esc_stalker_liar_task_take_reward_name">
+		<text>取り分を受け取る</text>
+	</string>
+	<string id="esc_stalker_liar_task_take_reward_text">
+		<text>ゴバーがアーティファクトを売った。取り分を受け取りに行こう。</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_task_name">
+		<text>ミハリチの手伝い</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_1_task_start_name">
+		<text>粗作業用工具を探す</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_1_task_start_text">
+		<text>装備の簡単な改造に使う粗作業用工具を探してくれと、ミハリチに頼まれた。</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_1_task_final_name">
+		<text>粗作業用工具をミハリチに届ける</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_1_task_final_text">
+		<text>粗作業用工具が見つかった。これでミハリチに装備の改造を少しは頼めるようになった。</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_2_task_start_name">
+		<text>精密作業用工具を探す</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_2_task_start_text">
+		<text>ミハリチは武器や防具に少し手の込んだ改造ができるよう、精密作業用工具を欲しがっている。</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_2_task_final_name">
+		<text>精密作業用工具をミハリチに届ける</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_2_task_final_text">
+		<text>精密作業用工具が見つかった。これでようやくミハリチに装備の手の込んだ改造を頼める。</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_3_task_start_name">
+		<text>校正用工具を探す</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_3_task_start_text">
+		<text>ミハリチに校正用工具が必要だ。見つかれば、装備にほとんどあらゆる改造を施せるようになる。</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_3_task_final_name">
+		<text>校正用工具をミハリチに届ける</text>
+	</string>
+	<string id="esc_stalker_technic_toolkit_3_task_final_text">
+		<text>校正用工具は手に入った。これでミハリチも複雑な改造を難なくこなせるだろう。</text>
+	</string>
+	<string id="esc_actor_stalker_sos_task">
+		<text>奇妙な信号</text>
+	</string>
+	<string id="esc_actor_stalker_sos_task_title">
+		<text>SOS信号に応じる</text>
+	</string>
+	<string id="esc_actor_stalker_sos_task_descr">
+		<text>製粉所からSOS信号が途切れずに発信されている。何があったのか見に行った方がいいかもしれない。</text>
+	</string>
+</string_table>

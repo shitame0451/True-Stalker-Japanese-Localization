@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="gunsl_detector_simple">
+		<text>エコー検出器</text>
+	</string>
+	<string id="gunsl_detector_simple_descr">
+		<text>旧型のアノマリー活動検出器。アノマリーに近づき、専用の検出室に異常粒子が入り込むと音で知らせる。アーティファクトの存在も検知でき、信号音の間隔から最も近いアーティファクトまでの距離が分かる。前面のアンテナを兼ねたカバーを起こすと、アーティファクト探索モードに切り替わる。構造が単純なため、検出できるのはごく一般的なアーティファクトに限られる。</text>
+	</string>
+
+	<string id="gunsl_detector_advanced">
+		<text>ベアー検出器</text>
+	</string>
+	<string id="gunsl_detector_advanced_descr">
+		<text>前世代のアノマリー活動検出器。アノマリーの位置を特定する機構と、アーティファクトの方向を表示するLEDパネルを備える。アーティファクトの検知だけでなく、そこまでの距離も測れる。前面のアンテナを兼ねたカバーを起こすと、アーティファクト探索モードに切り替わる。ただし、検出対象の一覧はすでにやや古く、しかもハードウェアに固定されているため更新できない。</text>
+	</string>
+
+	<string id="gunsl_detector_elite">
+		<text>ベルズ検出器</text>
+	</string>
+	<string id="gunsl_detector_elite_descr">
+		<text>科学者が使う新世代の検出・走査装置。改良型の検出室を3つ備え、検出器を基準としたアーティファクトの位置を専用画面に表示できる。放射線やアノマリーの存在も検知する。前面の表示パネルを起こすと探索モードに切り替わり、科学的に確認されているすべてのアーティファクトを検出できる。</text>
+	</string>
+
+	<string id="gunsl_detector_scientific">
+		<text>スヴァログ検出器</text>
+	</string>
+	<string id="gunsl_detector_scientific_descr">
+		<text>多機能なアノマリーフィールド用スキャナー。既知のアーティファクトをすべて検知でき、理論上は未知のものも探し出せる。アノマリーの検知機能があり、ボルトに代わる新しい手段としても使える。試作段階を終える際の最終改良でプサイ活動区域を識別できるようになり、画面にはアノマリーの位置だけでなく画像も表示される。アノマリーの性質を知らなくても、誰でも一目で種類を判断できる。開発は、動作試験や実地試験を担当したストーカーと、技術面を担当した科学者が緊密に協力して進めた。</text>
+	</string>
+
+	<string id="gunsl_detector_torch">
+		<text>懐中電灯</text>
+	</string>
+	<string id="gunsl_detector_torch_descr">
+		<text>軽くて手になじむ、ごく普通の懐中電灯。取付具がないため、武器には装着できない。ピストルを構えたまま、アーティファクト検出器の代わりに片手で持てる。ゾーンで広く使われるヘッドランプよりも遠くまで照らせる。</text>
+	</string>
+</string_table>

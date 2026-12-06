@@ -1,0 +1,244 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="agr_treasure_1_name">
+		<text>朽ちた切り株</text>
+	</string>
+
+	<string id="agr_treasure_1_descr">
+		<text>アノマリーがある丘で、物がたくさん入りそうな切り株を見つけた。やっと荷物を少し下ろせる。</text>
+	</string>
+
+	<string id="agr_treasure_2_name">
+		<text>兵舎</text>
+	</string>
+
+	<string id="agr_treasure_2_descr">
+		<text>軍のストーカーの兵舎で、いろんな物資の入った箱を見た。真っ昼間に忍び込むのはやめた方がいいだろうな。手に入れたいところだが…</text>
+	</string>
+
+	<string id="agr_treasure_3_name">
+		<text>送電線の下の箱</text>
+	</string>
+
+	<string id="agr_treasure_3_descr">
+		<text>エレクトロアノマリーに囲まれた鉄の箱。隠し場所にはもってこいだ。</text>
+	</string>
+
+	<string id="agr_treasure_4_name">
+		<text>物資</text>
+	</string>
+
+	<string id="agr_treasure_4_descr">
+		<text>薬品の空き箱に、まだきれいな仕切りがあった。余った戦利品はひとまずここに置いて、腐ってなければ機会を見て回収しよう。</text>
+	</string>
+
+	<string id="agr_treasure_5_name">
+		<text>忘れられた墓</text>
+	</string>
+
+	<string id="agr_treasure_5_descr">
+		<text>ヤンターへの古い出口で、打ち捨てられた墓にいろんな荷物を押し込んでるストーカーを見た。罰当たりめ！</text>
+	</string>
+
+	<string id="agr_treasure_6_name">
+		<text>外れの十字架</text>
+	</string>
+
+	<string id="agr_treasure_6_descr">
+		<text>使い道もなく転がってた仲間の古い荷物を、あいつの墓に持っていくことにした。あいつのそばに置いておこう。</text>
+	</string>
+
+	<string id="agr_treasure_7_name">
+		<text>小道脇の切り株</text>
+	</string>
+
+	<string id="agr_treasure_7_descr">
+		<text>ボアから逃げる途中、ガーベジへ出る門のそばで一番重い荷物を下ろさざるを得なかった。騒ぎが収まったら、誰かに荒らされる前に戻れるといいが。</text>
+	</string>
+
+	<string id="agr_treasure_8_name">
+		<text>目立たないスタッシュ</text>
+	</string>
+
+	<string id="agr_treasure_8_descr">
+		<text>ヘリポートのある建物で、外されたドアの裏にケースを見つけた。学者先生の一人が何かを運び込んでるらしい。余った物資をくすねてるのか？</text>
+	</string>
+
+	<string id="agr_treasure_9_name">
+		<text>軍のスタッシュ</text>
+	</string>
+
+	<string id="agr_treasure_9_descr">
+		<text>少し前、指揮官二人の話を聞いた。一人が上等な戦利品の隠し場所を自慢していたが、どうやらストーカーの死体からはぎ取った物らしい。</text>
+	</string>
+
+	<string id="agr_treasure_10_name">
+		<text>高所のスタッシュ</text>
+	</string>
+
+	<string id="agr_treasure_10_descr">
+		<text>屋根を渡ってたら、監視塔で男が10分ほど何かをいじってるのが見えた。これであいつが大事な物を隠してる場所が分かった。</text>
+	</string>
+
+	<string id="agr_treasure_11_name">
+		<text>丘の向こうの切り株</text>
+	</string>
+
+	<string id="agr_treasure_11_descr">
+		<text>トンネルまでの道にある朽ちた切り株に品物を隠す。尾行をまいたら戻ってくる。</text>
+	</string>
+
+	<string id="agr_treasure_12_name">
+		<text>業務車両</text>
+	</string>
+
+	<string id="agr_treasure_12_descr">
+		<text>さびた古いニーヴァに、荷物の入ったケースを置いておく。この重たい代物をずっと持ち歩くのは無理だ。</text>
+	</string>
+
+	<string id="agr_treasure_13_name">
+		<text>小さなケース</text>
+	</string>
+
+	<string id="agr_treasure_13_descr">
+		<text>当分使わない戦利品をトンネルのそばに隠した。誰も手をつけなきゃいいが。</text>
+	</string>
+
+	<string id="agr_treasure_14_name">
+		<text>巣穴のパイプ</text>
+	</string>
+
+	<string id="agr_treasure_14_descr">
+		<text>スノークが昔掘った巣穴の一つに、古いパイプを見つけた。荷物はしばらくここに置いとこう。</text>
+	</string>
+
+	<string id="agr_treasure_15_name">
+		<text>茂みのスタッシュ</text>
+	</string>
+
+	<string id="agr_treasure_15_descr">
+		<text>温水管の下の茂みに、戦利品の一部を隠した。本当に困ったときに取りに戻るつもりだ。</text>
+	</string>
+
+	<string id="agr_treasure_16_name">
+		<text>崩落跡</text>
+	</string>
+
+	<string id="agr_treasure_16_descr">
+		<text>地下への降り口のがれきの中に、物を隠せそうな太いパイプを見つけた。使わせてもらおう。</text>
+	</string>
+
+	<string id="agr_treasure_17_name">
+		<text>擦り切れたバックパック</text>
+	</string>
+
+	<string id="agr_treasure_17_descr">
+		<text>腐った兵隊の死体のそばに、いろいろ入ったバックパックがあった。開けた場所だから手は出さなかった。誰かにつけられたらたまらない。</text>
+	</string>
+
+	<string id="agr_treasure_18_name">
+		<text>丘の上</text>
+	</string>
+
+	<string id="agr_treasure_18_descr">
+		<text>ディガーの野営地近くのテントで、戦利品入りのバックパックを見つけた。二日ほどしても持ち主が現れなければ、戻ってきていただく。</text>
+	</string>
+
+	<string id="agr_treasure_19_name">
+		<text>焼け跡</text>
+	</string>
+
+	<string id="agr_treasure_19_descr">
+		<text>双眼鏡で見てたら、ストーカーがアノマリーの岩のてっぺんにバックパックを放り上げてた。何のつもりか分からなかったが、その後、なぜか兵隊に捕まってた。</text>
+	</string>
+
+	<string id="agr_treasure_20_name">
+		<text>水没した車</text>
+	</string>
+
+	<string id="agr_treasure_20_descr">
+		<text>水没した食パン型のUAZは、運転席の上部がまだ無事だ。バックパックはそこに放り込んどこう。ガーベジでバンディットのクズどもに追い詰められるかもしれないしな。</text>
+	</string>
+
+	<string id="agr_treasure_21_name">
+		<text>換気設備の下</text>
+	</string>
+
+	<string id="agr_treasure_21_descr">
+		<text>化学アノマリーのど真ん中に、わざわざ入るやつはいないだろう。そこに換気ダクトの切れ端があった。戦利品を少し入れておく。</text>
+	</string>
+
+	<string id="agr_treasure_22_name">
+		<text>木の葉の陰</text>
+	</string>
+
+	<string id="agr_treasure_22_descr">
+		<text>建物の屋根に隠し場所を作った。すぐ横の木の葉で隠れてる。都合がつけば一週間くらいで戻る。</text>
+	</string>
+
+	<string id="agr_treasure_23_name">
+		<text>森の中</text>
+	</string>
+
+	<string id="agr_treasure_23_descr">
+		<text>外れの小さな森で、大きな丸太を見つけた。もうバックパックがはち切れそうだから、装備の余りを置いていこう。</text>
+	</string>
+
+	<string id="agr_treasure_24_name">
+		<text>半分埋まった金庫</text>
+	</string>
+
+	<string id="agr_treasure_24_descr">
+		<text>研究施設の外で、兵隊が金庫をいじってるところを見かけた。何か基地から持ち出してたらしい。中身を盗るか、指揮官にちくるか。考えておこう。</text>
+	</string>
+
+	<string id="agr_treasure_25_name">
+		<text>奥まった金庫</text>
+	</string>
+
+	<string id="agr_treasure_25_descr">
+		<text>ディガーのところにいる友達に会いに行き、コンテナの中に誰も使っていない金庫を見つけた。少し金を払えば荷物を置いていいと言われた。</text>
+	</string>
+
+	<string id="agr_quest_treasure_1_name">
+		<text>道端の丸太</text>
+	</string>
+
+	<string id="agr_quest_treasure_1_descr">
+		<text>ガーベジへの出口の近くに、いいお宝が隠された目立たない場所がある。</text>
+	</string>
+
+	<string id="agr_quest_treasure_2_name">
+		<text>手の届かないバックパック</text>
+	</string>
+
+	<string id="agr_quest_treasure_2_descr">
+		<text>ディガーの拠点に、知り合いの男が戦利品を置いてた場所がある。男はもうゾーンを出た。残した荷物も取りに戻る気はないそうだ。</text>
+	</string>
+
+	<string id="agr_quest_treasure_3_name">
+		<text>貨車の下</text>
+	</string>
+
+	<string id="agr_quest_treasure_3_descr">
+		<text>金持ちストーカーの隠し場所を知ってる。仲間としゃべってるときに偶然聞いた。</text>
+	</string>
+
+	<string id="agr_quest_treasure_4_name">
+		<text>屋根の上</text>
+	</string>
+
+	<string id="agr_quest_treasure_4_descr">
+		<text>すぐ目と鼻の先に隠し場所がある。兵隊に見つからないようにな。</text>
+	</string>
+
+	<string id="agr_quest_treasure_5_name">
+		<text>入るな、死ぬぞ</text>
+	</string>
+
+	<string id="agr_quest_treasure_5_descr">
+		<text>犬の件で助けてくれた礼に、俺の隠し場所の座標を教える。あんたがいなけりゃ今頃、あの獣どもに死体をかじられてた。</text>
+	</string>
+
+</string_table>

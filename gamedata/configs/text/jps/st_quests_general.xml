@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="hide_from_surge_message">
+		<text>警告！光熱放射接近中</text>
+	</string>
+	<string id="hide_from_surge_descr_1_a">
+		<text>急いで最寄りのシェルターに避難し、光熱放射から身を守る。</text>
+	</string>
+	<string id="hide_from_surge_descr_2_a">
+		<text>光熱放射が収まるまで、絶対にシェルターから出てはいけない。</text>
+	</string>
+	<string id="hide_from_surge_name_1">
+		<text>光熱放射: シェルターを探す</text>
+	</string>
+	<string id="hide_from_surge_name_2">
+		<text>光熱放射: シェルターでやり過ごす</text>
+	</string>
+</string_table>

@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_tt33_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_tt33_up_barrel_accuracy_descr">
+		<text>弾のばらつきを抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_tt33_up_barrel_speed_name">
+		<text>ライフリングの再加工</text>
+	</string>
+	<string id="gunsl_tt33_up_barrel_speed_descr">
+		<text>ライフリングピッチを変え、弾の初速を上げる。</text>
+	</string>
+	<string id="gunsl_tt33_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_tt33_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_tt33_up_body_reliability_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_tt33_up_body_reliability_descr">
+		<text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_tt33_up_podacha_name">
+		<text>給弾機構の改良</text>
+	</string>
+	<string id="gunsl_tt33_up_podacha_descr">
+		<text>給弾機構の部品を個別にすり合わせ、弾が送られなかったり斜めに詰まったりする不具合を減らす。</text>
+	</string>
+	<string id="gunsl_tt33_up_ejector_name">
+		<text>エキストラクターの改良</text>
+	</string>
+	<string id="gunsl_tt33_up_ejector_descr">
+		<text>エジェクターを改良し、発射後にピストルから排出される薬きょうが引っ掛かる不具合を減らす。銃の信頼性が高まる。</text>
+	</string>
+	<string id="gunsl_tt33_up_plastic_handle_name">
+		<text>樹脂製グリップパネル</text>
+	</string>
+	<string id="gunsl_tt33_up_plastic_handle_descr">
+		<text>標準の木製グリップパネルを換え、銃を扱いやすくする。重量も少し減る。</text>
+	</string>
+	<string id="gunsl_tt33_up_kurok_name">
+		<text>トリガー荷重の軽減</text>
+	</string>
+	<string id="gunsl_tt33_up_kurok_descr">
+		<text>反動を抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_tt33_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_tt33_up_usm_rpm_descr">
+		<text>撃発機構を再調整し、一部の部品にも手を加えて連射速度を上げる。そのぶん、銃の摩耗はやや早まる。</text>
+	</string>
+	<string id="gunsl_tt33_up_light_mag_name">
+		<text>軽量マガジン</text>
+	</string>
+	<string id="gunsl_tt33_up_light_mag_descr">
+		<text>標準マガジンを新型の軽合金製品に換え、銃を軽くする。</text>
+	</string>
+	<string id="gunsl_tt33_up_patronnik_name">
+		<text>薬室の精密調整</text>
+	</string>
+	<string id="gunsl_tt33_up_patronnik_descr">
+		<text>部品を入念にすり合わせ、がたつきを最小限に抑えることで、気密性と命中精度を高める。</text>
+	</string>
+	<string id="gunsl_tt33_up_zatvor_name">
+		<text>ボルトのバランス調整</text>
+	</string>
+	<string id="gunsl_tt33_up_zatvor_descr">
+		<text>ボルト周りの部品のバランスを調整し、発射時に銃身が照準線からずれるのを抑える。</text>
+	</string>
+	<string id="gunsl_tt33_up_light_details_name">
+		<text>軽合金製部品</text>
+	</string>
+	<string id="gunsl_tt33_up_light_details_descr">
+		<text>一部の部品を新型の軽合金製に換え、銃を軽くする。</text>
+	</string>
+</string_table>

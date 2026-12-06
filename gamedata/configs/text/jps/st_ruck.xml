@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="backpack_simple_name">
+		<text>小型バックパック</text>
+	</string>
+
+	<string id="backpack_advanced_name">
+		<text>中型バックパック</text>
+	</string>
+
+	<string id="backpack_elite_name">
+		<text>大型バックパック</text>
+	</string>
+
+	<string id="backpack_ultra_name">
+		<text>軍用バックパック</text>
+	</string>
+
+	<string id="backpack_simple_description">
+		<text>容量: 10 kg</text>
+	</string>
+
+	<string id="backpack_advanced_description">
+		<text>容量: 20 kg</text>
+	</string>
+
+	<string id="backpack_elite_description">
+		<text>容量: 30 kg</text>
+	</string>
+
+	<string id="backpack_ultra_description">
+		<text>容量: 40 kg</text>
+	</string>
+
+</string_table>

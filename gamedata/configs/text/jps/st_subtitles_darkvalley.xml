@@ -1,0 +1,486 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_val_bandit_bookmaker_meet_bye_1">
+		<text>羽が宙を舞うのが\nたまらねえ！</text>
+	</string>
+	<string id="st_val_bandit_bookmaker_meet_bye_2">
+		<text>バラバラにしちまえ！</text>
+	</string>
+	<string id="st_val_bandit_bookmaker_meet_bye_3">
+		<text>あの死肉あさりのカラスどもを\n撃ち落とすのがたまんねえ！</text>
+	</string>
+	<string id="st_val_bandit_bookmaker_meet_greet_1">
+		<text>どうだ 鳥を穴だらけにするか？</text>
+	</string>
+	<string id="st_val_bandit_bookmaker_meet_greet_2">
+		<text>よし 今日はカラスが\n2羽ほど減るな！</text>
+	</string>
+	<string id="st_val_bandit_bookmaker_meet_greet_3">
+		<text>撃ちに来いよ 相棒！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_lose_1">
+		<text>こいつ 射撃はからっきしだな\nいや ホントにだめだ…</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_lose_2">
+		<text>ひでえな！\nラジオ聞いてんのと変わらねえ！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_lose_3">
+		<text>二日酔いで\n手が震えてるのかもな</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_prepare_1">
+		<text>よし 賭けてみるか\nあいつに50！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_prepare_2">
+		<text>やめとけやめとけ\nあんなカモに賭けるもんか！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_prepare_3">
+		<text>おっ 射撃が始まるぞ　見てみようぜ！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_prepare_response_1">
+		<text>さあ どんな腕か見てみよう</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_prepare_response_2">
+		<text>一羽も落とせねえよ！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_prepare_response_3">
+		<text>悪くなさそうな奴じゃねえか</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_shooting_1">
+		<text>ほら 飛んだぞ！\n何ぼさっとしてんだ？</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_shooting_2">
+		<text>ほら 撃ち落とせ！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_shooting_3">
+		<text>お前 まさか\n撃ち方を知らねえのか？</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_shooting_4">
+		<text>いけるぞ あんたならやれる！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_shooting_5">
+		<text>翼だ 翼を狙え！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_win_1">
+		<text>やるじゃねえか！すげえ腕だ！</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_win_2">
+		<text>あんた…マジで狙撃手並みだな</text>
+	</string>
+	<string id="st_val_bandit_minigame_comment_win_3">
+		<text>見たか？あの撃ちっぷり！\nすげえな！</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_gone_1">
+		<text>おい どこ行くんだ？\nもうやらないのか？</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_gone_2">
+		<text>おい 戻ってこいよ\nいい調子だったじゃねえか！</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_gone_3">
+		<text>おい 行くなよ\nツキが回ってきたじゃねえか！</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_lose_1">
+		<text>まだ運が向かないな もう一回どうだ？</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_lose_2">
+		<text>もう一回やれよ\n今度は絶対勝てるぞ！</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_lose_3">
+		<text>まあ そんなこともある　もう一回どうだ？</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_win_first_1">
+		<text>やるじゃねえか！\n俺の記録を抜いちまったな</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_win_first_2">
+		<text>ほら 受け取れ</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_win_npc_1">
+		<text>おっ またお前が勝ったな！</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_win_npc_2">
+		<text>任せとけ　ちゃんと払うぜ！</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_win_player_1">
+		<text>やるじゃねえか\n自分の記録を抜いたぞ！</text>
+	</string>
+	<string id="st_val_bandit_minigame_man_win_player_2">
+		<text>よし 賞金はお前のもんだ！</text>
+	</string>
+	<string id="st_val_bandit_desertir_actor_angry">
+		<text>どこほっつき歩いてんだ ったく！</text>
+	</string>
+	<string id="st_val_bandit_desertir_bandit_alarm_message_1">
+		<text>おい ストーカー 聞こえるか？</text>
+	</string>
+	<string id="st_val_bandit_desertir_bandit_alarm_message_2">
+		<text>全部放り出して今すぐ戻れ\n急ぎの用がある！</text>
+	</string>
+	<string id="st_val_bandit_leader_katakomb_message_1">
+		<text>余計なことをしたな ストーカー</text>
+	</string>
+	<string id="st_val_bandit_leader_katakomb_message_2">
+		<text>ここから生きて出られると思うな</text>
+	</string>
+	<string id="st_val_bandit_desertir_blood">
+		<text>うわ 血だらけじゃねえか！</text>
+	</string>
+	<string id="st_val_bandit_desertir_bye_1">
+		<text>じゃあ その…\n何かあったら寄れよ</text>
+	</string>
+	<string id="st_val_bandit_desertir_bye_2">
+		<text>生きてりゃ また会おう</text>
+	</string>
+	<string id="st_val_bandit_desertir_catch_up">
+		<text>静かみたいだな\nあいつについていくぞ</text>
+	</string>
+	<string id="st_val_bandit_desertir_check_all_1">
+		<text>ほかの死体も調べよう</text>
+	</string>
+	<string id="st_val_bandit_desertir_check_all_2">
+		<text>一体どうなってんだ？</text>
+	</string>
+	<string id="st_val_bandit_desertir_cold">
+		<text>冷たい風が…</text>
+	</string>
+	<string id="st_val_bandit_desertir_danger">
+		<text>危ない！</text>
+	</string>
+	<string id="st_val_bandit_desertir_death_treasure_1">
+		<text>[苦痛の叫び]</text>
+	</string>
+	<string id="st_val_bandit_desertir_death_treasure_2">
+		<text>[苦痛の叫び]</text>
+	</string>
+	<string id="st_val_bandit_desertir_disappointment">
+		<text>くそっ！</text>
+	</string>
+	<string id="st_val_bandit_desertir_dont_steps">
+		<text>静かに！足音を立てるな！</text>
+	</string>
+	<string id="st_val_bandit_desertir_final_relax_1">
+		<text>まったく とんでもねえ化け物がいたな！</text>
+	</string>
+	<string id="st_val_bandit_desertir_final_relax_2">
+		<text>だが簡単にはやられねえ！</text>
+	</string>
+	<string id="st_val_bandit_desertir_go_boom_lab_1">
+		<text>研究所の入口を爆破して\n合流しろ</text>
+	</string>
+	<string id="st_val_bandit_desertir_go_boom_lab_2">
+		<text>さっさと研究所の入口を\n爆破して合流しろ</text>
+	</string>
+	<string id="st_val_bandit_desertir_go_boom_lab_3">
+		<text>さっさとあの入口を\n吹っ飛ばして追ってこい！</text>
+	</string>
+	<string id="st_val_bandit_desertir_go_check_corpse_1">
+		<text>おい！</text>
+	</string>
+	<string id="st_val_bandit_desertir_go_check_corpse_2">
+		<text>奥の死体を見てこい\nお前の方が近えだろ！</text>
+	</string>
+	<string id="st_val_bandit_desertir_hello_1">
+		<text>おう よく来たな！</text>
+	</string>
+	<string id="st_val_bandit_desertir_hello_2">
+		<text>よお アミーゴ！</text>
+	</string>
+	<string id="st_val_bandit_desertir_hide_weapon_1">
+		<text>何言ってんだ？</text>
+	</string>
+	<string id="st_val_bandit_desertir_hide_weapon_2">
+		<text>誰もいねえよ 銃を下ろせ！</text>
+	</string>
+	<string id="st_val_bandit_desertir_is_not_polter_1">
+		<text>ポルターガイストじゃなさそうだ</text>
+	</string>
+	<string id="st_val_bandit_desertir_is_not_polter_2">
+		<text>まずはここを\n一通り調べないとな</text>
+	</string>
+	<string id="st_val_bandit_desertir_is_not_polter_3">
+		<text>マソル 死体を見てこい</text>
+	</string>
+	<string id="st_val_bandit_desertir_is_not_polter_4">
+		<text>全員どう殺されたか\n突き止めねえとな</text>
+	</string>
+	<string id="st_val_bandit_desertir_is_not_polter_5">
+		<text>ただ…気をつけろよ…</text>
+	</string>
+	<string id="st_val_bandit_desertir_little_space">
+		<text>一人ずつ行け\nここじゃ身動きも取れねえ</text>
+	</string>
+	<string id="st_val_bandit_desertir_monster_death">
+		<text>外へ出るぞ\n話はそれからだ！</text>
+	</string>
+	<string id="st_val_bandit_desertir_move_forward">
+		<text>びびってんなよ\n先へ進め！</text>
+	</string>
+	<string id="st_val_bandit_desertir_near">
+		<text>もうすぐだ</text>
+	</string>
+	<string id="st_val_bandit_desertir_present_actor_1">
+		<text>志願者を\nもう一人見つけたぞ</text>
+	</string>
+	<string id="st_val_bandit_desertir_present_actor_2">
+		<text>ベテランのストーカーだ</text>
+	</string>
+	<string id="st_val_bandit_desertir_present_actor_3">
+		<text>手を借りて損はねえ</text>
+	</string>
+	<string id="st_val_bandit_desertir_present_actor_4">
+		<text>さて 行くか？</text>
+	</string>
+	<string id="st_val_bandit_desertir_psy_pain">
+		<text>ああっ くそっ！頭が！</text>
+	</string>
+	<string id="st_val_bandit_desertir_robbery_1">
+		<text>おい お前ら！</text>
+	</string>
+	<string id="st_val_bandit_desertir_robbery_2">
+		<text>さっさと金目のもんを\nかっさらってずらかるぞ</text>
+	</string>
+	<string id="st_val_bandit_desertir_robbery_3">
+		<text>あのバカどもが起きる前にな！</text>
+	</string>
+	<string id="st_val_bandit_desertir_search_monster_1">
+		<text>いいか よく気をつけろよ</text>
+	</string>
+	<string id="st_val_bandit_desertir_search_monster_2">
+		<text>隅から隅まで見て回ろう</text>
+	</string>
+	<string id="st_val_bandit_desertir_search_monster_3">
+		<text>ミュータントがいるなら\nぶっ殺すんだ</text>
+	</string>
+	<string id="st_val_bandit_desertir_see_monster">
+		<text>いたぞ！撃て 撃て！</text>
+	</string>
+	<string id="st_val_bandit_desertir_silent_treasure">
+		<text>静かに！何か聞こえたぞ</text>
+	</string>
+	<string id="st_val_bandit_desertir_start_attack_treasure">
+		<text>ぶっ潰せ お前ら！</text>
+	</string>
+	<string id="st_val_bandit_desertir_start_squad">
+		<text>どうだ そっちは？</text>
+	</string>
+	<string id="st_val_bandit_desertir_surprised_treasure">
+		<text>ちくしょう！</text>
+	</string>
+	<string id="st_val_bandit_desertir_teeth">
+		<text>くそっ なんでこんなに歯がうずくんだ…</text>
+	</string>
+	<string id="st_val_bandit_desertir_wait_actor">
+		<text>すぐ来るってさ\n話はつけてある　少し待とう</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_check_corpse_1">
+		<text>首の骨を折られてるみてえだ！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_check_corpse_2">
+		<text>銃で撃たれた跡はねえな</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_come_go">
+		<text>こっちに来い！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_dread">
+		<text>くそっ 何でこんなとこに\n来ちまったんだ？</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_fear">
+		<text>気味が悪い</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_friend_1">
+		<text>何てこった！トーリャン！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_friend_2">
+		<text>はあ…</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_friend_treasure_reaction">
+		<text>すげえな お宝だらけじゃねえか！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_go">
+		<text>ぐずぐずしてどうすんだ\n行くぞ！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_lab_want_eat_1">
+		<text>ちくしょう\n腹減ったまま走り回るのはもう嫌だ</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_lab_want_eat_2">
+		<text>飯が食いてえ…</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_relax">
+		<text>あそこにいるって　マジだぞ！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_see_monster_1">
+		<text>ああっ 化け物め！\nそこの隅にいるぞ！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_see_monster_2">
+		<text>ぶっ殺してやる このクズ！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_situation_1">
+		<text>何もねえ 静かなもんだ</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_situation_2">
+		<text>誰も出てないし\n誰も入ってない</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_situation_3">
+		<text>ここで待つのも\nもううんざりだよ！</text>
+	</string>
+	<string id="st_val_desertir_team_bandit_wait_actor">
+		<text>で 5人目はどこだ！？</text>
+	</string>
+	<string id="st_val_bandit_leader_bye_1">
+		<text>よし とっとと行け</text>
+	</string>
+	<string id="st_val_bandit_leader_bye_2">
+		<text>さっさと失せな</text>
+	</string>
+	<string id="st_val_bandit_leader_bye_3">
+		<text>もういい 出ていけ</text>
+	</string>
+	<string id="st_val_bandit_leader_hello_1">
+		<text>ここに何の用だ ストーカー？</text>
+	</string>
+	<string id="st_val_bandit_leader_hello_2">
+		<text>さっさと言え　何の用だ？</text>
+	</string>
+	<string id="st_val_bandit_leader_hello_3">
+		<text>何か用か？</text>
+	</string>
+	<string id="st_val_bandit_leader_threat_1">
+		<text>もう一度\nこんな因縁つけに来たら</text>
+	</string>
+	<string id="st_val_bandit_leader_threat_2">
+		<text>頭をかち割るぞ カモ野郎！</text>
+	</string>
+	<string id="st_val_bandit_leader_treasure_angry_1">
+		<text>いいか 今からあのネズミどもに\n身をもって教えてやる</text>
+	</string>
+	<string id="st_val_bandit_leader_treasure_angry_2">
+		<text>人の物をかすめ取った報いをな\nクソどもを埋めてやる！</text>
+	</string>
+	<string id="st_val_bandit_trader_meet_bye_1">
+		<text>戦利品がねえなら 話もねえ</text>
+	</string>
+	<string id="st_val_bandit_trader_meet_bye_2">
+		<text>どこからそんなガラクタを\n持ってくるんだ？</text>
+	</string>
+	<string id="st_val_bandit_trader_meet_bye_3">
+		<text>よし ひと儲けできたな</text>
+	</string>
+	<string id="st_val_bandit_trader_meet_greet_1">
+		<text>来るときは怖がるな\n帰るときは泣くなよ</text>
+	</string>
+	<string id="st_val_bandit_trader_meet_greet_2">
+		<text>今度は何を持ってきたんだ かわいこちゃん？\n見せてみな</text>
+	</string>
+	<string id="st_val_bandit_trader_meet_greet_3">
+		<text>戦利品があるなら 話をしよう</text>
+	</string>
+	<string id="st_val_bandits_garbage_actor_actor_fear">
+		<text>どうした 坊主 びびってんのか？</text>
+	</string>
+	<string id="st_val_bandits_garbage_actor_come_go">
+		<text>なに固まってんだ？こっちへ来い！</text>
+	</string>
+	<string id="st_val_bandits_garbage_actor_complete_stop">
+		<text>よし そっから動くなよ！</text>
+	</string>
+	<string id="st_val_bandits_garbage_actor_relax">
+		<text>よし 通れ もたつくな</text>
+	</string>
+	<string id="st_val_bandits_garbage_actor_wait_stay_1">
+		<text>そこで待てよ あんちゃん！</text>
+	</string>
+	<string id="st_val_bandits_garbage_actor_wait_stay_2">
+		<text>両手は見えるところに\n出しとけよ！</text>
+	</string>
+	<string id="st_val_stalker_base_gauss">
+		<text>おい 相棒 こっちに来い\n商売の話だ！</text>
+	</string>
+	<string id="st_val_monster_labx18_danger">
+		<text>やめた方がいい…</text>
+	</string>
+	<string id="st_val_stalker_prisoner_need_help_see_actor">
+		<text>ストーカー 助けてくれ！\nじきに殺される！</text>
+	</string>
+	<string id="st_val_stalker_prisoner_need_help_pult_info_1">
+		<text>なあ 助けてくれ！</text>
+	</string>
+	<string id="st_val_stalker_prisoner_need_help_pult_info_2">
+		<text>ここから出してくれ！</text>
+	</string>
+	<string id="st_val_stalker_prisoner_need_help_pult_info_3">
+		<text>操作パネルは\n壁にあるぞ</text>
+	</string>
+	<string id="st_val_stalker_prisoner_help_thanx">
+		<text>ありがとう この借りは返すよ</text>
+	</string>
+	<string id="st_val_stalker_prisoner_help_final">
+		<text>相棒 バーに来たら\n必ず俺を捜してくれ！</text>
+	</string>
+	<string id="st_val_stalker_prisoner_hello_1">
+		<text>よう</text>
+	</string>
+	<string id="st_val_stalker_prisoner_hello_2">
+		<text>会えてうれしいよ</text>
+	</string>
+	<string id="st_val_stalker_prisoner_hello_3">
+		<text>さあ 話してみな</text>
+	</string>
+	<string id="st_val_stalker_prisoner_bye_1">
+		<text>気をつけてな ストーカー</text>
+	</string>
+	<string id="st_val_stalker_prisoner_bye_2">
+		<text>じゃあな</text>
+	</string>
+	<string id="st_val_stalker_prisoner_bye_3">
+		<text>またな</text>
+	</string>
+	<string id="st_val_bandits_base_passage_1_treasure_scene_attack">
+		<text>お前らは終わりだ クズども！</text>
+	</string>
+	<string id="st_val_bandits_base_passage_2_treasure_scene_attack">
+		<text>あの雑魚どもをやっちまえ！</text>
+	</string>
+	<string id="st_val_bandit_desertir_dynamite_compl_1">
+		<text>そっちの爆破は済んだか？</text>
+	</string>
+	<string id="st_val_bandit_desertir_dynamite_compl_2">
+		<text>集合場所へ急げ 地図に印をつけた</text>
+	</string>
+	<string id="st_val_scientist_good_message_1">
+		<text>ストーカー 助かったよ</text>
+	</string>
+	<string id="st_val_scientist_good_message_2">
+		<text>何かあれば アグロプロムの\nうちの拠点までどうぞ</text>
+	</string>
+	<string id="st_val_scientist_bad_message_1">
+		<text>どうやら私の頼みを\n手伝う余裕がないようだな</text>
+	</string>
+	<string id="st_val_scientist_bad_message_2">
+		<text>君が持っていった装置は\nかなり高価なものだ</text>
+	</string>
+	<string id="st_val_scientist_bad_message_3">
+		<text>都合がつき次第 アグロプロムの拠点に\n返してもらうぞ</text>
+	</string>
+	<string id="st_val_scientist_bad_message_4">
+		<text>返さなければ\n君の評判に響くことになるぞ</text>
+	</string>
+	<string id="st_val_scientist_bad_message_5">
+		<text>ご健闘を！</text>
+	</string>
+	<string id="st_val_actor_case_with_stones_reaction">
+		<text>くそっ…あのクソども！</text>
+	</string>
+	<string id="st_val_composer_task_stalker_leader_see_actor">
+		<text>おい ストーカー 動くな 狙ってるぞ\nこっちへ来い 話がある</text>
+	</string>
+	<string id="st_val_composer_task_stalker_follower_kill_actor">
+		<text>じゃあな ストーカー！</text>
+	</string>
+	<string id="st_val_composer_task_bandit_savior_hello_1">
+		<text>おい そこの…眠り姫さんよ</text>
+	</string>
+	<string id="st_val_composer_task_bandit_savior_hello_2">
+		<text>おめめを開けな キスはしねえから</text>
+	</string>
+	<string id="st_val_stalker_technic_friend_sos">
+		<text>くそっ ゾンビが四方から来やがる！</text>
+	</string>
+</string_table>

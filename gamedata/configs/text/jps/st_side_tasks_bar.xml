@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+    <string id="bar_staff_barman_side_task_1_title_start">
+        <text>「ファイアボール」を探す</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_1_descr_start">
+        <text>バーキープが客のために「ファイアボール」を探している。見つけて届ければ、いい報酬になるだろう。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_1_dialog_descr">
+        <text>「ファイアボール」を手に入れてくれ。最近は持ち込むやつが減ってるが、ちょうどあの珍品を欲しがる客がいてな。引き受けるか？</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_1_title_reward">
+        <text>「ファイアボール」をバーキープに届ける</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_1_descr_reward">
+        <text>アーティファクトはバックパックの中だ。あとはバーキープに届けるだけ。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_2_title_start">
+        <text>「クリスタル・ソーン」を探す</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_2_descr_start">
+        <text>バーキープから次の注文だ。「クリスタル・ソーン」は珍しいが、そのぶん報酬もいい。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_2_dialog_descr">
+        <text>今度は少し手ごわい注文だ。「クリスタル・ソーン」を見つけてくれ。報酬は弾むぞ。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_2_title_reward">
+        <text>「クリスタル・ソーン」をバーキープに届ける</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_2_descr_reward">
+        <text>珍しい品が見つかった。さて、バーキープはいくら出すかな。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_3_title_start">
+        <text>「ゴールドフィッシュ」を探す</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_3_descr_start">
+        <text>今度の注文は、珍しいアーティファクト「ゴールドフィッシュ」だ。見つかるといいが。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_3_dialog_descr">
+        <text>今入ってるアーティファクトの注文は「ゴールドフィッシュ」で最後だ。持ってきてくれれば、装備に困ることはなくなるぞ。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_3_title_reward">
+        <text>「ゴールドフィッシュ」をバーキープに届ける</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_3_descr_reward">
+        <text>アーティファクトは見つかった。これだけ珍しいなら、バーキープも報酬を惜しまないはずだ。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_4_title_start">
+        <text>フレッシュの目を2つ探す</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_4_descr_start">
+        <text>バーキープがフレッシュの目を2つ欲しがってる。あの変異したブタならすぐ見つかるだろうし、難しくはなさそうだ。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_4_dialog_descr">
+        <text>アグロプロムの科学者からは、俺もほかの商人も、たまに化け物の素材を頼まれる。今回はフレッシュの目を2つだ。やれそうか？</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_4_title_reward">
+        <text>フレッシュの目をバーキープに届ける</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_4_descr_reward">
+        <text>フレッシュの目は手に入れた。あとはバーキープのところへ戻って報酬を受け取ろう。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_5_title_start">
+        <text>ボアのひづめを4つ探す</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_5_descr_start">
+        <text>バーキープにボアのひづめを4つ頼まれた。フレッシュと同じで、ボアも見つけるのは簡単だろう。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_5_dialog_descr">
+        <text>また化け物の素材の注文だ。今度はボアのひづめを4つ。持ってきたら、報酬はきちんと出す。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_5_title_reward">
+        <text>ボアのひづめをバーキープに届ける</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_5_descr_reward">
+        <text>重たいひづめがそろった。この臭い代物をさっさとバーキープに渡してこよう。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_6_title_start">
+        <text>スノークの足を探す</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_6_descr_start">
+        <text>バーキープにスノークの足を頼まれた。今度はどこであの化け物に出くわすかな。</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_6_dialog_descr">
+        <text>科学者からまた化け物の素材の注文が来た。スノークの足を取ってきてみないか？</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_6_title_reward">
+        <text>スノークの足をバーキープに届ける</text>
+    </string>
+
+    <string id="bar_staff_barman_side_task_6_descr_reward">
+        <text>あの気色悪い化け物から、同じくらい気色悪い足を切り取るのは一苦労だった。報酬をもらいに行こう。</text>
+    </string>
+
+</string_table>

@@ -1,0 +1,291 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="mil_search_unknowns_task">
+		<text>謎の人物たちを捜す</text>
+	</string>
+	<string id="mil_search_unknowns_task_talk_with_trader_name">
+		<text>トレーダーのところへ行く</text>
+	</string>
+	<string id="mil_search_unknowns_task_talk_with_trader_text">
+		<text>コヴァリは死んだ。命がけで俺を助けてくれた。何があっても、この任務は最後までやり遂げる。真相はもう近いかもしれない。まず地元のトレーダーを捜す。正体不明の一団に出くわしたストーカーたちを知っているはずだ。その一団はおそらく教授の失踪に関わっている。</text>
+	</string>
+	<string id="mil_search_unknowns_task_stalkers_lager_name">
+		<text>コードの野営地へ向かう</text>
+	</string>
+	<string id="mil_search_unknowns_task_stalkers_lager_text">
+		<text>トレーダーから、コード率いるストーカーたちの隠れ家のおおよその場所を聞いた。調査には彼らの話が必要だ。現場を確認する。</text>
+	</string>
+	<string id="mil_mercs_prison_task">
+		<text>囚われの身</text>
+	</string>
+	<string id="mil_mercs_prison_task_start_name">
+		<text>傭兵についていく</text>
+	</string>
+	<string id="mil_mercs_prison_task_start_text">
+		<text>正体不明の男を追って軍事倉庫まで来たが、向こうに不意を突かれた。その男と「楽しく」話しているうちに、二人とも傭兵に捕まった。連中は俺たちに何の用だ？</text>
+	</string>
+	<string id="mil_after_katakomb_task">
+		<text>残った仕事</text>
+	</string>
+	<string id="mil_after_katakomb_task_talk_with_merc_leader_name">
+		<text>ターマイトと話す</text>
+	</string>
+	<string id="mil_after_katakomb_task_talk_with_merc_leader_text">
+		<text>ターマイトと一緒に、どうにか地下から生きて出た。あいつと話してから、傭兵に奪われた持ち物を取り戻しに行く。</text>
+	</string>
+	<string id="mil_after_katakomb_task_kill_mercs_with_merc_leader_name">
+		<text>ターマイトと協力して傭兵を倒す</text>
+	</string>
+	<string id="mil_after_katakomb_task_kill_mercs_with_merc_leader_text">
+		<text>二人とも生き残った。まず俺たちの持ち物を取り戻す。そのあとで、ターマイトが何者で、ドゥビニン教授とどう関わっているのかを突き止める。</text>
+	</string>
+	<string id="mil_after_katakomb_task_kill_mercs_name">
+		<text>一人で傭兵を倒す</text>
+	</string>
+	<string id="mil_after_katakomb_task_kill_mercs_text">
+		<text>ターマイトはまともに弾を食らったのに、煙のように消えた。遅かれ早かれまた会うだろう。ドゥビニン教授と何かつながりがあるのは確かだ。</text>
+	</string>
+	<string id="mil_after_katakomb_take_actor_items_name">
+		<text>持ち物を取り戻す</text>
+	</string>
+	<string id="mil_after_katakomb_take_actor_items_text">
+		<text>自分の持ち物を取り戻して、ここを出よう。</text>
+	</string>
+	<string id="mil_after_katakomb_search_code_name">
+		<text>傭兵の金庫の暗証番号を探す</text>
+	</string>
+	<string id="mil_after_katakomb_search_code_text">
+		<text>持ち物を入れられた金庫が開かない。傭兵の遺体を調べてみよう。</text>
+	</string>
+	<string id="mil_after_katakomb_open_safe_name">
+		<text>金庫を開ける</text>
+	</string>
+	<string id="mil_after_katakomb_open_safe_text">
+		<text>傭兵の一人の遺体から金庫の暗証番号が見つかった。これで持ち物を回収できる。</text>
+	</string>
+	<string id="mil_after_katakomb_trader_task">
+		<text>借りの清算</text>
+	</string>
+	<string id="mil_after_katakomb_trader_task_start_name">
+		<text>トレーダーのところへ戻る</text>
+	</string>
+	<string id="mil_after_katakomb_trader_task_start_text">
+		<text>分隊を待つ間に、トレーダーのところへ戻ろう。軍事倉庫についてもう少し聞いておきたい。ついでに悪い知らせも伝えないと。ツケを払う奴はもういない。</text>
+	</string>
+	<string id="mil_after_katakomb_trader_alternative_task">
+		<text>地元のトレーダー</text>
+	</string>
+	<string id="mil_after_katakomb_trader_alternative_task_start_name">
+		<text>トレーダーと話す</text>
+	</string>
+	<string id="mil_after_katakomb_trader_alternative_task_start_text">
+		<text>まだ地元のトレーダーの所に寄っていない。ドゥビニン教授につながる手掛かりはターマイトと一緒に消えた。この辺りのことをもう少し聞いておこう。</text>
+	</string>
+	<string id="mil_after_katakomb_trader_sleep_task">
+		<text>休息</text>
+	</string>
+	<string id="mil_after_katakomb_trader_sleep_task_start_name">
+		<text>数時間眠る</text>
+	</string>
+	<string id="mil_after_katakomb_trader_sleep_task_start_text">
+		<text>もう何日も動き通しだ。分隊が軍事倉庫に着くまでに、少し休んでおこう。</text>
+	</string>
+	<string id="mil_plan_interception_task">
+		<text>傍受作戦</text>
+	</string>
+	<string id="mil_plan_interception_task_start_name">
+		<text>軍事基地へ向かう</text>
+	</string>
+	<string id="mil_plan_interception_task_start_text">
+		<text>正体不明の一団の通信を傍受し、居場所を割り出すことにした。広い範囲の信号を拾うには、高い場所がいる。廃軍事基地の見張り塔がうってつけだ。あそこについてのトレーダーの警告は忘れないようにしよう…</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_sky_tower_name">
+		<text>スカイと話す</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_sky_tower_text">
+		<text>機材を設置する塔が見つかったようだ。スカイと話そう。</text>
+	</string>
+	<string id="mil_plan_interception_task_device_place_name">
+		<text>塔に機材を設置する</text>
+	</string>
+	<string id="mil_plan_interception_task_device_place_text">
+		<text>着いた。塔に機材を設置して、スキャンを始めよう。</text>
+	</string>
+	<string id="mil_plan_interception_task_leave_the_base_name">
+		<text>軍事基地を離れる</text>
+	</string>
+	<string id="mil_plan_interception_task_leave_the_base_text">
+		<text>機材を設置し、いくつか信号を拾えた。まず軍事基地を急いで離れる。それから発信源の候補を調べよう。</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_sky_after_leave_name">
+		<text>スカイに傍受結果を聞く</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_sky_after_leave_text">
+		<text>軍事基地はもう抜けた。機材の設置もうまくいった。あとは何が拾えたか、スカイに聞くだけだ。</text>
+	</string>
+	<string id="mil_plan_interception_task_check_heli_zone_name">
+		<text>分隊についてヘリへ向かう</text>
+	</string>
+	<string id="mil_plan_interception_task_check_heli_zone_text">
+		<text>墜落ヘリから強い暗号化信号を拾った。現地を確認する。</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_sky_heli_name">
+		<text>スカイと話す</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_sky_heli_text">
+		<text>どうやらヘリには簡単には近づけない。スカイと詳しく話し合おう。</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_trader_heli_name">
+		<text>トレーダーにヘリのことを聞く</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_trader_heli_text">
+		<text>隠し通路のあるヘリを見つけたが、プサイ放射が強くて近づけない。放射をくぐり抜ける手を考えるか、別の入り口を探す必要がある。トレーダーのバイソンなら何か知っているかもしれない。</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_sky_technic_pda_name">
+		<text>スカイにストーカーの居場所を聞く</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_sky_technic_pda_text">
+		<text>プサイ放射を切り抜ける手を知っていそうなストーカーがいる。トレーダーからそいつのPDAのIDをもらった。あとは居場所だ。スカイなら割り出せるだろう。</text>
+	</string>
+	<string id="mil_plan_interception_task_search_stalker_technic_name">
+		<text>ストーカーの信号をたどる</text>
+	</string>
+	<string id="mil_plan_interception_task_search_stalker_technic_text">
+		<text>ヘリのことを教えてくれそうな地元の技術屋が、村で見つかった。ストーカーの間で「ブラッドサッカー村」と呼ばれている所だ…</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_stalker_name">
+		<text>ストーカーにヘリ周辺のプサイ放射について聞く</text>
+	</string>
+	<string id="mil_plan_interception_task_talk_with_stalker_text">
+		<text>話せるようになったらすぐ、目的のヘリを取り巻くプサイ放射について、地元の技術屋に聞いておこう。</text>
+	</string>
+	<string id="mil_plan_interception_task_get_psy_helm_name">
+		<text>プサイヘルメットを組み立てる</text>
+	</string>
+	<string id="mil_plan_interception_task_get_psy_helm_text">
+		<text>ヘリに近づくにはプサイヘルメットを組み立てる必要がある。何個か作れれば、分隊で中を詳しく調べられる。</text>
+	</string>
+	<string id="mil_plan_interception_task_final_name">
+		<text>正体不明の一団のもとへ向かう</text>
+	</string>
+	<string id="mil_plan_interception_task_final_text">
+		<text>ヘリに近づく準備は整った。あとは操縦席の隠し入り口の先に何があるか確かめる。ターマイト率いる正体不明の一団は、おそらくそこに潜んでいる。</text>
+	</string>
+	<string id="mil_village_prisoner_task">
+		<text>床下の囚人</text>
+	</string>
+	<string id="mil_village_prisoner_task_kill_bloodsuckers_name">
+		<text>村のブラッドサッカーを倒す</text>
+	</string>
+	<string id="mil_village_prisoner_task_kill_bloodsuckers_text">
+		<text>捜していたストーカーが、ブラッドサッカーから逃げて民家の床下に落ちた。辺りの安全を確保したら、助けに戻る。</text>
+	</string>
+	<string id="mil_village_prisoner_task_talk_with_technic_name">
+		<text>ストーカーのところへ戻る</text>
+	</string>
+	<string id="mil_village_prisoner_task_talk_with_technic_text">
+		<text>ブラッドサッカーは片づいた。あとはどうにかして、床下のストーカーを引き上げる。</text>
+	</string>
+	<string id="mil_village_prisoner_task_search_ladder_name">
+		<text>村ではしごを探す</text>
+	</string>
+	<string id="mil_village_prisoner_task_search_ladder_text">
+		<text>あの腕のいい技術屋を引き上げるには、はしごがいる。村を探してみよう。</text>
+	</string>
+	<string id="mil_village_prisoner_task_ladder_compl_name">
+		<text>ストーカーを引き上げる</text>
+	</string>
+	<string id="mil_village_prisoner_task_ladder_compl_text">
+		<text>はしごが見つかった。あとは床下からストーカーを引き上げるだけだ。</text>
+	</string>
+	<string id="mil_village_prisoner_task_follow_stalker_name">
+		<text>マーモットを変圧器まで護衛する</text>
+	</string>
+	<string id="mil_village_prisoner_task_follow_stalker_text">
+		<text>村に妙なアノマリーができたらしい。住人が1986年に置いていった機器が急に動き出して、人が戻ったみたいに見える。実際に住み着いているのはブラッドサッカーだ。マーモットは、そのアノマリーの正体を突き止めようとしている。こっちの頼みを聞いてもらうには、まず手を貸すことだ。</text>
+	</string>
+	<string id="mil_village_prisoner_task_talk_final_name">
+		<text>マーモットと話す</text>
+	</string>
+	<string id="mil_village_prisoner_task_talk_final_text">
+		<text>マーモットがアーティファクトを見つけたらしい。目当てはそれだったんだろう。この先どうするか、話をつけよう。</text>
+	</string>
+	<string id="mil_psy_helm_task">
+		<text>プサイヘルメット</text>
+	</string>
+	<string id="mil_psy_helm_task_start_name">
+		<text>マーモットと軍事基地へ行く</text>
+	</string>
+	<string id="mil_psy_helm_task_start_text">
+		<text>マーモットが、ヘリ周辺のプサイ放射を防ぐヘルメットの組み立てに手を貸してくれる。まずは部品だ。廃軍事基地にありそうだが、あそこにいる連中は歓迎してくれるだろうか。</text>
+	</string>
+	<string id="mil_psy_helm_task_warehouse_go_name">
+		<text>倉庫に入る</text>
+	</string>
+	<string id="mil_psy_helm_task_warehouse_go_text">
+		<text>倉庫に行き、プサイヘルメットに使える部品がないか、隅まで探す。</text>
+	</string>
+	<string id="mil_psy_helm_task_warehouse_drop_vodka_name">
+		<text>倉庫番にウォッカを渡す</text>
+	</string>
+	<string id="mil_psy_helm_task_warehouse_drop_vodka_text">
+		<text>倉庫には鍵がかかっている。倉庫番の幻影は酒がないとぼやいている。扉を破るには時間がかかるし、まずはウォッカを渡してみよう。</text>
+	</string>
+	<string id="mil_psy_helm_task_cover_technic_name">
+		<text>マーモットを援護する</text>
+	</string>
+	<string id="mil_psy_helm_task_cover_technic_text">
+		<text>マーモットが倉庫をあさっている間、そばで援護しよう。俺にも何か使える物が見つかるかもしれない。</text>
+	</string>
+	<string id="mil_psy_helm_task_warehouse_compl_name">
+		<text>マーモットと話す</text>
+	</string>
+	<string id="mil_psy_helm_task_warehouse_compl_text">
+		<text>倉庫はひと通りあさった。もう引き上げていいか、マーモットに聞こう。</text>
+	</string>
+	<string id="mil_psy_helm_task_go_technic_home_name">
+		<text>マーモットと小屋へ戻る</text>
+	</string>
+	<string id="mil_psy_helm_task_go_technic_home_text">
+		<text>部品はそろったが、残念ながらヘルメット一つ分だけだ。あとはマーモットが組み上げるのを待つ。</text>
+	</string>
+	<string id="mil_psy_helm_task_kill_mercs_name">
+		<text>襲撃者を倒す</text>
+	</string>
+	<string id="mil_psy_helm_task_kill_mercs_text">
+		<text>正体不明の連中に襲われた。どうやらターマイトの手下らしい。片づけないと、ここから生きて帰れない。</text>
+	</string>
+	<string id="mil_psy_helm_task_wait_final_name">
+		<text>マーモットの作業が終わるのを待つ</text>
+	</string>
+	<string id="mil_psy_helm_task_wait_final_text">
+		<text>準備はほぼ整った。あとはマーモットがヘルメットを組み上げるのを待つだけだ。</text>
+	</string>
+	<string id="mil_heli_final_task">
+		<text>目標地点</text>
+	</string>
+	<string id="mil_heli_final_task_start_name">
+		<text>ヘリへ向かう</text>
+	</string>
+	<string id="mil_heli_final_task_start_text">
+		<text>プサイヘルメットができた。分隊を集めてヘリへ向かう。</text>
+	</string>
+	<string id="mil_helicopter_defence_task">
+		<text>援護</text>
+	</string>
+	<string id="mil_helicopter_defence_task_start_name">
+		<text>ヘリの近くで持ち場を守る</text>
+	</string>
+	<string id="mil_helicopter_defence_task_start_text">
+		<text>ジュラヴリョフはヘリの下に降りていった。俺たちは入り口を押さえて、必要になったらすぐ援護できるようにしておく。</text>
+	</string>
+	<string id="mil_skylight_error_task">
+		<text>機材の故障</text>
+	</string>
+	<string id="mil_skylight_error_task_start_name">
+		<text>軍事基地の機材を確認する</text>
+	</string>
+	<string id="mil_skylight_error_task_start_text">
+		<text>塔に設置した機材が急に止まった。どこに異常があるか確認する。</text>
+	</string>
+</string_table>

@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="encyclopedia_characters_hero">
+		<text>アックス</text>
+	</string>
+
+	<string id="encyclopedia_characters_hero_descr">
+		<text>いやあ、俺っていい男だな！へへ、通り名は冴えないけどな…でも、ちゃんと由来があるんだ。犬どもから逃げてたとき、戦わなきゃ逃げ切れないと思ってさ。そのへんにあった斧をつかんで、その場で猛烈な勢いで振り回したんだ。俺の叫び声と荒い息を聞きつけて、ファナティックが仲間を連れて駆けつけてくれた。あいつが来てくれなかったら、どうなってたか…それ以来、この通り名がついたってわけだ。</text>
+	</string>
+
+	<string id="encyclopedia_characters_hero_soldier">
+		<text>アレクセイ・ジュラヴリョフ</text>
+	</string>
+
+	<string id="encyclopedia_characters_hero_soldier_descr">
+		<text>軍所属のストーカー。2012年に軍がチョルノービリ原発を強襲した際、その作戦に参加した。原発近くで自らの部隊を退かせる決断をし、本人も部下も生き延びたが、以後ゾーン中心部の作戦は任されていない。ここ数年はアグロプロムの科学者施設で契約任務に就いている。部下にはゾーンを去った者も、別の任地へ移った者もいる。一部は今も部隊に残っている。</text>
+	</string>
+
+	<string id="encyclopedia_characters_hero_sky">
+		<text>スカイ</text>
+	</string>
+
+	<string id="encyclopedia_characters_hero_sky_descr">
+		<text>軍所属のストーカー。ジュラヴリョフの部隊の一員。機材を担当するが、必要ならすぐに援護射撃に回り、ほかの戦闘任務もこなせる。</text>
+	</string>
+
+	<string id="encyclopedia_characters_esc_trader">
+		<text>シドロヴィッチ</text>
+	</string>
+
+	<string id="encyclopedia_characters_esc_trader_descr">
+		<text>食えない、嫌なやつだ。あれほどのけちは、そうそういない！包帯でも何でも、たった50ルーブル足りないってだけで、絶対にツケにしてくれない。いったいどんな主義なんだか。とはいえ、約束は守るし、仕事をやり遂げればきっちり払う。そこはみんなも認めてる。</text>
+	</string>
+
+	<string id="encyclopedia_characters_esc_fanat">
+		<text>ファナティック</text>
+	</string>
+
+	<string id="encyclopedia_characters_esc_fanat_descr">
+		<text>いい人なんだけど、あまり自分のことは話さない。たぶん、俺がコルドンでやっていけるようになったのも、あいつのおかげだ。去年、ブラインドドッグの群れに食い殺されかけたとき、仲間を連れて助けてくれた。</text>
+	</string>
+
+	<string id="encyclopedia_characters_gar_messenger_friend_1">
+		<text>ミチャイ</text>
+	</string>
+
+	<string id="encyclopedia_characters_gar_messenger_friend_1_descr">
+		<text>ミチャイについて、ミィスラフの話。\n \n%c[ts_pda_color]「前にも言ったけど、亡くなった兄貴の友達でね。兄貴を通じて知り合った。まあ、そこは大事じゃない。ゾーンに来てからは長いこと一緒にシドロヴィッチの仕事をしてた。特に面白いこともなかった頃だ。一緒にアーティファクトを探して、金は折半。それも本題じゃない。一番大事なのは、あいつとはすぐに話が通じるってことだ。それからブレイン・スコーチャーが止まった後、俺たちは奥へ進んだ。俺はガーベジまでだったけど、ミチャイはジュピターまで突っ込んだ。帰ってきてから聞いた話じゃ、バンディットともめて、捕まるところまでいったらしい。でも結局、何人かのストーカーが助けてくれた。その中の一人は後で軍関係者だと分かった。確かSBUだったかな。妙な話だろ？その後もしばらく向こうをうろついてたが、また外縁の方に戻ってきて、アグロプロムのディガーに加わった。あいつがストーカーになってからは、そんなところさ」</text>
+	</string>
+
+	<string id="encyclopedia_characters_gar_messenger_friend_2">
+		<text>テイル</text>
+	</string>
+
+	<string id="encyclopedia_characters_gar_messenger_friend_2_descr">
+		<text>ミィスラフによるテイルの人物評\n \n%c[ts_pda_color]「面白い男だよ。ちょっと変わってるけどな。あのときはミチャイに会いに行ったんだ。前に話したとおり、あいつらはその日に書類を見つけて、酒で祝ってた。俺が帰ろうとしたら、テイルにもう少しいろって誘われてさ。腰を据えて、ストーカー暮らしの話をした。面白い場所をいくつも探り回ったって話してたよ。要するに、探索にすっかり夢中なんだ。意外と自分のことはたいして話さなくて、俺が知ってるのもそのくらい。腕のいいストーカーだけど、どこか打ち解けないところがあるな…」</text>
+	</string>
+
+	<string id="encyclopedia_characters_gar_messenger_friend_3">
+		<text>バリン</text>
+	</string>
+
+	<string id="encyclopedia_characters_gar_messenger_friend_3_descr">
+		<text>ミィスラフによるバリンの人物評\n \n%c[ts_pda_color]「元デューティーだ。正直、あまり付き合いたい相手じゃない。酒は楽しく飲んだが、信用ならない男だってのは分かった。何があったか知らないがデューティーを抜け、そのときの装備は持ったままだと聞いた。今もそれを着てるよ。その後、ミチャイの話を聞いて、やっぱり思ったとおりだった。ひどく欲深くて、すぐ気を悪くする。何からでも得をしようとするんだ…そういう男さ。一度会ったきりだから、それ以上のことは分からない」</text>
+	</string>
+
+</string_table>

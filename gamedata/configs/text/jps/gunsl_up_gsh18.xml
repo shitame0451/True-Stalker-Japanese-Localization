@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_gsh18_up_barrel_speed_name">
+		<text>ライフリングの再加工</text>
+	</string>
+	<string id="gunsl_gsh18_up_barrel_speed_descr">
+		<text>銃腔のライフリングピッチを変え、弾の初速を上げて着弾のばらつきを抑える。</text>
+	</string>
+	<string id="gunsl_gsh18_up_barrel_recoil_name">
+		<text>反動軽減装置</text>
+	</string>
+	<string id="gunsl_gsh18_up_barrel_recoil_descr">
+		<text>反動軽減装置を内蔵した銃身により、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="gunsl_gsh18_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_gsh18_up_barrel_accuracy_descr">
+		<text>弾のばらつきを抑え、集弾性と命中精度を高める。</text>
+	</string>
+	<string id="gunsl_gsh18_up_body_reliability_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_gsh18_up_body_reliability_descr">
+		<text>部品に特殊なコーティングを施し、摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_gsh18_up_usm_recoil_name">
+		<text>トリガー荷重の軽減</text>
+	</string>
+	<string id="gunsl_gsh18_up_usm_recoil_descr">
+		<text>反動を抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_gsh18_up_handle_name">
+		<text>ゴム張りグリップ</text>
+	</string>
+	<string id="gunsl_gsh18_up_handle_descr">
+		<text>銃を握りやすくし、より良い射撃結果を得られるようにする。</text>
+	</string>
+	<string id="gunsl_gsh18_up_patronnik_obturation_name">
+		<text>閉鎖機構のすり合わせ</text>
+	</string>
+	<string id="gunsl_gsh18_up_patronnik_obturation_descr">
+		<text>銃身後端をより密に閉鎖し、気密性を高めて弾の初速を上げる。</text>
+	</string>
+	<string id="gunsl_gsh18_up_patronnik_dispersion_name">
+		<text>薬室の精密調整</text>
+	</string>
+	<string id="gunsl_gsh18_up_patronnik_dispersion_descr">
+		<text>がたつきをなくし、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_gsh18_up_ramka_name">
+		<text>補強フレーム</text>
+	</string>
+	<string id="gunsl_gsh18_up_ramka_descr">
+		<text>フレームを補強し、銃の寿命を延ばす。</text>
+	</string>
+	<string id="gunsl_gsh18_up_shell_ejector_name">
+		<text>エキストラクターの改良</text>
+	</string>
+	<string id="gunsl_gsh18_up_shell_ejector_descr">
+		<text>発射後に排出される薬きょうが引っ掛かる不具合を減らす。</text>
+	</string>
+	<string id="gunsl_gsh18_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_gsh18_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_gsh18_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_gsh18_up_usm_rpm_descr">
+		<text>撃発機構を再調整し、一部の部品にも手を加えて連射速度を上げる。そのぶん、銃の摩耗はやや早まる。</text>
+	</string>
+	<string id="gunsl_gsh18_up_polymer_buffer_name">
+		<text>ポリマーバッファー</text>
+	</string>
+	<string id="gunsl_gsh18_up_polymer_buffer_descr">
+		<text>復座機構にポリマー製のバッファーを追加し、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="gunsl_gsh18_up_usm_reliability_name">
+		<text>耐摩耗撃発機構</text>
+	</string>
+	<string id="gunsl_gsh18_up_usm_reliability_descr">
+		<text>標準の撃発機構の部品を高強度品に換え、銃の寿命を延ばす。ゾーンの過酷な環境でも確実に作動するようにする。</text>
+	</string>
+</string_table>

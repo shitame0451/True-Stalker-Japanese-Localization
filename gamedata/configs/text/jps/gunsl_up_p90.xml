@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_p90_up_reliability_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_p90_up_reliability_descr">
+		<text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+	</string>	
+	
+	<string id="gunsl_p90_up_usm_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_p90_up_usm_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>	
+	
+	<string id="gunsl_p90_up_torch_name">
+		<text>タクティカルライト</text>
+	</string>
+	<string id="gunsl_p90_up_torch_descr">
+		<text>遠くまで狭い範囲を照らすライト。夜間の探索や照明のない場所の捜索に欠かせない。</text>
+	</string>	
+</string_table>

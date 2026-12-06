@@ -1,0 +1,732 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_gar_corvalol_angry_1">
+		<text>おい 邪魔するな\nすぐ終わるから</text>
+	</string>
+	<string id="st_gar_corvalol_angry_2">
+		<text>おい 放っといてくれ\n仕事を片づけてんだ！</text>
+	</string>
+	<string id="st_gar_corvalol_angry_3">
+		<text>今はしゃべれない\n見りゃ分かるだろ？</text>
+	</string>
+	<string id="st_gar_corvalol_angry_4">
+		<text>手が離せない 後で話そう</text>
+	</string>
+	<string id="st_gar_corvalol_first_meet">
+		<text>何だ 聞くぞ</text>
+	</string>
+	<string id="st_gar_corvalol_good_luck">
+		<text>うまくいくといいな！</text>
+	</string>
+	<string id="st_gar_corvalol_kombez_1">
+		<text>ああ くそっ！</text>
+	</string>
+	<string id="st_gar_corvalol_kombez_2">
+		<text>4万もしたスーツだぞ ちくしょう！</text>
+	</string>
+	<string id="st_gar_actor_baraholka_phrase_1">
+		<text>ユロク 応答を</text>
+	</string>
+	<string id="st_gar_actor_baraholka_phrase_2">
+		<text>ユロク…いるか？</text>
+	</string>
+	<string id="st_gar_actor_baraholka_phrase_3">
+		<text>また酔ってるのか？応答しろ！</text>
+	</string>
+	<string id="st_gar_actor_baraholka_phrase_4_1">
+		<text>一人 ゾーンの外へ\n連れ出してほしい</text>
+	</string>
+	<string id="st_gar_actor_baraholka_phrase_4_2">
+		<text>金は弾むってさ 引き受けるか？</text>
+	</string>
+	<string id="st_gar_jurok_desertir_raciya_1">
+		<text>よう アックス どうかしたか？</text>
+	</string>
+	<string id="st_gar_jurok_desertir_raciya_2">
+		<text>いいぞ 座標を送れ</text>
+	</string>
+	<string id="st_gar_jurok_desertir_start">
+		<text>どうだ 兵隊さん 準備はいいか？行くぞ</text>
+	</string>
+	<string id="st_gar_dolg_zastava_soldier_danger_1">
+		<text>おい みんな 嫌な予感がする</text>
+	</string>
+	<string id="st_gar_dolg_zastava_soldier_danger_2">
+		<text>じきに何か起きるぞ\nろくでもないことがな</text>
+	</string>
+	<string id="st_gar_drunk_medic_bye_1">
+		<text>達者でな</text>
+	</string>
+	<string id="st_gar_drunk_medic_bye_2">
+		<text>じゃあな</text>
+	</string>
+	<string id="st_gar_drunk_medic_bye_3">
+		<text>元気でな</text>
+	</string>
+	<string id="st_gar_drunk_medic_hello_1">
+		<text>よう ストーカー</text>
+	</string>
+	<string id="st_gar_drunk_medic_hello_2">
+		<text>やあ ストーカー\n何か用か？</text>
+	</string>
+	<string id="st_gar_drunk_medic_hello_3">
+		<text>よう ストーカー 何か変わったことは？</text>
+	</string>
+	<string id="st_gar_dyatlov_bye_1">
+		<text>じゃあな</text>
+	</string>
+	<string id="st_gar_dyatlov_bye_2">
+		<text>元気でな ストーカー</text>
+	</string>
+	<string id="st_gar_dyatlov_bye_3">
+		<text>またな</text>
+	</string>
+	<string id="st_gar_dyatlov_bye_4">
+		<text>また会おう</text>
+	</string>
+	<string id="st_gar_dyatlov_hello_1">
+		<text>よう ストーカー</text>
+	</string>
+	<string id="st_gar_dyatlov_hello_2">
+		<text>何か用か ストーカー？</text>
+	</string>
+	<string id="st_gar_dyatlov_hello_3">
+		<text>聞こう</text>
+	</string>
+	<string id="st_gar_dyatlov_hello_4">
+		<text>話してくれ</text>
+	</string>
+	<string id="st_gar_dyatlov_radio_ok">
+		<text>了解した 通信終わり</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_actor_fail_1">
+		<text>とっとと失せろ このネズミ野郎</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_actor_fail_2">
+		<text>世間は狭いんだ\n覚えとけよ！</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_robbery_1">
+		<text>よう ストーカー</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_robbery_2">
+		<text>前に言ったこと 覚えてるか？</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_robbery_3">
+		<text>また会ったな</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_robbery_4">
+		<text>全部返してもらうぞ\nこのクソ野郎が</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_robbery_5">
+		<text>おい こいつをやれ！</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_angry_meet">
+		<text>しつこいぞ！失せろ！</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_bye_1">
+		<text>気をつけてな</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_bye_2">
+		<text>またな</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_hello_1">
+		<text>よう</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_hello_2">
+		<text>どうも</text>
+	</string>
+	<string id="st_gar_stalker_messenger_help">
+		<text>おい 誰か助けてくれ！\n犬に食いちぎられそうだ！</text>
+	</string>
+	<string id="st_gar_drunk_medic_start_message">
+		<text>よう ここの拠点に落ち着いた\n寄ってけよ 迎え酒でもやろう</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_speak_rac_1">
+		<text>ミィスラフ 応答を！\nガーベジにいるか？</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_speak_rac_2">
+		<text>ああ 何だ？シューター ここにいるぞ</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_speak_rac_3_1">
+		<text>よう</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_speak_rac_3_2">
+		<text>今からストーカーを一人そっちに送る</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_speak_rac_3_3">
+		<text>例の件をそいつに説明してくれ いいか？</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_speak_rac_4">
+		<text>分かった いいぞ</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_start_meet">
+		<text>何うろついてんだ？\n何か用か？</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_wait_trader_1">
+		<text>出直してこい\nトレーダーは今 手が離せない</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_wait_trader_2">
+		<text>トレーダーはまだ手が離せない</text>
+	</string>
+	<string id="st_gar_stalker_base_ohrannik_wait_trader_3">
+		<text>後で来い\nトレーダーはまだ忙しい</text>
+	</string>
+	<string id="st_gar_trader_sms_after_katakomb_1">
+		<text>アックス ったく どこ行ってた？</text>
+	</string>
+	<string id="st_gar_trader_sms_after_katakomb_2">
+		<text>俺のアーティファクトを持ち逃げしたかと思ったぞ</text>
+	</string>
+	<string id="st_gar_trader_sms_after_katakomb_3">
+		<text>拠点に戻れ　急げ！</text>
+	</string>
+	<string id="st_gar_trader_darkvalley_message_1">
+		<text>ストーカー しばらく留守にする\nその間にケースの件を片付けてくれ</text>
+	</string>
+	<string id="st_gar_trader_darkvalley_message_2">
+		<text>戻ったら連絡する</text>
+	</string>
+	<string id="st_gar_trader_primary_task_1_1">
+		<text>アックス 急ぎの話がある</text>
+	</string>
+	<string id="st_gar_trader_primary_task_1_2">
+		<text>今すぐ来い 急げ！</text>
+	</string>
+	<string id="st_gar_trader_primary_task_2_1">
+		<text>ストーカー ちょっと問題が起きてな</text>
+	</string>
+	<string id="st_gar_trader_primary_task_2_2">
+		<text>手が空いたら寄ってくれ\n聞きたいことがある</text>
+	</string>
+	<string id="st_gar_trader_second_actor_bye_1">
+		<text>とっとと行け！</text>
+	</string>
+	<string id="st_gar_trader_second_actor_bye_2">
+		<text>用もねえのに邪魔すんな！</text>
+	</string>
+	<string id="st_gar_trader_second_actor_bye_3">
+		<text>来た道を帰れよ\n目障りなんだ！</text>
+	</string>
+	<string id="st_gar_trader_second_actor_hello_1">
+		<text>何か用か？</text>
+	</string>
+	<string id="st_gar_trader_second_actor_hello_2">
+		<text>話せ ただし手短にな</text>
+	</string>
+	<string id="st_gar_trader_second_actor_hello_3">
+		<text>そこに張りついてねえで\nさっさと話せ！</text>
+	</string>
+	<string id="st_gar_trader_second_actor_first_meet">
+		<text>またよそ者か\nで 何の用だ？</text>
+	</string>
+	<string id="st_gar_trader_surge_start_1">
+		<text>全員に告ぐ 光熱放射が近い\n死にたくなきゃ隠れろ</text>
+	</string>
+	<string id="st_gar_trader_surge_start_2">
+		<text>ストーカーども 光熱放射が来る\n避難場所へ走れ 急げ！</text>
+	</string>
+	<string id="st_gar_trader_surge_start_3">
+		<text>計器が示してる　光熱放射が始まるぞ\n避難しろ　遅れるほど危険だ！</text>
+	</string>
+	<string id="st_gar_trader_surge_in_process_1">
+		<text>さあ 始まるぞ\n避難場所から顔を出すな！</text>
+	</string>
+	<string id="st_gar_trader_surge_in_process_2">
+		<text>あと1分で来るぞ\n隠れろ ストーカーども！</text>
+	</string>
+	<string id="st_gar_trader_surge_in_process_3">
+		<text>あと数秒で来るぞ\n外に出るな！</text>
+	</string>
+	<string id="st_gar_trader_surge_compl_1">
+		<text>よし 光熱放射は終わった\n避難場所から出てこい</text>
+	</string>
+	<string id="st_gar_trader_surge_compl_2">
+		<text>災難は過ぎ去ったぞ！\nやられた奴は寄ってけ 手当てしてやるよ</text>
+	</string>
+	<string id="st_gar_trader_surge_compl_2_cc">
+		<text>災難は過ぎ去ったぞ！ [笑い]\nやられた奴は寄ってけ 手当てしてやるよ</text>
+	</string>
+	<string id="st_gar_trader_surge_compl_3">
+		<text>おい みんな 光熱放射は終わった\n仕事に戻れ！</text>
+	</string>
+	<string id="st_gar_stalker_messenger_bye_1">
+		<text>またな</text>
+	</string>
+	<string id="st_gar_stalker_messenger_bye_2">
+		<text>気をつけてな</text>
+	</string>
+	<string id="st_gar_stalker_messenger_bye_3">
+		<text>元気でな</text>
+	</string>
+	<string id="st_gar_stalker_messenger_hello_1">
+		<text>どうだ ストーカー 何か新しい話は？</text>
+	</string>
+	<string id="st_gar_stalker_messenger_hello_2">
+		<text>おっ 生きてたか　そりゃよかった</text>
+	</string>
+	<string id="st_gar_stalker_messenger_hello_3">
+		<text>会えてうれしいぞ！</text>
+	</string>
+	<string id="st_gar_stalker_messenger_thanx_1">
+		<text>ありがとな 相棒！助かったよ</text>
+	</string>
+	<string id="st_gar_stalker_messenger_thanx_2">
+		<text>危うくあの世に行くとこだった</text>
+	</string>
+	<string id="st_gar_stalker_messenger_thanx_3">
+		<text>シューターからか？</text>
+	</string>
+	<string id="st_gar_forest_aver_final">
+		<text>昇進なんかさせるかよ！\n井戸の底で腐るんだな！</text>
+	</string>
+	<string id="st_gar_forest_aver_phrase_1">
+		<text>調子に乗ったツケだ　昇進が欲しかったか？\n何様だ？デューティーのために何をした？</text>
+	</string>
+	<string id="st_gar_forest_stecurin">
+		<text>止まれ 動くな クズが</text>
+	</string>
+	<string id="st_gar_actor_kladbishe_phrase_1">
+		<text>よう みんな 水を少し分けてくれないか？</text>
+	</string>
+	<string id="st_gar_actor_kladbishe_phrase_2">
+		<text>ここ ストーカーの野営地じゃないのか？</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_1_1">
+		<text>間違いねえって</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_1_2">
+		<text>ストーカーどもに\nたんまり稼がせるんだよ！</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_1_3">
+		<text>アノマリーに送り込んで</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_1_4">
+		<text>死にたくなきゃ\nアーティファクトを探せってな！</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_2">
+		<text>やるな！</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_2_cc">
+		<text>やるな！ [笑い]</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_3_1">
+		<text>おい 酔っ払い！</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_3_2">
+		<text>てめえ どこに来たか\n分かってんのか？</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_4_1">
+		<text>まあ そんなとこだ！</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_4_1_cc">
+		<text>[笑い] まあ そんなとこだ！</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_4_2">
+		<text>おい 縛り上げろ！</text>
+	</string>
+	<string id="st_gar_bandit_speaker_1_phrase_4_3">
+		<text>またカモが見つかったな</text>
+	</string>
+	<string id="st_gar_bandit_speaker_2_phrase_1_1">
+		<text>へっ そうだと思ってたぜ！</text>
+	</string>
+	<string id="st_gar_bandit_speaker_2_phrase_1_2">
+		<text>これで車が買えるな</text>
+	</string>
+	<string id="st_gar_bandit_speaker_2_phrase_1_3">
+		<text>車高の低い スピーカー付きのやつだ</text>
+	</string>
+	<string id="st_gar_bandit_speaker_2_phrase_1_4">
+		<text>女どもはみんな俺のもんだ</text>
+	</string>
+	<string id="st_gar_bandit_speaker_2_phrase_2">
+		<text>おい 見ろよ！\nどこのバカがこっちに来やがったんだ？</text>
+	</string>
+	<string id="st_gar_actor_hunt_bloodsucker_danger">
+		<text>くそっ！</text>
+	</string>
+	<string id="st_gar_stalker_medic_bye_1">
+		<text>気をつけて行けよ ストーカー</text>
+	</string>
+	<string id="st_gar_stalker_medic_bye_2">
+		<text>心理の専門家じゃないが\n気が滅入ったら来いよ</text>
+	</string>
+	<string id="st_gar_stalker_medic_bye_3">
+		<text>ほら 行った行った　またな</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_dies_1">
+		<text>まずい…かなりまずい…</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_dies_2">
+		<text>聞いてくれ</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_dies_3">
+		<text>隠れ家に記録が置いてある</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_dies_4">
+		<text>アグロプロムの研究施設にいる\nドゥビニンに渡してくれ</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_dies_5">
+		<text>俺が見誤ったって伝えてくれ</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_get_out_artefact_1">
+		<text>着いたぞ\nアーティファクトを用意しろ</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_get_out_artefact_2">
+		<text>いいか\n急に動くなよ</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_get_out_artefact_3">
+		<text>俺の足跡をたどれ　いいな？</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_hit_cc">
+		<text>[苦痛の叫び]</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_see_snorks_1">
+		<text>くそっ スノークはどこから来やがった？</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_see_snorks_2">
+		<text>気づかれねえよう ゆっくり離れるぞ</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_see_snorks_3">
+		<text>ついてこい</text>
+	</string>
+	<string id="st_gar_stalker_medic_final_task_what_happened">
+		<text>何があった？</text>
+	</string>
+	<string id="st_gar_stalker_medic_hello_1">
+		<text>やあ ストーカー！</text>
+	</string>
+	<string id="st_gar_stalker_medic_hello_2">
+		<text>なんだ\nまたゾーンで痛い目に遭ったか？</text>
+	</string>
+	<string id="st_gar_stalker_medic_hello_3">
+		<text>ほら 入れよ\n遠慮はいらない</text>
+	</string>
+	<string id="st_gar_stalker_medic_monolog_1">
+		<text>怖がるな\nこいつは無害だ</text>
+	</string>
+	<string id="st_gar_stalker_medic_monolog_2">
+		<text>見てのとおり 私の趣味も\n時には人を驚かせるんだ</text>
+	</string>
+	<string id="st_gar_stalker_medic_monolog_3">
+		<text>気分はどうだ？</text>
+	</string>
+	<string id="st_gar_stalker_medic_monolog_4">
+		<text>少し手当てしといたよ</text>
+	</string>
+	<string id="st_gar_stalker_medic_monolog_5">
+		<text>2日もすれば\n元どおりさ！</text>
+	</string>
+	<string id="st_gar_stalker_medic_monolog_6">
+		<text>埋め合わせに私の隠れ家の鍵をやろう\n金も少し付けるよ</text>
+	</string>
+	<string id="st_gar_stalker_medic_monolog_7">
+		<text>元気になったら\nストーカーの野営地に来てくれ</text>
+	</string>
+	<string id="st_gar_stalker_medic_monolog_8">
+		<text>また話そう</text>
+	</string>
+	<string id="st_gar_mishgan_record_1">
+		<text>俺一人で仲間を助け出すしかない</text>
+	</string>
+	<string id="st_gar_mishgan_record_2">
+		<text>誰に頼んでも 手を貸してくれなかった</text>
+	</string>
+	<string id="st_gar_mishgan_record_3">
+		<text>でも見捨てるわけにはいかない\nあいつらとずっとゾーンを歩いてきたんだ</text>
+	</string>
+	<string id="st_gar_mishgan_record_4">
+		<text>うまくいって この録音を\n誰にも聞かれずに済めばいいが</text>
+	</string>
+	<string id="st_gar_mishgan_record_5">
+		<text>もし何かあったら PDAをルーキー村に届けてくれ\n仲間への伝言が入ってる</text>
+	</string>
+	<string id="st_gar_mishgan_record_6_cc">
+		<text>[息を吐く音]</text>
+	</string>
+	<string id="st_gar_mishgan_record_7">
+		<text>じゃあ 行ってくる</text>
+	</string>
+	<string id="st_gar_friend_mishgan_1_thanx">
+		<text>ありがとな 相棒！</text>
+	</string>
+	<string id="st_gar_friend_mishgan_1_thanx_actor">
+		<text>あんた 本当にありがとう！</text>
+	</string>
+	<string id="st_gar_friend_mishgan_2_thanx">
+		<text>ああ ありがとう</text>
+	</string>
+	<string id="st_gar_friend_mishgan_2_thanx_actor">
+		<text>ありがとな！</text>
+	</string>
+	<string id="st_gar_mishgan_begin_leave">
+		<text>起きろ お前ら！\nもう終わったぞ</text>
+	</string>
+	<string id="st_gar_mishgan_help_fail">
+		<text>腰抜け野郎が</text>
+	</string>
+	<string id="st_gar_mishgan_help_hello">
+		<text>おい ストーカー\n手を貸してくれ</text>
+	</string>
+	<string id="st_gar_mishgan_thx_actor_1">
+		<text>礼はあそこの\nストーカーに言ってくれ</text>
+	</string>
+	<string id="st_gar_mishgan_thx_actor_2">
+		<text>あいつがいなきゃ\nどうにもならなかったんだ！</text>
+	</string>
+	<string id="st_gar_trader_actor_first_meet_1">
+		<text>お前は何者だ？</text>
+	</string>
+	<string id="st_gar_trader_actor_first_meet_2">
+		<text>この辺じゃ見ない顔だな</text>
+	</string>
+	<string id="st_gar_trader_actor_first_meet_3">
+		<text>何か要るなら買ってけ\nなけりゃ出ていけ！</text>
+	</string>
+	<string id="st_gar_trader_bye_1">
+		<text>じゃあな</text>
+	</string>
+	<string id="st_gar_trader_bye_2">
+		<text>じゃあ 気をつけてな</text>
+	</string>
+	<string id="st_gar_trader_bye_3">
+		<text>ほら もう行け</text>
+	</string>
+	<string id="st_gar_trader_hello_1">
+		<text>おう よく来たな！</text>
+	</string>
+	<string id="st_gar_trader_hello_2">
+		<text>金を払えば\n何でもそろうぞ</text>
+	</string>
+	<string id="st_gar_trader_hello_3">
+		<text>何か用か ストーカー？</text>
+	</string>
+	<string id="st_subtitles_kladbishe_bandit">
+		<text>バンディット</text>
+	</string>
+	<string id="st_gar_dyatlov_actor_first_phrase_1">
+		<text>ストーカー ここはデューティーの管轄だ</text>
+	</string>
+	<string id="st_gar_dyatlov_actor_first_phrase_2">
+		<text>隊員に手を出そうとした者は\n例外なく死刑だ</text>
+	</string>
+	<string id="st_gar_kladbishe_bandits_check_transiver_1">
+		<text>おい お前ら 俺たちだ！</text>
+	</string>
+	<string id="st_gar_kladbishe_bandits_check_transiver_2">
+		<text>おい 小便でもしに行ったのか？</text>
+	</string>
+	<string id="st_gar_kladbishe_bandits_check_transiver_3">
+		<text>おい なんだよ 誰も出ねえのか？</text>
+	</string>
+	<string id="st_gar_kladbishe_bandits_check_transiver_4">
+		<text>おい 聞こえてんのか！\nどうなってんだ どこにいる？</text>
+	</string>
+	<string id="st_gar_kladbishe_bandits_check_transiver_5_1">
+		<text>とにかく あいつらの様子がおかしい</text>
+	</string>
+	<string id="st_gar_kladbishe_bandits_check_transiver_5_2">
+		<text>ちょっと見てこい！</text>
+	</string>
+	<string id="st_gar_kladbishe_bandits_check_transiver_6">
+		<text>任せとけ　今見てくる！</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_koval_phrase_1">
+		<text>話し合わないか？</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_koval_phrase_2">
+		<text>金は持ってくる　武器だって\n欲しいもんを用意する</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_koval_phrase_3">
+		<text>探知機だけは返してくれ！</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_koval_thanx">
+		<text>助かったよ 隊長\nこんなことになって悪かった</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_1_1">
+		<text>いい代物じゃねえか！</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_1_2">
+		<text>いいか お前はとっとと失せろ</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_1_3">
+		<text>このおもちゃは\n俺らがもらって遊ぶとするか</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_1_4">
+		<text>ガーベジを安心して\n歩きたきゃ</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_1_5">
+		<text>同じやつをあと二つ持ってこい</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_1_6">
+		<text>そしたら誰も手出ししねえ</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_1_7">
+		<text>分かったな？</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_2_1">
+		<text>渡すもんか この食わせ者が！</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_2_2">
+		<text>筋を通すべきだったんだよ</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_2_3">
+		<text>俺たちのとこに顔出して\n手土産を持ってくるとかな…</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_2_4">
+		<text>なのにこそこそしやがって\nこのドブネズミが！</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_2_5">
+		<text>テメエ とっとと消えろ！</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_2_6">
+		<text>次にここで見かけたら</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_2_7">
+		<text>手土産がなきゃ ぶっ殺す</text>
+	</string>
+	<string id="st_gar_scientist_in_trouble_scene_bandit_phrase_2_8">
+		<text>マジで殺すぞ！</text>
+	</string>
+	<string id="st_gar_dyatlov_actor_first_phrase_second_hero_1">
+		<text>ストーカー ここはデューティーの管轄だ</text>
+	</string>
+	<string id="st_gar_dyatlov_actor_first_phrase_second_hero_2">
+		<text>ここで面倒を起こすのは許さん</text>
+	</string>
+	<string id="st_gar_dyatlov_actor_first_phrase_second_hero_3">
+		<text>何かあれば俺に言え</text>
+	</string>
+	<string id="st_gar_dyatlov_bandits_task_info_pda_1">
+		<text>ストーカー バーで上層部に会う用がある</text>
+	</string>
+	<string id="st_gar_dyatlov_bandits_task_info_pda_2">
+		<text>例の件は会ったときに話そう</text>
+	</string>
+	<string id="st_gar_dyatlov_bandits_task_info_pda_3">
+		<text>先にやってほしい仕事がある</text>
+	</string>
+	<string id="st_gar_dyatlov_bandits_task_info_pda_4">
+		<text>地元の話では 森の近くの農場に\nバンディットの一団が居座っている</text>
+	</string>
+	<string id="st_gar_dyatlov_bandits_task_info_pda_5">
+		<text>そこへ行って 奴らを排除してくれ　手段は問わん</text>
+	</string>
+	<string id="st_gar_dyatlov_bandits_task_info_pda_6">
+		<text>バーから派遣する部隊の拠点にする予定だ</text>
+	</string>
+	<string id="st_gar_dyatlov_bandits_task_info_pda_7">
+		<text>やり遂げれば デューティーの信頼を得られるぞ</text>
+	</string>
+	<string id="st_gar_dyatlov_bandits_task_info_pda_8">
+		<text>デューティーは借りを返す</text>
+	</string>
+	<string id="st_gar_dyatlov_bye_second_hero_1">
+		<text>じゃあな</text>
+	</string>
+	<string id="st_gar_dyatlov_bye_second_hero_2">
+		<text>またな</text>
+	</string>
+	<string id="st_gar_dyatlov_bye_second_hero_3">
+		<text>幸運を ストーカー</text>
+	</string>
+	<string id="st_gar_dyatlov_hello_second_hero_1">
+		<text>聞くぞ</text>
+	</string>
+	<string id="st_gar_dyatlov_hello_second_hero_2">
+		<text>話せ</text>
+	</string>
+	<string id="st_gar_dyatlov_hello_second_hero_3">
+		<text>さあ 話してくれ</text>
+	</string>
+	<string id="st_gar_desertir_first_meet">
+		<text>ストーカー 来てくれ！撃たないでくれよ！</text>
+	</string>
+	<string id="st_gar_desertir_start_path">
+		<text>来てくれてありがとな！じゃあ 行こう</text>
+	</string>
+	<string id="st_gar_desertir_angry_actor_long_dist_1">
+		<text>おい 遠くへ行かないでくれ！</text>
+	</string>
+	<string id="st_gar_desertir_angry_actor_long_dist_2">
+		<text>離れすぎるな ストーカー！</text>
+	</string>
+	<string id="st_gar_desertir_angry_actor_long_dist_3">
+		<text>おい あんた どこ行くんだ？</text>
+	</string>
+	<string id="st_gar_desertir_see_dogs">
+		<text>犬だ！やっつけてやる…</text>
+	</string>
+	<string id="st_gar_desertir_see_stalkers">
+		<text>見ろ あんたの仲間がいるぞ！</text>
+	</string>
+	<string id="st_gar_desertir_angry">
+		<text>最低な奴らだな\nまともに話し合えなかったのかよ…</text>
+	</string>
+	<string id="st_gar_desertir_final_phrase">
+		<text>行こうか ガイドさん\nストーカー 助かったよ　気をつけてな！</text>
+	</string>
+	<string id="st_gar_stalker_snake_angry">
+		<text>おい 頭おかしくなったか！？\nぶっ殺すぞ このクソ野郎！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_hello_1">
+		<text>よう ストーカー！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_hello_2">
+		<text>元気か ストーカー！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_bye_1">
+		<text>また来てくれよ！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_bye_2">
+		<text>また寄ってくれ</text>
+	</string>
+	<string id="st_gar_stalker_nimble_bad_select_1">
+		<text>変わったもん選ぶな　まあいいけど</text>
+	</string>
+	<string id="st_gar_stalker_nimble_bad_select_2">
+		<text>人を選ぶ品だな</text>
+	</string>
+	<string id="st_gar_stalker_nimble_good_outfit_1">
+		<text>見事な防具だ！似合ってるぞ！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_good_outfit_2">
+		<text>おい 見違えたな…まるで特殊部隊だ！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_good_outfit_3">
+		<text>いい防具だ 大事に使ってくれよ！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_good_outfit_4">
+		<text>よし これで鉛玉を歯で受け止められるな！冗談だよ</text>
+	</string>
+	<string id="st_gar_stalker_nimble_good_select_1">
+		<text>いい選択だ 俺だって欲しいくらいだ！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_good_select_2">
+		<text>文句なしだ これで戦場にだって行けるぞ！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_good_select_3">
+		<text>いいもん選んだな　分かってるじゃないか！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_good_select_4">
+		<text>いい代物だ うらやましいよ！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_order_complete_1">
+		<text>ストーカー 注文品が届いたぞ 取りに来い！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_order_complete_2">
+		<text>ストーカー 注文品が届いたぞ 受け取りに来い！</text>
+	</string>
+	<string id="st_gar_stalker_nimble_order_complete_3">
+		<text>品物を取りに来ていいぞ ストーカー</text>
+	</string>
+	<string id="st_gar_stalker_nimble_order_complete_4">
+		<text>ストーカー 注文品がそろった 取りに来ていいぞ</text>
+	</string>
+	<string id="st_gar_stalker_nimble_order_complete_angry_1">
+		<text>ストーカー 応答しろ！何か忘れてないか？</text>
+	</string>
+	<string id="st_gar_stalker_nimble_order_complete_angry_2">
+		<text>注文品は届いてる！とっとと取りに来やがれ！</text>
+	</string>
+</string_table>

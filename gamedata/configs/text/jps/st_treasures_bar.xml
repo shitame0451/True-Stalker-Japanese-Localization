@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="bar_treasure_1_name">
+		<text>十字架</text>
+	</string>
+
+	<string id="bar_treasure_1_descr">
+		<text>近くに、長いこと誰も訪れてないストーカーの墓がある。隠し場所には悪くないと思うな！</text>
+	</string>
+
+	<string id="bar_treasure_2_name">
+		<text>危険なコンテナ</text>
+	</string>
+
+	<string id="bar_treasure_2_descr">
+		<text>放射性廃棄物を入れる箱がいくつも集まってた。のぞいてみたが空だ。荷物はここに置いておこう。こんな箱を開ける間抜けは俺くらいだろ？</text>
+	</string>
+
+	<string id="bar_treasure_3_name">
+		<text>パイプ</text>
+	</string>
+
+	<string id="bar_treasure_3_descr">
+		<text>軍事倉庫への道に、人が寄りつかない廃屋がある。いい隠し場所が作れそうだ。</text>
+	</string>
+
+	<string id="bar_treasure_4_name">
+		<text>廃屋の金庫</text>
+	</string>
+
+	<string id="bar_treasure_4_descr">
+		<text>あのクズが戦利品をどこに隠すか突き止めた！人がいなくなったら、やつの荷物をいただいてみるか。</text>
+	</string>
+
+	<string id="bar_treasure_5_name">
+		<text>検問所脇の墓</text>
+	</string>
+
+	<string id="bar_treasure_5_descr">
+		<text>仲間が亡くなってもう半年。あいつの遺品を見るたびに落ち着かない。全部、あいつの墓に持っていくのが筋だと思う。</text>
+	</string>
+
+	<string id="bar_treasure_6_name">
+		<text>化学物質注意</text>
+	</string>
+
+	<string id="bar_treasure_6_descr">
+		<text>デューティーの技術者がいる場所の近くに、小さな武器庫がある。隊員の一人が、空の廃棄物用の箱に何かを隠してた。</text>
+	</string>
+
+	<string id="bar_treasure_7_name">
+		<text>野営地のケース</text>
+	</string>
+
+	<string id="bar_treasure_7_descr">
+		<text>中心部に向かう遠征に備えて、薬をためておく。仲間のいる野営地が近いし、勇敢なデューティーの見張りもいつも通り目を光らせてる。理想的な場所だ。</text>
+	</string>
+
+	<string id="bar_quest_treasure_1_name">
+		<text>酒飲み仲間のスタッシュ</text>
+	</string>
+
+	<string id="bar_quest_treasure_1_descr">
+		<text>酒飲み仲間のサーニャが残したスタッシュ。アーティファクト「ジェリーフィッシュ」が入っているらしい。</text>
+	</string>
+
+</string_table>

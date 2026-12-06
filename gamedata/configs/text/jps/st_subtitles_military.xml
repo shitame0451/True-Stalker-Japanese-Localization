@@ -1,0 +1,690 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_mil_merc_leader_actor_relax_1">
+		<text>起きろ 軍のお犬様\n床に散った脳みそを拾って</text>
+	</string>
+	<string id="st_mil_merc_leader_actor_relax_2">
+		<text>少し話そうか</text>
+	</string>
+	<string id="st_mil_merc_leader_talk_with_actor_1">
+		<text>攫っただと？</text>
+	</string>
+	<string id="st_mil_merc_leader_talk_with_actor_1_cc">
+		<text>攫っただと？［笑い声］</text>
+	</string>
+	<string id="st_mil_merc_leader_talk_with_actor_2">
+		<text>あの男は光の速さでお前らから逃げ出したんだ！</text>
+	</string>
+	<string id="st_mil_merc_leader_talk_with_actor_3">
+		<text>政府のために働いたところで\n報われないと分かっていたからな</text>
+	</string>
+	<string id="st_mil_corp_stalkers_actor_talk_with_merc_leader_1_1">
+		<text>正しい方だと？お前は人殺しだ！</text>
+	</string>
+	<string id="st_mil_corp_stalkers_actor_talk_with_merc_leader_1_2">
+		<text>ここの野営地の連中と\nコルドンのストーカーを殺した</text>
+	</string>
+	<string id="st_mil_corp_stalkers_actor_talk_with_merc_leader_1_3">
+		<text>教授もお前らがさらったんだろ？</text>
+	</string>
+	<string id="st_mil_corp_stalkers_actor_talk_with_merc_leader_2">
+		<text>お前たちは何者だ？</text>
+	</string>
+	<string id="st_mil_mercs_corp_stalkers_hands_up">
+		<text>手を上げろ！\n一緒に来てもらう！</text>
+	</string>
+	<string id="st_mil_mercs_corp_stalkers_threat">
+		<text>一歩でも妙な真似をしたら\n腕を切り落とす　分かったか？</text>
+	</string>
+	<string id="st_mil_merc_leader_trolling_enemy">
+		<text>これは恐ろしい大男だな</text>
+	</string>
+	<string id="st_mil_merc_leader_trolling_enemy_cc">
+		<text>［笑い声］これは恐ろしい大男だな</text>
+	</string>
+	<string id="st_mil_mercs_corp_stalkers_stfu">
+		<text>黙れ　でなきゃ\nここで始末するぞ</text>
+	</string>
+	<string id="st_mil_mercs_base_merc_1_start_battle_1">
+		<text>また二人連れてきたぞ\nそろそろ余興を始められそうだな</text>
+	</string>
+	<string id="st_mil_mercs_base_merc_1_start_battle_2">
+		<text>よし 地下通路へ連れていけ</text>
+	</string>
+	<string id="st_mil_soldier_sky_connect_after_katamomb_1">
+		<text>ジュラヴリョフ どこへ行ってたんだ？しばらく信号が完全に途絶えてたぞ</text>
+	</string>
+	<string id="st_mil_soldier_sky_connect_after_katamomb_2_1">
+		<text>了解　もう荷物をまとめてる</text>
+	</string>
+	<string id="st_mil_soldier_sky_connect_after_katamomb_2_2">
+		<text>ただ コヴァリと連絡がつかないんだ</text>
+	</string>
+	<string id="st_mil_actor_after_katakomb_connect_with_sky_1_1">
+		<text>そろそろ全員で\n合流した方がよさそうだ</text>
+	</string>
+	<string id="st_mil_actor_after_katakomb_connect_with_sky_1_2">
+		<text>隊を集めて 軍事倉庫の\nトレーダーがいる村へ来てくれ</text>
+	</string>
+	<string id="st_mil_actor_after_katakomb_connect_with_sky_1_3">
+		<text>そこで全部話す</text>
+	</string>
+	<string id="st_mil_actor_after_katakomb_connect_with_sky_2">
+		<text>コヴァリは死んだ\n詳しくは会ってからだ</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_actor_wake_up">
+		<text>おい隊長 起きてくれ！</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_start_go">
+		<text>さて 行くか？</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_anomaly_1">
+		<text>アノマリーだ！</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_anomaly_2">
+		<text>ここからは上がれない</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_see_phantoms_1">
+		<text>本当に廃基地なのか？</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_see_phantoms_2">
+		<text>投光器がついて 巡回兵も歩いてる…</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_angry_1">
+		<text>また何かおかしいぞ</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_angry_2">
+		<text>ちくしょう！</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_go_back_1">
+		<text>ったく　終わったか？</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_go_back_2">
+		<text>もうずらからないか！？</text>
+	</string>
+	<string id="st_mil_soldier_xottab_base_scary">
+		<text>薄気味悪い場所だ</text>
+	</string>
+	<string id="st_mil_soldier_xottab_actor_good_luck">
+		<text>隊長 気をつけてな！</text>
+	</string>
+	<string id="st_mil_actor_base_talk_with_xottab_reaction_1">
+		<text>トレーダーが言ってた幽霊って\nこれのことらしいな</text>
+	</string>
+	<string id="st_mil_actor_base_talk_with_xottab_reaction_2">
+		<text>選択肢はない</text>
+	</string>
+	<string id="st_mil_actor_base_talk_with_xottab_reaction_3">
+		<text>先へ進むぞ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_alarm_start">
+		<text>警報！敵がいるぞ！</text>
+	</string>
+	<string id="st_mil_army_base_soldier_boss_car_talk_1">
+		<text>どうだ？エンジンはかかったか？</text>
+	</string>
+	<string id="st_mil_army_base_soldier_boss_car_talk_2_1">
+		<text>車を動くようにしろと\n言っておいただろ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_boss_car_talk_2_2">
+		<text>ジチャトキまで\n歩く気はないぞ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_boss_car_talk_2_3">
+		<text>どうにかしてエンジンをかけろ！</text>
+	</string>
+	<string id="st_mil_army_base_soldier_car_talk">
+		<text>かかりません 少佐殿</text>
+	</string>
+	<string id="st_mil_army_base_soldier_fusillade_start_1">
+		<text>敵への弾薬売却により\nお前たちを</text>
+	</string>
+	<string id="st_mil_army_base_soldier_fusillade_start_2">
+		<text>銃殺刑に\n処する</text>
+	</string>
+	<string id="st_mil_army_base_soldier_fusillade_start_3">
+		<text>中尉 刑を\n執行しろ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_post_angry_1">
+		<text>イシュチュク二等兵 寝るな！</text>
+	</string>
+	<string id="st_mil_army_base_soldier_post_angry_2">
+		<text>基地の周りを\n走らせるぞ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_post_angry_3">
+		<text>眠気なんて一発で吹き飛ぶ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_radar_talk_1">
+		<text>明日 アンテナに\n向かう</text>
+	</string>
+	<string id="st_mil_army_base_soldier_radar_talk_2">
+		<text>全員 武器を手入れし\nよく寝ておけ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_radar_talk_3">
+		<text>明朝四時には\n必ず整列だ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_radar_talk_4">
+		<text>あそこに誰がいようが\n追い出す必要がある</text>
+	</string>
+	<string id="st_mil_army_base_soldier_radar_talk_5">
+		<text>奴らは自分たちが\nゾーンの支配者だと思ってる</text>
+	</string>
+	<string id="st_mil_army_base_soldier_radar_talk_6">
+		<text>本当の支配者が誰か教えてやる</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_1_talk_1_1">
+		<text>くそ なんでここに\n来たんだろう　金か？</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_1_talk_1_2">
+		<text>死んだら金なんて何の役に立つ？</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_1_talk_2_1">
+		<text>三か月か…\nまずその三か月を生き抜いてみろよ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_1_talk_2_2">
+		<text>うちの部隊は\n何人残った？五人か？</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_1_talk_2_3">
+		<text>ここにはバス何台分も連れてこられたのにな</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_1_talk_2_4">
+		<text>逃げないと\n振り返らずに逃げるんだ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_2_talk_1">
+		<text>落ち着け！</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_2_talk_2">
+		<text>あと三か月で家に帰れる</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_2_talk_3">
+		<text>向こうにはこんな\n忌々しい放射能も</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_2_talk_4">
+		<text>アノマリーもない</text>
+	</string>
+	<string id="st_mil_army_base_soldier_sad_2_talk_5">
+		<text>もう少しの辛抱だ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_tower_song_1">
+		<text>君がいなくても歩き続ける</text>
+	</string>
+	<string id="st_mil_army_base_soldier_tower_song_2">
+		<text>運命がどこまで導くのか 知らぬまま…</text>
+	</string>
+	<string id="st_mil_army_base_soldier_tower_song_3">
+		<text>こんなにも君を取り戻したいのに</text>
+	</string>
+	<string id="st_mil_army_base_soldier_tower_song_4">
+		<text>もうかなわないと分かっている…</text>
+	</string>
+	<string id="st_mil_army_base_soldier_tower_song_final_cc">
+		<text>［鼻歌］</text>
+	</string>
+	<string id="st_phantom">
+		<text>幻影</text>
+	</string>
+	<string id="st_mil_army_base_soldier_fusillade_corp_begs">
+		<text>中尉殿 お願いです やめてください！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_actor_wake_up_compl">
+		<text>反応が速かったな！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_actor_wake_up_compl_cc">
+		<text>反応が速かったな！［笑い声］</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_sky_bad_connect_1">
+		<text>スカイ 大丈夫か？</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_sky_bad_connect_2">
+		<text>スカイ 応答しろ！何があった？</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_sky_bad_connect_3">
+		<text>聞こえるか！返事をしろ スカイ！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_go_quickly">
+		<text>さっさと通り抜けよう　ここは気味が悪すぎる</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_phantoms_ignore">
+		<text>なぜ奴らは俺たちに気づかない？ここにいるだけで鳥肌が立つ！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_actor_dist_1">
+		<text>隊長 離れすぎないでくれ！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_actor_dist_2">
+		<text>おい もっとこっちへ来てくれ！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_actor_dist_3">
+		<text>どこへ行った？こっちだ！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_army_base_compl">
+		<text>この辺はどうも信用できん　任務を終わらせてアグロプロムに帰ろう</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_army_base_panic">
+		<text>くそっ…何だってんだ！？</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_base_scary">
+		<text>相棒 気をつけろよ！あの基地のことを思うと今でも震える！</text>
+	</string>
+	<string id="st_mil_soldier_sky_get_signals">
+		<text>強い信号源がいくつかある　下りてこい　調べに行こう</text>
+	</string>
+	<string id="st_mil_soldier_sky_connection_compl">
+		<text>よし来た　動いてるぞ！</text>
+	</string>
+	<string id="st_mil_stalker_technic_actor_ladders_compl_1">
+		<text>助かったよ</text>
+	</string>
+	<string id="st_mil_stalker_technic_actor_ladders_compl_2">
+		<text>今から一か所見て回る</text>
+	</string>
+	<string id="st_mil_stalker_technic_actor_ladders_compl_3">
+		<text>そしたらどんな質問でも\n答えてやるよ</text>
+	</string>
+	<string id="st_mil_stalker_technic_actor_ladders_info_1">
+		<text>村には\nはしごが何本かある</text>
+	</string>
+	<string id="st_mil_stalker_technic_actor_ladders_info_2">
+		<text>悪いが一本持ってきて</text>
+	</string>
+	<string id="st_mil_stalker_technic_actor_ladders_info_3">
+		<text>ここから出してくれ</text>
+	</string>
+	<string id="st_mil_stalker_technic_bye_1">
+		<text>じゃあな\n何かあったら寄ってくれ</text>
+	</string>
+	<string id="st_mil_stalker_technic_bye_2">
+		<text>じゃあな 相棒</text>
+	</string>
+	<string id="st_mil_stalker_technic_bye_3">
+		<text>じゃあ 追い風がケツに…\nとにかく 相棒　必要なら寄ってくれ</text>
+	</string>
+	<string id="st_mil_stalker_technic_final_thanx_1">
+		<text>幸運を祈るぜ 相棒</text>
+	</string>
+	<string id="st_mil_stalker_technic_final_thanx_2">
+		<text>改めてありがとう　助かったよ</text>
+	</string>
+	<string id="st_mil_stalker_technic_hello_1">
+		<text>やあ　会えてうれしいよ！</text>
+	</string>
+	<string id="st_mil_stalker_technic_hello_2">
+		<text>よお\n何を持ってきたか見せてくれ</text>
+	</string>
+	<string id="st_mil_stalker_technic_hello_3">
+		<text>言ってみな　聞いてるぞ</text>
+	</string>
+	<string id="st_mil_stalker_technic_need_help_1">
+		<text>おい 誰か生きてるか？\n助けてくれ！</text>
+	</string>
+	<string id="st_mil_stalker_technic_need_help_2">
+		<text>くそっ\nこんな地下で腐って死ぬのか？</text>
+	</string>
+	<string id="st_mil_stalker_technic_need_help_3">
+		<text>おい！誰か！生きてる奴はいないのか？</text>
+	</string>
+	<string id="st_mil_stalker_technic_wait_actor_ladder_1">
+		<text>どこへ行ったんだ？</text>
+	</string>
+	<string id="st_mil_stalker_technic_wait_actor_ladder_2">
+		<text>なあ こんな所に\n長居はできない　助けてくれ！</text>
+	</string>
+	<string id="st_mil_stalker_technic_wait_actor_ladder_3">
+		<text>おい はしごを持ってきてくれ\nもうここは嫌だ</text>
+	</string>
+	<string id="st_mil_stalker_technic_wait_actor_ladder_4">
+		<text>おい！あんた！助けてくれ！</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_warehouse_compl">
+		<text>たぶんこれで全部だ　大した量じゃないが 値打ち物がいくつかあった</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_warehouse_info">
+		<text>倉庫はあの辺りだ</text>
+	</string>
+	<string id="st_mil_soldier_sky_fanatics_reaction">
+		<text>あのカルトどもはどうやってバリアを抜けたんだろうな？</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_start">
+		<text>ちょっと薄気味悪くなってきただろ？</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_long_dist_1">
+		<text>なあ 一緒に行動しよう</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_long_dist_2">
+		<text>おい ストーカー　離れすぎるなよ</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_long_dist_3">
+		<text>なあ 離れるな　一緒に行こう</text>
+	</string>
+	<string id="st_mil_stalker_technic_village_artefact_found">
+		<text>なあ 見えるか？すごい掘り出し物だ</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_unknowns_reaction_1">
+		<text>くそ あいつら何者だ？</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_unknowns_reaction_2">
+		<text>嫌な感じがする　さっさと出よう</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_drop_vodka_start">
+		<text>なあ あいつに酒を一本投げてみてくれ</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_drop_vodka_wait_1">
+		<text>ぐずぐずするな　酒を一本投げてやれ</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_drop_vodka_wait_2">
+		<text>世界の終わりまで待つ気か？なあ 酒を投げてやれよ！</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_door_open">
+		<text>おい見ろ 扉が開いたぞ　中に入れ！</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_drop_vodka_none">
+		<text>酒がないなら こっちに来い　いつも持ち歩いてるからな</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_drop_vodka_none_wait_1_1">
+		<text>なあ こっちに来い　酒があるぞ</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_drop_vodka_none_wait_1_2">
+		<text>あの倉庫番に渡してくれ　俺には無理だ</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_drop_vodka_none_wait_2">
+		<text>ウォッカを持ってって あいつに飲ませてくれ　俺は近づくのが怖い</text>
+	</string>
+	<string id="st_mil_stalker_technic_army_base_door_close">
+		<text>ちくしょう 参ったな　次はどうすりゃいいんだ？</text>
+	</string>
+	<string id="st_mil_stalker_technic_village_bloodsuckers_reaction">
+		<text>化け物どもがやたら増えたな　ぞっとするぜ</text>
+	</string>
+	<string id="st_mil_stalker_technic_village_electro_artefact_start">
+		<text>さてと…ここに何があるか見てみよう</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_angry_1">
+		<text>おい 何しに来た？</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_angry_2">
+		<text>物資か？</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_angry_3">
+		<text>大佐の命令書は？</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_angry_4">
+		<text>何も渡さん</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_angry_5">
+		<text>だが どうしても欲しいなら\n話し合いには応じる</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_angry_6">
+		<text>俺たちも人間だからな</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_want_vodka_1">
+		<text>ひどい頭痛だ</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_want_vodka_2">
+		<text>迎え酒があれば…</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_want_vodka_3_cc">
+		<text>［うめき声］</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_wait_vodka_1">
+		<text>何か飲むものがあれば…</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_wait_vodka_2">
+		<text>くそっ 喉がからからだ\n強い酒を持ってこい！</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_wait_vodka_3">
+		<text>やれやれ…\n迎え酒もないのか</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_wait_vodka_4">
+		<text>くそっ\nまた酒がない！はあ…</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_wait_vodka_5">
+		<text>酒を一本と つまみが少し\nあれば最高なんだがな！</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_drunk_start_1">
+		<text>ようやくか！</text>
+	</string>
+	<string id="st_mil_army_base_soldier_warehouse_drunk_start_2_cc">
+		<text>［息を吐く音］</text>
+	</string>
+	<string id="st_mil_actor_talk_with_sky_psy_helm_compl">
+		<text>全員 信号源へ向かえ！</text>
+	</string>
+	<string id="st_mil_soldier_sky_primary_info_1">
+		<text>ジュラヴリョフ 応答しろ！</text>
+	</string>
+	<string id="st_mil_soldier_sky_primary_info_2">
+		<text>たった今 ヘリの近くの信号から 会話の一部を傍受した</text>
+	</string>
+	<string id="st_mil_soldier_sky_primary_info_3">
+		<text>残念ながら全部は聞けなかった　手短に言うぞ</text>
+	</string>
+	<string id="st_mil_soldier_sky_primary_info_4">
+		<text>連中は俺たちが近いと知って 急いで引き払ってる</text>
+	</string>
+	<string id="st_mil_soldier_sky_primary_info_5">
+		<text>捕まえるつもりなら 時間がほとんどない</text>
+	</string>
+	<string id="st_mil_soldier_sky_actor_command_compl">
+		<text>了解　出発する！</text>
+	</string>
+	<string id="st_mil_soldier_sky_take_positions">
+		<text>よし いい位置について\n入り口を押さえるぞ</text>
+	</string>
+	<string id="st_mil_actor_heli_final_phrase">
+		<text>くそったれ！</text>
+	</string>
+	<string id="st_mil_soldier_sky_device_broken_1_1">
+		<text>くそ…こんな時に</text>
+	</string>
+	<string id="st_mil_soldier_sky_device_broken_1_2">
+		<text>傍受装置が\n故障した！</text>
+	</string>
+	<string id="st_mil_soldier_sky_device_broken_1_3">
+		<text>どうなってるのかさっぱりだ！</text>
+	</string>
+	<string id="st_mil_soldier_sky_device_broken_2_1">
+		<text>みんなはここで\n入り口を押さえてくれ　俺が見てくる</text>
+	</string>
+	<string id="st_mil_soldier_sky_device_broken_2_2">
+		<text>今 あの手札を\n失うわけにはいかない</text>
+	</string>
+	<string id="st_mil_merc_leader_mercs_attack_start_1">
+		<text>今から思い知らせてやる</text>
+	</string>
+	<string id="st_mil_merc_leader_mercs_attack_start_2">
+		<text>俺の邪魔をした奴がどうなるか！</text>
+	</string>
+	<string id="st_mil_merc_leader_final_monolog_1">
+		<text>痛いか？</text>
+	</string>
+	<string id="st_mil_merc_leader_final_monolog_2_cc">
+		<text>［舌打ち］</text>
+	</string>
+	<string id="st_mil_merc_leader_final_monolog_3">
+		<text>無理するな　何も言わなくていい！</text>
+	</string>
+	<string id="st_mil_merc_leader_final_monolog_4">
+		<text>痛いのは分かってる</text>
+	</string>
+	<string id="st_mil_merc_leader_final_monolog_5">
+		<text>心配するな　お前の英雄気取りの友達も\n同じくらい手厚く歓迎する！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_final_scene_phrase_1_1">
+		<text>隊長！</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_final_scene_phrase_1_2">
+		<text>戻ったんだな…</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_final_scene_phrase_1_3">
+		<text>残念だが 見ての通りだ…</text>
+	</string>
+	<string id="st_mil_soldier_vuslich_final_scene_phrase_2">
+		<text>奴らに殺された</text>
+	</string>
+	<string id="st_mil_actor_final_scene_what_happened">
+		<text>どうしてだ？何が起きた？</text>
+	</string>
+	<string id="st_mil_actor_final_scene_big_mistake">
+		<text>どうやら俺は大きな間違いを犯したらしい…</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_1">
+		<text>もし時を戻せるなら</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_2">
+		<text>教授を逃がしたりはしなかった</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_3">
+		<text>友や罪のないストーカーたちに\n奴らがしてきたこと</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_4">
+		<text>そのすべてを償わせただろう</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_5">
+		<text>あの組織が\n何を目指していようと</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_6">
+		<text>連中は法の裁きを受けるべきだった</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_7">
+		<text>ターマイトのことは…</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_8">
+		<text>ためらわず\nチョルノービリの犬の餌にしてやったはずだ</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_9">
+		<text>あの出来事から\nもう何年もたった</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_10">
+		<text>教授をもう一度\n見つけようとしたが</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_11">
+		<text>残念ながら かなわなかった</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_12">
+		<text>かつての上層部は\n俺を指名手配し</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_13">
+		<text>分隊は完全に解散した</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_14">
+		<text>俺の決断を\n最後まで理解してもらえなかった</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_15">
+		<text>以来 俺はゾーンに身を隠し</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_first_end_16">
+		<text>ストーカーとして生きている</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_second_end_1">
+		<text>大佐が俺たちの分隊に\n課した任務は</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_second_end_2">
+		<text>完了した</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_second_end_3">
+		<text>ドゥビニン教授の命は\n守れなかったが</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_second_end_4">
+		<text>逃亡の理由は\nすべて判明した</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_second_end_5">
+		<text>残念ながら\n任務の途中で 大切な仲間を失い</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_second_end_6">
+		<text>死なせた男には\n逃げられてしまった</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_second_end_7">
+		<text>だが 俺たちは諦めていない</text>
+	</string>
+	<string id="st_mil_actor_final_scene_monolog_second_end_8">
+		<text>ゾーンがいずれ奴と\n決着をつける機会をくれるはずだ</text>
+	</string>
+	<string id="st_gar_army_base_polygon_leader_start">
+		<text>さて新入りども　この一か月で何を学んだか見せてもらうぞ！</text>
+	</string>
+	<string id="st_gar_army_base_polygon_leader_1">
+		<text>ジノヴィエフ 連射！</text>
+	</string>
+	<string id="st_gar_army_base_polygon_leader_2">
+		<text>コスティレフ 単発！</text>
+	</string>
+	<string id="st_gar_army_base_polygon_leader_3">
+		<text>ルブツォフ 次はお前だ！連射！</text>
+	</string>
+	<string id="st_gar_army_base_polygon_leader_end">
+		<text>まったく へたくそどもめ…俺の留守中 ずっと酔ってたのか！？さっさと銃を磨け！ピカピカにしろ 分かったか？</text>
+	</string>
+	<string id="st_mil_trader_bye_1">
+		<text>じゃあ またな</text>
+	</string>
+	<string id="st_mil_trader_bye_2">
+		<text>じゃあな</text>
+	</string>
+	<string id="st_mil_trader_bye_3">
+		<text>さあ 行ってこい</text>
+	</string>
+	<string id="st_mil_trader_bye_4">
+		<text>気をつけろよ　ただでさえ客が少ないんだ</text>
+	</string>
+	<string id="st_mil_trader_bye_5">
+		<text>じゃあな　何かあったら寄ってくれ</text>
+	</string>
+	<string id="st_mil_trader_bye_6">
+		<text>こんな臭いバンカーにこもってるより 冷たいビールを飲みたいな…</text>
+	</string>
+	<string id="st_mil_trader_bye_7">
+		<text>何て言うんだっけ 「片足はここ もう片足はあそこ」ってな　はは！\n俺は腕だ　片腕はここ もう片腕はあそこ！はは！</text>
+	</string>
+	<string id="st_mil_trader_bye_8">
+		<text>335？今のは分からなかった…</text>
+	</string>
+	<string id="st_mil_trader_good_trade_1">
+		<text>いい取引だ！</text>
+	</string>
+	<string id="st_mil_trader_good_trade_2">
+		<text>よし来た！</text>
+	</string>
+	<string id="st_mil_trader_good_trade_3">
+		<text>弾ももう一箱持ってけ！余っても無駄にはならん！</text>
+	</string>
+	<string id="st_mil_trader_good_trade_4">
+		<text>また何か持ってきてくれ！</text>
+	</string>
+	<string id="st_mil_trader_good_trade_5">
+		<text>取引はいつでも歓迎だ　また来てくれ！</text>
+	</string>
+	<string id="st_mil_trader_greet_1">
+		<text>やあ！</text>
+	</string>
+	<string id="st_mil_trader_greet_2">
+		<text>おう よく来たな！</text>
+	</string>
+	<string id="st_mil_trader_greet_3">
+		<text>調子はどうだ 兵隊さん？</text>
+	</string>
+	<string id="st_mil_trader_greet_4">
+		<text>また誰が来やがった？ちょうど飯にしようと思ったのに…</text>
+	</string>
+	<string id="st_mil_trader_greet_5">
+		<text>先に言っとくが ツケはお断りだ！</text>
+	</string>
+	<string id="st_mil_trader_greet_6">
+		<text>少し歩いてこようかな…座りっぱなしだ</text>
+	</string>
+	<string id="st_mil_trader_greet_7">
+		<text>なんて暑さだ まったく…</text>
+	</string>
+	<string id="st_mil_trader_greet_8">
+		<text>何か買うのか？ほら もう品物を求めて行列だぞ！\n今買わなきゃ あとで残るのは散弾銃に詰める塩くらいだ！</text>
+	</string>
+	<string id="st_mil_trader_first_greet_pda_1">
+		<text>おお！</text>
+	</string>
+	<string id="st_mil_trader_first_greet_pda_2">
+		<text>また見ない顔だな　遠慮なく入れ！</text>
+	</string>
+	<string id="st_mil_trader_first_greet_pda_3">
+		<text>道具に 弾薬に 武器に 食い物！</text>
+	</string>
+	<string id="st_mil_trader_first_greet_pda_4">
+		<text>ストーカー向けに何でもあるぞ　しかも安い！</text>
+	</string>
+</string_table>

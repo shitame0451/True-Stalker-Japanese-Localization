@@ -1,0 +1,423 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="nsp_scientific_job_place_scanners">
+		<text>アノマリー活動</text>
+	</string>
+	<string id="nsp_scientific_job_place_scanners_name">
+		<text>指定の場所にスキャナーを5台設置する</text>
+	</string>
+	<string id="nsp_scientific_job_place_scanners_text">
+		<text>変異合成を始めるには、まず活動が一番激しいアノマリーフィールドを見つけないと。指定の場所にスキャナーを設置しよう。</text>
+	</string>
+	<string id="nsp_scientific_job_full">
+		<text>変異合成</text>
+	</string>
+	<string id="nsp_scientific_job_full_place_artefacts_name">
+		<text>変異合成を行う</text>
+	</string>
+	<string id="nsp_scientific_job_full_place_artefacts_text">
+		<text>変異合成に要るものは全部そろった。さあ、仕込むか！</text>
+	</string>
+	<string id="nsp_scientific_job_full_wait_process_name">
+		<text>変異合成が終わるのを待つ</text>
+	</string>
+	<string id="nsp_scientific_job_full_wait_process_text">
+		<text>変異合成は始まったようだ。少し待とう…</text>
+	</string>
+	<string id="nsp_scientific_job_full_take_artefact_name">
+		<text>アーティファクトを回収する</text>
+	</string>
+	<string id="nsp_scientific_job_full_take_artefact_text">
+		<text>何か出てきた。変異合成は成功したみたいだ。</text>
+	</string>
+	<string id="nsp_scientific_job_full_go_agroprom_name">
+		<text>変成アーティファクトをドゥビニンに届ける</text>
+	</string>
+	<string id="nsp_scientific_job_full_go_agroprom_text">
+		<text>どうやらうまくいったな。アグロプロムに戻って、苦労した分の報酬をもらおう。</text>
+	</string>
+	<string id="nsp_scientific_job_find_artefact">
+		<text>珍しいアーティファクト</text>
+	</string>
+	<string id="nsp_scientific_job_find_artefact_name">
+		<text>軍事基地で「コンクリートチャンク」を探す</text>
+	</string>
+	<string id="nsp_scientific_job_find_artefact_text">
+		<text>変異合成を成功させるには、珍しいアーティファクト「コンクリートチャンク」を見つけないと。廃軍事基地の辺りにあるはずだ。</text>
+	</string>
+	<string id="nsp_scientific_job_generators">
+		<text>発電機</text>
+	</string>
+	<string id="nsp_scientific_job_generators_start_name">
+		<text>電源を切る方法を探す</text>
+	</string>
+	<string id="nsp_scientific_job_generators_start_text">
+		<text>発電機が動いてる。何で動き続けてるのかは分からない。アーティファクトは制御室にあるはずだから、どうにか中に入りたい。だが、どうやって電気を止める？無理に突っ込むわけにもいかないし、まず辺りをよく調べよう。</text>
+	</string>
+	<string id="nsp_mysterious_death">
+		<text>謎の死</text>
+	</string>
+	<string id="nsp_mysterious_death_check_corpse_name">
+		<text>ストーカーの遺体を調べる</text>
+	</string>
+	<string id="nsp_mysterious_death_check_corpse_text">
+		<text>知らないストーカーが目の前で落ちてきて死んだ。遺体を調べてみよう。何か見つかるかもしれない。</text>
+	</string>
+	<string id="nsp_mysterious_death_go_village_name">
+		<text>村で死んだストーカーについて聞く</text>
+	</string>
+	<string id="nsp_mysterious_death_go_village_text">
+		<text>カイトというストーカーが残した書き置きに、死ぬ前に何かにつけられていたとある。村の連中にカイトのことを聞いてみよう。まずはまとめ役に会いに行くか。</text>
+	</string>
+	<string id="nsp_mysterious_death_check_home_name">
+		<text>フェレットが命を絶った家を調べる</text>
+	</string>
+	<string id="nsp_mysterious_death_check_home_text">
+		<text>ユスタスによると、カイトだけじゃない。半年前にも、フェレットというストーカーが家の中で自分を撃ったらしい。現場を調べれば、何か見つかるかもしれない。</text>
+	</string>
+	<string id="nsp_mysterious_death_check_home_letter_end_name">
+		<text>書き置きをユスタスに見せる</text>
+	</string>
+	<string id="nsp_mysterious_death_check_home_letter_end_text">
+		<text>フェレットが自分を撃った家で、あいつの書き置きを見つけた。ユスタスに見せよう。</text>
+	</string>
+	<string id="nsp_mysterious_death_speak_with_stalkers_name">
+		<text>地元のストーカーに聞き込みをする</text>
+	</string>
+	<string id="nsp_mysterious_death_speak_with_stalkers_text">
+		<text>フェレットが死んだ家で書き置きを見つけたが、分からないことが増えただけだ。あのストーカーたちが死ぬ前、誰がつけ回してたんだ？地元の連中に聞いてみよう。ユスタスは、カイトが生前に仕事をしていたマスターストーカーの一隊を訪ねに行った。何か聞けるといいが。</text>
+	</string>
+	<string id="nsp_mysterious_death_speak_suicide_stalker_informator_name">
+		<text>ザルムトを捜してフェレットの話を聞く</text>
+	</string>
+	<string id="nsp_mysterious_death_speak_suicide_stalker_informator_text">
+		<text>ザルムトという若いストーカーが、フェレットの死について何か知ってるかもしれない。野営地の近くの廃屋、その辺りを探してみよう。</text>
+	</string>
+	<string id="nsp_mysterious_death_speak_leader_suicide_name">
+		<text>ユスタスのところへ戻る</text>
+	</string>
+	<string id="nsp_mysterious_death_speak_leader_suicide_text">
+		<text>どうも手詰まりだな。新しいことはほとんど分からなかった。ユスタスはそろそろマスターストーカーたちのところから戻ってきてるだろう。何か聞けたかもしれないし、話してみよう。</text>
+	</string>
+	<string id="nsp_mysterious_death_take_leader_letter_name">
+		<text>ユスタスの書き置きを読む</text>
+	</string>
+	<string id="nsp_mysterious_death_take_leader_letter_text">
+		<text>ユスタスは死んだ…遺体のそばに書き置きがある。</text>
+	</string>
+	<string id="nsp_mysterious_death_relax_leader_suicide_name">
+		<text>何が起きたか話し合う</text>
+	</string>
+	<string id="nsp_mysterious_death_relax_leader_suicide_text">
+		<text>何だよ、これは！どうしてこんなことになるんだ？これからどうするか、ストーカーたちと話し合おう。</text>
+	</string>
+	<string id="nsp_mysterious_death_speak_masters_name">
+		<text>マスターストーカーにユスタスのことを聞く</text>
+	</string>
+	<string id="nsp_mysterious_death_speak_masters_text">
+		<text>橋のそばのベテラン連中は、死んだストーカーたちを生きてるうちに見た最後の何人かに入る。夕方に様子を見に行って、次の手を考えよう。</text>
+	</string>
+	<string id="nsp_mysterious_death_run_away_name">
+		<text>逃げる</text>
+	</string>
+	<string id="nsp_mysterious_death_run_away_text">
+		<text>…</text>
+	</string>
+	<string id="nsp_mysterious_death_suicide_actor_name">
+		<text>橋から身を投げる</text>
+	</string>
+	<string id="nsp_mysterious_death_suicide_actor_text">
+		<text>もうほかに手がない。あの黒い影が俺の中にいる。俺自身を殺さなきゃ、あいつらを殺せない。</text>
+	</string>
+	<string id="nsp_mysterious_death_search_killer_name">
+		<text>ストーカーたちを殺した者を捜す</text>
+	</string>
+	<string id="nsp_mysterious_death_search_killer_text">
+		<text>ストーカーたちを殺して、村全体に呪いをかけた奴からは機械油の臭いがした。何かの手掛かりになるだろうか？村に行って探ってみよう。</text>
+	</string>
+	<string id="nsp_mysterious_death_deliver_killer_name">
+		<text>パンクラトを川岸に連れていく</text>
+	</string>
+	<string id="nsp_mysterious_death_deliver_killer_text">
+		<text>パンクラトが餌に食いついた。あとは橋まで連れていく。そこで全部終わるといいが。</text>
+	</string>
+	<string id="nsp_mysterious_death_final_name">
+		<text>5人のストーカーを埋葬する</text>
+	</string>
+	<string id="nsp_mysterious_death_final_text">
+		<text>金目当ての奴のせいで、ストーカーが5人死んだ。そのうちの一人がナズグルだった。どうやったか分からないが、真相を突き止めるのを手伝ってくれた。これで5人が安らかに眠れて、野営地の呪いも終わるといい。</text>
+	</string>
+	<string id="nsp_masters_flashback_task">
+		<text>楽な稼ぎ</text>
+	</string>
+	<string id="nsp_masters_flashback_task_task_kill_stalkers_name">
+		<text>眠っているストーカーたちを始末する</text>
+	</string>
+	<string id="nsp_masters_flashback_task_task_kill_stalkers_text">
+		<text>念のため、こいつらは始末しておこう。</text>
+	</string>
+	<string id="nsp_masters_flashback_task_task_take_items_name">
+		<text>戦利品を取る</text>
+	</string>
+	<string id="nsp_masters_flashback_task_task_take_items_text">
+		<text>あった。物資の入ったバックパックだ…</text>
+	</string>
+	<string id="nsp_masters_flashback_task_task_speak_stalker_car_help_name">
+		<text>おとり役と話す</text>
+	</string>
+	<string id="nsp_masters_flashback_task_task_speak_stalker_car_help_text">
+		<text>そろそろおとり役の件を片づけよう。</text>
+	</string>
+	<string id="nsp_village_gain_confidence">
+		<text>村のスキャナー</text>
+	</string>
+	<string id="nsp_village_gain_confidence_start_name">
+		<text>ストーカーたちの信頼を得る</text>
+	</string>
+	<string id="nsp_village_gain_confidence_start_text">
+		<text>知らない奴が野営地に得体の知れない機械を置くんだ。そりゃ地元のストーカーも嫌がるよな。まずは信頼してもらわないと。困り事を解決してやれば、認めてもらえるかもしれない。</text>
+	</string>
+	<string id="nsp_village_gain_confidence_place_scaner_name">
+		<text>スキャナーの設置を試みる</text>
+	</string>
+	<string id="nsp_village_gain_confidence_place_scaner_text">
+		<text>仲間として認めてもらうために、やれることはやったと思う。これで村にスキャナーを置けるといいけどな。</text>
+	</string>
+	<string id="nsp_suicide_stalker_treasure_task">
+		<text>カイトの隠した戦利品</text>
+	</string>
+	<string id="nsp_suicide_stalker_treasure_task_start_name">
+		<text>隠し場所を調べる</text>
+	</string>
+	<string id="nsp_suicide_stalker_treasure_task_start_text">
+		<text>カイトが戦利品を隠してた場所が分かった。何か面白いものが見つかるかもしれない。</text>
+	</string>
+	<string id="nsp_polter_scaner_task">
+		<text>ポルターガイスト</text>
+	</string>
+	<string id="nsp_polter_scaner_task_start_name">
+		<text>ミュータントとバス停の関係を調べる</text>
+	</string>
+	<string id="nsp_polter_scaner_task_start_text">
+		<text>妙なポルターガイストがバス停の周りを飛び回ってる。あそこが巣なのか？それなら何で俺を襲わないんだ？変だな…周りを調べてみよう。巣だとしたら、そこにスキャナーを置くのはまずい。どうにかあいつを追い払わないと。</text>
+	</string>
+	<string id="nsp_polter_scaner_task_search_items_name">
+		<text>兵士の所持品を探す</text>
+	</string>
+	<string id="nsp_polter_scaner_task_search_items_text">
+		<text>バス停を飛び回ってるあれは、どうやら近くの基地にいた兵士が何かの拍子に変異したポルターガイストらしい。手記に、所持品の置き場所が書いてあった。行ってみれば何か分かるかもしれない。</text>
+	</string>
+	<string id="nsp_polter_scaner_task_follow_polter_name">
+		<text>その生き物についていく</text>
+	</string>
+	<string id="nsp_polter_scaner_task_follow_polter_text">
+		<text>あの妙なポルターガイスト、こっちへ移ってきた。襲う気はなさそうだし、どうも何か伝えたがってる。ついていってみるか？</text>
+	</string>
+	<string id="nsp_polter_scaner_task_take_reward_name">
+		<text>報酬を受け取る</text>
+	</string>
+	<string id="nsp_polter_scaner_task_take_reward_text">
+		<text>何だこれ、兵士の持ち物を届けた礼か？気味が悪いし、何が何だかさっぱりだ…</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner">
+		<text>狩猟</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_start_speak_name">
+		<text>ザハルと話す</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_start_speak_text">
+		<text>地元のハンターの頭に、点検するからとスキャナーを持っていかれた。待つ間に狩りに出ることにした。ジャグの話じゃ、いい稼ぎになるらしい。試してみるか。</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_wait_night_name">
+		<text>夜が明けるまで待つ</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_wait_night_text">
+		<text>ザハルの話じゃ、夜の森は危ない。夜が明けるのを待って、狩りに出よう。</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_search_shotgun_name">
+		<text>ショットガンを手に入れる</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_search_shotgun_text">
+		<text>ザハルに、ショットガンを持ってこいと言われた。軍事基地に武器が残ってるかもしれないそうだ。探せば何か見つかるだろう。</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_start_hunt_name">
+		<text>ザハルと狩りに出る</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_start_hunt_text">
+		<text>ザハルと狩りだ。やることは単純で、獲物を撃つ。いざという時はザハルを援護する。</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_kill_monsters_name">
+		<text>怪物を倒す</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_kill_monsters_text">
+		<text>ザハルに手を貸して、ミュータントを倒そう。</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_help_boss_name">
+		<text>ザハルを助ける</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_help_boss_text">
+		<text>…</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_take_scanner_name">
+		<text>スキャナーを回収する</text>
+	</string>
+	<string id="nsp_hunter_retrieve_scanner_take_scanner_text">
+		<text>…</text>
+	</string>
+	<string id="nsp_brawl_task">
+		<text>騒動</text>
+	</string>
+	<string id="nsp_brawl_task_start_name">
+		<text>正体不明の連中から逃げる</text>
+	</string>
+	<string id="nsp_brawl_task_start_text">
+		<text>科学者の調査隊と落ち合うはずの場所で待ち伏せされた。どういうことだ？</text>
+	</string>
+	<string id="nsp_brawl_task_hide_in_village_name">
+		<text>村に身を隠す</text>
+	</string>
+	<string id="nsp_brawl_task_hide_in_village_text">
+		<text>数分前に撃ってきた連中を信用できるか。近場で安全なのは、廃村のストーカーの野営地だけだ。いくら腕に自信があっても、あそこまでは踏み込んでこないだろう。</text>
+	</string>
+	<string id="nsp_brawl_task_hide_artefact_name">
+		<text>変成アーティファクトを埋める</text>
+	</string>
+	<string id="nsp_brawl_task_hide_artefact_text">
+		<text>どうも様子がおかしい。アーティファクトは手放さないと。廃トンネルなら埋める場所に困らないだろう。そこからコルドンへ向かおう。</text>
+	</string>
+	<string id="nsp_brawl_task_leave_the_territory_name">
+		<text>ノヴォシェペリチを離れる</text>
+	</string>
+	<string id="nsp_brawl_task_leave_the_territory_text">
+		<text>よし、ここを出よう。ユロクにも連絡しないと。ゾーンを離れるんだ。</text>
+	</string>
+	<string id="nsp_brawl_task_speak_jurok_name">
+		<text>ユロクと話す</text>
+	</string>
+	<string id="nsp_brawl_task_speak_jurok_text">
+		<text>ゾーンから出るつもりだ。最後にユロクに会って、全部話しておこう。</text>
+	</string>
+	<string id="nsp_general_boar_task">
+		<text>シュトック将軍</text>
+	</string>
+	<string id="nsp_general_boar_task_go_last_meeting_place_name">
+		<text>森の開けた場所に戻る</text>
+	</string>
+	<string id="nsp_general_boar_task_go_last_meeting_place_text">
+		<text>最後に将軍に出くわした、森の開けた場所へ戻ろう。俺とザハルでかなりの手傷を負わせたから、何か跡が残ってるかもしれない。</text>
+	</string>
+	<string id="nsp_general_boar_task_following_bloody_drops_name">
+		<text>血の跡をたどる</text>
+	</string>
+	<string id="nsp_general_boar_task_following_bloody_drops_text">
+		<text>ザハルが手傷を負わせたボアだ。血の跡をたどれば、巣まで行けるかもしれない。</text>
+	</string>
+	<string id="nsp_general_boar_task_check_boar_home_name">
+		<text>巣穴を調べる</text>
+	</string>
+	<string id="nsp_general_boar_task_check_boar_home_text">
+		<text>ここがシュトック将軍の巣らしい。中を調べて、手負いのうちに仕留めよう。</text>
+	</string>
+	<string id="nsp_general_boar_task_kill_boar_name">
+		<text>怪物を倒す</text>
+	</string>
+	<string id="nsp_general_boar_task_kill_boar_text">
+		<text>巨大なボアを見つけた。あとは仕留めるだけだ。</text>
+	</string>
+	<string id="nsp_general_boar_task_search_corp_name">
+		<text>ハンターの遺体を調べる</text>
+	</string>
+	<string id="nsp_general_boar_task_search_corp_text">
+		<text>洞窟で、行方不明になったハンターの一人の遺体を見つけた。調べてみよう。</text>
+	</string>
+	<string id="nsp_general_boar_task_hunter_pot_go_reward_name">
+		<text>ジャグに結果を報告する</text>
+	</string>
+	<string id="nsp_general_boar_task_hunter_pot_go_reward_text">
+		<text>シュトック将軍を仕留めた。ジャグに全部話そう。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task">
+		<text>ノヴォシェペリチの音楽家</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_start_talk_name">
+		<text>うまく弾けない理由をストーカーに聞く</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_start_talk_text">
+		<text>ストーカーが何人か休んでる小さな野営地に出た。一人がギターを弾いてるが、まあひどい。これはひとこと茶化さずにいられないな。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_find_item_name">
+		<text>ユレツのためにギターを手に入れる</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_find_item_text">
+		<text>あのストーカーに、代わりのギターを探すと言った。ノヴォシェペリチの村ならよさそうなのがあるかもしれない。村の連中に聞いてみよう。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_take_reward_name">
+		<text>ユレツにギターを渡す</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_take_reward_text">
+		<text>とりあえず壊れてないギターが手に入った。これであいつが弾けるといいけどな。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_search_stalker_name">
+		<text>見つけたギターをユレツに届ける</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_search_stalker_text">
+		<text>この前、壊れたギターを抱えた気の毒な音楽家に会った。こいつならちょうどいいだろう。せっかく見つけたんだ、持っていってやろう。</text>
+	</string>
+	<string id="nsp_freedom_meet_task">
+		<text>フリーダムの分隊</text>
+	</string>
+	<string id="nsp_freedom_meet_task_name">
+		<text>リーダーと話す</text>
+	</string>
+	<string id="nsp_freedom_meet_task_text">
+		<text>フリーダムのクラブという男に、何やら話があるから来てくれと言われた。まあ、話くらい聞いても損はない。</text>
+	</string>
+	<string id="nsp_freedom_bandits_task">
+		<text>石油貯蔵所</text>
+	</string>
+	<string id="nsp_freedom_bandits_task_start_name">
+		<text>クラブと協力してバンディットを排除する</text>
+	</string>
+	<string id="nsp_freedom_bandits_task_start_text">
+		<text>フリーダムの生き残りの一人、クラブに手を貸してくれと頼まれた。石油貯蔵所からバンディットを追い出して、しばらく仲間とそこに腰を落ち着けたいらしい。</text>
+	</string>
+	<string id="nsp_freedom_bandits_task_take_reward_name">
+		<text>クラブと話す</text>
+	</string>
+	<string id="nsp_freedom_bandits_task_take_reward_text">
+		<text>バンディットは片づいた。フリーダムの分隊長に報酬の話をしよう。</text>
+	</string>
+	<string id="nsp_freedom_monster_task">
+		<text>大きな問題</text>
+	</string>
+	<string id="nsp_freedom_monster_task_start_talk_name">
+		<text>クラブと話す</text>
+	</string>
+	<string id="nsp_freedom_monster_task_start_talk_text">
+		<text>フリーダムがまた俺に用があるらしい。面白い話かもしれない。近くを通ったら寄ってみよう。</text>
+	</string>
+	<string id="nsp_freedom_monster_task_need_to_think_name">
+		<text>キメラ狩りの準備をする</text>
+	</string>
+	<string id="nsp_freedom_monster_task_need_to_think_text">
+		<text>フリーダムの分隊が困ってる。野営地のそばをうろつくキメラを狩るから、手を貸してくれとクラブに頼まれた。あんなミュータントは見たことがない。行くなら、しっかり準備しておこう。</text>
+	</string>
+	<string id="nsp_freedom_monster_task_follow_leader_name">
+		<text>クラブについていく</text>
+	</string>
+	<string id="nsp_freedom_monster_task_follow_leader_text">
+		<text>もうじき着く。あとはキメラにそっと近づき、4人がかりで一斉に撃ち込む。</text>
+	</string>
+	<string id="nsp_freedom_monster_task_kill_monster_name">
+		<text>キメラを倒す</text>
+	</string>
+	<string id="nsp_freedom_monster_task_kill_monster_text">
+		<text>ここからが一番厄介だ。キメラを片づけないと。神のご加護を…</text>
+	</string>
+	<string id="nsp_freedom_monster_task_final_talk_name">
+		<text>クラブと話す</text>
+	</string>
+	<string id="nsp_freedom_monster_task_final_talk_text">
+		<text>キメラは死んだ。これでこの辺も少しは安全だろう。報酬のことをフリーダムの分隊長に聞こう。</text>
+	</string>
+</string_table>

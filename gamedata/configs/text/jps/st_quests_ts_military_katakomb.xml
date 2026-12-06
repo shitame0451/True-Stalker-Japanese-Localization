@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="mkat_battle_task">
+		<text>バトルロイヤル</text>
+	</string>
+	<string id="mkat_battle_task_main_title_name">
+		<text>生き残る</text>
+	</string>
+	<string id="mkat_battle_task_main_title_text">
+		<text>傭兵に捕まり、連中のゲームに参加させられた。ストーカー十人のうち、生き残れるのは一人だけ。どうやら選択の余地はない。</text>
+	</string>
+	<string id="mkat_battle_task_final_merc_leader_name">
+		<text>正体不明の男と地上に出る</text>
+	</string>
+	<string id="mkat_battle_task_final_merc_leader_text">
+		<text>はしごを上っている間、あいつは俺の後頭部を撃てたはずだ。妙だな…この忌々しい地下道から確実に出るには、今はあいつについていくのがいい。</text>
+	</string>
+	<string id="mkat_battle_task_final_solo_name">
+		<text>一人で地上に出る</text>
+	</string>
+	<string id="mkat_battle_task_final_solo_text">
+		<text>正体不明の男は弾が当たった途端、跡形もなく消えた。次に会う時はよほど用心したほうがいい。今はここを出よう。あいつが抜け穴の話をしていた。</text>
+	</string>
+</string_table>

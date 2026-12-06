@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="encyclopedia_mutant_unknown">
+		<text>未知の生物</text>
+	</string>
+	<string id="encyclopedia_mutant_animal">
+		<text>変異した動物</text>
+	</string>
+	<string id="encyclopedia_mutant_unmutated_animal">
+		<text>動物</text>
+	</string>
+	<string id="encyclopedia_mutant_experimental">
+		<text>実験個体</text>
+	</string>
+	<string id="encyclopedia_mutant_human">
+		<text>人間</text>
+	</string>
+	<string id="encyclopedia_mutant_bird">
+		<text>鳥類</text>
+	</string>
+	<string id="encyclopedia_mutants_crow">
+		<text>カラス</text>
+	</string>
+	<string id="encyclopedia_mutants_crow_descr">
+		<text>カラスはゾーンで生き残った数少ない鳥の一種だ。放射線に耐えられず、アノマリーを避けるすべも身につけられなかった鳥は多い。重力の乱れが入り組む空域で命を落とさないよう、軍のパイロットは複雑な検出器を使う。ところがカラスは難なく飛び回る。その秘密に鳥類学者や生物学者は頭を悩ませている。この現象を説明する説はいくつもあるが、発達した脳がきわめて複雑な反射を身につけた結果だという点では一致している。</text>
+	</string>
+	<string id="encyclopedia_mutants_flesh">
+		<text>フレッシュ</text>
+	</string>
+	<string id="encyclopedia_mutants_flesh_descr">
+		<text>ゾーンに取り残された家畜のブタは、ほかの多くの生物と同じく大きく変異した。代謝をつかさどる遺伝子が影響を受け、外見や性質が一変した。ストーカーがフレッシュと呼ぶこの変異したブタは、ゾーンが自然をゆがめた最たる例の一つだ。うろこと骨からなる外皮を持ち、再生能力が大幅に高まり、神経系も複雑になった。普通のブタと同じく雑食性で、空腹ならストーカーにも襲いかかる。</text>
+	</string>
+	<string id="encyclopedia_mutants_flesh_talker">
+		<text>声まねフレッシュ</text>
+	</string>
+	<string id="encyclopedia_mutants_flesh_talker_descr">
+		<text>声まねフレッシュは長いあいだ、ストーカーが焚き火を囲み、新入りを怖がらせるために語る作り話と思われていた。だが、その中には信憑性の高い目撃談も複数あった。主にチョルノービリ・ゾーン南西部の沼地の奥に生息し、ときおり狩りをするためアグロプロムやコルドンまで出てくると見られる。この個体の特徴は人の声をまねられることで、その声を使って獲物をおびき寄せる。科学者は、野営地に忍び寄り、ストーカーの声を録音機のように覚えてから狩りに使うと考えている。普通のフレッシュが進化したのか、立入禁止区域内の研究所が実験で生み出したのか、由来は分かっていない。沼地の奥にミュータントを使って不気味な実験をする狂った科学者がいて、その科学者が生み出したものかもしれないという噂もある。</text>
+	</string>
+	<string id="encyclopedia_mutants_boar">
+		<text>ボア</text>
+	</string>
+	<string id="encyclopedia_mutants_boar_descr">
+		<text>肩までの高さが1.5mにも達する大型獣。ゾーン外の同種より生命力も攻撃性も強く、大半のミュータントに引けを取らない。放射線とアノマリーによる変異は外見にも大きく表れている。毛の抜けた箇所と、長く硬い毛が生えた箇所があり、ひづめは爪のように尖っている。瞳の色は薄れ、毛が抜けた頭には色素斑と深いしわがある。放射線に強く、汚染のひどい場所にも長くとどまれる。たいてい助走をつけて突進し、牙で腹を裂くか、相手を突き倒そうとする。</text>
+	</string>
+	<string id="encyclopedia_mutants_boar_king">
+		<text>シュトック将軍</text>
+	</string>
+	<string id="encyclopedia_mutants_boar_king_descr">
+		<text>ノヴォシェペリチ村の周辺の森に、普通の個体の倍はある巨大なボアがいるという噂は、原発事故よりずっと前の1975年からあった。地元の猟師たちは何週間も森にこもり、跡を追って仕留めようとしたが、徒労に終わった。そんな獣はいない、村の男たちの作り話だと考える者も多かった。さながら地元版のネッシーだ。それから数十年、村の周囲がゾーンの一部となり、ストーカーが足を踏み入れるようになると、伝説がよみがえった。森で怪物を見たという証言が相次ぎ、ストーカーの一団が襲われて死者が出たこともある。地元のハンターはこの獣を追って仕留めることを最優先にしており、異様な大きさと姿から「シュトック将軍」と呼んでいる。</text>
+	</string>
+	<string id="encyclopedia_mutants_dog">
+		<text>ブラインドドッグ</text>
+	</string>
+	<string id="encyclopedia_mutants_dog_descr">
+		<text>最初の事故から犬は何世代も交代し、世代を重ねるごとにゾーンの影響が強く表れるようになった。突然変異と環境への適応によって、もともと目立たなかった能力が強まり、代わりにそれまでの能力が失われることもあった。特に変化したのは視覚だ。嗅覚が急速に発達し、目に頼る必要がほとんどなくなった。目の見えない子犬でも、見える犬と同じかそれ以上に生き延びられたほどだ。やがて普通の犬はゾーンから姿を消し、新種のブラインドドッグに取って代わられた。アノマリーや放射線など、ゾーンにひそむ目に見えない危険をよく察知し、避けて通る。祖先と同じく群れで狩るため、大群に遭遇すれば、十分に武装したストーカーでも危険だ。</text>
+	</string>
+	<string id="encyclopedia_mutants_dog_amur">
+		<text>アムール</text>
+	</string>
+	<string id="encyclopedia_mutants_dog_amur_descr">
+		<text>チョルノービリの立入禁止区域で、犬はとても人間の友とは呼べない。だが、このあたりで一匹だけ、優しさと勇敢さを残した犬がいる。ノヴォシェペリチ周辺のハンターが連れているアムールだ。村の廃屋で寝ているところを見つけたとき、ハンターたちの予想に反して襲いもせず、尾を振ってストーカーに前足を差し出した。そのまま一行についてきて野営地に住みついたが、反対する者は誰もいなかった。何年もかけて狩りに役立つ技を覚え、今では立派な仲間だ。2006年にゾーンへ入った最初期のストーカーの一人が飼っていたともいわれるが、その飼い主の行方は分からない。</text>
+	</string>
+	<string id="encyclopedia_mutants_dog">
+		<text>ブラインドドッグ</text>
+	</string>
+	<string id="encyclopedia_mutants_dog_descr">
+		<text>最初の事故から犬は何世代も交代し、世代を重ねるごとにゾーンの影響が強く表れるようになった。突然変異と環境への適応によって、もともと目立たなかった能力が強まり、代わりにそれまでの能力が失われることもあった。特に変化したのは視覚だ。嗅覚が急速に発達し、目に頼る必要がほとんどなくなった。目の見えない子犬でも、見える犬と同じかそれ以上に生き延びられたほどだ。やがて普通の犬はゾーンから姿を消し、新種のブラインドドッグに取って代わられた。アノマリーや放射線など、ゾーンにひそむ目に見えない危険をよく察知し、避けて通る。祖先と同じく群れで狩るため、大群に遭遇すれば、十分に武装したストーカーでも危険だ。</text>
+	</string>
+	<string id="encyclopedia_mutants_pseudodog">
+		<text>シュードドッグ</text>
+	</string>
+	<string id="encyclopedia_mutants_pseudodog_descr">
+		<text>名前からは想像しにくいが、シュードドッグは犬ではなくオオカミの子孫だ。事故当時、ゾーンの森にいた野生のオオカミが、最も危険なミュータントの一種の祖先となった。変異した犬とは、野生のオオカミと雑種犬ほどに違う。縄張りを持ち、侵入者には見境なく襲いかかる。反応は稲妻のように速く、機敏で歯も鋭い。大型のミュータントも、十分に武装したストーカーも、簡単には太刀打ちできない。</text>
+	</string>
+	<string id="encyclopedia_mutants_psydog">
+		<text>プサイドッグ</text>
+	</string>
+	<string id="encyclopedia_mutants_psydog_descr">
+		<text>単独で行動し、たいていプサイフィールドの近くに現れる。主にストーカーを狩り、縄張りにほかの個体がいることを嫌う。外見が似ているため、シュードドッグと間違われやすい。体毛が白いほかはそっくりだが、実際に相手を傷つけられる分身の幻影を作り出す能力がある。</text>
+	</string>
+	<string id="encyclopedia_mutants_psydog_boss">
+		<text>異常なプサイドッグ</text>
+	</string>
+	<string id="encyclopedia_mutants_psydog_boss_descr">
+		<text>ガーベジからバーへ向かう道に犬の群れがいるという噂は、何年も前からある。この「犬の道」では多くのルーキーが命を落とし、ベテランですら手を焼くことがあった。「デューティーは何を見てるんだ。自分たちの拠点への道も安全にできないのか？」バーのカウンターでは、そんな声をよく耳にする。何年かたつうちに、事情を知るストーカーは危険を迂回し、犬をやり過ごす方法を覚えた。ところが最近、普通の個体をはるかに上回る力を持つ、異常なプサイドッグの群れが目撃され始めた。稲妻のように速く、無生物から幻影を作り、人の意識にも干渉する。デューティーの隊員は何度も群れを追跡しようとしたが、成功していない。今やバーまでの道は、運と実力が試される難所だ。</text>
+	</string>
+	<string id="encyclopedia_mutants_cat">
+		<text>バユン</text>
+	</string>
+	<string id="encyclopedia_mutants_cat_descr">
+		<text>基本的にはネコだ。暗闇でもよく見え、水や火を嫌い、犬を恐れる。主に鳥やラットを食べるが、ゾーンにはどちらも多い。身を守るときは鋭い爪だけでなく、威嚇音とうなり声が混じったような相手に向かって特殊な鳴き声を発する。発情期に争うネコの声を、何倍にも大きくしたような音だ。耳では聞き取れない周波数も含まれ、至近距離で浴びると、一時的にパニックを起こし、行動が乱れ、心拍の上昇、手足の震え、吐き気、聴力の低下などを引き起こす。その隙にバユンは爪で襲いかかるか、逃げ去る。体はまばらな毛に覆われたネコに似ているが、約2倍の大きさがあり、前半身のほうが高く幅も広い。筋肉質で脚は強く、あごは前へ突き出ている。頭の上部もネコに似ているが、体に対して不釣り合いに大きい。あごは特に強く、のどの両側には音を共鳴させる袋が垂れ下がっている。</text>
+	</string>
+	<string id="encyclopedia_mutants_tushkano">
+		<text>オオネズミ</text>
+	</string>
+	<string id="encyclopedia_mutants_tushkano_descr">
+		<text>ハンター泣かせの獣だ！体が小さいからと侮るのは、命取りになりかねない。とてつもなくすばしっこく、いつも大群で移動する。</text>
+	</string>
+	<string id="encyclopedia_mutants_bloodsucker">
+		<text>ブラッドサッカー</text>
+	</string>
+	<string id="encyclopedia_mutants_bloodsucker_descr">
+		<text>半ば伝説の怪物。古参のストーカーは、猫背の長身で、口のあたりから多数の触手が伸びた人型の生物だと語る。獲物が生きているうちに首に触手を食い込ませ、動けなくしてから血を吸うという。後にはミイラのように干からびた体だけが残る。最も驚くべきは、姿を消す能力だ。多くのストーカーがこの生物に命を奪われたと見られる。生きて戻ったわずかな目撃者によれば、沼地や地下のような湿った場所を好む。</text>
+	</string>
+	<string id="encyclopedia_mutants_electric_bloodsucker">
+		<text>帯電ブラッドサッカー</text>
+	</string>
+	<string id="encyclopedia_mutants_electric_bloodsucker_descr">
+		<text>チョルノービリの立入禁止区域の動物を調べるうち、科学者は一つの結論に達した。怪物は生息場所によって習性や外見、さらには能力まで変える。軍事倉庫の変電所付近にすみついたブラッドサッカーの一群も、その例だ。エレクトロの電気を蓄え、相手を襲うときに使うらしい。普通のブラッドサッカーに出くわせば、手痛い一撃をくらったうえに血まで吸われる。こいつらが相手では、おまけに強烈な電撃も浴びる。幸い、こんな「電気屋」はゾーンでもめったにいない。</text>
+	</string>
+	<string id="encyclopedia_mutants_pseudogigant">
+		<text>シュードジャイアント</text>
+	</string>
+	<string id="encyclopedia_mutants_pseudogigant_descr">
+		<text>しずく形の胴体に異様に発達した一対の手足がついた巨体。それがシュードジャイアントだ。手足は移動に使い、獲物もこれでつかむ。成体は高さ約2mに対し、重さは2トンにも達する。鈍重そうに見えて動きは速く、筋肉は驚くほど強力で、骨は金属並みに頑丈だ。脳は厚さ約100mmもの頭蓋骨で守られ、複雑な機能の多くを脊髄が担う。地表に局地的な衝撃波を起こし、一定の範囲にいる生き物をすべてなぎ倒す能力も特筆に値する。</text>
+	</string>
+	<string id="encyclopedia_mutants_chimera">
+		<text>キメラ</text>
+	</string>
+	<string id="encyclopedia_mutants_chimera_descr">
+		<text>鋭い爪のついた力強い四肢を持つ双頭の猛獣。ずる賢く力も強い。一瞬で獲物のそばに迫り、爪で引き裂く。何人かがこいつの爪にかかって命を落とし、ストーカーはこの怪物をキメラと名付けた。一部のアノマリーは効かない。頭が二つあることは、知能の高さを示すのかもしれない。</text>
+	</string>
+	<string id="encyclopedia_mutants_night_chimera">
+		<text>ミッドナイトキメラ</text>
+	</string>
+	<string id="encyclopedia_mutants_night_chimera_descr">
+		<text>見た目は普通のキメラだが、姿を消す能力を持つ。どうやってその能力を得たのかは謎だ。またしても科学者の実験の産物か、それともこの地で自然に進化したのか。ストーカーにとって幸いなことに、ゾーンでもめったに目にすることはない。</text>
+	</string>
+	<string id="encyclopedia_mutants_burer">
+		<text>ブーラー</text>
+	</string>
+	<string id="encyclopedia_mutants_burer_descr">
+		<text>念動力を持つ、ずんぐりした異形の小男。思念だけで重い物を動かし、目に見えない力の壁も作れる。かつては普通の人間だった。おそらく囚人か、運悪く人体の超常能力、特に念動力の増強計画に加わった無謀な志願者だ。実験の副作用で人の姿と正気を失い、怪物と化した。人間の道徳や情けは通じない。楽しみと食料のために人を殺し、さまざまな超常の技を使う。人間のふりをしてストーカーを待ち伏せに誘い込んだ例もある。ゆったりした服はおそらく特殊な制服の残りで、彼らはほかのミュータントよりも大事にしている。その服のおかげで、少なくとも遠目には人間に見える。大半は自分たちが生まれた廃研究所のそばにすみついている。</text>
+	</string>
+	<string id="encyclopedia_mutants_snork">
+		<text>スノーク</text>
+	</string>
+	<string id="encyclopedia_mutants_snork_descr">
+		<text>かつては人間だったらしい。どうすれば人がここまで変わるのかは想像もつかない。正気を失い、ゾーンの捕食性ミュータントと変わらない暮らしを送る。四つんばいで跳ね回り、獲物のにおいを追って絶えず地面を嗅ぐ。用心深く狡猾に狩りをし、肉食獣のようにストーカーを待ち伏せる。反応がきわめて速く、筋肉も異常に発達しているため、狙いを定めた大跳躍で迫り、数秒で獲物を引き裂く。一部には軍服や装備の断片が残っており、行方不明になった軍のストーカーだった可能性がある。</text>
+	</string>
+	<string id="encyclopedia_mutants_controller">
+		<text>コントローラー</text>
+	</string>
+	<string id="encyclopedia_mutants_controller_descr">
+		<text>ゾーンの中心近くに現れる珍しいミュータント。頭が不釣り合いに大きな人型の生物で、知覚能力に優れ、知能の低い生物の行動を支配できる。\n経験を積んだ個体は人間さえ支配下に置く。ベテランのストーカーも遭遇を恐れる相手だ。</text>
+	</string>
+	<string id="encyclopedia_mutants_tubeman_controller">
+		<text>トンネルのコントローラー</text>
+	</string>
+	<string id="encyclopedia_mutants_tubeman_controller_descr">
+		<text>ゾーンの中心近くに現れる珍しいミュータント。頭が不釣り合いに大きな人型の生物で、知覚能力に優れ、知能の低い生物の行動を支配できる。\n経験を積んだ個体は人間さえ支配下に置く。ベテランのストーカーも遭遇を恐れる相手だ。</text>
+	</string>
+	<string id="encyclopedia_mutants_val_fake_house_boss_controller">
+		<text>狩人コントローラー</text>
+	</string>
+	<string id="encyclopedia_mutants_val_fake_house_boss_controller_descr">
+		<text>コントローラーはストーカーの意識を支配するだけでなく、思考も読める。今では誰もが知っていることだ。そして、ごく普通のストーカーの頭にあるものといえば、珍しいアーティファクトだ。ダークバレーの外れにすむ狡猾な狩人コントローラーは、まさにそれを餌に獲物をおびき寄せていた。いつものようにアーティファクトを探すストーカーは、自分が狩られる側だとは気づきもしない。一獲千金の夢はたちまち生き残りを懸けた勝負に変わる。巧妙な幻覚で惑わせる知恵の回るミュータントが相手では、誰もが勝てるわけではない。</text>
+	</string>
+	<string id="encyclopedia_mutants_boss_controller">
+		<text>主</text>
+	</string>
+	<string id="encyclopedia_mutants_boss_controller_descr">
+		<text>1986年のチョルノービリ原発事故の後、誰もが故郷を捨てる運命を受け入れたわけではなかった。放射線の危険を承知で戻った住民も多い。しかし、彼らにとって最大の脅威となったのは、立入禁止区域に地下研究所を張り巡らせた科学者たちの活動だった。何を研究していたかは定かでないが、今のダークバレーに近い村では大勢の住民が姿を消した。住民たちはすぐに秘密研究所の噂と結びつけたが、それでも故郷を去ろうとはしなかった。少なくとも、最初の光熱放射が起き、一帯が異常地帯になった2006年までは。村人は再び家を離れ、おそらく今度こそ永遠に戻ることはない。では、行方不明者はどうなったのか。その一人がダークバレーの地下で見つかった。研究所から逃げた実験個体で、不可逆的な変異によりコントローラーに似た姿になっていた。精神に作用する力を持つ一方、人間らしさもいくらか残っていた。だが、そこに惑わされてはいけない。同情したとしても、もはや人間よりも怪物に近いことを忘れてはならない。</text>
+	</string>
+	<string id="encyclopedia_mutants_tele_poltergeist">
+		<text>テレパス・ポルターガイスト</text>
+	</string>
+	<string id="encyclopedia_mutants_tele_poltergeist_descr">
+		<text>ゾーンの奥深くにしか現れない、姿の見えない超常の生物。たいていは崩れかけた建物の中にいる。由来は分かっておらず、強力な光熱放射にのまれたストーカーの霊だという伝説もある。現れ方は確かにポルターガイストの怪談によく似ており、名前もそこから来た。ときおり聞こえる遠ぼえのような声や笑い声から、どこからともなく出現する危険な火球までさまざまだ。ただし、情報源はいずれも曖昧で食い違いの多い証言で、どこまで事実かは疑わしい。</text>
+	</string>
+	<string id="encyclopedia_mutants_fire_poltergeist">
+		<text>火炎ポルターガイスト</text>
+	</string>
+	<string id="encyclopedia_mutants_fire_poltergeist_descr">
+		<text>ゾーンの奥深くにしか現れない、姿の見えない超常の生物。たいていは崩れかけた建物の中にいる。由来は分かっておらず、強力な光熱放射にのまれたストーカーの霊だという伝説もある。現れ方は確かにポルターガイストの怪談によく似ており、名前もそこから来た。ときおり聞こえる遠ぼえのような声や笑い声から、どこからともなく出現する危険な火球までさまざまだ。ただし、情報源はいずれも曖昧で食い違いの多い証言で、どこまで事実かは疑わしい。</text>
+	</string>
+	<string id="encyclopedia_mutants_red_poltergeist_guard">
+		<text>警護ポルターガイスト</text>
+	</string>
+	<string id="encyclopedia_mutants_red_poltergeist_guard_descr">
+		<text>ゾーンの奥深くにしか現れない、姿の見えない超常の生物。たいていは崩れかけた建物の中にいる。由来は分かっておらず、強力な光熱放射にのまれたストーカーの霊だという伝説もある。現れ方は確かにポルターガイストの怪談によく似ており、名前もそこから来た。ときおり聞こえる遠ぼえのような声や笑い声から、どこからともなく出現する危険な火球までさまざまだ。ただし、情報源はいずれも曖昧で食い違いの多い証言で、どこまで事実かは疑わしい。</text>
+	</string>
+	<string id="encyclopedia_mutants_red_poltergeist_leader">
+		<text>指揮個体ポルターガイスト</text>
+	</string>
+	<string id="encyclopedia_mutants_red_poltergeist_leader_descr">
+		<text>「格納庫の化け物」の伝説をたどると、放棄された地下研究所ラボX18に行き着く。そこにゾーンで一番偉い、いや、一番強いポルターガイストがすみついたのだ！地下施設の下層に居心地のいい巣をこしらえ、科学者が置いていった機材やコンピューター、箱などを武器にする。そんなものが頭に飛んできたら、ただでは済まない。餌を運ぶ忠実な手下は、研究所の入口がある工場にすむポルターガイストだ。何か月も邪魔が入らなかったおかげで、怪物は見上げるほど大きくなった。こんなやつと戦うことになったら、どんな顔をするか想像してみてほしい。</text>
+	</string>
+	<string id="encyclopedia_mutants_soldier_poltergeist">
+		<text>兵士のポルターガイスト</text>
+	</string>
+	<string id="encyclopedia_mutants_soldier_poltergeist_descr">
+		<text>一見ポルターガイストに見える、正体不明のエネルギーの塊。攻撃性はなく、念動力もないようだ。出くわしたストーカーの多くは迂回するか、銃を撃つ。ただし、この正体不明の塊を撃ち落とせた者はいない。接触を試みた例もあり、以前は普通の人間だったことが分かった。科学者たちの何らかの悪行により、姿も生命のあり方も元には戻らなくなったという。意外にも、まだ人間らしさは残っている。</text>
+	</string>
+	<string id="encyclopedia_mutants_zombie">
+		<text>ゾンビ</text>
+	</string>
+	<string id="encyclopedia_mutants_zombie_descr">
+		<text>ひどく傷んだ服を着た、体が半ば腐敗した民間人のゾンビ。肉体は人間だが、コントローラーやプサイ放射の影響で人格と思考力をすっかり失っている。本能と人間だった頃の習慣だけが残る。人格がどこまで損なわれるかは、作用の強さと持続時間による。ゾンビは放射線やプサイ放射に耐えられるという報告があり、ストーカーがまともに戦えない環境でも襲ってくる。死者のイメージとは異なり、知能と記憶がいくらか残っている。いくつかの言葉を覚えていて、場面に合わせて口にできる。声帯や表情筋が機能している証拠でもある。この段階まで人格が壊れると、精神面でも生理面でも元には戻らない。腐敗の程度は個体ごとに異なり、まだ「新しい」個体もいれば、ほとんどミイラ化したものもいる。弱点は頭部、特に脳だ。限られた範囲で再生することもできる。体内の生理過程がすべて遅くなっており、倒すのは容易ではない。痛みを感じにくく代謝が遅いうえ、組織が癒着して密集しているため、体内の資源をほとんど消費しないのだろう。</text>
+	</string>
+	<string id="encyclopedia_mutants_zombie_katakomb">
+		<text>「地下の主」のゾンビ</text>
+	</string>
+	<string id="encyclopedia_mutants_zombie_katakomb_descr">
+		<text>ゾンビ化した人々。おそらく、かつてラボX18の実験個体だった。「地下の主」に厳しく支配され、その指示にはすべて従う。攻撃性は示さない。</text>
+	</string>
+	<string id="encyclopedia_mutants_smoke_ghost">
+		<text>幽霊煙</text>
+	</string>
+	<string id="encyclopedia_mutants_smoke_ghost_descr">
+		<text>デューティーに所属するストーカーの悲劇的な死の後に生まれた、正体不明の物質。灰黒色の煙の中に稲妻が走る。電気機器や照明を止め、物体を瞬間移動させることもできる。特定の人物にだけ攻撃性を示し、ほかのストーカーに危害を加えることはない。正体は依然として不明だ。復讐に戻った隊員の霊かもしれないし、ゾーンのまた一つのアノマリーかもしれない。</text>
+	</string>
+</string_table>

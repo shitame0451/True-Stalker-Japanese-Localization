@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_wpn_svd_up_bayonet_name">
+		<text>銃剣</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_bayonet_descr">
+		<text>標準の6X5銃剣を取り付け、接近戦にも使えるようにする。構造上、消音器とは併用できない。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_usm_reliability_name">
+		<text>耐摩耗撃発機構</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_usm_reliability_descr">
+		<text>標準の撃発機構の部品を高強度品に換え、寿命を延ばす。ゾーンの過酷な環境でも確実に作動する。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_usm_accuracy_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_usm_accuracy_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_usm_rpm_descr">
+		<text>連射速度を大幅に高める。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_kompensator_name">
+		<text>マズルブレーキの交換</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_kompensator_descr">
+		<text>マズルブレーキを新型に換える。射手が感じる反動が減り、命中精度が高まる。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_zatvor_balanser_name">
+		<text>バランス調整済みボルトキャリア</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_zatvor_balanser_descr">
+		<text>ボルトキャリアのバランスを調整し、発射時に銃が照準線からずれるのを抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_zatvor_reliability_name">
+		<text>高強度ボルトキャリア</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_zatvor_reliability_descr">
+		<text>標準のボルトキャリアを高強度合金製に換えることで、部品の整備が必要になるまでに繰り返せる発射と再装填の回数が大幅に増える。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_plastic_mag_name">
+		<text>軽量マガジン</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_plastic_mag_descr">
+		<text>標準の金属製マガジンを軽合金製に換え、銃全体を軽くする。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_podavatel_name">
+		<text>給弾機構の改良</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_podavatel_descr">
+		<text>給弾機構の部品を精密にすり合わせ、発射後に次弾が送られない不具合を最小限に抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_gascam_name">
+		<text>ガス取り出し機構の改良</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_gascam_descr">
+		<text>ガス取り出し機構を改良し、弾の初速を上げながら反動を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_light_priklad_name">
+		<text>軽量ストック</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_light_priklad_descr">
+		<text>標準のストックを中空の軽量品に換え、銃全体を軽くする。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_tilnik_name">
+		<text>改良型バットプレート</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_tilnik_descr">
+		<text>肩の形に合わせたゴム製バットプレートが、射手が感じる発射時の反動を和らげる。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_light_tsevie_name">
+		<text>軽量ハンドガード</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_light_tsevie_descr">
+		<text>銃を軽量化する。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_pokritie_name">
+		<text>特殊コーティング</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_pokritie_descr">
+		<text>保護コーティングを施し、銃の機構の摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_sheka_name">
+		<text>チークパッド</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_sheka_descr">
+		<text>ストックに専用のパッドを取り付け、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_barrel_reliability_name">
+		<text>高強度銃身</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_barrel_reliability_descr">
+		<text>銃身を高強度品に換えて射撃による摩耗を抑え、銃の信頼性を高める。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_barrel_accuracy_name">
+		<text>ライフリングピッチ320mmの銃身</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_barrel_accuracy_descr">
+		<text>標準の銃身はライフリングピッチが240mmで、徹甲焼夷弾を含むあらゆる弾種を撃てるが、命中精度は落ちる。ゾーンで広く出回っているSVD用弾薬は狙撃専用弾だけなので、320mmピッチの銃身に換えるのが妥当だ。この銃身なら狙撃弾でより正確に撃てる。</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_barrel_bullet_speed_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_wpn_svd_up_barrel_bullet_speed_descr">
+		<text>弾の初速が上がり、威力が保たれる距離も伸びる。</text>
+	</string>
+</string_table>

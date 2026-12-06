@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="mil_treasure_1_name">
+		<text>トラックの箱</text>
+	</string>
+
+	<string id="mil_treasure_1_descr">
+		<text>廃軍事基地で隠し場所にするなら、すでに荒らされたトラックにある目立たない箱が一番だ。</text>
+	</string>
+
+	<string id="mil_treasure_2_name">
+		<text>兵舎</text>
+	</string>
+
+	<string id="mil_treasure_2_descr">
+		<text>廃兵舎には隠し場所にできるところがいくらでもある。俺より頭の回るやつに先を越されなきゃいい。</text>
+	</string>
+
+	<string id="mil_treasure_3_name">
+		<text>倉庫の木箱</text>
+	</string>
+
+	<string id="mil_treasure_3_descr">
+		<text>廃基地でほこりをかぶった箱をわざわざひっくり返すやつはいないだろう。悪くない場所を選んだと思う。</text>
+	</string>
+
+	<string id="mil_treasure_4_name">
+		<text>ガスコンロ</text>
+	</string>
+
+	<string id="mil_treasure_4_descr">
+		<text>古いコンロに、当分使わない荷物を詰めた予備のバックパックを置いておく。</text>
+	</string>
+
+	<string id="mil_treasure_5_name">
+		<text>塔の中のパイプ</text>
+	</string>
+
+	<string id="mil_treasure_5_descr">
+		<text>塔の内側の出っ張りに、余った戦利品の仮置き場を作れる。あの辺にいる生き物が、いい見張りになるだろう。</text>
+	</string>
+
+	<string id="mil_treasure_6_name">
+		<text>焼け落ちた家</text>
+	</string>
+
+	<string id="mil_treasure_6_descr">
+		<text>焼けた家の廃墟に、手が届きづらい箱がある。近くではブラッドサッカーの群れが暴れてるし、俺の隠し場所に鼻を突っ込むやつはいないだろう。</text>
+	</string>
+
+	<string id="mil_treasure_7_name">
+		<text>古いあばら家</text>
+	</string>
+
+	<string id="mil_treasure_7_descr">
+		<text>何日も前から、村のガラクタを小さなあばら家にせっせと運ぶ男を見張ってる。あのままだといい物を独り占めされる。締め上げてやろう。</text>
+	</string>
+
+	<string id="mil_treasure_8_name">
+		<text>バスの中のケース</text>
+	</string>
+
+	<string id="mil_treasure_8_descr">
+		<text>いいストーカーの始末を頼まれたもんだ。一人から一度にこんなに戦利品を奪えたのは初めてだ！しばらく隠しておこう。</text>
+	</string>
+
+	<string id="mil_treasure_9_name">
+		<text>バリアのバックパック</text>
+	</string>
+
+	<string id="mil_treasure_9_descr">
+		<text>バリアにあるフリーダムの廃野営地は、お宝を隠すにはうってつけだ。</text>
+	</string>
+
+	<string id="mil_quest_treasure_1_name">
+		<text>村のケース</text>
+	</string>
+
+	<string id="mil_quest_treasure_1_descr">
+		<text>薬が山ほど入ったいい隠し場所がある。だが、近くにいる吸血野郎どもが見張り役だ。たどり着くには一苦労するかもな。</text>
+	</string>
+
+	<string id="mil_quest_treasure_2_name">
+		<text>屋根裏のバックパック</text>
+	</string>
+
+	<string id="mil_quest_treasure_2_descr">
+		<text>助けてくれた礼に、村にある隠し場所を一つ教える。どうせ通り道だろ。あの辺りじゃ十分気をつけろよ！</text>
+	</string>
+
+	<string id="mil_quest_treasure_3_name">
+		<text>物資</text>
+	</string>
+
+	<string id="mil_quest_treasure_3_descr">
+		<text>村から小さな集落に移る途中、ブラッドサッカーから逃げる羽目になった。無我夢中でバックパックまで屋根に放り上げたよ。俺はもう近づく勇気はないが、あんたには役に立つかもしれない。</text>
+	</string>
+
+	<string id="mil_quest_treasure_4_name">
+		<text>車の下の金庫</text>
+	</string>
+
+	<string id="mil_quest_treasure_4_descr">
+		<text>本当に助かったよ、ストーカー。礼に、取りに行けなかったアーティファクトの隠し場所を一つ教える。見つけた物は全部あんたのだ。</text>
+	</string>
+
+	<string id="mil_quest_treasure_5_name">
+		<text>突破に備えて</text>
+	</string>
+
+	<string id="mil_quest_treasure_5_descr">
+		<text>至高のモノリスは我らに強力な武器を授けた。ストーカーがレーダー方面へ突破してくる場合に備え、バリア手前に隠すこととなった。モノリスの兄弟以外に、この隠し場所を知られてはならない。</text>
+	</string>
+
+</string_table>

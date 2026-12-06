@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_wpn_pm_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_usm_accuracy_name">
+		 <text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_usm_accuracy_descr">
+		 <text>部品を個別にすり合わせ、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_usm_rpm_name">
+		 <text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_usm_rpm_descr">
+		 <text>撃発機構を再調整し、一部の部品にも手を加える。引き金のストロークが短くなり、軽く引けるため、連射速度が上がる。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_barrel_sil_name">
+		 <text>消音器用ねじ</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_barrel_sil_descr">
+		 <text>消音器をねじ込んで装着できる、専用ねじ付きの延長銃身に交換する。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_barrel_hp_name">
+		 <text>銃身の交換</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_barrel_hp_descr">
+		 <text>標準の銃身を新型の高強度特殊合金製に換え、より高いガス圧が得られるようにして弾速を上げる。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_plastic_mag_name">
+		 <text>樹脂製マガジン</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_plastic_mag_descr">
+		 <text>新しい技術を取り入れた製品。銃が軽くなった分、ほかの役立つ装備を少し多く持ち運べる。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_plastic_details_name">
+		 <text>樹脂製部品</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_plastic_details_descr">
+		 <text>標準の金属製外装部品の一部を耐熱樹脂製に換え、銃を大幅に軽くする。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_handle_recoil_name">
+		 <text>ゴム張りグリップ</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_handle_recoil_descr">
+		 <text>新型の海外製グリップパネルに換え、握りやすさと命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_reliability_name">
+		 <text>保護コーティング</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_reliability_descr">
+		 <text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_recoil_name">
+		 <text>反動軽減機構</text>
+	</string>
+	<string id="gunsl_wpn_pm_up_recoil_descr">
+		 <text>反動を大幅に抑え、命中精度を高める。</text>
+	</string>
+	
+	<string id="gunsl_wpn_pmm_up_sights_name">
+		 <text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_sights_descr">
+		 <text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_usm_accuracy_name">
+		 <text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_usm_accuracy_descr">
+		 <text>部品を個別にすり合わせ、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_usm_rpm_name">
+		 <text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_usm_rpm_descr">
+		 <text>撃発機構を再調整し、一部の部品にも手を加える。引き金のストロークが短くなり、軽く引けるため、連射速度が上がる。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_barrel_sil_name">
+		 <text>消音器用ねじ</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_barrel_sil_descr">
+		 <text>消音器をねじ込んで装着できる、専用ねじ付きの延長銃身に交換する。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_barrel_hp_name">
+		 <text>銃身の交換</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_barrel_hp_descr">
+		 <text>標準の銃身を新型の高強度特殊合金製に換え、より高いガス圧が得られるようにして弾速を上げる。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_alter_mag_name">
+		 <text>マガジンの交換</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_alter_mag_descr">
+		 <text>純正PMMマガジンは設計上の問題で早く摩耗し、不発の原因になる。マガジンを交換すれば、不発が起きにくくなる。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_plastic_details_name">
+		 <text>樹脂製部品</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_plastic_details_descr">
+		 <text>標準の金属製外装部品の一部を耐熱樹脂製に換え、銃を大幅に軽くする。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_handle_recoil_name">
+		 <text>ゴム張りグリップ</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_handle_recoil_descr">
+		 <text>新型の海外製グリップパネルに換え、握りやすさと命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_reliability_name">
+		 <text>保護コーティング</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_reliability_descr">
+		 <text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_recoil_name">
+		 <text>反動軽減機構</text>
+	</string>
+	<string id="gunsl_wpn_pmm_up_recoil_descr">
+		 <text>反動を大幅に抑え、命中精度を高める。</text>
+	</string>
+	
+</string_table>

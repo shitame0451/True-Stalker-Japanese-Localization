@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="st_found_new_treasure_ts">
+		<text>新しいスタッシュ</text>
+	</string>
+
+	<string id="st_empty_treasure_ts">
+		<text>スタッシュ回収済み</text>
+	</string>
+
+	<string id="on_esc">
+		<text>コルドン</text>
+	</string>
+
+	<string id="on_gar">
+		<text>ガーベジ</text>
+	</string>
+
+	<string id="on_bar">
+		<text>バー</text>
+	</string>
+	
+	<string id="on_agr">
+		<text>アグロプロム</text>
+	</string>
+
+	<string id="on_val">
+		<text>ダークバレー</text>
+	</string>
+
+	<string id="on_nsp">
+		<text>ノヴォシェペリチ</text>
+	</string>
+
+	<string id="on_yan">
+		<text>ヤンター</text>
+	</string>
+
+	<string id="on_mil">
+		<text>軍事倉庫</text>
+	</string>
+
+	<string id="on_labx18">
+		<text>ラボX18</text>
+	</string>
+
+</string_table>

@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_glock17_up_reliability_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_glock17_up_reliability_descr">
+		<text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_glock17_up_mag19_name">
+		<text>装弾数の増加</text>
+	</string>
+	<string id="gunsl_glock17_up_mag19_descr">
+		<text>19発入りの大容量マガジンにより、再装填せずに敵を仕留められる可能性が高まる。</text>
+	</string>	
+	<string id="gunsl_glock17_up_mag33_name">
+		<text>マガジンの交換</text>
+	</string>
+	<string id="gunsl_glock17_up_mag33_descr">
+		<text>33発入りの大容量マガジンにより戦闘中の再装填を大幅に減らし、敵を仕留めやすくする。</text>
+	</string>	
+	<string id="gunsl_glock17_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_glock17_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_glock17_up_barrel_sil_name">
+		<text>消音器用ねじ</text>
+	</string>
+	<string id="gunsl_glock17_up_barrel_sil_descr">
+		<text>9x19mm用の消音器を取り付けられるよう、ねじ付きの延長銃身に交換する。</text>
+	</string>
+	<string id="gunsl_glock17_up_barrel_kompensator_name">
+		<text>銃口コンペンセーター</text>
+	</string>
+	<string id="gunsl_glock17_up_barrel_kompensator_descr">
+		<text>反動軽減装置を内蔵した延長銃身に換え、反動を大幅に抑える。</text>
+	</string>
+	<string id="gunsl_glock17_up_usm_accuracy_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_glock17_up_usm_accuracy_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_glock17_up_usm_fullauto_name">
+		<text>全自動射撃モード</text>
+	</string>
+	<string id="gunsl_glock17_up_usm_fullauto_descr">
+		<text>スライドを一式交換し、撃発機構を改造することで、ピストルで全自動射撃が可能になる。部品への負荷が大幅に増して一部に専用品が必要になるため、命中精度と信頼性は大きく低下する。</text>
+	</string>
+	<string id="gunsl_glock17_up_usm_3x_name">
+		<text>3点バーストモード</text>
+	</string>
+	<string id="gunsl_glock17_up_usm_3x_descr">
+		<text>全自動と単発射撃の中間にあたる。スライド交換などの改造が必要だが、負荷の増加が小さいため、大半の部品はそのまま使える。全自動型と同程度の効果を得ながら、命中精度と信頼性の低下を大幅に抑えられる。</text>
+	</string>
+	<string id="gunsl_glock17_up_laser_name">
+		<text>レーザー照準器</text>
+	</string>	
+	<string id="gunsl_glock17_up_laser_descr">
+		<text>狙った着弾点を光で示すため、素早く照準を合わせやすい。相手をひるませる効果もある。タクティカルライトと併用できる。</text>
+	</string>		
+	<string id="gunsl_glock17_up_torch_name">
+		<text>タクティカルライト</text>
+	</string>	
+	<string id="gunsl_glock17_up_torch_descr">
+		<text>遠くまで狭い範囲を照らすライト。夜間の探索や照明のない場所の捜索に欠かせない。レーザー照準器と併用できる。</text>
+	</string>	
+
+</string_table>

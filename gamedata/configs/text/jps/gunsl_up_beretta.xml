@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_wpn_beretta_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_barrel_accuracy_descr">
+		<text>銃の命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_barrel_silencer_name">
+		<text>消音器用ねじ</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_barrel_silencer_descr">
+		<text>9x19mm用の消音器を取り付けられるよう、ねじ付きの延長銃身に交換する。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_barrel_bullet_speed_name">
+		<text>ライフリングピッチを変更した銃身</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_barrel_bullet_speed_descr">
+		<text>弾の初速を高める。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_pokritie_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_pokritie_descr">
+		<text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_zapiratel_name">
+		<text>閉鎖機構のすり合わせ</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_zapiratel_descr">
+		<text>銃身後端をより密に閉鎖し、気密性を高めて弾の初速を上げる。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_shell_ejector_name">
+		<text>改良型排きょう機構</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_shell_ejector_descr">
+		<text>排きょう機構を改良し、発射後に薬きょうが引っ掛かる不具合を減らす。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_light_mag_name">
+		<text>軽量マガジン</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_light_mag_descr">
+		<text>銃を軽量化する。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_anatomic_handle_name">
+		<text>人間工学に基づくグリップ</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_anatomic_handle_descr">
+		<text>射手に合ったグリップパネルを選んで取り付けることで、射撃の成績が向上する。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_forced_details_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_forced_details_descr">
+		<text>撃発機構を再調整し、一部の部品にも手を加えて連射速度を上げる。そのぶん、銃の摩耗はやや早まる。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_titan_details_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_titan_details_descr">
+		<text>摩耗しにくい部品により、銃の信頼性が高まる。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_light_details_name">
+		<text>軽量部品</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_light_details_descr">
+		<text>標準部品を軽量品に換え、銃を軽くする。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_spusk_rpm_name">
+		<text>ショートストロークトリガー</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_spusk_rpm_descr">
+		<text>トリガーの移動距離を短くすることで、より素早く連続して射撃できる。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_spusk_recoil_name">
+		<text>トリガー荷重の軽減</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_spusk_recoil_descr">
+		<text>反動を抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_calibration_name">
+		<text>精密調整</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_calibration_descr">
+		<text>ピストルの標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_kompensator_name">
+		<text>反動軽減機構</text>
+	</string>
+	<string id="gunsl_wpn_beretta_up_kompensator_descr">
+		<text>射手が感じる反動を抑え、射撃時の負担を軽減する。</text>
+	</string>
+</string_table>

@@ -1,0 +1,1761 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="agr_diggers_start_dialog_0">
+		<text>おい、ここに何の用だ？</text>
+	</string>
+	<string id="agr_diggers_start_dialog_1">
+		<text>あんたらのリーダーに会いに来た。どうしても耳に入れておきたいことがある。</text>
+	</string>
+	<string id="agr_diggers_start_dialog_2">
+		<text>分かった。武器を預けて入れ。帰る時に返す。</text>
+	</string>
+	<string id="agr_diggers_start_dialog_3">
+		<text>それでいい。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_0">
+		<text>よう。で、どんな話だ？</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_1">
+		<text>どうも。いい知らせじゃないんだ。あんたら、大変なことになってるぞ。もうじき傭兵が来る。ここにいる奴らを片っ端から片づけに来るぞ。覚悟しといた方がいい。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_2">
+		<text>何をでたらめ言ってんだ？どこの傭兵だ、何が目的だ？そもそもお前は誰だ！？</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_3">
+		<text>ただのストーカーさ。アグロプロムに研究施設があって、仕事の払いがいいって聞いたから来てみたんだ。今はそっちの話はどうでもいい。途中で知らない連中の無線を拾ってな。話してた仕事の内容からして傭兵だ。どうやら、あんたらが見つけたケースを力ずくで奪うつもりらしい。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_4">
+		<text>なんてこった…何人いる？ほかに何を知ってる？だいたい、どうやって無線を拾ったんだ？傭兵はプロだ。普段は痕跡すら残さねえ。そいつらが暗号化もしてない周波数でへまをやったって？おかしな話だぞ、ストーカー。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_5">
+		<text>俺が嘘をついて何になるんだ？少しは考えろよ！どうしてへまをしたかは分からない。たぶん急いでたんだろう。無線で話してたのは二つの班だ。何人かまでは知らないが、一班に三、四人はいると思う。一時間もすれば、下手すりゃもっと早くここに来るぞ。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_6">
+		<text>ちくしょう…こんな厄介事は初めてだな…依頼主は誰だ？そいつについて何か知らないか？</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_7">
+		<text>いや、奴らは仕事の目的しか話さなかった。そのケースのことを言いふらしたんじゃないか？それで傭兵が来たとか。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_8">
+		<text>いや、うちの連中はあちこちでべらべらしゃべったりしない。出ていったクソどもじゃないか。あん時は派手にもめたからな。気になるのは誰が雇ったかだ。昔の「仲間」が俺たちを消そうと依頼したのかもしれん。お前が言うように、ただ話を広めただけなら、傭兵がどこから湧いたかも、誰が依頼したかもお手上げだ。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_9">
+		<text>誰が頼んだかなんて興味ない。警告しに来ただけだ。できれば礼の一つも欲しいけどな。俺はここから離れる。傭兵に関わって厄介な目に遭うのはごめんだ。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_10">
+		<text>そうか。ほら、受け取れ。もう行ってくれ。仲間と詳しい話をする。</text>
+	</string>
+	<string id="agr_diggers_leader_dialog_11">
+		<text>じゃあな。</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_0">
+		<text>おう、またあんたか。何か忘れたのか？</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_1">
+		<text>よう、こんなところで何してる？あんたの仲間が今にもやられるぞ！</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_2">
+		<text>あいつらならやれる！腕の立つ連中だ。</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_3">
+		<text>ああ、そうかい！十人そこらで、統率の取れた傭兵を相手にできると思うなんて、おめでたいな。</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_4">
+		<text>じゃあどうすりゃいい？野営地を出るわけにもいかねえ。背中を撃たれておしまいだ。</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_5">
+		<text>一緒に来い。側面に回って仲間を助けよう！</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_6">
+		<text>無理だ！ここを動くなって言われてるんだ！</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_7">
+		<text>なら座ってろ、この臆病者！俺はあんたの仲間を助けに行く。あんたみたいな奴は大嫌いだ！</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_8">
+		<text>くそっ！分かった、行くよ…正直、あいつらが心配だしな。</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_9">
+		<text>よし、行こう。あんたは下へ、俺は屋上へ行く。上から援護する。それでいいか？</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_10">
+		<text>いい考えだ。先に行くぞ！</text>
+	</string>
+	<string id="agr_diggers_volodya_dialog_11">
+		<text>ああ、行け！</text>
+	</string>
+	<string id="agr_diggers_dialog_final_leader_0">
+		<text>ストーカー、あの仲間割れで人数が減った。力を貸してくれないか？報酬は弾むぞ！</text>
+	</string>
+	<string id="agr_diggers_dialog_final_leader_1_1">
+		<text>いや、俺は別の道を行く。どっちの肩も持ちたくない。揉め事はごめんだ。</text>
+	</string>
+	<string id="agr_diggers_dialog_final_leader_1_2">
+		<text>いいとも、手を貸すよ！ [...]</text>
+	</string>
+	<string id="agr_diggers_dialog_final_leader_2">
+		<text>そうか。お前が決めることだ。知らせてくれただけで十分だ。ありがとな。気をつけてな。</text>
+	</string>
+	<string id="agr_diggers_dialog_final_leader_3">
+		<text>元気でな。</text>
+	</string>
+	<string id="agr_diggers_dialog_final_volodya_0">
+		<text>知らせてくれてありがとう、ストーカー。傭兵を追い払うのも手伝ってくれたら助かるんだが！</text>
+	</string>
+	<string id="agr_diggers_dialog_final_volodya_1_1">
+		<text>いや、俺は別の道を行く。どっちの肩も持ちたくない。揉め事はごめんだ。</text>
+	</string>
+	<string id="agr_diggers_dialog_final_volodya_1_2">
+		<text>分かった、力を貸すよ。 [...]</text>
+	</string>
+	<string id="agr_diggers_dialog_final_volodya_2">
+		<text>そうか。お前が決めることだ。知らせてくれただけで十分だ。ありがとな。気をつけてな。</text>
+	</string>
+	<string id="agr_diggers_dialog_final_volodya_3">
+		<text>あんたらも気をつけてな。</text>
+	</string>
+	<string id="agr_diggers_weapons_dialog_0">
+		<text>おい、自分の武器を忘れてくなよ。</text>
+	</string>
+	<string id="agr_diggers_weapons_dialog_1">
+		<text>ありがとう。</text>
+	</string>
+	<string id="agr_diggers_start_robbery_dialog_0">
+		<text>いいか、この間、地下のフルーツポンチで死体を見た。死体っていうか、もう骨しか残ってなかったがな。そのすぐそばに、傷一つない銃が落ちてた。それを持ち帰ったら解放してやる。あとはどこへでも行け。逃げたり手ぶらで戻ったりしたら殺す。地下で勝手にくたばる分には構わねえ。分かったか？</text>
+	</string>
+	<string id="agr_diggers_start_robbery_dialog_1">
+		<text>せめて俺の武器は返してくれないか？</text>
+	</string>
+	<string id="agr_diggers_start_robbery_dialog_2">
+		<text>はっ。欲張りすぎだろ？下に着いたら、猟銃と弾一箱を落としてやる。そうびびるな。あそこは安全だ。</text>
+	</string>
+	<string id="agr_diggers_start_robbery_dialog_3">
+		<text>勝手にしろ。</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_0">
+		<text>こっちだ！</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_1">
+		<text>何があった？救難信号を聞いたよ。</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_2">
+		<text>よう、ストーカー。まあ、知り合いみたいな奴なんだが、助けが要る。地下でフルーツポンチに入り込んで、脚をやけどした。自力じゃ出られないんだ。手を貸してくれないか？礼は弾む。俺はレッド。バーじゃみんな知ってる。聞いたことあるか？</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_3">
+		<text>レッド？噂は聞いたことがある。ゾーンの中心までたどり着いた数少ないストーカーの一人だろ？</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_4">
+		<text>行ったさ。誰にも勧めねえけどな。今はその話じゃない。あと数分が勝負だ。もう手遅れかもしれない。一緒に来てくれるか？</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_5_1">
+		<text>もちろん手を貸すよ。どう動く？</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_5_2">
+		<text>悪いな。俺には関係ない。</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_6">
+		<text>地下は相変わらず化け物だらけだ。気をつけて現場まで進んで、そいつを助ける。そしたら俺が医者のところまで担いでいくから、その間は援護を頼む。</text>
+	</string>
+	<string id="agr_stalker_help_sos_dialog_7">
+		<text>分かった。行こう。</text>
+	</string>
+	<string id="agr_diggers_final_robbery_dialog_0">
+		<text>どうだ、オレーシャ。持ってきたか？</text>
+	</string>
+	<string id="agr_diggers_final_robbery_dialog_1">
+		<text>持ってきたよ。喉に詰まらせろ。</text>
+	</string>
+	<string id="agr_diggers_final_robbery_dialog_2">
+		<text>どうした、アノマリーにやられたか？</text>
+	</string>
+	<string id="agr_diggers_final_robbery_dialog_3">
+		<text>これでチャラだ。約束どおり装備を返せ。そしたら行く。</text>
+	</string>
+	<string id="agr_diggers_final_robbery_dialog_4">
+		<text>とっとと失せろ、間抜け。二度と俺たちの前に顔を出すなよ。</text>
+	</string>
+	<string id="agr_diggers_final_robbery_dialog_5">
+		<text>クズどもが。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_0">
+		<text>止まれ！通行証がなければ入れない！</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_1_1">
+		<text>ドゥビニンに会いたい。ダークバレーで会ったとき、仕事をくれるって言ってたんだ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_1_2">
+		<text>ドゥビニンに会いたい。大事な情報がある。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_2_1">
+		<text>ああ、また新顔か。分かった、分かった。通行証がなけりゃ施設には入れないが、来たことは伝えとく。向こうが会う気なら出てくるだろ。今はどっか行け、目障りだ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_2_2">
+		<text>だから何だ？それで俺が通すとでも思ったか？通行証を出せ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_3_1">
+		<text>分かった。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_3_2">
+		<text>通行証はない。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_4">
+		<text>ならとっとと出ていけ！</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_5">
+		<text>どうすればいいんだ？通行証はどうやって手に入れる？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_6">
+		<text>通行証を出すのは俺の仕事じゃない。まあ、ドゥビニンに客が来たって伝えることはできるがな…歩いて、階段を上って、おまけに人と話すんだぞ。こっちはもう力が出ないんだ。ろくな飯が出なくて腹も膨れねえ。見ず知らずのストーカーに、なんで残りの力を使ってやらなきゃならねえんだ？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_7_1">
+		<text>言いたいことは分かった。食い物ならある。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_7_2">
+		<text>食い物を持ってくるよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_8_1">
+		<text>そう来なくちゃな。よし、待ってろ。先生がわざわざ出てくる気になれば話せるぞ。邪魔だから、ちょっと離れて待ってろよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_8_2">
+		<text>ああ、行け行け。話は後だ！</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_9_1">
+		<text>分かったよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_9_2">
+		<text>話は決まりだ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_10">
+		<text>もう行くよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_two_2">
+		<text>そう来なくちゃな。よし、待ってろ。ドゥビニンがわざわざ出てくる気になれば話せるぞ。邪魔だから、ちょっと離れて待ってろよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_first_dialog_two_3">
+		<text>分かった。</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_0">
+		<text>何だ、入れてもらえないのか？</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_1">
+		<text>ああ、通行証がないとだめらしい。あんたは持ってるみたいだな？</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_2">
+		<text>ああ、持ってるよ。気が向いたら科学者の仕事を受けてる。</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_3">
+		<text>どうなんだ？</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_4">
+		<text>まあ、悪くないね。割に合わない仕事もあるが、こっちも無理はしない。安いアーティファクトやひづめを持ってくくらいだ。通行証があれば兵隊にそうそう絡まれないし、そこもありがたい。</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_5">
+		<text>俺も通行証をもらうにはどうしたらいい？</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_6">
+		<text>こいつは難しいぞ。まず探知機とボルトを捨てて、ワーリギグ二つの間をすり抜ける。それから…ははっ！今の自分の顔、見せてやりたいよ。冗談さ。俺はバーで酔っ払った科学者から取引で手に入れた。「ロストク工場で赤いミートチャンクを見たけど、アノマリーだらけで手が出なかった」って吹き込んだんだ。そいつが案内してくれって泣きついてきてな。通行証に科学回復キット、探知機まで並べてきたから、通行証で手を打った。</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_7">
+		<text>案内したのか？</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_8">
+		<text>ああ、連れてったよ。赤いミートチャンクなんか、もちろんありゃしない。「すまん、バンディットが持ってったみたいだ。この近くで休んでたからな」ってごまかした。科学者はがっかりしてたが、俺は通行証をもらって、施設までガラクタを届けられるようになった。さすがに建物には入れてくれないが、フリーストーカー担当の職員にはよく会いに行くよ。あんたもそういう知り合いを作りな。誰でも入れてもらえる場所じゃない。</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_9">
+		<text>教えてくれてありがとう。</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_10">
+		<text>よかったらバーにも顔を出せよ。あんた、装備はちゃんとしてるし、うちの部隊に入れるぞ。バーテンダーの仕事をしてる。科学者の頼み事ほど簡単じゃないが、報酬はいい。考えといてくれ。</text>
+	</string>
+	<string id="agr_stalker_perch_start_dialog_11">
+		<text>分かった。覚えておくよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_0_1">
+		<text>おや、久しぶりだね！こんなところで会うとは。協力の話を引き受ける気になったかい？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_0_2">
+		<text>おや、久しぶりだね！どうしてここに？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_1_1">
+		<text>その話は後で。ガーベジのガムザトから来た。この書類を届けてくれってさ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_1_2">
+		<text>その話は後で。ガーベジのガムザトに、この書類を届けてくれと頼まれた。それと、ダークバレーから逃げるとき、そっちの装置を持ってきてしまった。返す暇がなかったんだ。ほら、これ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_2_1">
+		<text>おや、ずいぶん早いね。彼も順調なようで何よりだ。書類を預かったということは、私たちの研究について聞いているんだね。この話は、くれぐれも内密に頼む。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_2_2">
+		<text>機材を返してくれて、ありがとう。ガムザトフも順調なようで何よりだ。書類を預かったということは、私たちの研究について聞いているんだね。この話は、くれぐれも内密に頼む。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_3">
+		<text>ああ、もちろん分かってる。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_4">
+		<text>ガムザトフ教授は、君に研究資料を届けさせると、どうして知らせてくれなかったんだろう？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_5">
+		<text>残念だが、悪い知らせだ。あいつは死んだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_6">
+		<text>何だって？何があった？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_7">
+		<text>変異合成したアーティファクトでミュータントをおとなしくできるっていう、あいつの仮説を試してたんだ。実際、効いてたよ。俺の手の中でアーティファクトが文字どおり溶けてなくなるまではな。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_8">
+		<text>なんということだ…私たち皆にとってつらい知らせだ。研究に欠かせない人だったし、私にとっては友人でもあった。こんなことになるなんて…これでこの分野の研究も先行きが危うい。彼ほど詳しい人はほかにいない。この書類に役立つ情報が残っていて、せめて彼の死が無駄にならなければいいが。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_9">
+		<text>ああ、本当に残念だ。いい人だったよ。ガーベジの診療所じゃ、ストーカーのことも診てくれてた。医者がいなくなって、あの連中はこれからどうするんだろうな。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_10">
+		<text>そのことなら、私に手伝えるかもしれない。新しい医者を連れていけば、ストーカーたちも感謝すると思うよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_11">
+		<text>どうやって？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_12">
+		<text>最近、研究施設を解雇された職員がいてね。だらしないところはあるが、医療には詳しい。イノシシの牙で開いた穴くらいなら、ふさげるだろう。ただ、問題が一つ…</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_13">
+		<text>何だ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_14">
+		<text>酒に溺れてね。解雇されたときに受け取った金は全部酒につぎ込んだ。施設の柵のそばで寝泊まりして、復職させてくれとせがんでは暴れて、とうとう警備につまみ出された。気の毒に、このままでは一、二週間で肝臓をやられる。話をしてみてくれないか？元同僚の私たちの話は聞かないだろうが、そちらは外の人間のようだし、説得できるかもしれない。目を覚まして、かつてガムザトがそうしたように、ストーカーの拠点へ行く気になってくれればいいんだが。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_15">
+		<text>医者は必要だよな。俺もこの前、肩をやったけど、診てくれる人がいなかったら危なかった。やってみる価値はあるな。名前は？どこで捜せばいい？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_16">
+		<text>アレクサンドル・キレーエフ。居場所は分からない。最後に目撃されたのは南西のどこかだ。その辺りを捜してみてくれ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_17">
+		<text>分かった。やってみるよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_18">
+		<text>ひとまず、私の方でガムザトフの記録を調べてみる。この研究を知っている数少ない一人として、今後も力を貸してくれるとありがたい。頼りにしてもいいか？もちろん、報酬は払う。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_19">
+		<text>ああ、たぶん大丈夫だ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_20">
+		<text>分かった。結果が出たら連絡するよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_dialog_21">
+		<text>またな。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_0">
+		<text>ああ？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_1">
+		<text>サーニャ、起きろ！サーニャってば！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_2">
+		<text>何だよ…ひっく！お前…ひっく！何者だよ？あっち行け。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_3">
+		<text>いい寝床を選んだな…</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_4">
+		<text>何の用だよ？失せろ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_5">
+		<text>肝臓がいかれるまで、そこで寝転がってる気か？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_6">
+		<text>ぶっ放すぞ。なんでつっかかるんだ？お前に関係ないだろ。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_7">
+		<text>せっかく身につけた知識を、ウォッカの底に沈めてしまうのは惜しいよ。施設は追い出されたけど、まだあんたを必要としてる人がいる。科学者の仕事がなくたって、手当てを待ってるストーカーがいるんだ。向こうの野営地に行こう。ひと眠りして、そこで働けばいい。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_8">
+		<text>冗談じゃねえ…俺はここで十分だ。あっちへ行けって言ったろ！銃床でぶん殴るぞ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_9">
+		<text>一杯やるか？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_10">
+		<text>最初からそう言えよ。わざわざ来て、嫌なことばかり言いやがって。ほら、注げ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_11">
+		<text>さあ、いくぞ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_12">
+		<text>でさ…名前は何ていうんだ？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_13">
+		<text>アックスだ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_14">
+		<text>本当の名前は？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_15">
+		<text>悪いな。まだ死にたくないから、本名は言えない。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_16">
+		<text>何でだよ？ほら、注げ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_17">
+		<text>乾杯！そういう縁起担ぎなんだよ。ゾーンじゃ本名は一切出さない。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_18">
+		<text>ああ、ストーカーのしきたりか。施設の外にはあんまり出なかったもんで、知らなかった。悪いな。俺はサーニャだ！サーニャ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_19">
+		<text>サーニャ、なんでそんなに飲んでるんだ？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_20">
+		<text>他に何しろってんだ？何もしてねえのに研究施設から追い出されたんだぞ。機材が壊れたのは俺のせいじゃない。だが、あいつらには何言っても信じてもらえねえ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_21">
+		<text>もう戻してくれないのか？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_22">
+		<text>頼んでみたが、だめだ。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_23">
+		<text>どう頼んだんだ？ウォッカを小脇に抱えて、柵の下で居眠りしながら抗議でもしたのか？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_24">
+		<text>知ったような口をきくなよ。頼んだが、戻してもらえねえ。あの機材の件は大ごとでさ…\n \nほら、注げ！もう一杯いくぞ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_25">
+		<text>ふう…もう回ってきたな。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_26">
+		<text>俺は一週間前からずっと回りっぱなしだ。ああ、いい気分だ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_27">
+		<text>で、これからもこんなふうに生きるのか？木の下で酒を飲んで、死んだイノシシと寝るのか？そのために勉強して、苦労してきたのか？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_28">
+		<text>他にどうしろってんだ？\n \nもっと注げよ。なんでグラスが空なんだ？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_29">
+		<text>だからさ…ひっく…ストーカーの野営地に移らないか。あそこには医者が必要だ。人の役に立てるぞ。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_30">
+		<text>待て、ガムザトはどうした？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_31">
+		<text>もういない…</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_32">
+		<text>なんてこった…冥福を祈って飲もう！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_33">
+		<text>飲もう！でもあんたも酒をやめないと、そのうちあんたの冥福を祈って飲むことになるぞ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_34">
+		<text>正直、もうどうでもいいんだ。ずっとゾーンに来たかった。ヤンターの古い施設じゃなくて、ここの研究施設にな。来られたときはうれしかったが、半年で追い出された。俺ってバカだよな！\n \nだから注げって！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_35">
+		<text>くう、効くな！ふう！俺は本気で言ってるんだ。ストーカーのところへ行こう。人の役に立てる。酒をやめて立ち直ったところを見せれば、施設に戻れるかもしれないぞ。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_36">
+		<text>どうだか…</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_37">
+		<text>何を迷ってるんだ？俺なら迷わず行くよ！野営地にいて稼げるんだぞ。俺たちストーカーなんて、湿った地下をはい回るか、ミュータントの相手をするかだ。前はコルドンでこつこつ稼いでた。ゾーンの中心に近づこうとした途端、何もかも変わったよ。ここ数日、いろんなものを見た。ダークバレーに何がいるか知ってるか？プサイを使う化け物に頭をやられると、何が現実か分からなくなるんだ。幽霊だっているぞ。正体は分からないが、この目で見たんだ！まだゾーンの中心にも着いてないのに、本当に恐ろしいことばっかりだ！\n \nほら、注げ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_38">
+		<text>まったく、ストーカーも大変だな！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_39">
+		<text>でもよく考えると、俺にはほかの暮らしなんていらない。戻りたくないんだ。外の世間にはもううんざりだ。プサイを使う化け物や幽霊の相手をしてる方がまだましだよ！\n \nもう一杯くれ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_40">
+		<text>乾杯！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_41">
+		<text>俺はあんたがうらやましいよ！俺を必要とする人なんかいるか？待っててくれるのは誰だ？誰もいない！トレーダーにしてみりゃ、使い走りか、大きな仕事の捨て駒だ。そりゃ金は払うよ。はした金だけどな。あんたは本当に人の役に立てる。そいつが次の日も生きていけるように助けてやれるんだ！\n \nほら、注げ！</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_42">
+		<text>そうかもな！寝て酔いをさまして、朝にはストーカーのところへ向かうよ。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_43">
+		<text>よし、そうしろ！後で寄って、うまくやってるか見に行くよ。いい奴だな、サーニャ。じゃあ、あんたに乾杯。</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_44">
+		<text>おい、すっかり出来上がってるな。大丈夫か？</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_45">
+		<text>だいじょーぶ…ふう…ひっく…</text>
+	</string>
+	<string id="agr_scientists_base_drunk_medic_start_dialog_46">
+		<text>また後で寄るよ、サーニャ！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_0">
+		<text>おはよう。どうも顔色がよくないね…</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_1">
+		<text>あんたのとこのキレーエフのせいだよ。同じ目線で話そうと思ったら、こっちも同じくらい飲む羽目になってさ…</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_2">
+		<text>説得できたか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_3">
+		<text>そうだといいけどな。朝にはもうあそこにいなかったよ。ストーカーの野営地へ行ったか、次の酒を探しに行ったか…野営地の方だといいな。俺に何か用があったんだって？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_4">
+		<text>ああ、ガムザトフの記録を調べて分かったことがある。ただ、実験のことを知る人は少ない。まず聞きたいんだが、この先も協力してくれるか？引き受けてくれるなら、施設の通行証と、仕事に見合う報酬を約束する。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_5">
+		<text>ああ、やってみてもいい。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_6">
+		<text>では、ここでの話はくれぐれも内密に頼む。約束してくれるか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_7">
+		<text>もちろんだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_8">
+		<text>では聞いてくれ。専門用語はなるべく抜きにして話そう。私とガムザトフは長年、アーティファクトの変異合成を試してきた。うまく掛け合わせれば独自の性質が出る。元の性質が強まったり、新しい性質が加わったりするんだ。彼は、人間だけでなくミュータントにも作用すると確信していた。研究が打ち切られてからも独自に調べていたんだ。持ってきてくれた記録によると、彼は「ソウル」と「ストーンフラワー」の選別合成を試みた。効果は見たとおりだ。アーティファクトが近くにあると、怪物がおとなしくなる。大発見だと思わないか？ただ、なぜか合成物の効き目は長続きしない。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_9">
+		<text>どうすればいい？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_10">
+		<text>記録を読み返して計算したところ、変異合成の結果は、合成に使うアノマリーの強さに直接左右されると分かった。ガーベジのアノマリーは十分に強くなかったんだろう。だから選別合成で思うような結果が出なかったんだと思う。次は、合成に十分な強さと密度のあるアノマリーフィールドを探す必要がある。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_11">
+		<text>そのために何が必要なんだ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_12">
+		<text>残念だが、そういうアノマリーフィールドがどこにあるのかまでは分からない。ただ、探す当てはある。つい最近、軍のストーカーがノヴォシェペリチ周辺への遠征から戻ってきてね。また光熱放射があり、あの辺りのアノマリー活動が活発になったそうだ。その中で最も強いフィールドなら、きっと変異合成ができる。向かってくれないか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_13">
+		<text>ノヴォシェペリチ？行ったことがないな。何をすればいいか詳しく教えてくれるか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_14">
+		<text>現地まで行って、指定した範囲の外周にスキャナーを5台設置してくれ。その結果をもとに、アノマリー活動が最も強い場所を特定する。そこで変異合成を頼む。手順は簡単だ。短い技術資料を渡そう。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_15">
+		<text>だいたい分かったよ。ほかには？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_16">
+		<text>ああ。近くの沼にあるアノマリーフィールドで、「ソウル」と「ストーンフラワー」の選別合成を行った。もう変化が起きているはずだ。私の助手と沼へ行って、できたアーティファクトを回収してみてくれ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_17">
+		<text>俺一人でも何とかなったよ。わざわざ助手をつけなくても。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_18">
+		<text>沼のアノマリーフィールドはとても危険だ。二人ならやりやすいだろう。回収できたら研究施設へ戻ってきてくれ。私は中庭で待っている。ああ、通行証と準備金をどうぞ。気をつけて。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_second_dialog_19">
+		<text>ありがとな！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_start_dialog_0">
+		<text>こんにちは。アーティファクトを取りに行く準備はいいか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_start_dialog_1_1">
+		<text>できてる。どう動く？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_start_dialog_1_2">
+		<text>まだ準備ができてない。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_start_dialog_2">
+		<text>あそこはアノマリーが多いと、ドゥビニン教授から聞いてると思う。私が検出器でアーティファクトまでの安全なルートを探す。その先は任せてもいいか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_start_dialog_3">
+		<text>ああ、いいよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_0">
+		<text>ふう！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_1">
+		<text>おい、大丈夫か？無事か？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_2">
+		<text>なんとか。くそ…あいつら、何てことを…どうしてあんなことを？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_3">
+		<text>ここはゾーンだ。普通のジェリーフィッシュ一つで命を張る奴もいる。このアーティファクトなら、悪魔に魂くらい売るだろうな。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_4">
+		<text>警告もしてこなかった！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_5">
+		<text>怖かったんだろう。まあ落ち着け。もう済んだことだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_6">
+		<text>いつ支給されたかも覚えていない拳銃が、こんなときに少しでも心の支えになるとは思わなかったよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_7">
+		<text>これで初陣は済んだな！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_8">
+		<text>ああ。まあ、ありがとう。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_9">
+		<text>アーティファクトはどうやって取る？一人は、もう運が尽きたみたいだけどな。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_10">
+		<text>そのためについて来たんだ。ここからアノマリーに入るなら、どこが安全か探してみるよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_second_dialog_11">
+		<text>分かったよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_third_dialog_0">
+		<text>くそっ！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_third_dialog_1">
+		<text>何があった？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_third_dialog_2">
+		<text>これを見てくれ！分かるか？弾丸だ！そんな…</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_third_dialog_3">
+		<text>驚いたな。この装置に命を救われたんだな！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_third_dialog_4">
+		<text>まったく、運がよかった。でも、これでアーティファクトまで行くのが難しくなったな。同じ装置は今、ほかにないんだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_third_dialog_5">
+		<text>うまくいくかは分からないが、アノマリーに入ってみるよ。慣れてはいるし、ブラックストーカーのおかげか、今まで運もよかったからな。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_third_dialog_6">
+		<text>私は岸から無事を祈るしかないな。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_third_dialog_7">
+		<text>じゃあ、行ってくるよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_reversed_dialog_0">
+		<text>驚いたよ！機材も何も使わずに、手探りでアーティファクトを取ってくるなんて。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_reversed_dialog_1">
+		<text>正直、俺もびっくりだよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_reversed_dialog_2">
+		<text>どのみち、一人で動いてもらうしかなかったんだ。撃ち合いで装置に弾が当たってね。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_reversed_dialog_3">
+		<text>そんなこともあるんだな！じゃあ、拠点に戻るか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_reversed_dialog_4">
+		<text>先に行ってくれ。君ほど足が速くないからね。後から追いつくよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_reversed_dialog_5">
+		<text>またな。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_wait_artefact_dialog_0">
+		<text>アーティファクトを取れるか、やってみてくれ！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_wait_artefact_dialog_1">
+		<text>何か考えてみるよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_four_dialog_0">
+		<text>危ないところだったな！アノマリーが何度もはじけて、心臓が止まるかと思ったよ！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_four_dialog_1">
+		<text>落ち着け。これより厄介なのを引っ張り出したこともあるよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_four_dialog_2">
+		<text>これで研究施設へ戻れるね。行こうか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_assistant_four_dialog_3">
+		<text>行こう。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_0">
+		<text>おお、もう戻ったのか！どうだった？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_1_1">
+		<text>手探りで行くしかなかったよ。あんたの機材が弾を食らってな。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_1_2">
+		<text>手探りでやるしかなかった。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_2">
+		<text>何があった？カラヴァエフは無事か？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_3_1">
+		<text>無事だ。運よく弾が機材に当たったんだ。そうじゃなきゃ…詳しいことは本人に聞いてくれ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_3_2">
+		<text>無事だ。運よく額に弾が当たらなかったからな。そうじゃなきゃ…どうだったかは本人に聞いてくれ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_4">
+		<text>アーティファクトは回収できたか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_5">
+		<text>ああ、持ってる。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_6">
+		<text>よかった。これで準備はほぼ整った。あと一つアーティファクトが見つかれば、合成に使うアノマリーフィールドを探せる。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_7">
+		<text>何のアーティファクトだ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_8">
+		<text>「コンクリートチャンク」だ。かなり珍しい品だが、最後に目撃された場所は分かっている。ノヴォシェペリチの廃軍事基地だ。誰かが持ち去っていなければ、まだあるはずだよ。見つけたら、私が地図に印をつける場所にスキャナーを5台設置してくれ。結果が出たら、アノマリー活動が最も強い場所を知らせる。そこで「コンクリートチャンク」と「スターウォート」を変異合成してほしい。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_9">
+		<text>「スターウォート」？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_10">
+		<text>沼で取ってきてもらったアーティファクトを、そう呼んでいるんだ。仮の名前だから、気にしないでくれ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_11">
+		<text>やることは分かった。スキャナーは重くないよな？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_12">
+		<text>いや、携帯電話より重くないよ。腰を痛める心配はないと思うよ…ふふ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_13">
+		<text>なら分かった。もう行っていいか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_14">
+		<text>ああ、スキャナーと準備金をどうぞ。それから、肝心なことを一つ。ノヴォシェペリチへ行く本当の目的は、誰にも話さないでくれ。村の周辺にストーカーの部隊がいくつかいることは分かっている。彼らには知らせない方がいいだろう。表向きは、私がリストに載せたアーティファクトを探しに行くということにしよう。いいね？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_15">
+		<text>ああ、もちろん！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_16">
+		<text>では、早めに連絡を頼む。気をつけて！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_task_third_dialog_17">
+		<text>近いうちにまた会おう！</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_0">
+		<text>いくつか聞きたいことがある。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_1">
+		<text>もちろん。どうぞ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_2_1">
+		<text>どうして研究は打ち切られたんだ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_2_2">
+		<text>研究施設について詳しく聞かせてもらえるか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_2_3">
+		<text>ヤンターの職員には何があったんだ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_2_4">
+		<text>どうしてストーカーは誰も本館に入れてもらえないんだ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_2_5">
+		<text>コルドンで仲間と奇妙なフレッシュに出くわした。ストーカーの声をまねて獲物をおびき寄せるんだ。何か知らないか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_2_6">
+		<text>どうしてバンディットに向精神薬を売ってたんだ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_2_7">
+		<text>ここについて教えてくれ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_2_8">
+		<text>アグロプロム地下について聞きたい。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_3_1">
+		<text>残念ながら研究費が安定せず、上層部はすぐに成果を欲しがる。私たちの研究には見込みがあったが、まだやるべきことは山ほどあった。そもそも科学は数式だけでは成り立たない。実験を重ね、試行錯誤することも必要だ。平たく言えば、実験で使うアーティファクトが足りなかったんだ。科学部門の責任者は、貴重な資源を使っても目に見える成果がないと言って、研究を打ち切った。それでも、亡くなったガムザトフをはじめ、私たちや何人かの職員はこの研究に情熱を注いでいた。そう簡単には諦めなかったよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_3_2">
+		<text>この施設は一年前にできたが、もっと早く必要だったと思う。ゾーンに移動ラボはいくつもあるが、環境が厳しい。普通の科学者なら、いくら研究費を積まれても行かない。スノークだらけの臭い沼のそばで働けるのは、発見のためなら何でもするような人たちだ。科学には落ち着いた環境を好む人も必要だよ。ここはゾーン内でも中心から離れ、比較的安全に研究できる。予算が増えたおかげで職員を増やし、新しい研究にも手を広げられた。ガムザトフや私もそのとき加わったんだ。最近ヤンターでは湖があふれ、移動ラボが浸水してミュータントが押し寄せた。一夜で死の土地になった。今やここがゾーン研究の中心なんだよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_3_3">
+		<text>亡くなった。正直、詳しい事情は知らない。それ以来、誰にも会っていないし、情報は機密扱いだ。ストーカーも今ではヤンターを避けている。あそこにあるのは死だけだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_3_4">
+		<text>なぜだと思う？本館では機密研究を行っている。知る人はできるだけ少ない方がいい。だから、特別な通行証を持つ人しか入れない。雇われたストーカーがそんなものを持つはずもないからね。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_3_5">
+		<text>噂は耳にしているが、残念ながら詳しいことは分からない。ゾーンにいくらでもある与太話だと片づける人も多いね。私より、ほかに尋ねるべき人がいる。「沼地のドクター」と呼ばれる人が、あの沼地に住んでいるそうだ。ストーカーはもちろん、ミュータントの手当てもするらしい。その人なら何か知っているかもしれない。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_3_6">
+		<text>ああいう手合いは、私も好きじゃない。だが、自分の主義より研究が大切だ。身も蓋もないが、研究を続けていくには資金が要るんだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_3_7">
+		<text>見てのとおり、今ではこの興味深い土地を調べる設備がひと通りそろっている。予算と立地が許す範囲での話だがね。ソ連時代のことは知っているか？せっかくだから、少し昔の話をしよう。本館が建ったのは、プリピャチがまだ建設中だった1970年代だ。当時は医療機器研究所と呼ばれた大規模な施設で、表向きは患者の治療、病気の研究、難しい手術などを行う所だった。高価な機材を運び込み、優秀な人材を大勢集めたくらいだから、予算は惜しまなかったんだろう。ただ、ソ連時代には国民に伏せていたことも多い。残った書類や施設の跡から見て、私は軍事目的の施設だったと考えている。1986年のチョルノービリ原発事故で人々が避難し、治療する相手がいなくなると、用途も変わった。以後は放射線が植物や土壌に及ぼす影響、とりわけ農作物の育ち方への影響を調べたんだ。本館の敷地には管理部門や試験場、栽培区画まであった。今も栽培区画があるのに気づいたかな？ソ連の研究の伝統を受け継いでいるわけだ。数キロ先の建物は、かつての積み込み施設だよ。貨物や肥料を保管し、鉄道で運び出していた。列車はゾーンの外へ向かったり、トンネルを通ってプリピャチの地下方面へ向かったりした。着いてからどうなったかは、私にも分からない。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_3_8">
+		<text>ここが立入禁止区域になる前、地下道は共同溝だった。各施設に熱や電力などを供給し、研究所の下水を近くの水場へ流していたんだ。今は放棄され、アノマリーやミュータントだらけだ。ここの化け物には住み心地がいいだろうね。研究者も、生体試料やアノマリー由来の生成物がすぐそばで豊富に採れるので喜んでいる。とはいえ、誰もが地下に降りる勇気を出せるわけじゃない。ミュータントやアノマリーより怖いのは崩落だ。私に言わせれば、いつ崩れてもおかしくない。ソ連時代に長持ちするよう造られたが、あの地下道はさんざんな目に遭ったからね。デューティーがまだここにいた頃、ミュータントの襲撃を止めるため、ある傭兵と組んで共同溝の大半を水没させたんだ。今も一部の部屋は水に浸かったままだ。その数年後にはまたひと戦あってね。中で手榴弾がいくつ爆発したか、構造がどれだけ傷んだか分からない。私の見立てでは、あと数年でアグロプロム地下は地図から消えるよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_4_1">
+		<text>見つかったらどうなるんだ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_5_1">
+		<text>運がよければ解雇だ。最悪、裁判にかけられる。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_6_1">
+		<text>そんな危険を冒すつもりなのか？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_7_1">
+		<text>このところ、研究施設は足踏みしている。新しい発見はなく、今やるべき研究からも外れている。流れを変えられるのは、私たちの計画だけだ。成果を出すためなら何でも懸ける。まず私自身の命からだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_8_1">
+		<text>上に隠れて研究してるのに、成果はどうするんだ？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_9_1">
+		<text>さっきも話したように、上はすぐに結果を欲しがっている。結果さえ出れば、こっそり研究を進めたことには目をつぶるだろう。同じような前例もあるからね。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_10">
+		<text>ありがとう。聞きたいのはそれだけだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_secondary_dialogs_11">
+		<text>続きはまた今度にしよう。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_dialog_0">
+		<text>こんにちは。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_dialog_1">
+		<text>どうも。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_dialog_2">
+		<text>何か用かな？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_dialog_3">
+		<text>会えてうれしいよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_dialog_4">
+		<text>こんにちは。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_close_post_dialog_0">
+		<text>止まれ、ここは職員用の入口だ！敷地に入りたきゃ正面に回れ。通行証がなけりゃ無理だけどな。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_close_post_dialog_1">
+		<text>分かった。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_second_dialog_0">
+		<text>通行証がなけりゃここに用はないって言っただろ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_second_dialog_1_1">
+		<text>もう行く。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_second_dialog_1_2">
+		<text>通行証があるよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_second_dialog_2">
+		<text>通れ。武器はしまえ。ほら、さっさと行け。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_second_dialog_3">
+		<text>ああ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_wait_supplies_dialog_0">
+		<text>食い物は持ってきたか？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_wait_supplies_dialog_1_1">
+		<text>ゆっくり味わってくれ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_wait_supplies_dialog_1_2">
+		<text>すぐ戻る。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_actor_dialog_0">
+		<text>じゃあ、またな、教授。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_actor_dialog_1">
+		<text>それじゃ、失礼するよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_actor_dialog_2">
+		<text>またな、教授。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_actor_dialog_3">
+		<text>そろそろ行くよ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_idle_actor_dialog_4">
+		<text>またな。</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_idle_dialog_0_1">
+		<text>何が欲しい？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_idle_dialog_0_2">
+		<text>よう、ストーカー。</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_idle_dialog_0_3">
+		<text>何か用か、ストーカー？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_idle_dialog_0_4">
+		<text>来てみな。見る価値のあるものがあるぞ。</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_idle_dialog_0_5">
+		<text>取引するか？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_technic_idle_dialog_0_1">
+		<text>何か壊れたか？出してみな。</text>
+	</string>
+	<string id="agr_scientists_base_stalker_technic_idle_dialog_0_2">
+		<text>何を持ってきた、ストーカー？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_technic_idle_dialog_0_3">
+		<text>よう。防具の修理に来たのか？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_technic_idle_dialog_0_4">
+		<text>よう、あんた。</text>
+	</string>
+	<string id="agr_scientists_base_stalker_technic_idle_dialog_0_5">
+		<text>よく来たな。直すものを見せてくれ。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_idle_dialog_0_1">
+		<text>聞こう。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_idle_dialog_0_2">
+		<text>話せ。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_idle_dialog_0_3">
+		<text>さあ、話してくれ。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_idle_dialog_0_4">
+		<text>用件があるのか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_idle_dialog_0_5">
+		<text>どうした？</text>
+	</string>
+	<string id="agr_scientists_base_actor_with_colonel_idle_dialog_0_1">
+		<text>では、失礼します、大佐。</text>
+	</string>
+	<string id="agr_scientists_base_actor_with_colonel_idle_dialog_0_2">
+		<text>下がってもよろしいでしょうか？</text>
+	</string>
+	<string id="agr_scientists_base_actor_with_colonel_idle_dialog_0_3">
+		<text>失礼してよろしいですか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_0">
+		<text>よく来た。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_1">
+		<text>お呼びでしょうか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_2">
+		<text>ああ。研究施設での勤めには満足してるか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_3">
+		<text>いいえ、最悪です。それを聞くために呼んだんですか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_4">
+		<text>口の利き方に気をつけろ。契約が切れるまで、ここのトウモロコシの番をさせてもいいんだぞ。外で働きたかったんだろう？出してやる。引き受けるか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_5">
+		<text>いつでも行けます！</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_6">
+		<text>何を引き受けるのか、聞きもしないのか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_7">
+		<text>毎日同じ顔ばかりでうんざりです。ゾーンで仕事をするために契約したんです。アグロプロムで同じ道を行ったり来たりするためじゃありません。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_8">
+		<text>こうなったのはお前自身のせいだ。今さら言うまでもないな。自分でよく分かってるだろう。さて、任務の話だ。ヴォルコフ教授から説明がある。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_yantar_dialog_9">
+		<text>伺います。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_yantar_dialog_0">
+		<text>1か月前にヤンターで何があったかは聞いているな？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_yantar_dialog_1">
+		<text>皆、もう知っている。移動ラボは水没して、科学者は全員死んだ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_yantar_dialog_2">
+		<text>まだ誰か生きていてくれればいいが。もし誰もいなければ、研究成果だけでも何としても回収する必要がある。移動ラボで役に立つものはすべて持ち出してくれ。サハロフ教授は最近、非常に興味深い研究をしていた。その成果を現地に置き去りにするのも、ましてストーカーの手に渡るのも避けたい。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_yantar_dialog_3">
+		<text>任務の全容は？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_yantar_dialog_4">
+		<text>現地を偵察し、生存者を救出して、研究成果を回収してくれ。それと、ヤンターで何が起きたか、全容をつかむことも極めて重要だ。こちらでは何があったか、さっぱり分かっていない。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_yantar_dialog_5">
+		<text>分かった。追加の指示は？</text>
+	</string>
+	<string id="agr_scientists_base_scientist_yantar_dialog_6">
+		<text>作戦中に伝える。できる限り連絡を取ろう。ひとまず以上だ。</text>
+	</string>
+	<string id="agr_scientists_base_scientist_yantar_dialog_7">
+		<text>了解！</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_0">
+		<text>分かったな。明日の早朝に出発だ。お前の部隊は全員連れていけ。こちらからもう一人つける。装備は任務の難度に見合ったものを支給する。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_1">
+		<text>なぜもう一人必要なんです？四人でやれます。うちの隊員は信頼しています。それで、その隊員は誰ですか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_2">
+		<text>ドミトリー・コヴァリだ。元ストーカーで、アノマリーのことをよく知っている。ああいう専門家は役に立つ。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_3">
+		<text>コヴァリですか？どうも信用できません。彼抜きでも任務を果たせると保証します。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_4">
+		<text>却下だ。同行させると私が言った以上、決まりだ。それと、分かってるとは思うが、生存者はおそらく見つからん。科学者のデータ探しに集中しろ。手に入れたらすぐ撤収だ。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_5">
+		<text>生存者がいないという情報はどこから？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_6">
+		<text>騒ぎが始まった直後にSOSが入った。それきり沈黙だ。誰一人、連絡を取ろうともしなかった。生き残った者がいるとは思えん。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_7">
+		<text>承知しました。下がってもよろしいですか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_8">
+		<text>いいぞ。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_start_second_dialog_9">
+		<text>では、失礼します。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_0">
+		<text>よう、ボス！</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_1">
+		<text>よう。訓練か？いいな。時間を無駄にしてない。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_2">
+		<text>ほかにやることもないしな。俺の故郷じゃ、神様から一日ずつかすめ取ってるようなもんだって言うよ。それより、大佐に呼ばれたって聞いたぞ。まさか、調査隊の護衛よりいい仕事が来たのか？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_3">
+		<text>ああ。明日の朝、ヤンター湖へ飛ぶ。移動ラボが浸水して、科学者とは連絡がつかない。生存者は望み薄だそうだ。研究データの捜索を優先する。スカイを起こして訓練を切り上げろ。装備をまとめておけ。俺は、同行するもう一人と話してくる。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_4">
+		<text>誰とだ？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_5_1">
+		<text>コヴァリだ。大佐がどうしても一緒に飛ばせと言ってる。何の役に立つのか知らんがな。前からうさんくさいと思ってた。話をして、どういう奴か見極めてくる。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_5_2">
+		<text>コヴァリだ。大佐がどうしても一緒に飛ばせと言ってる。何の役に立つのか知らんがな。話はしてきた。どうもうさんくさい奴だ…</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_6">
+		<text>分かった。支度に行こう。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_vuslich_before_sending_dialog_7">
+		<text>またな。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_0">
+		<text>おっ、なんでここに？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_1">
+		<text>大佐から聞いてないのか？明日の朝、うちの部隊と一緒にヤンターへ向かうんだぞ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_2">
+		<text>聞いてるよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_3">
+		<text>だったらここで何をしてるんだ？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_4">
+		<text>出発の準備は済んでるよ。熱くなるな。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_5">
+		<text>質問に答えろ。ここで何をしてる？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_6">
+		<text>それが何の関係がある？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_7">
+		<text>今この時点から、俺がお前の隊長だ。何か聞いたら答えろ。指示を出したら従え。分かったか？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_8">
+		<text>分かった、分かった。落ち着けよ。ただ散歩してただけだ。出発まで時間があるから、足を伸ばしに来たんだ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_9">
+		<text>作戦の目的は把握してるか？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_10">
+		<text>大佐から簡単に聞いた。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_11">
+		<text>細かい話はヤンターへ向かう途中でする。もう行って準備しろ。それと、今後はどこに行くにも俺に報告しろ。散歩でも小便でもだ。いいな？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_12">
+		<text>分かったよ、隊長。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_koval_before_sending_dialog_13">
+		<text>じゃあ、夜明けにな。</text>
+	</string>
+	<string id="agr_soldier_xottab_after_yantar_start_dialog_0">
+		<text>おはよう！酔いはさめたか？</text>
+	</string>
+	<string id="agr_soldier_xottab_after_yantar_start_dialog_1">
+		<text>おはよう。たぶんな。だが頭が割れそうだ。昨日はずいぶん飲んだみたいだな。</text>
+	</string>
+	<string id="agr_soldier_xottab_after_yantar_start_dialog_2">
+		<text>ずいぶん飲んだのはお前らだ。兵舎をぶっ壊されないよう、俺が見張る羽目になってな。隣の連中なんか、少し静かにしろって何度も来たぞ。</text>
+	</string>
+	<string id="agr_soldier_xottab_after_yantar_start_dialog_3">
+		<text>大佐の耳に入らなきゃいいが。</text>
+	</string>
+	<string id="agr_soldier_xottab_after_yantar_start_dialog_4">
+		<text>朝ここに来たぞ。目が覚めたら執務室に来いってさ。作戦報告は全部出したし、休みもまだ残ってる。何の用だろうな。</text>
+	</string>
+	<string id="agr_soldier_xottab_after_yantar_start_dialog_5">
+		<text>酒の件で呼ばれたんじゃなきゃいい。</text>
+	</string>
+	<string id="agr_soldier_xottab_after_yantar_start_dialog_6">
+		<text>いや、機嫌はよさそうだった。叱るために呼んだ感じじゃないな。</text>
+	</string>
+	<string id="agr_soldier_xottab_after_yantar_start_dialog_7">
+		<text>行けば分かるか。何か仕事を回されるかもしれない。顔を洗ってから行ってくる。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_0">
+		<text>ジュラヴリョフ！よう。遠出の疲れは取れたか？戻ったときはずいぶんくたくたに見えたぞ。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_1">
+		<text>見てのとおりだ。全員、無事だ。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_2">
+		<text>ヤンターはどうだった？ストーカーすら近寄らないなら、よっぽどひどいんだろ？</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_3">
+		<text>そういうことは大佐に聞いてくれ。今は言いふらすなと言われてる。悪いな。一つ言えるとすれば、向こうに比べりゃここは保養地だ。そっちはどうだ？何か変わったことは？</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_4">
+		<text>科学者が一人消えた。名前は何だったか…ああ、ドゥビニンだ。一昨日は全員招集されて、アグロプロム中を捜したが、痕跡一つなかった。見つけたのはストーカーの野営地だけだ。誰か見なかったか聞いたら、トンネルのそばに傭兵がうろついてたとさ。関係あるかは知らんが、手掛かりはそれだけだよ。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_5">
+		<text>捜索はもう打ち切ったのか？</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_6">
+		<text>打ち切ってくれりゃ楽なんだがな。ドゥビニンはそこらの研究助手とは違う。いつも厳重な警備がつくし、現地調査の人員も大勢動かしてる。生きて見つかるか、どこかの溝で骨が出るまでは、大佐も放っておかないだろ。吸うか？</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_7">
+		<text>いや、いい。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_8">
+		<text>あいつは何ていったか…ああ、コヴァリだ！作戦に一緒に行ったんだって？</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_9">
+		<text>どうだかな。うさんくさい奴だが、任務を台無しにはしなかった。それだけでも上出来だ。大佐があいつを正式にうちの部隊に入れなきゃいいんだがな。元ストーカーを、うちの隊員ほどは信用できん。あんた、うちに来ないか？</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_10">
+		<text>ははっ！誘ってくれてありがたいけど、うちの仲間は放っておけないよ。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_11">
+		<text>じゃあ、行くよ。大佐が俺を捜してた。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_12">
+		<text>ドゥビニンの話じゃないか。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_start_dialog_13">
+		<text>行けば分かる。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_idle_dialog_0_1">
+		<text>ジュラヴリョフか？聞こう。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_idle_dialog_0_2">
+		<text>話してくれ。</text>
+	</string>
+	<string id="agr_scientists_base_washboard_soldier_idle_dialog_0_3">
+		<text>どうした？話してみろ。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_0">
+		<text>ようやく来たか！</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_1">
+		<text>大佐！</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_2">
+		<text>やっと目が覚めたか。頭は痛くないか？ちょうどコヴァリから、お前たちが見た黒い煙みたいなものについて詳しく聞いていたところだ。今度は研究員を付けて、ヤンターにもう一度調査隊を出すことになるかもしれん。ああいう現象は早いうちに調べておかないとな。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_3">
+		<text>では、我々がまたヤンターへ向かうのですか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_4">
+		<text>いや、それは別の連中に任せる。お前には別の仕事がある。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_5">
+		<text>お話を伺います。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_6">
+		<text>お前たちが留守の間にちょっとした事件があってな。いや、ちょっとしたじゃ済まないか…うちの科学者が一人行方不明になった。ドゥビニンだ。この施設の中心的な研究者で、いくつも研究計画を任されていた。だから上層部もこの件を重く見ている。お前の任務は彼を見つけ出すことだ。できれば生きたままな。死んでいたら、少なくとも捜索は打ち切れる。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_7">
+		<text>捜索の手がかりになる具体的な情報はありますか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_8">
+		<text>具体的な情報はほとんどない。失踪後に捜索班を組んで、アグロプロムを隅々まで探させたが、手がかりはなかった。不法侵入のストーカーが、鉄道トンネルの近くで装備を整えた傭兵部隊を見たと話していたくらいだ。どこの連中かは分からん。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_9">
+		<text>アグロプロムの外は捜していないんですか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_10">
+		<text>それがお前の仕事だ。大勢を送り込んで余計な騒ぎは起こしたくない。頼れる人間が一人いれば、静かに片付けられる。お前ならできると思っている。また変な考えを起こさなければな。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_11">
+		<text>任務は分かりました。ただ、どこから捜索を始めればいいんです？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_12">
+		<text>いいか、ドゥビニンはアーティファクトとアノマリーを研究していた。軍のストーカーを連れて、よく自分で施設の外に調査に出ていた。連中と過ごした時間は長い。何か知っている者もいるかもしれん。少なくとも、どこから当たればいいかくらいは聞ける。調べる方向はいくつもあるからな…</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_13">
+		<text>どういう意味ですか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_14">
+		<text>ドゥビニンは施設からふっと消えた。一人でな。どこへ行ったかは想像するしかない。契約を破って無断で出たのか、例の正体不明の傭兵にさらわれたのか。研究で何か知って、ここにいたくなくなったのかもしれん。いくらでも考えられる。それともう一つ、奴と一緒にいたストーカーがいたそうだ。報告書には一言も書いていない。そいつが誰か確かめてくれ。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_15">
+		<text>了解しました。ただちに着手します。部下を使ってもよろしいですか？</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_16">
+		<text>判断は任せる。だが、静かにやる必要がある。部隊全員でドゥビニンの後を追えば、すべて台無しになるかもしれん。コヴァリにも頼れるぞ。今後はお前の部隊に配属する。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_17">
+		<text>あいつは必要ありません！彼がいなくても、どんな任務でもやれます。</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_18">
+		<text>その話は済んだ！同行させる。少し見てやれ。まともな男だし、知識も役立つはずだ。以上だ、行け！報告はすべて私に直接上げろ！</text>
+	</string>
+	<string id="agr_scientists_base_colonel_after_yantar_dialog_19">
+		<text>了解しました！</text>
+	</string>
+	<string id="agr_soldier_sky_after_yantar_dialog_0">
+		<text>おっ、おはよう！</text>
+	</string>
+	<string id="agr_soldier_sky_after_yantar_dialog_1">
+		<text>もう昼だぞ。よく寝るな。俺はもう大佐のところへ行ってきた。新しい任務だ。</text>
+	</string>
+	<string id="agr_soldier_sky_after_yantar_dialog_2">
+		<text>へえ！いつ出る？どこへ？</text>
+	</string>
+	<string id="agr_soldier_sky_after_yantar_dialog_3">
+		<text>そう急ぐな。しばらく一人で動くが、連絡は取れるようにしてくれ。いつ助けが必要になるか分からない。</text>
+	</string>
+	<string id="agr_soldier_sky_after_yantar_dialog_4">
+		<text>分かった。で、どんな任務だ？</text>
+	</string>
+	<string id="agr_soldier_sky_after_yantar_dialog_5">
+		<text>科学者が一人、施設から跡形もなく消えた。殺されたのか、自分で逃げたのか。どこかのアノマリーで死んだかもしれない。まずはあいつのことを洗う。俺は心当たりに話を聞くから、お前はストーカーの通信網を洗ってくれ。科学者や傭兵に触れた話など、手掛かりになりそうな情報は何でもだ。さあ、目を覚まして取りかかれ。何か出たら報告を頼む。</text>
+	</string>
+	<string id="agr_soldier_sky_after_yantar_dialog_6">
+		<text>了解！すぐ調べる。</text>
+	</string>
+	<string id="agr_soldier_sky_after_yantar_dialog_7">
+		<text>連絡を待ってる。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_dialog_0">
+		<text>何の用だ？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_dialog_1">
+		<text>悪いな。ちょっと聞きたいことがある。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_dialog_2">
+		<text>俺に質問できる階級じゃないだろ。寝てるんだ。また来い。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_dialog_3">
+		<text>おい、質問がある！</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_0">
+		<text>寝てるって言ったろ！何の用だよ！？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_1">
+		<text>質問があると言ってる。さっさと起きろ。くだらない意地を張るな。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_2">
+		<text>う・せ・ろ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_3">
+		<text>そうか。じゃあ、報告書にはこう書く。コードはドゥビニン教授の失踪について証言を拒んだ。よって最有力容疑者だ。そのまま寝てていいぞ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_4">
+		<text>待て待て！何の話かすぐ分からなかったんだ。何を聞きたい？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_5">
+		<text>教授がゾーンで現地調査をしたとき、護衛についていたな。どこへ行って誰と会ったか、変わったことがなかったか聞きたい。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_6">
+		<text>いつもどおりだよ。あっちのアノマリーに行って、次は別のアノマリー。毎回同じさ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_7">
+		<text>教授の様子におかしいところはなかったか？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_8">
+		<text>科学者なんて、みんな変わってるだろ。ぶつぶつ言って、落ち着きなく動き回って、計器の数字で喜んだり、合わないと落ち込んだりな。もっとも、ドゥビニンはいつも落ち着いてた。あの人に妙なところは見なかったよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_9">
+		<text>何か予定を話してくれなかったか？何でもいい。どんな話をしていた？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_10">
+		<text>ほかの科学者と違って、現地では一切しゃべるなという人だったからな。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_11">
+		<text>最後に見たのはいつだ？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_12">
+		<text>5日くらい前だ。沼地の方へ案内した。双眼鏡で何か探してたが、その後は拠点に戻ったよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_13">
+		<text>失踪についてはどう思う？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_14">
+		<text>さっぱり分からねえ。一人で出かけて、アノマリーに落ちたのかもな。ここで消える眼鏡連中の半分は、そんなもんだろ？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_15">
+		<text>護衛はいつも同じ顔ぶれだったのか？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_16">
+		<text>ああ、この1年、俺たちは教授の護衛専任だ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_17">
+		<text>他の連中は今どこだ？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_18">
+		<text>クリドフは任務中だ。ロングボートは飯を食いに行ったと思う。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_1_task_second_dialog_19">
+		<text>分かった。思い出したことがあればPDAに送ってくれ。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_0">
+		<text>ん？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_1">
+		<text>食事中に悪い。ドゥビニンの件で急ぎの質問がある。何が起きたかは聞いてるな。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_2">
+		<text>行方不明の件か？ああ、もう全員知ってる。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_3">
+		<text>どう思う？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_4">
+		<text>見当もつかないな。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_5">
+		<text>護衛についていたのはお前たちだ。まずお前たちに話を聞く。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_6">
+		<text>俺たちが守るのは、研究員に同行しろと命じられたときだけだ。あの人が消えたときは、護衛の任務はなかった。一歩ごとに見張れって？悪いが、そんな条項は契約にない。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_7">
+		<text>護衛中に目についたことはないか？施設の外で誰かに会ったとか、お前たちに何か話したとか、何かを気にしてたとか。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_8">
+		<text>いつも通り、落ち着いて仕事をしてたよ。着いたら計測するか記録を取って、それで帰る。変わったこともなければ、これといった会話もなかった。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_9">
+		<text>どう思う？どこへ行ったと思うんだ？</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_10">
+		<text>さあな。何も話さないし、自分で動く人だった。俺たちを待たず、一人で次のアノマリーに向かったんじゃないか。腕もなしにゾーンじゃやっていけないのは分かるだろ。探るなら、そっちだと思うがな。</text>
+	</string>
+	<string id="agr_scientists_base_soldier_sec_scientist_2_task_dialog_11">
+		<text>分かった。食事中に悪かったな。何か思い出したらPDAに送ってくれ。協力には礼をする。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_0">
+		<text>おや、こんな湿地で珍しい顔だな！何しに来た？</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_1">
+		<text>聞きたいことがいくつかある。ドゥビニン教授の件だ。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_2">
+		<text>だろうな。その質問にはもううんざりだ！</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_3">
+		<text>誰にしつこく聞かれたか知らんが、俺には答えといた方がいい。詳しいほど助かる。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_4">
+		<text>聞いてくれ。分かることなら答える。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_5">
+		<text>お前の部隊はドゥビニンの現地調査に同行していた。その間、教授の様子がおかしいと思ったことは？施設の外で誰かと会ったか？失踪の手掛かりになるような話はしなかったか？</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_6">
+		<text>今まで組んだ学者の中で、一番無口だったよ。何を聞いても規定どおりの返事しか来ない。「兵士の仕事は武器を持ち、周囲を警戒することだ」とかな。いくつかのアーティファクトの性質を聞き出したかったんだが、結局一つも教えてくれなかった。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_7">
+		<text>何のために知りたかったんだ？</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_8">
+		<text>まだ普通のストーカーだった頃、ゾーンでダチを失いかけた。まあ、失ったも同然だ。体がぼろぼろになってゾーンの外に帰ったからな。少しでも力になってやりたいんだ。体を癒やすアーティファクトがあるって噂を聞いて、ひょっとしたらあいつにも効くかと思ってな。だが教授は何も教えてくれなかったし、俺一人じゃ何一つ確かなことはつかめなかった。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_9">
+		<text>契約がある。分かるだろ。そんな情報を漏らしたら裁判沙汰だ。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_10">
+		<text>分かってるよ。もういいさ。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_11">
+		<text>最近、ドゥビニンのそばにストーカーがいたそうだ。何か知らないか？</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_12">
+		<text>俺たちが一緒のときは確かに誰もいなかった。分からないな。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_13">
+		<text>手掛かりだけでもないか？何の理由もなく消えるはずがない。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_14">
+		<text>当たる先が違うぞ、ジュラヴリョフ。護衛を待たずに一人で出向くほど、科学者が気にしそうな場所を探せ。まだ戻ってないってことは、よほど危ない場所だろう。俺が捜索を命じられたなら、この辺りのアノマリーフィールドを片っ端から調べる。言えるのはそれだけだ。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_start_dialog_15">
+		<text>分かった。また聞きたいことが出るかもしれん。連絡は取れるようにしておけ。何か思い出したり、新しい情報が入ったりしたら知らせてくれ。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_second_dialog_0">
+		<text>見たか？あの学者ども、何の援護もしてくれなかったぞ！</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_second_dialog_1">
+		<text>子どもみたいに見ててやらないとな。まったくだ…</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_second_dialog_2">
+		<text>帰り道でたっぷり説教してやる。次の戦闘じゃあいつらを真っ先に突っ込ませてやるぞ！それにしても助かった。二人だけじゃあんな群れを片づけるのはきつかった。ありがとな。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_second_dialog_3">
+		<text>銃声で、ドゥビニンのことを何か思い出さなかったか？</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_second_dialog_4">
+		<text>ドゥビニンか…あいつはな…何でもない！</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_second_dialog_5">
+		<text>何だ？何を言おうとした？</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_second_dialog_6">
+		<text>何も！あの教授も聖人君子じゃない。みんなであんなに必死になって捜し回るほどじゃないってだけだ。捜索、うまくいくといいな、ジュラヴリョフ。悪いが、俺からはもう話せることはない。じゃあな。</text>
+	</string>
+	<string id="agr_soldier_tonnel_boss_second_dialog_7">
+		<text>じゃあな。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_0">
+		<text>名探偵さん、よう！</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_1">
+		<text>今のところ名探偵とは言えなさそうだ。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_2">
+		<text>アノマリーのそばの遺体はどうなんだ？ドゥビニンじゃないのか？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_3">
+		<text>それをこれから確かめる。ほら、持ってくれ。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_4">
+		<text>うわっ、なんでここへ持ってきたんだ？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_5">
+		<text>最後まできっちり調べる。これが本当にドゥビニンの遺体なのか、はっきりさせないとな。話がうまくつながりすぎてると思わないか？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_6">
+		<text>どういうことだ？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_7">
+		<text>軍のストーカーの同僚とやらは口をそろえて、ドゥビニンはアノマリーで死んだかもしれんと言う。確かに近くで科学者のスーツを着た遺体が見つかった。だが、あのアノマリーは100メートル先からでも見える。経験のあるドゥビニンが、そう簡単に突っ込むもんか。鑑定で本人と分かるまでは信じない。ほら、この臭う袋を受け取って担当に渡してくれ。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_8">
+		<text>そうだな。念のため、遺体はホッターブに鑑定してもらう。うちじゃあいつの専門だ。で、教授の失踪について同僚が口裏を合わせてるかもしれないと？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_9">
+		<text>その可能性はある。一番怪しいのはクリドフだ。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_10">
+		<text>失踪に関わってると思うのか？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_11">
+		<text>何か知っていて、黙ってるんだろう。あいつはいい奴だ。殺しをやるような男じゃない。だからこそ、誰かを売りたくなくて、俺にも真相を言わないんだろうな。まずは鑑定結果を待つ。そっちは何かつかめたか？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_12">
+		<text>最近ドゥビニンのそばにいたストーカーを当たってみた。報告書には記載がない。それだけで教授の重大な契約違反だ。ストーカーを使うなら、名前と、頼んだ仕事を記録しなきゃならない。監視カメラの記録を全部見たら、この男が何度も映ってた。なのにデータベースには登録されてないんだ。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_13">
+		<text>見覚えがないな。お前は？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_14">
+		<text>俺も初めて見る。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_15">
+		<text>そうか…見たところ普通のストーカーだな。ゾーンのストーカーなら、たいてい顔を知ってる奴がいるだろ？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_16">
+		<text>誰だ？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_17">
+		<text>決まってる。シドロヴィッチだ！</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_18">
+		<text>会いに行くのか？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_19">
+		<text>ああ。そのストーカーを見つければ、ドゥビニンが上に隠れて何をたくらんでたか分かる。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_20">
+		<text>俺たちも一緒に行くか？</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_21">
+		<text>お前は調査を続けろ。ストーカーの通信網を見て、知り合いにも聞いてみてくれ。何か出るかもしれん。部隊には待機を伝えてくれ。手が要るときはこちらから呼ぶ。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_22">
+		<text>了解。ちょうどディチャトキへ向かう調査隊のヘリがある。乗せてもらえるかもしれないぞ。歩くよりはいいだろ。</text>
+	</string>
+	<string id="agr_soldier_sky_after_search_info_dialog_23">
+		<text>それはちょうどいい。じゃあ、行ってくる。</text>
+	</string>
+	<string id="agr_scientists_base_pilot_leader_task_escape_dialog_0">
+		<text>お疲れさん！</text>
+	</string>
+	<string id="agr_scientists_base_pilot_leader_task_escape_dialog_1">
+		<text>よう、イヴァヌィチ！ディチャトキへ？</text>
+	</string>
+	<string id="agr_scientists_base_pilot_leader_task_escape_dialog_2">
+		<text>よう、ジュラヴリョフ！ああ、南へ飛ぶぞ！</text>
+	</string>
+	<string id="agr_scientists_base_pilot_leader_task_escape_dialog_3">
+		<text>乗せてくれないか？</text>
+	</string>
+	<string id="agr_scientists_base_pilot_leader_task_escape_dialog_4">
+		<text>一時間ばかり待てるなら乗せるよ。あののろまども、女みたいに支度が長くてな！</text>
+	</string>
+	<string id="agr_scientists_base_pilot_leader_task_escape_dialog_5">
+		<text>構わないよ！ありがとよ！</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_0">
+		<text>お前らは誰だ？何の用だ？</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_1">
+		<text>よう。仲間を迎えに来たんだ。そら、腹を上にして転がってる連中だよ…お前がやったのか？</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_2">
+		<text>違う、通りがかっただけだ。用事で歩いてたら、知らねえ奴に声をかけられてな。「私の仲間を助けてくれ」って。</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_3">
+		<text>どこのどいつだ？名前はあるんだろ？</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_4">
+		<text>知らねえよ。PDAに連絡が来たんだ。スムィシロフっていう教授様らしい。声は年寄りだったな…</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_5">
+		<text>で、何を頼まれた？</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_6">
+		<text>この座標で仲間を迎えて、行きたい所まで連れてってやってくれってさ。報酬は倍。アーティファクトも二つつけるって聞いて、来たんだ。</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_7">
+		<text>ずいぶんのんびり来たんだな。歩いてる間に誰かに撃ち殺されてるぞ…</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_8">
+		<text>ゾーンはせっかちな奴が嫌いなんだよ！そもそも俺は間に合った。連中が互いに撃ち合うのを丘の上で見たからな。こっちもぴりぴりしてんだ。今にも誰か撃っちまいそうだから、余計なこと言ってあおるなよ！</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_9">
+		<text>撃ち合ったってどういうことだ！？</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_10">
+		<text>言ったとおりだ。みんな一斉に立ち上がって、一斉に撃ち合った。誰かに命令でもされたみたいにな。</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_11">
+		<text>コントローラーか？</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_12">
+		<text>知るかよ！近くには誰も見当たらねえ…</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_13">
+		<text>そのじいさんとは？話したのか？</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_14">
+		<text>まだだよ。お前らが来たからな。おい、ここからずらかろうぜ。何かろくでもないことが起きてる気がする。</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_start_dialog_15">
+		<text>待て、相棒と話すよ。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_start_dialog_0">
+		<text>面白くなってきたな。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_start_dialog_1">
+		<text>どう思う、クラスター？</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_start_dialog_2">
+		<text>どうもこうも、こっちが主導権を握るんだよ。どっちが得か分かりゃいいんだがな。最初に箱を注文したトゥロフと組むなら、ヴィジアを引かせて、ついでに手間賃も上乗せさせたい。そうなったら、バーディーは…まあ、どっかへ追っ払う。素性の知れない奴は要らねえよ。あいつはうさんくさいし、でたらめばっかりだ。生き残った奴らを撃ったのは、あいつだと思うぜ。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_start_dialog_3">
+		<text>仮にそうだとして、スムィシロフはどう思う？</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_start_dialog_4">
+		<text>まだ何とも言えねえ。まず何者なのか見ないとな。教授と話すのは構わねえが、あのバーディーは気に入らねえ。それに嫌な予感がする。クラスターがそう感じるってことは、何かがおかしいんだ…まあ、お前が決めろ。あとは様子を見よう。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_start_dialog_5">
+		<text>バーディーが気に入らないのは分かる。でもこっちにつけた方がいい。邪魔されるより、力になってくれる見込みの方が大きいだろ。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_start_dialog_6">
+		<text>まあ、そうだな。バーディーに、教授へ連絡するようせっついてこい。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_start_dialog_7">
+		<text>ちょっと待ってろ。</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_second_dialog_0">
+		<text>で、そっちはどうだ？</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_second_dialog_1">
+		<text>バーディー、科学者と話そう。</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_second_dialog_2">
+		<text>ああ、そろそろいい頃だ。</text>
+	</string>
+	<string id="agr_composer_task_stalker_bird_second_dialog_3">
+		<text>無線を入れてくれ。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_after_attack_dialog_0">
+		<text>なあ相棒、どうもきな臭いぞ。どっちに箱を渡すか決めようぜ。手間ばっかりで、ブツも稼ぎもさっぱりだ。トゥロフも、あのいけ好かねえスムィシロフも気に入らねえ。バーディーだってどうせ誰かの仕込みだ。そんな気がする。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_after_attack_dialog_1">
+		<text>二人だけじゃどうにもできないぞ！せめてガーベジまで行って、トゥロフとスムィシロフのどっちへ向かうか決めよう。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_after_attack_dialog_2">
+		<text>なら行こう！</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_after_attack_dialog_3">
+		<text>なあ、クラスター。何でその通称になったんだ？</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_after_attack_dialog_4">
+		<text>今それを聞くのかよ！昔、仲間とゾーンを歩いてたら、腹をすかせたネズミの群れに出くわしてな。あれがオオネズミか普通のネズミかなんて知らねえ。とにかくこっちは撃ちまくった。小さくたって、かまれりゃ痛いからな。群れが通り過ぎたら、ネズミの死骸が山になってた。それで呼び名がついちまったのさ…</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_after_attack_dialog_5">
+		<text>へえ、そういうことか。よし、ガーベジへ行こう。分かれ道に着いたら誰に荷物を渡すか決める。バーディーにはまだ言わない。ガーベジ経由でコルドンへ行くと思わせておこう。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_wait_garbage_dialog_0">
+		<text>で、これからどうする？</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_wait_garbage_dialog_1">
+		<text>この件に首を突っ込んだことを、もう後悔してる。あんたはどう思う？</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_wait_garbage_dialog_2">
+		<text>知るかよ。あのバーディーまでついてきやがって…</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_wait_garbage_dialog_3">
+		<text>とっととここから離れよう。コルドンへ行くぞ。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_wait_garbage_dialog_4">
+		<text>ああ、ここにはもう用がねえ。トゥロフやその犬どもと顔を合わせたいとも思わねえしな。</text>
+	</string>
+	<string id="agr_composer_task_bandit_savior_wait_garbage_dialog_5">
+		<text>じゃあ、行こう。</text>
+	</string>
+	<string id="agr_composer_task_scientist_boss_final_dialog_0">
+		<text>さて、全員生きているし、おおむね無事だったな。ではスムィシロフのところへ書類を取りに行こう。</text>
+	</string>
+	<string id="agr_composer_task_scientist_boss_final_dialog_1">
+		<text>あいつが進んで渡すとは思えないな！</text>
+	</string>
+	<string id="agr_composer_task_scientist_boss_final_dialog_2">
+		<text>私もそう思う。だが、私が解決する問題ではないから、手段は君たちに任せる。スムィシロフは、できれば生かしておいてほしい。話はもう十分した。書類を取りに行ってくれ。くれぐれも道を誤らないようにな。ヴィジアの口から、行き先と優先事項を聞き直す羽目にはなりたくないだろう？</text>
+	</string>
+	<string id="agr_composer_task_scientist_boss_final_dialog_3">
+		<text>やってみる。</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_0_1">
+		<text>よう、隊長！</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_0_2">
+		<text>よう。</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_0_3">
+		<text>何だ、隊長。話してくれ。</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_1_1">
+		<text>すまんが、手当てしてくれるか？</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_1_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_2">
+		<text>すぐ手当てするよ、隊長。任せてくれ！</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_3">
+		<text>隊長、どこも悪くないぞ！</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_4">
+		<text>[次へ…]</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_5">
+		<text>終わったよ。体には気をつけな！</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_6_1">
+		<text>助かった。</text>
+	</string>
+	<string id="agr_soldier_xottab_need_health_care_6_2">
+		<text>どうしてもってわけじゃない。</text>
+	</string>
+	<string id="agr_composer_task_scientist_final_dialog_0">
+		<text>うう…</text>
+	</string>
+	<string id="agr_composer_task_scientist_final_dialog_1">
+		<text>スムィシロフ、大丈夫か？</text>
+	</string>
+	<string id="agr_composer_task_scientist_final_dialog_2">
+		<text>ああ、大丈夫だ。少しめまいはするが、だいぶ楽になったよ。みんなは大丈夫か？</text>
+	</string>
+	<string id="agr_composer_task_scientist_final_dialog_3">
+		<text>いいとは言えないな。</text>
+	</string>
+	<string id="agr_composer_task_scientist_final_dialog_4">
+		<text>まずは気を落ち着けてくれ。ここを離れないと。</text>
+	</string>
+	<string id="agr_composer_task_scientist_final_dialog_5">
+		<text>ああ。ただ、あんたの被験者は何か考えてそうだぞ…</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_0">
+		<text>これが科学の力で、こいつらが進歩の担い手ってわけか。全員死ぬところだったぞ。</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_1">
+		<text>今すぐ追いかけないと！</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_2">
+		<text>行きたきゃ行け。俺はここまでで体がぼろぼろだ。まず何日か横になって、それから次の手を考えるよ。</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_3">
+		<text>なら応援を呼んで、追わせてくれ！</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_4">
+		<text>何て報告するんだ？自我に目覚めた箱がゾンビを操って、国家の脅威になったってか？そんなこと言ったら即お役御免だ。プサイの影響を受けたばかりで、口にするだけ損だよ。いいか、アックス。お前は好きにしろ。だが、今はここでお別れだ！</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_5">
+		<text>でも、あれは…</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_6">
+		<text>どうしようもねえよ。もう落ち着け。お前の手に負える仕事じゃない。あの「ご主人様の箱」に一人で関わるのもやめとけ。それとな、腕利きのクラスターはゾーンでくたばった、って噂を流す。アノマリーにやられたか、コントローラーに仕留められたか。そんなところでいいだろ。ゾーンが望めば、いつかまた会えるかもな。ただ、バーディーは悪く言うんじゃなかった。あいつ、いい奴だったよ。</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_7">
+		<text>援護してくれてありがとな。あんたにも、あいつにも礼を言うよ。本当にゾーンが、俺たちをまた引き合わせるかもしれないな…</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_8">
+		<text>じゃあな、ストーカー。元気でやれよ。</text>
+	</string>
+	<string id="agr_composer_task_final_bandit_savior_final_dialog_9">
+		<text>またな、クチェレンコ…</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_hello_dialog_0">
+		<text>どうも！あんたはここのトレーダーか何かか？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_hello_dialog_1">
+		<text>よう、ストーカー！ここの物資係ってところだ。何か要るか？それとも、話をしに寄っただけか？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_hello_dialog_2">
+		<text>品物はまた後で見せてもらうよ。とりあえず、辺りを見て地元の連中に顔を売ってるんだ。</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_hello_dialog_3">
+		<text>それがいい！立入禁止区域では、人脈も貴重な通貨さ。俺はスラッシュ。よろしくな。</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_hello_dialog_4">
+		<text>アックスと呼ばれてる。あんたが何者で、ここで何をしてるのか聞いてもいいか？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_hello_dialog_5">
+		<text>だいたい当たりだ。ここのトレーダーだよ。アグロプロムはもう故郷みたいなもんさ。何年か前、近くの工場に拠点があった。オレストってストーカーが仕切って、俺が店を出してた。物資もアーティファクトも武器も売った。仲のいい奴にはエクソスケルトンまで調達したよ。物騒な時代だったが、いい拠点だった。2011年は、派閥同士がゾーンの廃墟を片っ端から奪い合ってな。アノマリーの土地というより、戦場に見えたよ。戦車と航空部隊がいないだけさ！大勢死んだ。よく俺は生き残ったもんだ。その後は知ってるだろうが、でかい光熱放射が来た。俺たちがゾーンを怒らせたんだ。ここで勝手に戦争を始めりゃ、必ずしっぺ返しを食うぞ。</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_hello_dialog_6">
+		<text>光熱放射の後、拠点はどうなったんだ？</text>
+	</string>
+	<string id="agr_scientists_base_stalker_trader_hello_dialog_7">
+		<text>大規模な光熱放射のあと、ひどいもんさ。オレストは消えた。金をためてゾーンに見切りをつけ、メインランドに帰ったって噂だ。まともな頭がいなくなって拠点はがたがた、みんな散り散りさ。俺もしばらく商売を休んで、余った品をフリーストーカーに売っちゃ、あちこち転々としてな。科学者の移動ラボでも働いたし、シドやガーベジのベスのところで使い走りもやった。いろんな所へ行ったが、ゾーンを歩き回るのは性に合わねえ。俺はやっぱり商売人だ。運よく、科学者が旧研究所に拠点を作ってストーカーとも仕事をすると聞いて、ここに来た。今はいい所で、警備に守られて商売してる。あれだけ苦労したんだ、文句はねえよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_0_1">
+		<text>任務の邪魔をするな、ルーキー。</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_0_2">
+		<text>何の用だ？こっちは拠点の警備をしてるんだ。いちいち聞かれても困る。</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_0_3">
+		<text>何の用だ？</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_0_4">
+		<text>とっとと行け、ストーカー。邪魔だ。</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_0_5">
+		<text>目障りだ。行くところがあるなら行けよ。</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_1_1">
+		<text>よう、ジュラヴリョフ！</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_1_2">
+		<text>お疲れさまです！</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_1_3">
+		<text>こんにちは！</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_1_4">
+		<text>調子はどうだ、兵隊さん？</text>
+	</string>
+	<string id="agr_scientists_base_soldiers_idle_dialog_1_5">
+		<text>そっちも元気でな。</text>
+	</string>
+</string_table>

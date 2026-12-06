@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+    <string id="esc_trader_side_task_1_title_start">
+        <text>「ストーンブラッド」を探す</text>
+    </string>
+
+    <string id="esc_trader_side_task_1_descr_start">
+        <text>科学者から注文が入ったらしく、シドロヴィッチに「ストーンブラッド」を探してくれと頼まれた。報酬は弾むそうだ。</text>
+    </string>
+
+    <string id="esc_trader_side_task_1_dialog_descr">
+        <text>科学者から「ストーンブラッド」の注文が来た。あいつらなら山ほど持ってそうなもんだが、頼まれた以上はそろえないとな。やるか？</text>
+    </string>
+
+    <string id="esc_trader_side_task_1_title_reward">
+        <text>「ストーンブラッド」をシドロヴィッチに届ける</text>
+    </string>
+
+    <string id="esc_trader_side_task_1_descr_reward">
+        <text>アーティファクトは見つかった。シドロヴィッチのところへ戻って、報酬の話をしよう。</text>
+    </string>
+
+    <string id="esc_trader_side_task_2_title_start">
+        <text>「ミートチャンク」を探す</text>
+    </string>
+
+    <string id="esc_trader_side_task_2_descr_start">
+        <text>シドロヴィッチから今度は「ミートチャンク」を頼まれた。いつもより多く払うそうだし、探す価値はありそうだ。</text>
+    </string>
+
+    <string id="esc_trader_side_task_2_dialog_descr">
+        <text>また科学者からアーティファクトの注文だ。今度は「ミートチャンク」。引き受けてくれ。相場より高く買うぞ！</text>
+    </string>
+
+    <string id="esc_trader_side_task_2_title_reward">
+        <text>「ミートチャンク」をシドロヴィッチに届ける</text>
+    </string>
+
+    <string id="esc_trader_side_task_2_descr_reward">
+        <text>今度の報酬は前回より多いはずだ。手間をかけた甲斐があるといいが。</text>
+    </string>
+
+    <string id="esc_trader_side_task_3_title_start">
+        <text>「レンチド」を探す</text>
+    </string>
+
+    <string id="esc_trader_side_task_3_descr_start">
+        <text>科学者からシドロヴィッチに、またアーティファクトの注文が入った。「レンチド」を手に入れれば、報酬は弾んでくれるそうだ。</text>
+    </string>
+
+    <string id="esc_trader_side_task_3_dialog_descr">
+        <text>よし、聞け。頭でっかちどもからまたアーティファクトの注文だ。「レンチド」を持ってくれば、たっぷり払ってやる。</text>
+    </string>
+
+    <string id="esc_trader_side_task_3_title_reward">
+        <text>「レンチド」をシドロヴィッチに届ける</text>
+    </string>
+
+    <string id="esc_trader_side_task_3_descr_reward">
+        <text>アーティファクトの注文はこれで三つ目も片づいた。今回は、シドロヴィッチも今までで一番弾んでくれるはずだ。</text>
+    </string>
+
+    <string id="esc_trader_side_task_4_title_start">
+        <text>シュードドッグの尾を手に入れる</text>
+    </string>
+
+    <string id="esc_trader_side_task_4_descr_start">
+        <text>科学者はアーティファクトのほかに、ミュータントの素材もシドロヴィッチに注文する。まずはシュードドッグの尾を手に入れてほしいそうだ。</text>
+    </string>
+
+    <string id="esc_trader_side_task_4_dialog_descr">
+        <text>科学者どもはまだ化け物の研究を続けてる。今度の注文はシュードドッグの尾だ。引き受けるか？</text>
+    </string>
+
+    <string id="esc_trader_side_task_4_title_reward">
+        <text>シュードドッグの尾をシドロヴィッチに届ける</text>
+    </string>
+
+    <string id="esc_trader_side_task_4_descr_reward">
+        <text>シュードドッグの尾は手に入った。シドロヴィッチのところへ報酬を受け取りに戻ろう。</text>
+    </string>
+
+    <string id="esc_trader_side_task_5_title_start">
+        <text>オオネズミの頭を3つ手に入れる</text>
+    </string>
+
+    <string id="esc_trader_side_task_5_descr_start">
+        <text>シドロヴィッチから、またミュータント素材の依頼が来た。今度はオオネズミの頭を3つ集める。</text>
+    </string>
+
+    <string id="esc_trader_side_task_5_dialog_descr">
+        <text>次の注文だ。オオネズミの頭を3つ、持ってきてくれ。報酬はケチらんぞ。</text>
+    </string>
+
+    <string id="esc_trader_side_task_5_title_reward">
+        <text>オオネズミの頭をシドロヴィッチに届ける</text>
+    </string>
+
+    <string id="esc_trader_side_task_5_descr_reward">
+        <text>オオネズミの頭が3つそろった。シドロヴィッチのところへ報酬を受け取りに戻ろう。</text>
+    </string>
+
+    <string id="esc_trader_side_task_6_title_start">
+        <text>ブラッドサッカーの触手を手に入れる</text>
+    </string>
+
+    <string id="esc_trader_side_task_6_descr_start">
+        <text>シドロヴィッチにブラッドサッカーの触手を頼まれた。報酬は弾むそうだし、やってみる価値はある。</text>
+    </string>
+
+    <string id="esc_trader_side_task_6_dialog_descr">
+        <text>科学者からまた急ぎの注文が来た。ブラッドサッカーの触手を持ってくれば、たっぷり払ってやる。</text>
+    </string>
+
+    <string id="esc_trader_side_task_6_title_reward">
+        <text>ブラッドサッカーの触手をシドロヴィッチに届ける</text>
+    </string>
+
+    <string id="esc_trader_side_task_6_descr_reward">
+        <text>シドロヴィッチの頼みは片づいた。この気味の悪い代物を届けて、報酬を受け取ろう。</text>
+    </string>
+
+    <string id="esc_trader_side_task_7_title_start">
+        <text>ルーキーストーカーを始末する</text>
+    </string>
+
+    <string id="esc_trader_side_task_7_descr_start">
+        <text>シドロヴィッチから、何かと商売の邪魔をするルーキーストーカーを始末してほしいと頼まれた。こういう仕事を誰が引き受けたかは口外しないし、報酬も弾むという。</text>
+    </string>
+
+    <string id="esc_trader_side_task_7_dialog_descr">
+        <text>いつも俺の邪魔をする目障りな奴がいてな。急いで始末してほしい。詳しい話は抜きだ。こういう仕事の報酬はケチらない。誰がやったかも絶対に漏らさん。</text>
+    </string>
+
+    <string id="esc_trader_side_task_7_title_reward">
+        <text>ストーカーの死をシドロヴィッチに報告する</text>
+    </string>
+
+    <string id="esc_trader_side_task_7_descr_reward">
+        <text>シドロヴィッチの邪魔をしていたストーカーは、もう誰の邪魔もしない。報酬を受け取りに戻ろう。</text>
+    </string>
+
+    <string id="esc_trader_side_task_8_title_start">
+        <text>「営業担当」を始末する</text>
+    </string>
+
+    <string id="esc_trader_side_task_8_descr_start">
+        <text>またシドロヴィッチの商売を邪魔する者が現れた。今度は「営業担当」を名乗る人物だ。そいつを始末する。</text>
+    </string>
+
+    <string id="esc_trader_side_task_8_dialog_descr">
+        <text>また俺の商売に首を突っ込んでくる小物が出た。「営業担当」を名乗ってるそうだ。始末してくれれば、きっちり払うぞ。</text>
+    </string>
+
+    <string id="esc_trader_side_task_8_title_reward">
+        <text>バンディットの死をシドロヴィッチに報告する</text>
+    </string>
+
+    <string id="esc_trader_side_task_8_descr_reward">
+        <text>シドロヴィッチの標的はバンディットだった。始末したし、あとは戻って報酬を受け取るだけだ。</text>
+    </string>
+
+    <string id="esc_trader_side_task_9_title_start">
+        <text>商売人のストーカーを始末する</text>
+    </string>
+
+    <string id="esc_trader_side_task_9_descr_start">
+        <text>シドロヴィッチの商売を邪魔する連中は後を絶たない。今度も、その一人を始末するよう頼まれた。</text>
+    </string>
+
+    <string id="esc_trader_side_task_9_dialog_descr">
+        <text>次の仕事も、商売人を一人始末することだ。もうさんざん邪魔されてる。引き受けるか？</text>
+    </string>
+
+    <string id="esc_trader_side_task_9_title_reward">
+        <text>ストーカーの死をシドロヴィッチに報告する</text>
+    </string>
+
+    <string id="esc_trader_side_task_9_descr_reward">
+        <text>シドロヴィッチの次の暗殺依頼も片づいた。報酬を受け取ろう。</text>
+    </string>
+
+</string_table>

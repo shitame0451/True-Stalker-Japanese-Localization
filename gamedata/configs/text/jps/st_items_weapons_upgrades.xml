@@ -1,0 +1,2031 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_prop_bullet_speed">
+		<text>弾道の平坦性</text>
+	</string>
+	<string id="st_prop_calibre">
+		<text>口径</text>
+	</string>
+	<string id="st_prop_recoil">
+		<text>反動</text>
+	</string>
+	<string id="st_prop_reliability">
+		<text>信頼性</text>
+	</string>
+	<string id="st_prop_scope_1.6x">
+		<text>1.6倍リフレックスサイト</text>
+	</string>
+	<string id="st_prop_scope_4x">
+		<text>4倍光学スコープ</text>
+	</string>
+	<string id="st_prop_silencer">
+		<text>消音器マウント</text>
+	</string>
+	<string id="st_prop_underbarrel_slot">
+		<text>アンダーバレルマウント</text>
+	</string>
+	<string id="st_prop_weight">
+		<text>重量</text>
+	</string>
+	<string id="st_up_add_a1_descr">
+		<text>銃口側におねじを切り、消音器を装着できるようにする。</text>
+	</string>
+	<string id="st_up_add_a1_name">
+		<text>銃身へのおねじ加工</text>
+	</string>
+	<string id="st_up_add_a2_descr">
+		<text>光学スコープ用のマウントを取り付ける。</text>
+	</string>
+	<string id="st_up_add_a2_name">
+		<text>光学スコープ用マウント</text>
+	</string>
+	<string id="st_up_add_a3_descr">
+		<text>アンダーバレルグレネードランチャー用のマウントを取り付ける。</text>
+	</string>
+	<string id="st_up_add_a3_name">
+		<text>グレネードランチャー用マウント</text>
+	</string>
+	<string id="st_up_add_a4_descr">
+		<text>標準のマガジンを、容量の大きなものに交換する。</text>
+	</string>
+	<string id="st_up_add_a4_name">
+		<text>装弾数の増加</text>
+	</string>
+	<string id="st_up_add_b1_descr">
+		<text>内部機構と自動作動部に大幅な改造を施し、別の口径に対応させる。ただし信頼性は低下する。</text>
+	</string>
+	<string id="st_up_add_b1_name">
+		<text>5.45mm口径への変更</text>
+	</string>
+	<string id="st_up_add_b2_descr">
+		<text>内部機構と自動作動部に大幅な改造を施し、別の口径に対応させる。ただし信頼性は低下する。</text>
+	</string>
+	<string id="st_up_add_b2_name">
+		<text>5.56mm口径への変更</text>
+	</string>
+	<string id="st_up_add_b3_descr">
+		<text>内部機構と自動作動部に大幅な改造を施し、別の口径に対応させる。ただし信頼性は低下する。</text>
+	</string>
+	<string id="st_up_add_b3_name">
+		<text>9x18mm口径への変更</text>
+	</string>
+	<string id="st_up_add_b4_descr">
+		<text>内部機構と自動作動部に大幅な改造を施し、別の口径に対応させる。ただし信頼性は低下する。</text>
+	</string>
+	<string id="st_up_add_b4_name">
+		<text>9x19mm口径への変更</text>
+	</string>
+	<string id="st_up_addd_a1_descr">
+		<text>銃の外寸を変えずに、マガジンの容量を増やす。</text>
+	</string>
+	<string id="st_up_addd_a1_name">
+		<text>装弾数の増加</text>
+	</string>
+	<string id="st_up_addh_a1_descr">
+		<text>容量の大きなポリカーボネート製の弾薬箱。素材が軽いため、容量増加に伴う銃の重量増をいくらか抑えられる。</text>
+	</string>
+	<string id="st_up_addh_a1_name">
+		<text>ベルト給弾用ボックスの大容量化</text>
+	</string>
+	<string id="st_up_arm_a1_descr">
+		<text>チタン製プレートを標準より多く使い、防弾ベストの強度を大幅に高める。</text>
+	</string>
+	<string id="st_up_arm_a1_name">
+		<text>アルミ・チタン製プレートの追加</text>
+	</string>
+	<string id="st_up_arm_a2_descr">
+		<text>強化プレートは標準品よりはるかに長持ちする。</text>
+	</string>
+	<string id="st_up_arm_a2_name">
+		<text>ケブラープレート</text>
+	</string>
+	<string id="st_up_arm_a3_descr">
+		<text>アルミ・チタン合金を使い、機械的特性を保ったままプレートを軽くした。</text>
+	</string>
+	<string id="st_up_arm_a3_name">
+		<text>アルミ・チタン製プレート</text>
+	</string>
+	<string id="st_up_arm_a4_descr">
+		<text>チタンは通常、個人用防護装備には重すぎるが、エクソスケルトンの構造には十分使える。</text>
+	</string>
+	<string id="st_up_arm_a4_name">
+		<text>全チタン製部品</text>
+	</string>
+	<string id="st_up_arm_a5_descr">
+		<text>金属を炭素繊維強化プラスチックに換え、信頼性を保ったまま防弾ベストを軽くする。</text>
+	</string>
+	<string id="st_up_arm_a5_name">
+		<text>防弾ベストの金属部品を炭素繊維強化プラスチックに交換</text>
+	</string>
+	<string id="st_up_arm_a6_descr">
+		<text>ケブラーは、防弾ベストに使われる素材の中でおそらく最も普及している。</text>
+	</string>
+	<string id="st_up_arm_a6_name">
+		<text>ケブラープレート</text>
+	</string>
+	<string id="st_up_arm_a7_descr">
+		<text>ポリカーボネートは普通のプラスチックと同程度の重さで、ピストル弾を止められる。</text>
+	</string>
+	<string id="st_up_arm_a7_name">
+		<text>ポリカーボネート製プレート</text>
+	</string>
+	<string id="st_up_arm_a8_descr">
+		<text>セラミックプレートは寿命が短いものの、ケブラーより高い防護性能を発揮する。</text>
+	</string>
+	<string id="st_up_arm_a8_name">
+		<text>セラミックプレートの取り付け</text>
+	</string>
+	<string id="st_up_arm_a9_descr">
+		<text>コートに縫い込んだ鋼製プレート。</text>
+	</string>
+	<string id="st_up_arm_a9_name">
+		<text>鋼製プレート</text>
+	</string>
+	<string id="st_up_arm_b1_descr">
+		<text>セラミック皮膜は、通常弾（徹甲弾を除く）がかすめるように当たれば弾をそらし、直撃すれば平たく押し潰す。</text>
+	</string>
+	<string id="st_up_arm_b1_name">
+		<text>防弾ベストのセラミックコーティング</text>
+	</string>
+	<string id="st_up_arm_b2_descr">
+		<text>外側の装甲が破損したときに備え、内側に装甲を重ねる。</text>
+	</string>
+	<string id="st_up_arm_b2_name">
+		<text>防護プレートの二重化</text>
+	</string>
+	<string id="st_up_arm_b3_descr">
+		<text>裏地を設け、衝撃を広い範囲に分散させた装甲。</text>
+	</string>
+	<string id="st_up_arm_b3_name">
+		<text>追加の緩衝裏地</text>
+	</string>
+	<string id="st_up_arm_b4_descr">
+		<text>防弾ベストが大きく破損しても、このフレームはピストル弾を止められる。</text>
+	</string>
+	<string id="st_up_arm_b4_name">
+		<text>補強フレームの追加</text>
+	</string>
+	<string id="st_up_arm_b5_descr">
+		<text>薄い装甲板をうろこのように重ね、装甲全体の耐摩耗性を高める。</text>
+	</string>
+	<string id="st_up_arm_b5_name">
+		<text>分割式装甲</text>
+	</string>
+	<string id="st_up_arm_b6_descr">
+		<text>プレートを足すだけでは防弾性能はほとんど上がらないが、装甲の耐久性は向上する。</text>
+	</string>
+	<string id="st_up_arm_b6_name">
+		<text>予備防護層</text>
+	</string>
+	<string id="st_up_arm_b7_descr">
+		<text>可動プレートで関節を銃弾や破片から守る。</text>
+	</string>
+	<string id="st_up_arm_b7_name">
+		<text>手足の関節に可動式防護プレートを追加</text>
+	</string>
+	<string id="st_up_arm_b8_descr">
+		<text>鋼製フレームを軽量なアルミ製のものに換える。</text>
+	</string>
+	<string id="st_up_arm_b8_name">
+		<text>軽量アルミフレーム</text>
+	</string>
+	<string id="st_up_arm_b9_descr">
+		<text>衝撃を和らげる緩衝パッド。</text>
+	</string>
+	<string id="st_up_arm_b9_name">
+		<text>革製の緩衝パッド</text>
+	</string>
+	<string id="st_up_arm_c10_descr">
+		<text>シリコーンの緩衝材を備えた追加のセラミック層。</text>
+	</string>
+	<string id="st_up_arm_c10_name">
+		<text>強化セラミックプレート</text>
+	</string>
+	<string id="st_up_arm_c11_descr">
+		<text>軽い素材を採用し、防弾ベストの重量を抑える改造。</text>
+	</string>
+	<string id="st_up_arm_c11_name">
+		<text>軽量な合成素材・樹脂製部品に交換</text>
+	</string>
+	<string id="st_up_arm_c12_descr">
+		<text>厚いチタンプレートを何枚も重ねれば、普通の歩兵には持ち上げられない。エクソスケルトンの強力なサーボがあれば話は別だ。</text>
+	</string>
+	<string id="st_up_arm_c12_name">
+		<text>チタン装甲「キュイラシア」</text>
+	</string>
+	<string id="st_up_arm_c13_descr">
+		<text>SBK-RKhZ Mk.IIは「放射線・化学物質防護用特殊戦闘スーツ2型」の略称。</text>
+	</string>
+	<string id="st_up_arm_c13_name">
+		<text>密閉型放射線防護スーツ「SBK-RKhZ Mk.II」</text>
+	</string>
+	<string id="st_up_arm_c1_descr">
+		<text>鎖かたびらを編むのは手間も根気も要る。だが、実際にそれで命が助かった例もある。</text>
+	</string>
+	<string id="st_up_arm_c1_name">
+		<text>縫い込み式鎖かたびら</text>
+	</string>
+	<string id="st_up_arm_c2_descr">
+		<text>多数のセラミック片をうろこ状に重ねた装甲。弾や破片が当たった部分も、周囲のプレートでできるだけ覆うようにしている。</text>
+	</string>
+	<string id="st_up_arm_c2_name">
+		<text>セラミック装甲「スケイル」</text>
+	</string>
+	<string id="st_up_arm_c3_descr">
+		<text>この薬剤で処理した防護服の生地は、傷や裂け目がほとんどできなくなる。</text>
+	</string>
+	<string id="st_up_arm_c3_name">
+		<text>補強剤「スヴェレン」による処理</text>
+	</string>
+	<string id="st_up_arm_c4_descr">
+		<text>セラミックが砕け、その破片に衝撃を分散することで弾の勢いを大幅に弱める。</text>
+	</string>
+	<string id="st_up_arm_c4_name">
+		<text>プレートのセラミックコーティング</text>
+	</string>
+	<string id="st_up_arm_c5_descr">
+		<text>アルミの代わりにチタンで補強したベリリウム基材。身体の防護に使える素材の中でも特に信頼性が高い。</text>
+	</string>
+	<string id="st_up_arm_c6_descr">
+		<text>セラミックが砕け、その破片に衝撃を分散することで弾の勢いを大幅に弱める。</text>
+	</string>
+	<string id="st_up_arm_c6_name">
+		<text>プレートのセラミックコーティング</text>
+	</string>
+	<string id="st_up_arm_c7_descr">
+		<text>炭素繊維強化プラスチックは、特に強度と耐摩耗性に優れた人工材料の一つ。</text>
+	</string>
+	<string id="st_up_arm_c8_descr">
+		<text>ポリマーとセラミックを組み合わせた多層コーティング。</text>
+	</string>
+	<string id="st_up_arm_c8_name">
+		<text>プレート用複合コーティング「シールド」</text>
+	</string>
+	<string id="st_up_arm_c9_descr">
+		<text>人工サファイアの結晶育成は、個人用防護装備の分野における国内の最新技術の一つ。</text>
+	</string>
+	<string id="st_up_autd_a1_descr">
+		<text>部品を入念にすり合わせることで、故障や作動時の引っ掛かりを抑え、銃を長持ちさせる。</text>
+	</string>
+	<string id="st_up_autd_a1_name">
+		<text>部品のすり合わせ</text>
+	</string>
+	<string id="st_up_autd_a2_descr">
+		<text>金属部品の一部を樹脂製に置き換える方法は、すでに長い実績がある。</text>
+	</string>
+	<string id="st_up_autd_a2_name">
+		<text>ポリマー製部品</text>
+	</string>
+	<string id="st_up_autd_b1_descr">
+		<text>従来型に比べ、撃発時の衝撃を抑えた機構。実際に撃ったときの反動もかなり小さい。</text>
+	</string>
+	<string id="st_up_autd_b1_name">
+		<text>低衝撃撃発機構</text>
+	</string>
+	<string id="st_up_autd_b2_descr">
+		<text>発射時に弾薬をしっかり固定し、弾が照準線からそれず、狙ったところに当たるようにする。</text>
+	</string>
+	<string id="st_up_autd_b2_name">
+		<text>弾薬固定機構の追加</text>
+	</string>
+	<string id="st_up_autd_b3_descr">
+		<text>火器でよく使われるローラー式の閉鎖機構。反動を抑え、命中精度を高める。</text>
+	</string>
+	<string id="st_up_autd_b3_name">
+		<text>ローラー遅延式ボルト</text>
+	</string>
+	<string id="st_up_autd_b4_descr">
+		<text>ガスシリンダーを追加して内部機構への負荷を減らし、連射速度を大幅に上げる。</text>
+	</string>
+	<string id="st_up_autd_b4_name">
+		<text>ガスシリンダーの追加</text>
+	</string>
+	<string id="st_up_autd_b5_descr">
+		<text>半自動散弾銃にガス作動機構を組み込み、全自動射撃を可能にする。</text>
+	</string>
+	<string id="st_up_autd_b5_name">
+		<text>ガス作動機構の追加</text>
+	</string>
+	<string id="st_up_autd_c1_descr">
+		<text>部品に保護コーティングを施し、機構の作動不良による不発を防ぐ。</text>
+	</string>
+	<string id="st_up_autd_c1_name">
+		<text>部品の保護コーティング</text>
+	</string>
+	<string id="st_up_autd_c2_descr">
+		<text>発射時に銃身後端を開き、ハンドガードに沿って動いて再び閉鎖する機構。</text>
+	</string>
+	<string id="st_up_autd_c2_name">
+		<text>銃身の閉鎖機構</text>
+	</string>
+	<string id="st_up_autd_c3_descr">
+		<text>慣性を利用する自動装填機構を使い、一般的なポンプ式散弾銃を半自動に改造する。</text>
+	</string>
+	<string id="st_up_autd_c3_name">
+		<text>慣性式自動装填機構の追加</text>
+	</string>
+	<string id="st_up_autd_c4_descr">
+		<text>ボルトと復座機構を一体化し、反動を抑える新しい設計。</text>
+	</string>
+	<string id="st_up_autd_c4_name">
+		<text>ボルト・復座機構の一体化</text>
+	</string>
+	<string id="st_up_autd_c5_descr">
+		<text>自動作動機構に作動ロッドを組み込み、集弾性を高める。</text>
+	</string>
+	<string id="st_up_autd_c5_name">
+		<text>作動ロッドの追加</text>
+	</string>
+	<string id="st_up_auth_a1_descr">
+		<text>カウンターウェイトがボルトキャリアと逆方向に動き、反動の一部を打ち消す。</text>
+	</string>
+	<string id="st_up_auth_a1_name">
+		<text>作動式カウンターウェイトの追加</text>
+	</string>
+	<string id="st_up_auth_b1_descr">
+		<text>ローラー機構を追加して反動の一部を吸収する。</text>
+	</string>
+	<string id="st_up_auth_b1_name">
+		<text>ローラー式反動緩衝機構の追加</text>
+	</string>
+	<string id="st_up_auth_c1_descr">
+		<text>自動作動機構を根本から作り替え、連射速度を高める。</text>
+	</string>
+	<string id="st_up_auth_c1_name">
+		<text>オープンボルト方式への変更</text>
+	</string>
+	<string id="st_up_auth_c2_descr">
+		<text>射撃時にカウンターウェイトがボルトとは逆に動き、機関銃を撃ちやすくする。</text>
+	</string>
+	<string id="st_up_auth_c2_name">
+		<text>自動調整式カウンターウェイトの追加</text>
+	</string>
+	<string id="st_up_auto_a1_descr">
+		<text>レシーバー内にカウンターウェイトを追加し、反動を抑える。</text>
+	</string>
+	<string id="st_up_auto_a1_name">
+		<text>可動式カウンターウェイトの追加</text>
+	</string>
+	<string id="st_up_auto_a2_descr">
+		<text>金属部品の一部を樹脂製に置き換える方法は、すでに長い実績がある。</text>
+	</string>
+	<string id="st_up_auto_a2_name">
+		<text>自動作動部への耐衝撃ポリマー部品の採用</text>
+	</string>
+	<string id="st_up_auto_b1_descr">
+		<text>専用の機構を取り付け、銃の内部に汚れがたまりにくくする。</text>
+	</string>
+	<string id="st_up_auto_b1_name">
+		<text>自動切替式2段ガスレギュレーター</text>
+	</string>
+	<string id="st_up_auto_b2_descr">
+		<text>発射時に専用部品で銃身後端を気密に閉鎖し、装薬ガスの圧力を最大限に利用する。</text>
+	</string>
+	<string id="st_up_auto_b2_name">
+		<text>銃身閉鎖部品の追加</text>
+	</string>
+	<string id="st_up_auto_b3_descr">
+		<text>歯車を追加してロッドの動きを同期させ、弾道をより平坦にする。</text>
+	</string>
+	<string id="st_up_auto_b3_name">
+		<text>作動ロッドの同期</text>
+	</string>
+	<string id="st_up_auto_b4_descr">
+		<text>レシーバー後部に取り付けた部品がボルトの動きを減速させ、命中精度を高める。</text>
+	</string>
+	<string id="st_up_auto_b4_name">
+		<text>慣性式減速機構</text>
+	</string>
+	<string id="st_up_auto_c1_descr">
+		<text>ボルトに専用部品を取り付け、ボルトの動きによる衝撃を相殺して反動を抑える。</text>
+	</string>
+	<string id="st_up_auto_c1_name">
+		<text>後退緩衝機構の追加</text>
+	</string>
+	<string id="st_up_auto_c2_descr">
+		<text>大がかりな改造。銃の重量が大幅に増すため、主に狙撃銃に施される。</text>
+	</string>
+	<string id="st_up_auto_c2_name">
+		<text>内蔵式反動緩衝機構</text>
+	</string>
+	<string id="st_up_auto_c3_descr">
+		<text>可動部を備えた機構を組み込み、弾薬をより速く薬室に送り込む。</text>
+	</string>
+	<string id="st_up_auto_c3_name">
+		<text>給弾の高速化</text>
+	</string>
+	<string id="st_up_auto_c4_descr">
+		<text>複数の部品を交換して命中精度を高める。構造は複雑になる。</text>
+	</string>
+	<string id="st_up_auto_c4_name">
+		<text>衝撃を抑える平衡機構</text>
+	</string>
+	<string id="st_up_auto_c5_descr">
+		<text>ボルトの行程終端の手前に合成材の部品を加える。ボルトの動きに強い抵抗をかけ、命中精度を高める。</text>
+	</string>
+	<string id="st_up_auto_c5_name">
+		<text>ボルト制動機構の追加</text>
+	</string>
+	<string id="st_up_auto_c6_descr">
+		<text>連結部品が銃身を所定の位置に保持する。銃身が照準線からずれると補正用の穴が開き、装薬ガスが銃身を適切な方向へ押し戻す。</text>
+	</string>
+	<string id="st_up_auto_c6_name">
+		<text>自動反動補正機構の追加</text>
+	</string>
+	<string id="st_up_auts_a1_descr">
+		<text>引き金を引いたときに撃鉄が滑らかに落ちるようにする。特に狙撃の際に効果が大きい。</text>
+	</string>
+	<string id="st_up_auts_a1_name">
+		<text>トリガープル調整機構の追加</text>
+	</string>
+	<string id="st_up_auts_a2_descr">
+		<text>改良型のトリガー機構により、発射のタイミングを正確につかめるようになり、命中精度が向上する。</text>
+	</string>
+	<string id="st_up_auts_a2_name">
+		<text>二段式トリガーの取り付け</text>
+	</string>
+	<string id="st_up_auts_b1_descr">
+		<text>西側の火器でよく使われるローラー式の閉鎖機構。反動を抑え、集弾性を高める。</text>
+	</string>
+	<string id="st_up_auts_b1_name">
+		<text>ローラー遅延式ボルト</text>
+	</string>
+	<string id="st_up_auts_b2_descr">
+		<text>専用の機構が発射時の衝撃の一部を打ち消し、射撃時の負担を軽減する。</text>
+	</string>
+	<string id="st_up_auts_b2_name">
+		<text>発射衝撃の緩衝機構</text>
+	</string>
+	<string id="st_up_auts_b3_descr">
+		<text>通常のアサルトライフルより繊細な狙撃銃も、3段式ガスレギュレーターを取り付けることで手入れしやすくなる。</text>
+	</string>
+	<string id="st_up_auts_b3_name">
+		<text>自動切替式3段ガスレギュレーター</text>
+	</string>
+	<string id="st_up_auts_c1_descr">
+		<text>コーティングにより、作動機構が消費する装薬ガスを抑え、弾の運動エネルギーを高める。</text>
+	</string>
+	<string id="st_up_auts_c1_name">
+		<text>作動部品のコーティング</text>
+	</string>
+	<string id="st_up_auts_c2_descr">
+		<text>撃発機構に長い連結ロッドを取り付け、狙撃銃で全自動射撃をしやすくする。</text>
+	</string>
+	<string id="st_up_auts_c2_name">
+		<text>撃発機構の長い連結ロッド</text>
+	</string>
+	<string id="st_up_auts_c3_descr">
+		<text>ボルト制動機構を取り付け、集弾性を高める。</text>
+	</string>
+	<string id="st_up_auts_c3_name">
+		<text>ボルト制動機構の追加</text>
+	</string>
+	<string id="st_up_bar_a1_descr">
+		<text>標準の銃身を長いものに換えることで、射撃精度が上がり、弾道も平坦になる。</text>
+	</string>
+	<string id="st_up_bar_a1_name">
+		<text>延長銃身</text>
+	</string>
+	<string id="st_up_bar_a2_descr">
+		<text>大型のガス室や、銃身をハンドガードに固定する部品を省くことで、命中精度を高める。</text>
+	</string>
+	<string id="st_up_bar_a2_name">
+		<text>フリーフローティングバレルの取り付け</text>
+	</string>
+	<string id="st_up_bar_a3_descr">
+		<text>銃身の通気を改善し、連射速度を引き上げられるようにする。</text>
+	</string>
+	<string id="st_up_bar_a3_name">
+		<text>冷却フィン付き銃身の取り付け</text>
+	</string>
+	<string id="st_up_bar_b1_descr">
+		<text>古い銃口コンペンセーターを新型に換え、反動をさらに抑える。</text>
+	</string>
+	<string id="st_up_bar_b1_name">
+		<text>新型銃口コンペンセーター</text>
+	</string>
+	<string id="st_up_bar_b2_descr">
+		<text>ライフリングの溝を増やした銃身に交換し、弾速と命中精度を高める。</text>
+	</string>
+	<string id="st_up_bar_b2_name">
+		<text>ライフリングの溝の追加</text>
+	</string>
+	<string id="st_up_bar_b3_descr">
+		<text>ライフリングの溝を減らすと連射速度は上がるが、狙いをつけて撃つには不向きになる。</text>
+	</string>
+	<string id="st_up_bar_b3_name">
+		<text>ライフリングを簡略化した銃身の取り付け</text>
+	</string>
+	<string id="st_up_bar_c1_descr">
+		<text>この方式のライフリングは、主に命中精度を高めるために用いられる。</text>
+	</string>
+	<string id="st_up_bar_c1_name">
+		<text>ポリゴナルライフリング銃身の取り付け</text>
+	</string>
+	<string id="st_up_bar_c2_descr">
+		<text>この方式のライフリングは銃身の発熱を抑え、同時に連射速度を高める。</text>
+	</string>
+	<string id="st_up_bar_c2_name">
+		<text>波形ライフリング銃身の取り付け</text>
+	</string>
+	<string id="st_up_bar_c3_descr">
+		<text>精密射撃用の専用銃身に交換し、命中精度を高める。</text>
+	</string>
+	<string id="st_up_bar_c3_name">
+		<text>狙撃銃用精密加工銃身</text>
+	</string>
+	<string id="st_up_bard_a1_descr">
+		<text>非常に強度の高い材質を使用し、ライフリングの傷みを抑える。</text>
+	</string>
+	<string id="st_up_bard_a1_name">
+		<text>高強度合金製銃身</text>
+	</string>
+	<string id="st_up_bard_b1_descr">
+		<text>銃腔に加工を施し、機械的損傷への耐性を高めている。</text>
+	</string>
+	<string id="st_up_bard_b1_name">
+		<text>銃腔の加工</text>
+	</string>
+	<string id="st_up_bard_b2_descr">
+		<text>銃腔を合成材で密閉することで、集弾性が大きく向上する。</text>
+	</string>
+	<string id="st_up_bard_b2_name">
+		<text>合成材製の銃腔シール</text>
+	</string>
+	<string id="st_up_bard_b3_descr">
+		<text>標準の銃身を長いものに換えることで、弾道がより平坦になる。</text>
+	</string>
+	<string id="st_up_bard_b3_name">
+		<text>延長銃身</text>
+	</string>
+	<string id="st_up_bard_b4_descr">
+		<text>銃身に前後方向のガス抜き流路を設け、詰まりを防ぎながら反動の一部も抑える。</text>
+	</string>
+	<string id="st_up_bard_b4_name">
+		<text>前後方向のガス抜き流路</text>
+	</string>
+	<string id="st_up_bard_b5_descr">
+		<text>標準の銃身を長いものに換えることで、弾道がより平坦になる。</text>
+	</string>
+	<string id="st_up_bard_b5_name">
+		<text>延長銃身</text>
+	</string>
+	<string id="st_up_bard_b6_descr">
+		<text>保護コーティングが銃身の過熱を防ぎ、製造時の小さな凹凸もならす。銃身の寿命が大幅に延びる。</text>
+	</string>
+	<string id="st_up_bard_b6_name">
+		<text>銃腔の保護コーティング</text>
+	</string>
+	<string id="st_up_bard_c1_descr">
+		<text>可動式のプランジャーを複数備えた銃身バランス機構。射撃時の銃の安定性を高める。</text>
+	</string>
+	<string id="st_up_bard_c1_name">
+		<text>銃身バランス機構</text>
+	</string>
+	<string id="st_up_bard_c2_descr">
+		<text>ライフリング付きの銃身に換えると散弾は使えなくなるが、命中精度は大きく向上する。</text>
+	</string>
+	<string id="st_up_bard_c2_name">
+		<text>ライフリング付き銃身</text>
+	</string>
+	<string id="st_up_bard_c3_descr">
+		<text>ポリマー材で気密性を高め、銃身内の圧力を上げて弾速を高める。</text>
+	</string>
+	<string id="st_up_bard_c3_name">
+		<text>動作式銃腔シール</text>
+	</string>
+	<string id="st_up_bard_c4_descr">
+		<text>銃身に円筒形の穴を追加で加工し、命中精度を保ったまま連射速度を高める。</text>
+	</string>
+	<string id="st_up_bard_c4_name">
+		<text>銃身の円筒穴加工</text>
+	</string>
+	<string id="st_up_bard_c5_descr">
+		<text>発射時に可動式のカウンターウェイトが銃口側へ移動し、反動の一部を打ち消す。</text>
+	</string>
+	<string id="st_up_bard_c5_name">
+		<text>銃身カバーへの可動式カウンターウェイトの追加</text>
+	</string>
+	<string id="st_up_barp_a1_descr">
+		<text>標準の銃身を長いものに換えることで、弾道がより平坦になる。</text>
+	</string>
+	<string id="st_up_barp_a1_name">
+		<text>延長銃身</text>
+	</string>
+	<string id="st_up_barp_a2_descr">
+		<text>銃身に加工を施し、発射ガスの一部を専用の穴から逃がして反動を抑える。</text>
+	</string>
+	<string id="st_up_barp_a2_name">
+		<text>ガス抜き穴付き銃身</text>
+	</string>
+	<string id="st_up_barp_a3_descr">
+		<text>改良設計の短い銃身を使い、命中精度を保ったまま連射速度を高める。</text>
+	</string>
+	<string id="st_up_barp_a3_name">
+		<text>短縮銃身</text>
+	</string>
+	<string id="st_up_barp_b1_descr">
+		<text>クロムめっきにより、銃身の耐久性を高める。</text>
+	</string>
+	<string id="st_up_barp_b1_name">
+		<text>銃腔のクロムめっき</text>
+	</string>
+	<string id="st_up_barp_b2_descr">
+		<text>ゴム製のスペーサーで反動の一部を吸収する。</text>
+	</string>
+	<string id="st_up_barp_b2_name">
+		<text>ゴム製スペーサーの追加</text>
+	</string>
+	<string id="st_up_barp_b3_descr">
+		<text>ライフリングの溝を浅くすると連射速度が上がり、近距離の銃撃戦で有利になる。</text>
+	</string>
+	<string id="st_up_barp_b3_name">
+		<text>浅いライフリングの銃身の取り付け</text>
+	</string>
+	<string id="st_up_barp_b4_descr">
+		<text>ライフリングの溝を増やした銃身によって、弾速と命中精度が上がる。</text>
+	</string>
+	<string id="st_up_barp_b4_name">
+		<text>ライフリングの溝の追加</text>
+	</string>
+	<string id="st_up_barp_b5_descr">
+		<text>銃身にかかる負荷を減らし、反動を大幅に抑える。</text>
+	</string>
+	<string id="st_up_barp_b5_name">
+		<text>銃口コンペンセーター兼消炎器のフレーム移設</text>
+	</string>
+	<string id="st_up_barp_c1_descr">
+		<text>波形ライフリングは銃身の発熱を抑える。弾道の平坦性を保ったまま、連射速度を高められる。</text>
+	</string>
+	<string id="st_up_barp_c1_name">
+		<text>銃腔への波形ライフリング加工</text>
+	</string>
+	<string id="st_up_barp_c2_descr">
+		<text>ポリゴナルライフリングは狙撃銃に特に適しており、弾道をより平坦にする。</text>
+	</string>
+	<string id="st_up_barp_c2_name">
+		<text>ポリゴナルライフリング銃身の取り付け</text>
+	</string>
+	<string id="st_up_barp_c3_descr">
+		<text>空気圧式ブースターが反動の一部を銃身側へ伝え、弾速を高める。</text>
+	</string>
+	<string id="st_up_barp_c3_name">
+		<text>空気圧式ブースターの取り付け</text>
+	</string>
+	<string id="st_up_exo_a1_descr">
+		<text>歩行駆動部を強化し、より多くの荷物を運べるようにする。</text>
+	</string>
+	<string id="st_up_exo_a1_name">
+		<text>サーボモーターの追加</text>
+	</string>
+	<string id="st_up_exo_b1_descr">
+		<text>フリーダムの技術者が開発した改造。初期のエクソスケルトンがあまりに重かったため、金属部品を炭素繊維強化プラスチックに換え始めたのは彼らが最初だった。</text>
+	</string>
+	<string id="st_up_exo_b1_name">
+		<text>金属部品を炭素繊維強化プラスチックに交換</text>
+	</string>
+	<string id="st_up_exo_b2_descr">
+		<text>補強することで、銃弾や破片が当たってもエクソスケルトンの部品が壊れにくくなる。</text>
+	</string>
+	<string id="st_up_exo_b2_name">
+		<text>駆動部の補強</text>
+	</string>
+	<string id="st_up_exo_c1_descr">
+		<text>強力なばねとヒンジを使い、少ない力で歩けるようにする。</text>
+	</string>
+	<string id="st_up_exo_c1_name">
+		<text>歩行補助システム「シャゴホード」</text>
+	</string>
+	<string id="st_up_exo_c2_descr">
+		<text>走行を可能にする油圧ブースターは、第4世代と第3世代のエクソスケルトンを分ける最大の特徴。</text>
+	</string>
+	<string id="st_up_exo_c2_name">
+		<text>サーボ駆動部への油圧ブースターの追加</text>
+	</string>
+	<string id="st_up_kom_a1_descr">
+		<text>厚手の布製パッドが、プレートに銃弾や破片が直撃したときの軟部組織の損傷を防ぐ。</text>
+	</string>
+	<string id="st_up_kom_a1_name">
+		<text>布製緩衝パッド</text>
+	</string>
+	<string id="st_up_kom_a2_descr">
+		<text>シリコーン製パッドはゴム製よりも効果的に衝撃を吸収し、着用者を守る。</text>
+	</string>
+	<string id="st_up_kom_a2_name">
+		<text>シリコーン製緩衝パッド</text>
+	</string>
+	<string id="st_up_kom_a3_descr">
+		<text>生地、留め具、パッドに軽い合成素材を使い、装甲を軽量化する。</text>
+	</string>
+	<string id="st_up_kom_a3_name">
+		<text>軽量な合成素材・ポリマー素材</text>
+	</string>
+	<string id="st_up_kom_a4_descr">
+		<text>ゴム引きによって、銃弾や破片がプレートに当たったときの軟部組織の損傷を防ぐ。</text>
+	</string>
+	<string id="st_up_kom_a4_name">
+		<text>ゴム引き緩衝パッド</text>
+	</string>
+	<string id="st_up_kom_a5_descr">
+		<text>コートの生地が破れたときは、内張りが着用者の身体を守る。</text>
+	</string>
+	<string id="st_up_kom_a6_descr">
+		<text>ポリカーボネート、シリコーン、炭素繊維強化プラスチックを重ねたパッド。主装甲が割れたときに備える。</text>
+	</string>
+	<string id="st_up_kom_a6_name">
+		<text>ポリマー製防護パッド</text>
+	</string>
+	<string id="st_up_kom_a7_descr">
+		<text>フリーダムの密閉型防護スーツ。アノマリーが活発な場所でアーティファクトを探し、回収するために使う。</text>
+	</string>
+	<string id="st_up_kom_a7_name">
+		<text>防護スーツ「プロストル」</text>
+	</string>
+	<string id="st_up_kom_a8_descr">
+		<text>外層の損傷に備えた、合成素材の気密層。</text>
+	</string>
+	<string id="st_up_kom_a8_name">
+		<text>合成素材の中間層</text>
+	</string>
+	<string id="st_up_kom_b10_descr">
+		<text>人体の動きに合わせたゴム製の構造により、重装甲でも動きやすさを保てる。</text>
+	</string>
+	<string id="st_up_kom_b10_name">
+		<text>ゴム製走行用スーツ</text>
+	</string>
+	<string id="st_up_kom_b11_descr">
+		<text>コンスタンタンは電流を通さず、極めて高温になって初めて溶ける。</text>
+	</string>
+	<string id="st_up_kom_b11_name">
+		<text>コンスタンタン製断熱パッド</text>
+	</string>
+	<string id="st_up_kom_b12_descr">
+		<text>鉛はあらゆる種類の放射線粒子を吸収するため、信頼性の高い放射線防護材となる。</text>
+	</string>
+	<string id="st_up_kom_b12_name">
+		<text>防護スーツへの鉛張り</text>
+	</string>
+	<string id="st_up_kom_b1_descr">
+		<text>雨や腐食性物質が肌にかかるのを防ぐ簡易防護。</text>
+	</string>
+	<string id="st_up_kom_b1_name">
+		<text>帆布製つなぎ</text>
+	</string>
+	<string id="st_up_kom_b2_descr">
+		<text>専用薬剤で処理した生地のスーツは炎を防ぐため、火炎系アーティファクトを求めるストーカーに特に人気がある。</text>
+	</string>
+	<string id="st_up_kom_b2_name">
+		<text>耐火剤で処理した生地</text>
+	</string>
+	<string id="st_up_kom_b3_descr">
+		<text>マグネシウム製パッドが極めて高い温度から着用者を守る。</text>
+	</string>
+	<string id="st_up_kom_b3_name">
+		<text>マグネシウム製プレート</text>
+	</string>
+	<string id="st_up_kom_b4_descr">
+		<text>厚手のポリエチレン製裏地が、有毒物質と感電から着用者を守る。</text>
+	</string>
+	<string id="st_up_kom_b4_name">
+		<text>ポリエチレン製気密裏地</text>
+	</string>
+	<string id="st_up_kom_b5_descr">
+		<text>生地、留め具、パッドに軽い合成素材を使い、装甲を軽量化する。</text>
+	</string>
+	<string id="st_up_kom_b5_name">
+		<text>スーツの布製部品を合成素材に交換</text>
+	</string>
+	<string id="st_up_kom_b6_descr">
+		<text>プレキシガラスが吸収できる放射線粒子は2種類だけだが、鉛よりも大幅に軽い。</text>
+	</string>
+	<string id="st_up_kom_b6_name">
+		<text>放射線防護用プレキシガラス裏地</text>
+	</string>
+	<string id="st_up_kom_b7_descr">
+		<text>反応性の高い化学物質や放電から確実に身を守る。</text>
+	</string>
+	<string id="st_up_kom_b7_name">
+		<text>柔軟樹脂製の気密裏地</text>
+	</string>
+	<string id="st_up_kom_b8_descr">
+		<text>スーツに薄いコンスタンタンの層を加えるだけで、優れた電気絶縁性が得られる。</text>
+	</string>
+	<string id="st_up_kom_b8_name">
+		<text>コンスタンタン入り絶縁層</text>
+	</string>
+	<string id="st_up_kom_b9_descr">
+		<text>ガラス繊維は非常事態省の各部門の装備に広く使われている。</text>
+	</string>
+	<string id="st_up_kom_b9_name">
+		<text>ガラス繊維製断熱材</text>
+	</string>
+	<string id="st_up_kom_c1_descr">
+		<text>薬剤を染み込ませた生地が、有害な化学物質による中毒を防ぐ。</text>
+	</string>
+	<string id="st_up_kom_c1_name">
+		<text>薬剤を染み込ませたスーツ生地</text>
+	</string>
+	<string id="st_up_kom_c2_descr">
+		<text>ゴムは短時間の被ばくを防ぐ最も手軽な手段だ。</text>
+	</string>
+	<string id="st_up_kom_c2_name">
+		<text>ゴム引きスーツ生地</text>
+	</string>
+	<string id="st_up_kom_c3_descr">
+		<text>高強度の防護プレートにより、銃弾に対する防護性能が高まる。</text>
+	</string>
+	<string id="st_up_kom_c3_name">
+		<text>超高強度樹脂製防護パッド「シールド」</text>
+	</string>
+	<string id="st_up_kom_c4_descr">
+		<text>ニッケルは融点の高い金属で、炎から身体を守るのに使える。</text>
+	</string>
+	<string id="st_up_kom_c4_name">
+		<text>ニッケル製パッド入り耐火スーツ</text>
+	</string>
+	<string id="st_up_kom_c5_descr">
+		<text>防弾ベストにニッケルとマグネシウムの合金を使い、着用者を感電から守る。</text>
+	</string>
+	<string id="st_up_kom_c5_name">
+		<text>マンガニン製パッド入り絶縁防護スーツ</text>
+	</string>
+	<string id="st_up_kom_c6_descr">
+		<text>密閉型防護スーツ。防食皮膜とケブラー装甲で覆われている。</text>
+	</string>
+	<string id="st_up_kom_c6_name">
+		<text>複合装甲スーツ「セカンドスキン」</text>
+	</string>
+	<string id="st_up_kom_c7_descr">
+		<text>次世代ポリマーを採用し、ビスマス製パッドを組み込んだ防護スーツ。</text>
+	</string>
+	<string id="st_up_kom_c7_name">
+		<text>ビスマス製パッド入りポリマースーツ「エコロジスト」</text>
+	</string>
+	<string id="st_up_kom_c8_descr">
+		<text>鉛のメッシュが放射線や有害物質を隙間なく遮りながら、着用者の動きを妨げない。</text>
+	</string>
+	<string id="st_up_kom_c8_name">
+		<text>柔軟な鉛メッシュ入りプレキシガラス製スーツ「レスキュー」</text>
+	</string>
+	<string id="st_up_kom_c9_descr">
+		<text>チョルノービリの事故後に国内で開発された。エクソスケルトンの電子機器の保護に使われる。</text>
+	</string>
+	<string id="st_up_kom_c9_name">
+		<text>鉛製パッド入りスーツ「エバキュエーター」</text>
+	</string>
+	<string id="st_up_opt_a1_descr">
+		<text>近距離戦用のアサルトスコープを取り付ける。</text>
+	</string>
+	<string id="st_up_opt_a1_name">
+		<text>1.6倍リフレックスサイト</text>
+	</string>
+	<string id="st_up_opt_a2_descr">
+		<text>中・長距離戦用の光学スコープを取り付ける。</text>
+	</string>
+	<string id="st_up_opt_a2_name">
+		<text>4倍光学スコープ</text>
+	</string>
+	<string id="st_up_opt_a3_descr">
+		<text>長距離戦用の光学スコープを取り付ける。</text>
+	</string>
+	<string id="st_up_opt_a3_name">
+		<text>5倍光学スコープ</text>
+	</string>
+	<string id="st_up_opt_a4_descr">
+		<text>長距離戦用の光学スコープを取り付ける。</text>
+	</string>
+	<string id="st_up_opt_a4_name">
+		<text>6倍光学スコープ</text>
+	</string>
+	<string id="st_up_opt_b1_descr">
+		<text>リフレックスサイトの黄色域のコントラストを高め、夕暮れや薄暗い屋内でも照準を合わせやすくする。</text>
+	</string>
+	<string id="st_up_opt_b1_name">
+		<text>照準器のコントラスト強化</text>
+	</string>
+	<string id="st_up_opt_c1_descr">
+		<text>熱画像装置で、人体に近い特性を持つ熱源を検知し、位置を特定する。</text>
+	</string>
+	<string id="st_up_opt_c1_name">
+		<text>スコープの目標自動捕捉</text>
+	</string>
+	<string id="st_up_opt_c2_descr">
+		<text>暗視装置を取り付ければ、自分の命を救えることも、相手の命を奪えることもある。</text>
+	</string>
+	<string id="st_up_opt_c2_name">
+		<text>暗視装置の取り付け</text>
+	</string>
+	<string id="st_up_opt_c3_descr">
+		<text>目標までの距離に合わせて照準を素早く調整できるようにする。</text>
+	</string>
+	<string id="st_up_opt_c3_name">
+		<text>調整式測距スコープ</text>
+	</string>
+	<string id="st_up_pri_a1_descr">
+		<text>空気圧式ストックにより、全自動射撃時の反動をいくらか抑える。</text>
+	</string>
+	<string id="st_up_pri_a1_name">
+		<text>空気圧式ストック</text>
+	</string>
+	<string id="st_up_pri_b1_descr">
+		<text>可動式バットプレートで反動の衝撃を大幅に抑える。</text>
+	</string>
+	<string id="st_up_pri_b1_name">
+		<text>緩衝式バットプレートの取り付け</text>
+	</string>
+	<string id="st_up_pri_b2_descr">
+		<text>人体の形に合わせて、ストックの形状を改良する。</text>
+	</string>
+	<string id="st_up_pri_b2_name">
+		<text>人間工学に基づくストック</text>
+	</string>
+	<string id="st_up_pri_c1_descr">
+		<text>発射時に装薬ガスの一部を銃身からボルト後方の空間へ導き、ボルトの後退を緩やかにする。</text>
+	</string>
+	<string id="st_up_pri_c1_name">
+		<text>ボルト後退用ガスバッファーの取り付け</text>
+	</string>
+	<string id="st_up_pri_c2_descr">
+		<text>ボルトキャリアを延長し、一部がストックの内側まで動くようにする。弾道が平坦になり、命中精度が向上する。</text>
+	</string>
+	<string id="st_up_pri_c2_name">
+		<text>ボルトキャリアの後退距離を延長</text>
+	</string>
+	<string id="st_up_pri_c3_descr">
+		<text>ストックに可動部品を組み込み、反動の衝撃を打ち消す。</text>
+	</string>
+	<string id="st_up_pri_c3_name">
+		<text>可動式カウンターウェイト</text>
+	</string>
+	<string id="st_up_prih_a1_descr">
+		<text>肩に当たる面積が広くなり、狙った場所に当てやすくなる。</text>
+	</string>
+	<string id="st_up_prih_a1_name">
+		<text>大型バットプレート</text>
+	</string>
+	<string id="st_up_prih_b1_descr">
+		<text>緩衝部品を備えたダンパーで、軽機関銃の取り回しを改善する。</text>
+	</string>
+	<string id="st_up_prih_b1_name">
+		<text>内蔵式スプリングダンパー</text>
+	</string>
+	<string id="st_up_prih_c1_descr">
+		<text>ストック内のガスダンパーがボルトの後退を緩衝し、反動の衝撃を大幅に抑える。</text>
+	</string>
+	<string id="st_up_prih_c1_name">
+		<text>後退緩衝ダンパーの追加</text>
+	</string>
+	<string id="st_up_pris_a1_descr">
+		<text>ゴム張りのバットプレートは、もともと主に大口径狙撃銃に標準装備されている。</text>
+	</string>
+	<string id="st_up_pris_a1_name">
+		<text>緩衝式バットプレート</text>
+	</string>
+	<string id="st_up_pris_b1_descr">
+		<text>チークレスト付きの調整式ストックで、構えやすい姿勢でも無理な姿勢でも狙いを定めやすくなる。</text>
+	</string>
+	<string id="st_up_pris_b1_name">
+		<text>チークレスト付き調整式ストック</text>
+	</string>
+	<string id="st_up_pris_c1_descr">
+		<text>ストック内に組み込まれ、大口径火器の強い反動を吸収する部品。</text>
+	</string>
+	<string id="st_up_pris_c1_name">
+		<text>ストック内蔵式油圧ダンパー</text>
+	</string>
+	<string id="st_up_res_a1_descr">
+		<text>活性フィルターは強い腐食性を持つ薬品も中和できる。</text>
+	</string>
+	<string id="st_up_res_a1_name">
+		<text>活性フィルター</text>
+	</string>
+	<string id="st_up_res_a2_descr">
+		<text>切れ目のない鋼製リングは、特定の方向からのプサイ作用をある程度防ぐことが知られている。</text>
+	</string>
+	<string id="st_up_res_a2_name">
+		<text>プサイ放射防護リング</text>
+	</string>
+	<string id="st_up_res_a3_descr">
+		<text>空気がひどく汚染されている場所や、人体にとって極端な温度の環境で使うマスク。</text>
+	</string>
+	<string id="st_up_res_b1_descr">
+		<text>遮蔽コーティングを施す。</text>
+	</string>
+	<string id="st_up_res_b1_name">
+		<text>遮蔽コーティング</text>
+	</string>
+	<string id="st_up_res_b2_descr">
+		<text>耐食コーティングを強化し、人体に有害な物質を遮る防護層を追加したフィルター。</text>
+	</string>
+	<string id="st_up_res_b2_name">
+		<text>汚染環境用フィルター</text>
+	</string>
+	<string id="st_up_res_b3_descr">
+		<text>プレキシガラス製のマスクは、放射線をいくらか遮ることができる。</text>
+	</string>
+	<string id="st_up_res_b3_name">
+		<text>プレキシガラス製カバー</text>
+	</string>
+	<string id="st_up_res_b4_descr">
+		<text>プレキシガラス製のマスクは、放射線をいくらか遮ることができる。</text>
+	</string>
+	<string id="st_up_res_b4_name">
+		<text>プレキシガラス製呼吸マスク</text>
+	</string>
+	<string id="st_up_res_b5_descr">
+		<text>外気を遮断する呼吸器により、着用者が有害な物質を吸い込むのを防ぐ。</text>
+	</string>
+	<string id="st_up_res_b5_name">
+		<text>含浸処理済み呼吸マスク</text>
+	</string>
+	<string id="st_up_res_c1_descr">
+		<text>ベリリウム・アルミニウムを用いた基材は、軽量ながら優れた防護性能を発揮する。</text>
+	</string>
+	<string id="st_up_res_c1_name">
+		<text>ベリリウム・アルミニウム製プレート</text>
+	</string>
+	<string id="st_up_res_c2_descr">
+		<text>ベリリウム・チタンを用いた基材は、ヘルメットをあまり重くせずに最大限の防護性能を引き出す。</text>
+	</string>
+	<string id="st_up_res_c2_name">
+		<text>ベリリウム・チタン製プレート</text>
+	</string>
+	<string id="st_up_res_c3_descr">
+		<text>科学者のために開発されたフィルター。周囲の汚染の程度を問わず、呼吸に必要な酸素を最大限に供給できる。</text>
+	</string>
+	<string id="st_up_res_c3_name">
+		<text>強化フィルターの取り付け</text>
+	</string>
+	<string id="st_up_res_c4_descr">
+		<text>サハロフという科学者が発明した、高度なプサイ防護装置。</text>
+	</string>
+	<string id="st_up_res_c4_name">
+		<text>「プサイドーム」リングの取り付け</text>
+	</string>
+	<string id="st_up_res_c5_descr">
+		<text>コンスタンタン製の防護フレームが熱・電気系アノマリーから着用者を守る。</text>
+	</string>
+	<string id="st_up_res_c5_name">
+		<text>コンスタンタン製フェイスガード「ブレヴェストニク」</text>
+	</string>
+	<string id="st_up_res_c6_descr">
+		<text>補強材を追加して強度に余裕を持たせる。</text>
+	</string>
+	<string id="st_up_res_c6_name">
+		<text>ヘルメット構造の補強</text>
+	</string>
+	<string id="st_up_res_c7_descr">
+		<text>浄化材を強化し、人体に有害な物質を遮断する機構を備えたフィルター。</text>
+	</string>
+	<string id="st_up_res_c7_name">
+		<text>極限環境用強化呼吸器</text>
+	</string>
+	<string id="st_up_resp_a1_descr">
+		<text>夜間や暗い屋内でも確実に行動できる暗視装置。</text>
+	</string>
+	<string id="st_up_resp_a1_name">
+		<text>第1世代暗視装置</text>
+	</string>
+	<string id="st_up_resp_a2_descr">
+		<text>空気が放射性物質や有毒物質で危険な水準まで汚染されると、閉鎖循環式の呼吸回路へ自動で切り替える。</text>
+	</string>
+	<string id="st_up_resp_a2_name">
+		<text>放射線・化学汚染対策システム</text>
+	</string>
+	<string id="st_up_resp_a3_name">
+		<text>呼吸マスク「スチーム」</text>
+	</string>
+	<string id="st_up_resp_b1_descr">
+		<text>完全な暗闇でも行動できる、高性能の暗視装置を取り付ける。</text>
+	</string>
+	<string id="st_up_resp_b1_name">
+		<text>第2世代暗視装置</text>
+	</string>
+	<string id="st_up_resp_b2_descr">
+		<text>熱画像装置で特定の特徴を持つ熱源を検知し、位置を示す。</text>
+	</string>
+	<string id="st_up_resp_b2_name">
+		<text>目標自動捕捉システム</text>
+	</string>
+	<string id="st_up_resp_b3_descr">
+		<text>プサイ放射の強い区域で活動するために開発された波動装置。</text>
+	</string>
+	<string id="st_up_resp_b3_name">
+		<text>プサイ刺激装置「オラクル」</text>
+	</string>
+	<string id="st_up_resp_c1_descr">
+		<text>完全な暗闇でも行動できる、高性能の暗視装置を取り付ける。</text>
+	</string>
+	<string id="st_up_resp_c1_name">
+		<text>第3世代暗視装置</text>
+	</string>
+	<string id="st_up_resp_c2_descr">
+		<text>空気中の分子をイオン化し、いわゆるイオン風を発生させる。</text>
+	</string>
+	<string id="st_up_resp_c2_name">
+		<text>冷却システム「イオン風」</text>
+	</string>
+	<string id="st_up_resp_c3_descr">
+		<text>赤外線スキャナーは暗闇でも周囲の人間を確実に検出できる。</text>
+	</string>
+	<string id="st_up_resp_c3_name">
+		<text>赤外線スキャナー</text>
+	</string>
+	<string id="st_up_resp_c4_descr">
+		<text>SPB-VPZ Mk.IVは「精神安全システム・波動式プサイ防護4型」の略称。</text>
+	</string>
+	<string id="st_up_resp_c4_name">
+		<text>戦闘用システム「SPB-VPZ Mk.IV」</text>
+	</string>
+	<string id="st_up_ret_a1_descr">
+		<text>強化ばねで弾の初速を上げる。</text>
+	</string>
+	<string id="st_up_ret_a1_name">
+		<text>強化復座ばね</text>
+	</string>
+	<string id="st_up_ret_a2_descr">
+		<text>可動部に緩衝材を組み込み、射撃中も銃身が照準線からずれにくくする。</text>
+	</string>
+	<string id="st_up_ret_a2_name">
+		<text>復座機構の緩衝</text>
+	</string>
+	<string id="st_up_ret_a3_descr">
+		<text>逆巻きのばねを追加し、弾道の平坦性を保ったまま反動を抑える。</text>
+	</string>
+	<string id="st_up_ret_a3_name">
+		<text>復座ばねの追加</text>
+	</string>
+	<string id="st_up_ret_b1_descr">
+		<text>保護コーティングにより信頼性が向上し、特にレシーバーの気密性が高まる。</text>
+	</string>
+	<string id="st_up_ret_b1_name">
+		<text>復座機構の保護コーティング</text>
+	</string>
+	<string id="st_up_ret_b2_descr">
+		<text>チタン製ロッドは鋼製ロッドよりも激しい射撃に対応できる。</text>
+	</string>
+	<string id="st_up_ret_b2_name">
+		<text>チタン製復座機構ロッド</text>
+	</string>
+	<string id="st_up_ret_b3_descr">
+		<text>ポリマー部品がロッドの動きを一定に保ち、照準のずれを防ぐ。</text>
+	</string>
+	<string id="st_up_ret_b3_name">
+		<text>バランス調整部品の追加</text>
+	</string>
+	<string id="st_up_ret_c1_descr">
+		<text>継手の気密性を高め、銃身内の圧力と弾の初速を上げる。</text>
+	</string>
+	<string id="st_up_ret_c1_name">
+		<text>復座機構の継手シール</text>
+	</string>
+	<string id="st_up_ret_c2_descr">
+		<text>装薬ガスで開き、復座機構で閉じる連結部品により、連射速度を大幅に高める。</text>
+	</string>
+	<string id="st_up_ret_c2_name">
+		<text>分配用連結部品の取り付け</text>
+	</string>
+	<string id="st_up_ret_c3_descr">
+		<text>標準の復座機構を、2本のガイドロッドと復座ばねを備えた強力なものに換え、連射速度を高める。</text>
+	</string>
+	<string id="st_up_ret_c3_name">
+		<text>ガイドロッドと撃発ばねの二重化</text>
+	</string>
+	<string id="st_up_roun_a1_descr">
+		<text>ドラム部の専用ガス抜き流路により、反動の衝撃を抑える。</text>
+	</string>
+	<string id="st_up_roun_a1_name">
+		<text>ガス圧を利用した反動軽減</text>
+	</string>
+	<string id="st_up_roun_a2_descr">
+		<text>ドラムに斜めの溝を設け、装薬ガスの力で回転を速める。</text>
+	</string>
+	<string id="st_up_roun_a2_name">
+		<text>ドラムへの斜め溝加工</text>
+	</string>
+	<string id="st_up_stk_a1_descr">
+		<text>標準の銃床をポリマー製に換え、信頼性を維持したまま銃を軽くする。</text>
+	</string>
+	<string id="st_up_stk_a1_name">
+		<text>耐衝撃ポリマー製銃床</text>
+	</string>
+	<string id="st_up_stk_a2_descr">
+		<text>高強度レシーバーにより、日常的な戦闘の負荷に耐えながら信頼性を維持できる。</text>
+	</string>
+	<string id="st_up_stk_a2_name">
+		<text>高強度合金製レシーバー</text>
+	</string>
+	<string id="st_up_stk_a3_descr">
+		<text>レシーバーの前部を重くし、反動の衝撃を抑える。</text>
+	</string>
+	<string id="st_up_stk_a3_name">
+		<text>レシーバーへのカウンターウェイトの追加</text>
+	</string>
+	<string id="st_up_stk_b1_descr">
+		<text>冷却カバーを追加し、銃身の過熱を防ぎながら連射速度を高める。</text>
+	</string>
+	<string id="st_up_stk_b1_name">
+		<text>追加の冷却カバー</text>
+	</string>
+	<string id="st_up_stk_b2_descr">
+		<text>グリップの形状を改善し、移動しながらでも射撃しやすくする。</text>
+	</string>
+	<string id="st_up_stk_b2_name">
+		<text>人間工学に基づくレシーバー形状</text>
+	</string>
+	<string id="st_up_stk_c1_descr">
+		<text>ブルパップ方式の銃のレシーバーを改造し、手入れを簡単にする。</text>
+	</string>
+	<string id="st_up_stk_c1_name">
+		<text>モジュール式レシーバー</text>
+	</string>
+	<string id="st_up_stk_c2_descr">
+		<text>コーティングが可動部の小さな加工むらをならし、弾道の平坦性を大幅に高める。</text>
+	</string>
+	<string id="st_up_stk_c2_name">
+		<text>レシーバーの溝と切り欠きの平滑コーティング</text>
+	</string>
+	<string id="st_up_stk_c3_descr">
+		<text>中空のグリップに軽い可動式スタビライザーを組み込み、発射時に反動の衝撃を打ち消す。</text>
+	</string>
+	<string id="st_up_stk_c3_name">
+		<text>スタビライザー付き中空グリップ</text>
+	</string>
+	<string id="st_up_stvd_a1_descr">
+		<text>グリップの内側を空洞にし、銃を軽くする。</text>
+	</string>
+	<string id="st_up_stvd_a1_name">
+		<text>中空グリップ</text>
+	</string>
+	<string id="st_up_stvd_a2_descr">
+		<text>標準ストックの軽量版。</text>
+	</string>
+	<string id="st_up_stvd_a2_name">
+		<text>軽量ストック</text>
+	</string>
+	<string id="st_up_stvd_a3_descr">
+		<text>銃床を軽量なポリマー製にし、銃全体を軽くする。</text>
+	</string>
+	<string id="st_up_stvd_a3_name">
+		<text>耐衝撃ポリマー製銃床</text>
+	</string>
+	<string id="st_up_stvd_b1_descr">
+		<text>銃に重量のある部品を追加し、反動を抑える。</text>
+	</string>
+	<string id="st_up_stvd_b1_name">
+		<text>カウンターウェイトの追加</text>
+	</string>
+	<string id="st_up_stvd_b2_descr">
+		<text>人間工学に基づくグリップに換え、銃を大幅に扱いやすくする。</text>
+	</string>
+	<string id="st_up_stvd_b2_name">
+		<text>人間工学に基づくグリップ</text>
+	</string>
+	<string id="st_up_stvd_b3_descr">
+		<text>衝撃を吸収するグリップにより、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="st_up_stvd_b3_name">
+		<text>緩衝式グリップ</text>
+	</string>
+	<string id="st_up_stvd_b4_descr">
+		<text>使いやすいストックに換え、銃の取り回しを改善する。</text>
+	</string>
+	<string id="st_up_stvd_b4_name">
+		<text>人間工学に基づくストック</text>
+	</string>
+	<string id="st_up_stvd_b5_descr">
+		<text>特殊なコーティングで銃を風雨などによる劣化から守る。</text>
+	</string>
+	<string id="st_up_stvd_b5_name">
+		<text>防食コーティング</text>
+	</string>
+	<string id="st_up_stvd_c1_descr">
+		<text>発射時にストック内の水銀式コンペンセーターが反動の衝撃を一部吸収する。</text>
+	</string>
+	<string id="st_up_stvd_c1_name">
+		<text>水銀式反動軽減装置</text>
+	</string>
+	<string id="st_up_stvd_c2_descr">
+		<text>発射時にボルトと逆方向に動く部品で、反動の衝撃を一部打ち消す。</text>
+	</string>
+	<string id="st_up_stvd_c2_name">
+		<text>反動相殺用カウンターウェイトの追加</text>
+	</string>
+	<string id="st_up_stvh_a1_descr">
+		<text>銃身の材質を変え、不均一な加熱による負荷を抑え、連射速度を高める。</text>
+	</string>
+	<string id="st_up_stvh_a1_name">
+		<text>耐熱高強度合金</text>
+	</string>
+	<string id="st_up_stvh_b1_descr">
+		<text>気温の変化が銃に及ぼす影響を抑える改造。</text>
+	</string>
+	<string id="st_up_stvh_b1_name">
+		<text>温度調整カバーの追加</text>
+	</string>
+	<string id="st_up_stvh_b2_descr">
+		<text>高度な技術を要する改造。銃身の一部が過熱するのを防ぐ。</text>
+	</string>
+	<string id="st_up_stvh_b2_name">
+		<text>銃身外側への冷却フィン追加</text>
+	</string>
+	<string id="st_up_stvh_c1_descr">
+		<text>標準銃身を新型に換え、命中精度を大幅に高める。</text>
+	</string>
+	<string id="st_up_stvh_c1_name">
+		<text>銃身形状の変更</text>
+	</string>
+	<string id="st_up_stvp_a1_descr">
+		<text>高価なレシーバーだが、銃の寿命が大幅に延びる。</text>
+	</string>
+	<string id="st_up_stvp_a1_name">
+		<text>チタン製レシーバー</text>
+	</string>
+	<string id="st_up_stvp_a2_descr">
+		<text>複合材製に比べ、信頼性の高い構造。</text>
+	</string>
+	<string id="st_up_stvp_a2_name">
+		<text>全鋼製構造</text>
+	</string>
+	<string id="st_up_stvp_b1_descr">
+		<text>強度を保ったまま、標準フレームを軽量品に換える。</text>
+	</string>
+	<string id="st_up_stvp_b1_name">
+		<text>ポリマー製フレーム</text>
+	</string>
+	<string id="st_up_stvp_b2_descr">
+		<text>握りやすいグリップに換え、銃を扱いやすくする。</text>
+	</string>
+	<string id="st_up_stvp_b2_name">
+		<text>人間工学に基づくグリップ</text>
+	</string>
+	<string id="st_up_stvp_b3_descr">
+		<text>衝撃を吸収するグリップにより、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="st_up_stvp_b3_name">
+		<text>緩衝式グリップ</text>
+	</string>
+	<string id="st_up_stvp_b4_descr">
+		<text>保護カバー兼シールが、汚れや落下による損傷から銃を守る。</text>
+	</string>
+	<string id="st_up_stvp_b4_name">
+		<text>本体の保護シール</text>
+	</string>
+	<string id="st_up_stvp_b5_descr">
+		<text>グリップの背面の形状を変え、手に合う形にする。</text>
+	</string>
+	<string id="st_up_stvp_b5_name">
+		<text>ストレートバックグリップ</text>
+	</string>
+	<string id="st_up_stvp_b6_descr">
+		<text>持ち主の手に合わせてグリップの大きさを調整できる。</text>
+	</string>
+	<string id="st_up_stvp_b6_name">
+		<text>サイズ調整式グリップ</text>
+	</string>
+	<string id="st_up_stvp_c1_descr">
+		<text>復座ばねの改造。グリップ内にばねがある場合にのみ適用できる。</text>
+	</string>
+	<string id="st_up_stvp_c1_name">
+		<text>復座ばね用ダンパーの取り付け</text>
+	</string>
+	<string id="st_up_stvp_c2_descr">
+		<text>背面パネルを選んで交換し、グリップを射手の手に合わせる。</text>
+	</string>
+	<string id="st_up_stvp_c2_name">
+		<text>背面パネル交換式グリップ</text>
+	</string>
+	<string id="st_up_stvs_a1_descr">
+		<text>銃身カバーで銃の摩耗を抑える。</text>
+	</string>
+	<string id="st_up_stvs_a1_name">
+		<text>通気穴付き鋼製カバーの取り付け</text>
+	</string>
+	<string id="st_up_stvs_b1_descr">
+		<text>標準品より設計を改良し、戦闘時の性能を高めた部品。</text>
+	</string>
+	<string id="st_up_stvs_b1_name">
+		<text>高効率マズルブレーキ</text>
+	</string>
+	<string id="st_up_stvs_b2_descr">
+		<text>射程限界での狙撃に向けて設計を改良した銃身。</text>
+	</string>
+	<string id="st_up_stvs_b2_name">
+		<text>ポリゴナルライフリング付き重量銃身の取り付け</text>
+	</string>
+	<string id="st_up_stvs_b3_descr">
+		<text>銃腔に設けた縦溝で、銃身の詰まりや過熱を防ぐ。</text>
+	</string>
+	<string id="st_up_stvs_b3_name">
+		<text>銃腔の縦溝</text>
+	</string>
+	<string id="st_up_stvs_c1_descr">
+		<text>消炎器を備えた一体型消音器。気づかれずに射撃するには欠かせない。</text>
+	</string>
+	<string id="st_up_stvs_c1_name">
+		<text>一体型消音器の取り付け</text>
+	</string>
+	<string id="st_up_stvs_c2_descr">
+		<text>波形のライフリングにより連射速度を高める。強襲用火器では特に重要な改良。</text>
+	</string>
+	<string id="st_up_stvs_c2_name">
+		<text>銃身の波形ライフリング</text>
+	</string>
+	<string id="st_up_tch_a1_descr">
+		<text>キーウの研究所が開発したA世代の注入器。少量のアドレナリンを定期的に血中へ注入する。身体への負担はあるが、極限状態では反応を大幅に速め、命を救うこともある。</text>
+	</string>
+	<string id="st_up_tch_a1_name">
+		<text>アドレナリン注入器「フューリー」</text>
+	</string>
+	<string id="st_up_tch_a2_descr">
+		<text>浄化フィルターから有毒な凝縮液を排出する機構。</text>
+	</string>
+	<string id="st_up_tch_a2_name">
+		<text>有毒物質排出システム</text>
+	</string>
+	<string id="st_up_tch_a3_descr">
+		<text>クリアスカイの科学者が開発した小型の波動放射器。身につけ続けると、傷口の血液が固まりやすくなる。</text>
+	</string>
+	<string id="st_up_tch_a3_name">
+		<text>止血促進装置「レイ」</text>
+	</string>
+	<string id="st_up_tch_a4_descr">
+		<text>防護スーツの表面を帯電させ、放射性粒子や化学物質の粒子をはじく。</text>
+	</string>
+	<string id="st_up_tch_a4_name">
+		<text>内蔵式防じんシステム</text>
+	</string>
+	<string id="st_up_tch_b1_descr">
+		<text>B世代の注入器。血圧が大幅に低下すると、傷口の血液凝固を促す薬剤を少量ずつ定期的に血中へ注入する。</text>
+	</string>
+	<string id="st_up_tch_b1_name">
+		<text>ヘモグロビン注入器「ヒュドラ」</text>
+	</string>
+	<string id="st_up_tch_b2_descr">
+		<text>体温を適切な範囲に保ち、極度の疲労を防ぐ。</text>
+	</string>
+	<string id="st_up_tch_b2_name">
+		<text>体温調整システムの取り付け</text>
+	</string>
+	<string id="st_up_tch_b3_descr">
+		<text>身につけ続けると、傷の治りが大幅に速まり、免疫力が高まり、痛みを感じにくくなる波動放射器。</text>
+	</string>
+	<string id="st_up_tch_b3_name">
+		<text>生体刺激装置「サン」</text>
+	</string>
+	<string id="st_up_tch_b4_descr">
+		<text>アノマリーが発生する区域のうち、プサイ作用が強い場所で使う波動装置。</text>
+	</string>
+	<string id="st_up_tch_b4_name">
+		<text>プサイ刺激装置「オラクル」</text>
+	</string>
+	<string id="st_up_tch_c1_descr">
+		<text>V世代の注入器。複雑な化学成分を組み合わせた戦闘用薬剤を血中に注入し、組織の再生を速めて痛みを遮断する。</text>
+	</string>
+	<string id="st_up_tch_c1_name">
+		<text>回復促進注入器「フェニックス」</text>
+	</string>
+	<string id="st_up_tch_c2_descr">
+		<text>着用者のバイタルサインを監視し、必要に応じてビタミン、アドレナリン、同化促進薬を注入する統合システム。</text>
+	</string>
+	<string id="st_up_tch_c2_name">
+		<text>生命維持システムの取り付け</text>
+	</string>
+	<string id="st_up_tch_c3_descr">
+		<text>構造も作用の原理も不明な波動放射器。神経を落ち着かせる作用が非常に強い。</text>
+	</string>
+	<string id="st_up_tch_c3_name">
+		<text>神経刺激装置「リフレクション」</text>
+	</string>
+	<string id="st_up_usm_a1_descr">
+		<text>この部品を取り付けると反動の一部を打ち消し、全自動射撃時の集弾性が高まる。</text>
+	</string>
+	<string id="st_up_usm_a1_name">
+		<text>ボルト撃針用コンペンセーター</text>
+	</string>
+	<string id="st_up_usm_a2_descr">
+		<text>引き金の慣性を抑える、最も簡単で一般的な改造の一つ。</text>
+	</string>
+	<string id="st_up_usm_a2_name">
+		<text>軽いトリガー</text>
+	</string>
+	<string id="st_up_usm_b1_descr">
+		<text>銃の機種に合わせて複合材製部品を選ぶため費用はかかるが、銃の寿命は大幅に延びる。</text>
+	</string>
+	<string id="st_up_usm_b1_name">
+		<text>撃発機構の複合材製部品</text>
+	</string>
+	<string id="st_up_usm_b2_descr">
+		<text>この改造により連射速度を高める。</text>
+	</string>
+	<string id="st_up_usm_b2_name">
+		<text>撃鉄の遅延機構の改良</text>
+	</string>
+	<string id="st_up_usm_b3_descr">
+		<text>撃発ばねを取り除き、最初の一発をより早く撃てるようにする。</text>
+	</string>
+	<string id="st_up_usm_b3_name">
+		<text>ばねなしトリガー</text>
+	</string>
+	<string id="st_up_usm_c1_descr">
+		<text>保護コーティングを施し、撃発機構の作動不良による不発を防ぐ。</text>
+	</string>
+	<string id="st_up_usm_c1_name">
+		<text>撃発機構の保護コーティング</text>
+	</string>
+	<string id="st_up_usm_c2_descr">
+		<text>軸を使わない固定方式により、自動作動機構にかかる負荷を高め、連射速度を大幅に上げる。</text>
+	</string>
+	<string id="st_up_usm_c2_name">
+		<text>撃発機構の軸なし固定</text>
+	</string>
+	<string id="st_up_usm_c3_descr">
+		<text>専用の撃針が雷管を強打せず穏やかに突く仕組みで、命中精度が向上する。</text>
+	</string>
+	<string id="st_up_usm_c3_name">
+		<text>低衝撃トリガー機構の取り付け</text>
+	</string>
+	<string id="st_up_usmp_a1_descr">
+		<text>初弾では撃鉄が機械的に起こされ、次弾以降は自動で起こされる。</text>
+	</string>
+	<string id="st_up_usmp_a1_name">
+		<text>ダブルアクション式撃発機構</text>
+	</string>
+	<string id="st_up_usmp_b1_descr">
+		<text>引き金の慣性を抑える、最も簡単で一般的な改造の一つ。</text>
+	</string>
+	<string id="st_up_usmp_b1_name">
+		<text>軽いトリガー</text>
+	</string>
+	<string id="st_up_usmp_b2_descr">
+		<text>撃鉄をあらかじめ途中まで起こすことで、命中精度を高める。</text>
+	</string>
+	<string id="st_up_usmp_b2_name">
+		<text>半コック式撃発機構</text>
+	</string>
+	<string id="st_up_usmp_b3_descr">
+		<text>発射のたびに引き金を同じ力で引けるようになり、命中精度が上がる。</text>
+	</string>
+	<string id="st_up_usmp_b3_name">
+		<text>安全トリガー機構</text>
+	</string>
+	<string id="st_up_usmp_b4_descr">
+		<text>スライドが外れるのを防ぐための改造。</text>
+	</string>
+	<string id="st_up_usmp_b4_name">
+		<text>撃鉄軸の頭部拡大</text>
+	</string>
+	<string id="st_up_usmp_b5_descr">
+		<text>モジュール式の撃発機構に換え、手入れや部品交換を簡単にして銃も扱いやすくする。</text>
+	</string>
+	<string id="st_up_usmp_b5_name">
+		<text>モジュール式撃発機構</text>
+	</string>
+	<string id="st_up_usmp_c1_descr">
+		<text>専用のコッキング部品を追加すると、撃鉄を落とすのに必要な力が大幅に減り、命中精度が高まる。</text>
+	</string>
+	<string id="st_up_usmp_c1_name">
+		<text>コッキング部品の取り付け</text>
+	</string>
+	<string id="st_up_usmp_c2_descr">
+		<text>撃発機構の作動モードを素早く切り替えられるようにして、銃をさらに扱いやすくする。</text>
+	</string>
+	<string id="st_up_usmp_c2_name">
+		<text>デュアル射撃モード</text>
+	</string>
+	<string id="st_up_usmp_c3_descr">
+		<text>最初の一発を撃った後は、撃鉄が半分だけ動けば次弾を撃てる。</text>
+	</string>
+	<string id="st_up_usmp_c3_name">
+		<text>ショートストローク撃発機構</text>
+	</string>
+	<string id="st_up_uti_a1_descr">
+		<text>歩行駆動部を強化し、より多くの荷物を運べるようにする。</text>
+	</string>
+	<string id="st_up_uti_a1_name">
+		<text>サーボモーターの追加</text>
+	</string>
+	<string id="st_up_uti_a2_descr">
+		<text>破傷風予防薬、抗炎症薬、消毒薬を充填したシステム。</text>
+	</string>
+	<string id="st_up_uti_a2_name">
+		<text>内蔵システム「フィールドメディック」</text>
+	</string>
+	<string id="st_up_uti_a3_descr">
+		<text>防護フィルター付きのスーツ換気システム。さまざまな汚染環境で着用者を守る。</text>
+	</string>
+	<string id="st_up_uti_a3_name">
+		<text>内蔵式体温調整システム</text>
+	</string>
+	<string id="st_up_uti_a4_descr">
+		<text>防護スーツに専用の留め具を加え、荷物の重さをできるだけ均等に分散させる。</text>
+	</string>
+	<string id="st_up_uti_a4_name">
+		<text>荷重分散ベスト</text>
+	</string>
+	<string id="st_up_uti_a5_descr">
+		<text>放射性粒子や化学物質で大気が汚染された環境では、酸素ボンベが欠かせない。</text>
+	</string>
+	<string id="st_up_uti_a5_name">
+		<text>酸素ボンベの取り付け</text>
+	</string>
+	<string id="st_up_uti_b1_descr">
+		<text>アーティファクト用コンテナを追加する。</text>
+	</string>
+	<string id="st_up_uti_b1_name">
+		<text>追加のアーティファクト用コンテナ</text>
+	</string>
+	<string id="st_up_uti_b2_descr">
+		<text>留め具を使い、荷物の重さを全身に均等に分散する。</text>
+	</string>
+	<string id="st_up_uti_b2_name">
+		<text>荷重分散用固定具</text>
+	</string>
+	<string id="st_up_uti_b3_descr">
+		<text>背中のフレームで重量を全身に分散し、肩の疲労を抑える。バックパックに武器や物資、装備をより多く詰め込める。</text>
+	</string>
+	<string id="st_up_uti_b3_name">
+		<text>背面荷重分散フレーム</text>
+	</string>
+	<string id="st_up_uti_b4_descr">
+		<text>消毒薬、破傷風予防薬、刺激薬を投与する。製造方法はかなり原始的だが、身体への明らかな悪影響は見られない。</text>
+	</string>
+	<string id="st_up_uti_b4_name">
+		<text>内蔵システム「ケア」</text>
+	</string>
+	<string id="st_up_uti_b5_descr">
+		<text>内蔵の鋼製グリッドにアノマリーと同じ極性の電荷を与え、着用者への危険を抑える。</text>
+	</string>
+	<string id="st_up_uti_b5_name">
+		<text>静電防護システム「スカート」</text>
+	</string>
+	<string id="st_up_uti_b6_descr">
+		<text>化学物質による中毒を防ぐための、薬剤を染み込ませた裏地。</text>
+	</string>
+	<string id="st_up_uti_b6_name">
+		<text>化学防護裏地</text>
+	</string>
+	<string id="st_up_uti_b7_descr">
+		<text>高速移動システムの試作品。非常に高価なので、おそらくゾーン以外では需要がない。</text>
+	</string>
+	<string id="st_up_uti_b7_name">
+		<text>内蔵システム「アスリート」</text>
+	</string>
+	<string id="st_up_uti_b8_descr">
+		<text>呼吸器内部にたまった有毒物質を外へ排出する。</text>
+	</string>
+	<string id="st_up_uti_b8_name">
+		<text>有毒物質排出システム「アンチドート」</text>
+	</string>
+	<string id="st_up_uti_c1_descr">
+		<text>アーティファクト用コンテナを追加する。</text>
+	</string>
+	<string id="st_up_uti_c1_name">
+		<text>追加の2区画式アーティファクト用コンテナ</text>
+	</string>
+	<string id="st_up_uti_c2_descr">
+		<text>防護スーツ内蔵の戦闘力維持システム。普及はしておらず、特殊部隊の装備でまれに見かける。アドレナリンと凝固促進薬を注入できる。</text>
+	</string>
+	<string id="st_up_uti_c2_name">
+		<text>野戦支援システム「ヴァリャーグ」</text>
+	</string>
+	<string id="st_up_uti_c3_descr">
+		<text>戦闘力維持システムの試作品。開発陣はアドレナリンの注入をやめ、代わりに傷の治りを早める成分を戦闘用薬剤に加えた。</text>
+	</string>
+	<string id="st_up_uti_c3_name">
+		<text>野戦支援システム「スキフ」</text>
+	</string>
+	<string id="st_up_zat_a1_descr">
+		<text>費用はかかるが、次世代の火器ではほぼ間違いなく標準になるだろう。</text>
+	</string>
+	<string id="st_up_zat_a1_name">
+		<text>一体型ボルトの取り付け</text>
+	</string>
+	<string id="st_up_zat_a2_descr">
+		<text>ボルト周りの気密性を高めて装薬ガスの漏れを防ぎ、弾道をより平坦にする。</text>
+	</string>
+	<string id="st_up_zat_a2_name">
+		<text>合成材のパッドによるボルト周りの気密化</text>
+	</string>
+	<string id="st_up_zat_a3_descr">
+		<text>名称に反して、主に交換するのはボルト機構。連射速度を高めるための改造だ。</text>
+	</string>
+	<string id="st_up_zat_a3_name">
+		<text>高速オートシア</text>
+	</string>
+	<string id="st_up_zat_b1_descr">
+		<text>可動ブロック付きのガス取り出し機構が反動の一部を吸収し、命中精度を高める。</text>
+	</string>
+	<string id="st_up_zat_b1_name">
+		<text>可動ブロック付きガス取り出し機構の取り付け</text>
+	</string>
+	<string id="st_up_zat_b2_descr">
+		<text>第2ガスピストンがボルト機構の逆方向に動き、その勢いを打ち消すことで、命中精度を高める。</text>
+	</string>
+	<string id="st_up_zat_b2_name">
+		<text>ガスピストンの追加</text>
+	</string>
+	<string id="st_up_zat_b3_descr">
+		<text>保護コーティングでレシーバーの気密性を高め、銃の信頼性を向上させる。</text>
+	</string>
+	<string id="st_up_zat_b3_name">
+		<text>ボルト部品の保護コーティング</text>
+	</string>
+	<string id="st_up_zat_b4_descr">
+		<text>レシーバーに斜めの溝を設け、可動部品の摩擦を減らす。異物が溝にたまり、機構に入り込むのを防ぐ。</text>
+	</string>
+	<string id="st_up_zat_b4_name">
+		<text>縦溝の追加</text>
+	</string>
+	<string id="st_up_zat_b5_descr">
+		<text>合成材のシールでガス室の内径を小さくし、弾の初速を大幅に高める。</text>
+	</string>
+	<string id="st_up_zat_b5_name">
+		<text>ガスエネルギーの集中</text>
+	</string>
+	<string id="st_up_zat_b6_descr">
+		<text>ボルトが前後するたびに空気が銃腔を通るため、銃身が冷える。</text>
+	</string>
+	<string id="st_up_zat_b6_name">
+		<text>強制冷却</text>
+	</string>
+	<string id="st_up_zat_c1_descr">
+		<text>ボルトが銃身に沿って動き、発射時に銃口が跳ね上がるのを抑える。</text>
+	</string>
+	<string id="st_up_zat_c1_name">
+		<text>テレスコーピングボルトの取り付け</text>
+	</string>
+	<string id="st_up_zat_c2_descr">
+		<text>ガスロッドを組み込むと、ガスがレシーバーに直接流れなくなるため、銃内部の汚れが大幅に減る。</text>
+	</string>
+	<string id="st_up_zat_c2_name">
+		<text>ガスロッドの取り付け</text>
+	</string>
+	<string id="st_up_zat_c3_descr">
+		<text>ガスの一部をボルト機構にとどめ、ボルトを速く動かす方式。</text>
+	</string>
+	<string id="st_up_zat_c3_name">
+		<text>装薬ガスの密閉機構</text>
+	</string>
+	<string id="st_up_zat_c4_descr">
+		<text>ガスロッドの動きを最適化し、連射速度を高める。</text>
+	</string>
+	<string id="st_up_zat_c4_name">
+		<text>ショートストローク式ガスロッド</text>
+	</string>
+	<string id="st_up_zat_c5_descr">
+		<text>ローラー式の閉鎖機構により、集弾性を高める。</text>
+	</string>
+	<string id="st_up_zat_c5_name">
+		<text>ローラー遅延式ボルトへの変更</text>
+	</string>
+	<string id="st_up_zath_a1_descr">
+		<text>新しい部品が銃身の熱を一部吸収し、激しい射撃でも過熱を防ぐ。</text>
+	</string>
+	<string id="st_up_zath_a1_name">
+		<text>高熱容量部品</text>
+	</string>
+	<string id="st_up_zath_b1_descr">
+		<text>ガスピストンの行程を延ばすと銃全体は少し長くなるが、弾道がより平坦になる。</text>
+	</string>
+	<string id="st_up_zath_b1_name">
+		<text>ロングストローク式ガスピストン</text>
+	</string>
+	<string id="st_up_zath_b2_descr">
+		<text>可動部用のバッファーが反動の衝撃を銃全体に均等に分散し、命中精度を高める。</text>
+	</string>
+	<string id="st_up_zath_b2_name">
+		<text>可動部用特殊バッファーの取り付け</text>
+	</string>
+	<string id="st_up_zath_c1_descr">
+		<text>エジェクターで銃身の一部を左右から均等に強制冷却し、銃の過熱を防ぐ。</text>
+	</string>
+	<string id="st_up_zath_c1_name">
+		<text>均等強制冷却システム</text>
+	</string>
+	<string id="st_up_zatp_a1_descr">
+		<text>新型のボルト部により、ほかの作動部品に過度な負荷をかけずに連射速度を高める。</text>
+	</string>
+	<string id="st_up_zatp_a1_name">
+		<text>可動式ボルト部</text>
+	</string>
+	<string id="st_up_zatp_b1_descr">
+		<text>新型の閉鎖方式で装薬ガスのエネルギーをより効率よく使い、弾道を平坦にする。</text>
+	</string>
+	<string id="st_up_zatp_b1_name">
+		<text>銃身の閉鎖機構</text>
+	</string>
+	<string id="st_up_zatp_b2_descr">
+		<text>ボルトの後退と前進を遅らせ、反動の衝撃を抑える。</text>
+	</string>
+	<string id="st_up_zatp_b2_name">
+		<text>ボルト後退遅延機構</text>
+	</string>
+	<string id="st_up_zatp_b3_descr">
+		<text>コーティングで部品の摩耗を抑える。</text>
+	</string>
+	<string id="st_up_zatp_b3_name">
+		<text>ボルト部品の保護コーティング</text>
+	</string>
+	<string id="st_up_zatp_b4_descr">
+		<text>新型の閉鎖方式で装薬ガスのエネルギーをより効率よく伝え、弾道を平坦にする。</text>
+	</string>
+	<string id="st_up_zatp_b4_name">
+		<text>ティルトバレル式閉鎖機構</text>
+	</string>
+	<string id="st_up_zatp_b5_descr">
+		<text>重量のある完全閉鎖型ボルトにより、ピストルのボルト周りの破損を防ぐ。</text>
+	</string>
+	<string id="st_up_zatp_b5_name">
+		<text>強化型完全閉鎖ボルト</text>
+	</string>
+	<string id="st_up_zatp_b6_descr">
+		<text>小型のバッファーが反動の一部を吸収する。</text>
+	</string>
+	<string id="st_up_zatp_b6_name">
+		<text>反動軽減用ポリマーバッファー</text>
+	</string>
+	<string id="st_up_zatp_b7_descr">
+		<text>螺旋状の溝を設けた鋼製インサートにより、反動の衝撃を抑える。</text>
+	</string>
+	<string id="st_up_zatp_b7_name">
+		<text>閉鎖用インサートの取り付け</text>
+	</string>
+	<string id="st_up_zatp_b8_descr">
+		<text>ボルトの行程を延ばし、復座機構も強化することで、弾道をより平坦にする。</text>
+	</string>
+	<string id="st_up_zatp_b8_name">
+		<text>ボルト行程の延長</text>
+	</string>
+	<string id="st_up_zatp_c1_descr">
+		<text>ボルトの行程を短くし、弾道の平坦性を保ったまま連射速度を高める。</text>
+	</string>
+	<string id="st_up_zatp_c1_name">
+		<text>ショートストロークボルト</text>
+	</string>
+	<string id="st_up_zatp_c2_descr">
+		<text>ボルトの行程を長くし、弾の初速を上げる。</text>
+	</string>
+	<string id="st_up_zatp_c2_name">
+		<text>ロングストロークボルト</text>
+	</string>
+	<string id="st_up_zatp_c3_descr">
+		<text>ガスピストンの設計を最適化して、射撃精度を高める。</text>
+	</string>
+	<string id="st_up_zatp_c3_name">
+		<text>ボルト短行程での反動利用</text>
+	</string>
+	<string id="st_up_zatp_c4_descr">
+		<text>ばね2本を一体化した復座ユニットを取り付け、連射速度を保ったまま集弾性を大幅に高める。</text>
+	</string>
+	<string id="st_up_zatp_c4_name">
+		<text>一体型復座ユニット</text>
+	</string>
+	<string id="st_up_zatp_c5_descr">
+		<text>銃身に反動軽減用の穴を追加し、反動の衝撃を大幅に抑える。</text>
+	</string>
+	<string id="st_up_zatp_c5_name">
+		<text>銃身内蔵型反動軽減装置</text>
+	</string>
+	<string id="st_up_zatp_c6_descr">
+		<text>ピストルの機構を改造し、全自動射撃を可能にする。</text>
+	</string>
+	<string id="st_up_zatp_c6_name">
+		<text>全自動射撃モード</text>
+	</string>
+	<string id="st_up_zatp_c7_descr">
+		<text>ピストルの機構を改良し、1回の連射を3発で止める。</text>
+	</string>
+	<string id="st_up_zatp_c7_name">
+		<text>3点バーストモード</text>
+	</string>
+	<string id="st_upgr_repair">
+		<text>修理</text>
+	</string>
+	<string id="st_upgr_upgrade">
+		<text>改造</text>
+	</string>
+	<string id="st_upgr_cost">
+		<text>費用</text>
+	</string>
+	<string id="st_upgr_installed">
+		<text>装着済み</text>
+	</string>
+	<string id="st_upgr_disabled">
+		<text>取り付け不可</text>
+	</string>
+	<string id="st_upgr_disable">
+		<text>取り付け不可</text>
+	</string>
+	<string id="st_upgrade_install">
+		<text>以下の改造を取り付けますか？\n</text>
+	</string>
+	<string id="st_prop_autolock">
+		<text>目標自動捕捉システム</text>
+	</string>
+	<string id="st_prop_autolockscope">
+		<text>目標自動捕捉システム</text>
+	</string>
+	<string id="st_prop_scope_5x">
+		<text>5倍光学スコープ</text>
+	</string>
+	<string id="st_prop_scope_6x">
+		<text>6倍光学スコープ</text>
+	</string>
+	<string id="st_prop_scanner">
+		<text>赤外線スキャナー</text>
+	</string>
+	<string id="st_prop_weightoutfit">
+		<text>防弾ベストの重量</text>
+	</string>
+	<string id="st_prop_night_vision_2">
+		<text>第2世代暗視装置</text>
+	</string>
+	<string id="st_prop_night_vision_3">
+		<text>第3世代暗視装置</text>
+	</string>
+	<string id="st_prop_scope_attach">
+		<text>光学スコープ用マウント</text>
+	</string>
+	<string id="st_int_silencer">
+		<text>一体型消音器</text>
+	</string>
+	<string id="st_prop_grenade_launcher">
+		<text>アンダーバレルグレネードランチャー</text>
+	</string>
+	<string id="st_prop_restore_bleeding">
+		<text>傷の治癒</text>
+	</string>
+	<string id="st_prop_restore_health">
+		<text>体力回復</text>
+	</string>
+	<string id="st_prop_night_vision">
+		<text>第1世代暗視装置</text>
+	</string>
+	<string id="st_prop_scope">
+		<text>調整式スコープ</text>
+	</string>
+	<string id="st_prop_contrast">
+		<text>高コントラスト照準器</text>
+	</string>
+	<string id="st_prop_sprint">
+		<text>サーボ駆動部のブースター</text>
+	</string>
+	<string id="st_prop_durability">
+		<text>スーツの耐久性</text>
+	</string>
+	<string id="st_gauss_cannot_be_repaired">
+		<text>武器の構造が分からない。設計についての情報がなければ修理できない。</text>
+	</string>
+	<string id="st_upgr_cant_do">
+		<text>この技術者では対応不可</text>
+	</string>
+	<string id="st_upgr_group">
+		<text>この部位は改造済み</text>
+	</string>
+	<string id="st_upgr_enough_money">
+		<text>所持金が足りない</text>
+	</string>
+	<string id="st_no_buck">
+		<text>散弾は使用不可</text>
+	</string>
+	<string id="st_auto_fire">
+		<text>全自動射撃モード</text>
+	</string>
+	<string id="st_semi_auto_fire">
+		<text>3点バーストモード</text>
+	</string>
+	<string id="st_prop_artefact">
+		<text>コンテナ数</text>
+	</string>
+	<string id="st_upgr_vodka">
+		<text>技術者はウォッカを飲む必要がある</text>
+	</string>
+	<string id="st_upgr_toolkit_1">
+		<text>技術者に粗作業用工具が必要</text>
+	</string>
+	<string id="st_upgr_toolkit_2">
+		<text>技術者に精密作業用工具が必要</text>
+	</string>
+	<string id="st_upgr_toolkit_3">
+		<text>技術者に校正用工具が必要</text>
+	</string>
+	<string id="st_upgr_condlist">
+		<text>技術者に追加データが必要</text>
+	</string>
+	<string id="st_upgr_parents">
+		<text>前段の改造が必要</text>
+	</string>
+	<string id="st_up_arm_c9_name">
+		<text>サファイア結晶を使った防護層「アルマジロ」</text>
+	</string>
+	<string id="st_up_arm_c5_name">
+		<text>強化チタン・ベリリウム基材</text>
+	</string>
+	<string id="st_up_arm_c7_name">
+		<text>炭素繊維強化プラスチック皮膜「エクストラ」</text>
+	</string>
+	<string id="st_up_kom_a5_name">
+		<text>ゴム引き生地の内張り</text>
+	</string>
+</string_table>

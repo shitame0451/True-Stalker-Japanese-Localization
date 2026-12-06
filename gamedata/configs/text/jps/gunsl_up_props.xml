@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_up_prop_laser">
+		<text>レーザー照準器</text>
+	</string>
+	<string id="gunsl_up_prop_lightingsights">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_up_prop_torch">
+		<text>タクティカルライト</text>
+	</string>
+	
+	<string id="gunsl_up_prop_rail">
+		<text>マウントレール</text>
+	</string>	
+	<string id="gunsl_up_prop_short_stock">
+		<text>短縮ストック</text>
+	</string>
+	
+	<string id="gunsl_up_prop_short_barrel">
+		<text>短縮銃身</text>
+	</string>	
+	
+	<string id="gunsl_up_prop_tactical_handle">
+		<text>タクティカルグリップ</text>
+	</string>
+	<string id="gunsl_up_prop_headlamp">
+		<text>ヘッドランプ</text>
+	</string>	
+
+	<string id="gunsl_up_prop_bayonet">
+		<text>銃剣</text>
+	</string>	
+	<string id="gunsl_up_prop_no_silencer">
+		<text>消音器装着不可</text>
+	</string>	
+	<string id="gunsl_up_prop_destruction">
+		<text>威力</text>
+	</string>		
+	<string id="gunsl_up_prop_new_ammo">
+		<text>新しい弾薬タイプ</text>
+	</string>		
+	<string id="gunsl_up_prop_computer">
+		<text>内蔵コンピューター</text>
+	</string>		
+	<string id="gunsl_up_prop_autoshot">
+		<text>電子式セーフティ</text>
+	</string>		
+	<string id="gunsl_up_prop_autoaim">
+		<text>自動発射</text>
+	</string>	
+	<string id="gunsl_up_prop_zoomspeed">
+		<text>高速ズーム</text>
+	</string>
+	<string id="gunsl_up_magneticshield">
+		<text>シールド</text>
+	</string>				
+	
+</string_table>

@@ -1,0 +1,1040 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="st_actor_name">
+		<text>アックス</text>
+	</string>
+
+	<string id="st_actor_flashback_name">
+		<text>パンクラト</text>
+	</string>
+
+	<string id="st_actor_soldier_name">
+		<text>ジュラヴリョフ</text>
+	</string>
+
+	<string id="st_actor_soldier_sky_name">
+		<text>スカイ</text>
+	</string>
+
+	<string id="st_actor_scientist_name">
+		<text>ドゥビニン</text>
+	</string>
+
+	<string id="esc_fanat_name">
+		<text>ファナティック</text>
+	</string>
+
+	<string id="esc_jurok_name">
+		<text>ユロク</text>
+	</string>
+
+	<string id="esc_kutek_name">
+		<text>クチョーク</text>
+	</string>
+
+	<string id="esc_scientist_1_name">
+		<text>コトフ助手</text>
+	</string>
+
+	<string id="esc_scientist_2_name">
+		<text>ザイツェフ助手</text>
+	</string>
+
+	<string id="esc_bandit_cutscene_name">
+		<text>スイーパー</text>
+	</string>
+
+	<string id="esc_army_corpse_task_name">
+		<text>ジヤチェンコ軍曹</text>
+	</string>
+
+	<string id="esc_army_corpse_1_name">
+		<text>キプレーンコ二等兵</text>
+	</string>
+
+	<string id="esc_army_corpse_2_name">
+		<text>タラシューク二等兵</text>
+	</string>
+
+	<string id="esc_village_technic_name">
+		<text>ミハリチ</text>
+	</string>
+
+	<string id="esc_fanat_friend_1_name">
+		<text>セーニャ・ヴォジーラ</text>
+	</string>
+
+	<string id="esc_fanat_friend_2_name">
+		<text>アンドリューハ・ミュート</text>
+	</string>
+
+	<string id="esc_fanat_friend_3_name">
+		<text>ヴォフカ・ブロークン</text>
+	</string>
+
+	<string id="esc_trader_name">
+		<text>シドロヴィッチ</text>
+	</string>
+
+	<string id="esc_elevator_quest_corpse_name">
+		<text>スチョーパ・ブリガンド</text>
+	</string>
+
+	<string id="esc_novice_robbery_1_name">
+		<text>ペーチャ・ハンプバック</text>
+	</string>
+
+	<string id="esc_novice_robbery_2_name">
+		<text>アンドリューハ・ワイルド</text>
+	</string>
+
+	<string id="esc_stalker_car_name">
+		<text>ヴァシャン・ブロークン</text>
+	</string>
+
+	<string id="esc_stalker_most_leader_name">
+		<text>ブルート</text>
+	</string>
+
+	<string id="esc_most_leader_name">
+		<text>クズネツォフ少佐</text>
+	</string>
+
+	<string id="gar_mishgan_name">
+		<text>ミシュガン</text>
+	</string>
+
+	<string id="gar_prisoner_stalker_1_name">
+		<text>アントン・ビースト</text>
+	</string>
+
+	<string id="gar_prisoner_stalker_2_name">
+		<text>ヴィチカ・レイム</text>
+	</string>
+
+	<string id="gar_stalker_trader_name">
+		<text>クラッチ</text>
+	</string>
+
+	<string id="gar_stalker_medic_name">
+		<text>ガムザト</text>
+	</string>
+
+	<string id="gar_stalker_base_ohrannik_name">
+		<text>シューター</text>
+	</string>
+
+	<string id="gar_desertir_name">
+		<text>ボリセンコ二等兵</text>
+	</string>
+
+	<string id="gar_ambush_leader_name">
+		<text>サーニャ・ローフ</text>
+	</string>
+
+	<string id="gar_dolg_dyatlov_name">
+		<text>ジャトロフ</text>
+	</string>
+
+	<string id="gar_dolg_soldier_aver_name">
+		<text>アヴェリャノフ曹長</text>
+	</string>
+
+	<string id="gar_corvalol_name">
+		<text>コルヴァロル</text>
+	</string>
+
+	<string id="gar_dolg_soldier_stecurin_name">
+		<text>ステツリン軍曹</text>
+	</string>
+
+	<string id="agr_digger_volodya_name">
+		<text>ヴォロージャ</text>
+	</string>
+
+	<string id="agr_digger_leader_name">
+		<text>モルチク</text>
+	</string>
+
+	<string id="val_bandits_base_barmen_name">
+		<text>ホヴァ</text>
+	</string>
+
+	<string id="gar_stalker_messenger_name">
+		<text>ミィスラフ・オジェシュコ</text>
+	</string>
+
+	<string id="esc_stalker_messenger_friend_name">
+		<text>バリン</text>
+	</string>
+
+	<string id="gar_stalker_messenger_friend_name">
+		<text>テイル</text>
+	</string>
+
+	<string id="agr_stalker_messenger_friend_name">
+		<text>ミチャイ</text>
+	</string>
+
+	<string id="val_bandits_base_leader_name">
+		<text>モンゴル</text>
+	</string>
+
+	<string id="val_bandits_base_desertir_name">
+		<text>トゥルフリャイ</text>
+	</string>
+
+	<string id="val_desertir_team_bandit_1_name">
+		<text>マソル</text>
+	</string>
+
+	<string id="val_desertir_team_bandit_2_name">
+		<text>ダイス</text>
+	</string>
+
+	<string id="val_desertir_team_bandit_3_name">
+		<text>バタード</text>
+	</string>
+
+	<string id="labx18_bandit_lab_name">
+		<text>ラスプ</text>
+	</string>
+
+	<string id="labx18_stalker_map_treasure_name">
+		<text>アリョーシャ・スペース</text>
+	</string>
+
+	<string id="labx18_freedom_stalker_name">
+		<text>サーニャ・エクスキューショナー</text>
+	</string>
+
+	<string id="esc_shaiba_name">
+		<text>パック</text>
+	</string>
+
+	<string id="esc_task_for_trailer_elevator_stalker_name">
+		<text>キリューハ</text>
+	</string>
+
+	<string id="esc_shaiba_friend_1_name">
+		<text>セリョージャ・ホイッスル</text>
+	</string>
+
+	<string id="esc_shaiba_friend_2_name">
+		<text>ヴォロージャ・レデッド</text>
+	</string>
+
+	<string id="esc_shaiba_friend_3_name">
+		<text>サーニャ・ブルドッグ</text>
+	</string>
+
+	<string id="esc_shaiba_friend_4_name">
+		<text>ヴィチカ・バンディット</text>
+	</string>
+
+	<string id="gar_stalker_material_collector_name">
+		<text>セリョーガ・コンチェクルィガ</text>
+	</string>
+
+	<string id="val_stalker_base_quest_stalker_name">
+		<text>クラムジー</text>
+	</string>
+
+	<string id="val_stalker_base_technic_name">
+		<text>ハープーン</text>
+	</string>
+
+	<string id="val_stalker_base_technic_friend_name">
+		<text>マグ</text>
+	</string>
+
+	<string id="val_scientist_name">
+		<text>ドゥビニン</text>
+	</string>
+
+	<string id="kat_unknown_stalker_name">
+		<text>見知らぬ男</text>
+	</string>
+
+	<string id="kat_suicide_stalker_name">
+		<text>ワイルド・ナプル</text>
+	</string>
+
+	<string id="val_bandits_base_bandit_minigame_name">
+		<text>フレイヤー</text>
+	</string>
+
+	<string id="agr_scientists_base_soldier_post_task_name">
+		<text>ヤリギン軍曹</text>
+	</string>
+
+	<string id="agr_scientists_base_soldier_complex_guarder_name">
+		<text>スクレブコ中尉</text>
+	</string>
+
+	<string id="val_bandits_base_trader_name">
+		<text>トゥース</text>
+	</string>
+
+	<string id="val_bandit_garbage_1_name">
+		<text>セーニャ・クルックド</text>
+	</string>
+
+	<string id="agru_stalker_weapon_corpse_name">
+		<text>バザード</text>
+	</string>
+
+	<string id="agru_fake_bandit_1_name">
+		<text>コーリャ・モンク</text>
+	</string>
+
+	<string id="agru_fake_bandit_2_name">
+		<text>アントーハ・ロットン</text>
+	</string>
+
+	<string id="agru_fake_bandit_3_name">
+		<text>グリシュカ・クラック</text>
+	</string>
+
+	<string id="agr_stalker_help_name">
+		<text>レッド</text>
+	</string>
+
+	<string id="agr_stalker_perch_name">
+		<text>パーチ</text>
+	</string>
+
+	<string id="agr_anomaly_stalker_1_name">
+		<text>ヴィチャ・ナックルズ</text>
+	</string>
+
+	<string id="agr_anomaly_stalker_2_name">
+		<text>リョーハ・トゥイッグ</text>
+	</string>
+
+	<string id="agr_scientist_assistant_name">
+		<text>カラヴァエフ</text>
+	</string>
+
+	<string id="val_scientist_smart_soldier_1_name">
+		<text>コード</text>
+	</string>
+
+	<string id="val_scientist_smart_soldier_2_name">
+		<text>ロングボート</text>
+	</string>
+
+	<string id="agr_drunk_medic_name">
+		<text>アレクサンドル・キレーエフ</text>
+	</string>
+
+	<string id="esc_task_mercs_merc_leader_name">
+		<text>ターマイト</text>
+	</string>
+
+	<string id="nsp_suicide_stalker_name">
+		<text>カイト</text>
+	</string>
+
+	<string id="nsp_village_leader_name">
+		<text>ユスタス</text>
+	</string>
+
+	<string id="nsp_village_barmen_name">
+		<text>ヴォフカ・ビーン</text>
+	</string>
+
+	<string id="nsp_village_stalker_car_name">
+		<text>パンクラト</text>
+	</string>
+
+	<string id="nsp_masters_stalker_car_helper_name">
+		<text>フィンチ</text>
+	</string>
+
+	<string id="nsp_village_bar_stalker_1_name">
+		<text>フェドト</text>
+	</string>
+
+	<string id="nsp_village_bar_stalker_2_name">
+		<text>オレグ・マシニスト</text>
+	</string>
+
+	<string id="nsp_village_bar_stalker_3_name">
+		<text>ヴァーニャ・ファッツォ</text>
+	</string>
+
+	<string id="nsp_village_bar_stalker_4_name">
+		<text>マックス・リーサル</text>
+	</string>
+
+	<string id="nsp_village_bar_stalker_5_name">
+		<text>ヴィチャ・ボトル</text>
+	</string>
+
+	<string id="nsp_village_stalker_bridge_name">
+		<text>カランビット</text>
+	</string>
+
+	<string id="nsp_village_camp_stalker_1_name">
+		<text>ステツ</text>
+	</string>
+
+	<string id="nsp_village_camp_stalker_2_name">
+		<text>ペトロ・レガーヴィ</text>
+	</string>
+
+	<string id="nsp_village_camp_stalker_3_name">
+		<text>ジムカ・コジナク</text>
+	</string>
+
+	<string id="nsp_village_camp_stalker_4_name">
+		<text>リョーシャ・ラコフカ</text>
+	</string>
+
+	<string id="nsp_village_stalker_patrol_1_name">
+		<text>プロフィティア</text>
+	</string>
+
+	<string id="nsp_village_stalker_patrol_2_name">
+		<text>スチョーパ・グリッチ</text>
+	</string>
+
+	<string id="nsp_village_stalker_patrol_3_name">
+		<text>セリョーガ・アイアンスミス</text>
+	</string>
+
+	<string id="nsp_village_stalker_suicide_informator_name">
+		<text>ザルムト</text>
+	</string>
+
+	<string id="nsp_masters_unknown_name">
+		<text>見知らぬ男</text>
+	</string>
+
+	<string id="nsp_masters_wanderer_name">
+		<text>ナズグル</text>
+	</string>
+
+	<string id="nsp_hunters_hunter_king_name">
+		<text>クニャージ</text>
+	</string>
+
+	<string id="nsp_hunters_hunter_pot_name">
+		<text>ジャグ</text>
+	</string>
+
+	<string id="nsp_hunters_hunter_boss_name">
+		<text>ザハル</text>
+	</string>
+
+	<string id="nsp_hunters_hunter_wounded_name">
+		<text>マザイ</text>
+	</string>
+
+	<string id="nsp_hunters_hunter_corp_name">
+		<text>グリーク</text>
+	</string>
+	
+	<string id="nsp_hunters_hunter_opex_name">
+		<text>ナット</text>
+	</string>
+	
+	<string id="nsp_hunters_hunter_chupa_name">
+		<text>チュパ</text>
+	</string>
+	
+	<string id="nsp_hunters_hunter_slim_name">
+		<text>スリム</text>
+	</string>
+
+	<string id="esc_forestry_stalker_1_name">
+		<text>ヴィタリ・ドーク</text>
+	</string>
+
+	<string id="esc_forestry_stalker_2_name">
+		<text>ポタプ・プリャドコ</text>
+	</string>
+
+	<string id="esc_forestry_stalker_3_name">
+		<text>オレシ・シェフツォフ</text>
+	</string>
+
+	<string id="bar_staff_barman_name">
+		<text>バーキープ</text>
+	</string>
+
+	<string id="bar_stalkers_arena_manager_name">
+		<text>アーニー</text>
+	</string>
+
+	<string id="agr_scientists_base_stalker_trader_name">
+		<text>スラッシュ</text>
+	</string>
+
+	<string id="agr_scientists_base_stalker_technic_name">
+		<text>アイダル</text>
+	</string>
+
+	<string id="esc_stalker_most_exo_1_name">
+		<text>グレイブディガー</text>
+	</string>
+
+	<string id="esc_stalker_most_exo_2_name">
+		<text>ゲリラ</text>
+	</string>
+
+	<string id="agr_mid_final_scene_scientist_1_name">
+		<text>ヴァヴェンコフ助手</text>
+	</string>
+
+	<string id="agr_mid_final_scene_scientist_2_name">
+		<text>ラコフ助手</text>
+	</string>
+
+	<string id="agr_soldier_sky_name">
+		<text>スカイ</text>
+	</string>
+
+	<string id="agr_soldier_koval_name">
+		<text>コヴァリ</text>
+	</string>
+
+	<string id="agr_soldier_xottab_name">
+		<text>ホッターブ</text>
+	</string>
+
+	<string id="agr_soldier_vuslich_name">
+		<text>ヴスリチ</text>
+	</string>
+
+	<string id="agr_scientists_base_colonel_name">
+		<text>クリンスキフ大佐</text>
+	</string>
+
+	<string id="agr_scientists_base_scientist_substantial_name">
+		<text>ヴォルコフ教授</text>
+	</string>
+
+	<string id="nsp_musician_stalker_name">
+		<text>ユレツ・プレイヤー</text>
+	</string>
+
+	<string id="yan_bunker_task_scientist_boss_name">
+		<text>サハロフ教授</text>
+	</string>
+
+	<string id="yan_bunker_task_scientist_name">
+		<text>クルグロフ教授</text>
+	</string>
+
+	<string id="yan_bunker_task_soldier_name">
+		<text>ストルチャリン中尉</text>
+	</string>
+
+	<string id="yan_stalker_aver_name">
+		<text>アヴェリャノフ</text>
+	</string>
+
+	<string id="yan_collect_info_angar_scientist_corp_name">
+		<text>シュミヒン P. A.</text>
+	</string>
+
+	<string id="yan_collect_info_angar_stalker_corp_name">
+		<text>マックス・ローグ</text>
+	</string>
+
+	<string id="yan_collect_info_solo_zombie_name">
+		<text>ゴンチャロフ A. Yu.</text>
+	</string>
+
+	<string id="yan_collect_info_lab_zombie_scientist_name">
+		<text>シシン教授</text>
+	</string>
+
+	<string id="yan_labx16_fly_stalker_corp_name">
+		<text>ロムカ・ユーリン</text>
+	</string>
+
+	<string id="yan_labx16_oldster_name">
+		<text>ヴァシーリー・イヴァノヴィチ</text>
+	</string>
+
+	<string id="yan_labx16_second_task_scientist_corp_1_name">
+		<text>ブロシキン S. V.</text>
+	</string>
+
+	<string id="yan_labx16_second_task_scientist_corp_2_name">
+		<text>プロホロフ V. M.</text>
+	</string>
+
+	<string id="yan_labx16_second_task_soldier_corp_name">
+		<text>オスタペンコ大尉</text>
+	</string>
+
+	<string id="yan_labx16_second_task_soldier_second_corp_name">
+		<text>コヴァレンコ軍曹</text>
+	</string>
+
+	<string id="yan_labx16_wounded_stalker_name">
+		<text>マトヴェイ</text>
+	</string>
+
+	<string id="yan_bunker_zombie_scientist_name">
+		<text>スィチャノフ教授</text>
+	</string>
+
+	<string id="bar_duty_base_technic_name">
+		<text>グロモフ</text>
+	</string>
+
+	<string id="bar_duty_base_main_post_soldier_boss_name">
+		<text>プリチコ軍曹</text>
+	</string>
+
+	<string id="bar_stalker_asshole_name">
+		<text>プリティボーイ</text>
+	</string>
+
+	<string id="bar_robbery_bandit_1_name">
+		<text>スラヴァ・スモークド</text>
+	</string>
+
+	<string id="bar_robbery_bandit_2_name">
+		<text>ヴィチャ・グリーンバック</text>
+	</string>
+
+	<string id="bar_duty_base_help_soldier_boss_name">
+		<text>レフチャク大尉</text>
+	</string>
+
+	<string id="bar_duty_base_help_soldier_1_name">
+		<text>リュベズノフ軍曹</text>
+	</string>
+
+	<string id="bar_duty_base_help_soldier_2_name">
+		<text>ロセフ軍曹</text>
+	</string>
+
+	<string id="bar_duty_base_help_soldier_3_name">
+		<text>ソブコ軍曹</text>
+	</string>
+
+	<string id="agr_scientists_base_washboard_soldier_name">
+		<text>レブレンコ大尉</text>
+	</string>
+
+	<string id="agr_scientists_base_soldier_barracks_1_name">
+		<text>クリュクヴィン軍曹</text>
+	</string>
+
+	<string id="val_stalker_prisoner_name">
+		<text>ミュート</text>
+	</string>
+
+	<string id="agr_tonnel_soldier_boss_name">
+		<text>クリドフ</text>
+	</string>
+
+	<string id="agr_tonnel_soldier_1_name">
+		<text>プレシチューク二等兵</text>
+	</string>
+
+	<string id="agr_tonnel_soldier_2_name">
+		<text>ヴラソフ二等兵</text>
+	</string>
+
+	<string id="agr_tonnel_scientist_1_name">
+		<text>カルポフ教授</text>
+	</string>
+
+	<string id="agr_tonnel_scientist_2_name">
+		<text>パヴレンコ助手</text>
+	</string>
+
+	<string id="agr_scientists_base_pilot_leader_name">
+		<text>ソコロフ</text>
+	</string>
+
+	<string id="agr_scientists_base_pilot_soldier_1_name">
+		<text>ヴァシレンコ軍曹</text>
+	</string>
+
+	<string id="agr_scientists_base_pilot_soldier_2_name">
+		<text>グニデンコ軍曹</text>
+	</string>
+
+	<string id="esc_second_scientist_1_name">
+		<text>ポリカルポフ助手</text>
+	</string>
+
+	<string id="esc_second_scientist_2_name">
+		<text>パヴロフ助手</text>
+	</string>
+
+	<string id="esc_army_base_soldier_leader_name">
+		<text>シュミルキン大尉</text>
+	</string>
+
+	<string id="esc_army_base_stalker_prisoner_name">
+		<text>グルーマー</text>
+	</string>
+
+	<string id="esc_army_base_stalker_prisoner_leader_name">
+		<text>シマー</text>
+	</string>
+
+	<string id="bar_green_stalker_leader_name">
+		<text>ホーク</text>
+	</string>
+
+	<string id="bar_green_stalker_1_name">
+		<text>ラスピー</text>
+	</string>
+
+	<string id="bar_green_stalker_2_name">
+		<text>サワー</text>
+	</string>
+
+	<string id="bar_green_stalker_corp_name">
+		<text>リネン</text>
+	</string>
+
+	<string id="bar_duty_base_prison_boss_name">
+		<text>チェルノフ</text>
+	</string>
+
+	<string id="bar_stalkers_stalker_prisoner_1_name">
+		<text>セーニャ・スカー</text>
+	</string>
+
+	<string id="bar_stalkers_stalker_prisoner_2_name">
+		<text>アントン・イヤーズ</text>
+	</string>
+
+	<string id="bar_stalkers_stalker_prisoner_3_name">
+		<text>グリーシャ・スチュワード</text>
+	</string>
+
+	<string id="bar_duty_base_prison_task_patrol_soldier_name">
+		<text>コルニエンコ軍曹</text>
+	</string>
+
+	<string id="bar_prison_task_drunk_stalker_name">
+		<text>オドリン</text>
+	</string>
+
+	<string id="mil_trader_name">
+		<text>バイソン</text>
+	</string>
+
+	<string id="mil_corp_stalkers_stalker_leader_name">
+		<text>コード</text>
+	</string>
+
+	<string id="mil_corp_stalkers_stalker_1_name">
+		<text>ヴィチカ・マイザー</text>
+	</string>
+
+	<string id="mil_corp_stalkers_stalker_2_name">
+		<text>アントン・ドリル</text>
+	</string>
+
+	<string id="mil_corp_stalkers_stalker_3_name">
+		<text>セラフィム</text>
+	</string>
+
+	<string id="mil_corp_stalkers_stalker_4_name">
+		<text>ヴィチャ・シュリュース</text>
+	</string>
+
+	<string id="mil_stalker_technic_name">
+		<text>マーモット</text>
+	</string>
+
+	<string id="mlab_start_scientist_name">
+		<text>カリンスキー</text>
+	</string>
+	
+	<string id="mlab_scientist_zombie_scene_1_name">
+		<text>キリューシク</text>
+	</string>
+	
+	<string id="mlab_scientist_zombie_scene_2_name">
+		<text>ホルスチニン</text>
+	</string>
+
+	<string id="mlab_scientist_laborant_name">
+		<text>ラガシキン</text>
+	</string>
+
+	<string id="mlab_zombie_scene_name">
+		<text>被験者</text>
+	</string>
+
+	<string id="esc_maddyson_corp_name">
+		<text>イリューカ・マディソン</text>
+	</string>
+	
+	<string id="esc_stalker_anomaly_village_leader_name">
+		<text>アンドリューハ・レッド</text>
+	</string>
+
+	<string id="nsp_freedom_leader_name">
+		<text>クラブ</text>
+	</string>
+
+	<string id="nsp_freedom_1_name">
+		<text>スワン</text>
+	</string>
+
+	<string id="nsp_freedom_2_name">
+		<text>パイク</text>
+	</string>
+
+	<string id="val_composer_task_stalkers_stalker_leader_name">
+		<text>ヴィジア</text>
+	</string>
+
+	<string id="val_composer_task_stalkers_stalker_1_name">
+		<text>リョーシュカ・ストラティラト</text>
+	</string>
+
+	<string id="val_composer_task_stalkers_stalker_2_name">
+		<text>イリューハ・スヌーカー</text>
+	</string>
+
+	<string id="val_composer_task_stalkers_stalker_3_name">
+		<text>ヴァレルカ・パラル</text>
+	</string>
+
+	<string id="val_composer_task_stalkers_stalker_follower_name">
+		<text>グリーニャ</text>
+	</string>
+
+	<string id="val_composer_task_bandit_savior_name">
+		<text>クラスター</text>
+	</string>
+
+	<string id="agr_composer_task_stalker_bird_name">
+		<text>バーディー</text>
+	</string>
+
+	<string id="agr_composer_task_scientist_boss_name">
+		<text>トゥロフ</text>
+	</string>
+
+	<string id="esc_composer_task_scientist_name">
+		<text>スムィシロフ</text>
+	</string>	
+
+	<string id="agr_composer_task_final_zombie_name">
+		<text>ドッゴ</text>
+	</string>
+
+	<string id="gar_stalker_nimble_name">
+		<text>ヴィチカ・ステパク</text>
+	</string>
+
+	<string id="yan_scientist_corp_name">
+		<text>セミョーノフ</text>
+	</string>
+
+	<string id="yan_ghost_corp_name">
+		<text>ゴースト</text>
+	</string>
+
+	<string id="val_stalker_technic_task_merc_name">
+		<text>ピューマ</text>
+	</string>
+
+	<string id="val_stalker_technic_friend_name">
+		<text>サーシカ・パラル</text>
+	</string>
+
+	<string id="val_bandits_base_technic_name">
+		<text>リンピッド</text>
+	</string>
+
+	<string id="esc_stalker_liar_name">
+		<text>ゴバー</text>
+	</string>
+
+	<string id="bar_stalker_fireball_name">
+		<text>ゲーナ・ホロウ</text>
+	</string>
+
+	<string id="bar_drunk_stalker_name">
+		<text>サーニャ・ボトルマン</text>
+	</string>
+
+	<string id="bar_drunk_stalker_friend_name">
+		<text>シックル</text>
+	</string>
+
+	<string id="bar_stalker_google_chrome_name">
+		<text>クローム</text>
+	</string>
+
+	<string id="bar_stalker_goose_name">
+		<text>グース</text>
+	</string>
+
+	<string id="bar_stalker_pribluda_name">
+		<text>ハンプティ</text>
+	</string>
+
+	<string id="bar_stalker_snake_name">
+		<text>コブラ</text>
+	</string>
+
+	<string id="bar_impudent_stalker_1_name">
+		<text>アントン・クロスボウ</text>
+	</string>
+
+	<string id="bar_impudent_stalker_2_name">
+		<text>スタス・コバルト</text>
+	</string>
+
+	<string id="bar_impudent_stalker_3_name">
+		<text>ヴォロージャ・スナウト</text>
+	</string>
+
+	<string id="bar_impudent_stalker_4_name">
+		<text>サーシカ・パピート</text>
+	</string>
+
+	<string id="gar_duty_swamp_soldier_leader_name">
+		<text>ヴォロジン中尉</text>
+	</string>
+
+	<string id="mil_freedom_barrier_leader_name">
+		<text>キャップ</text>
+	</string>
+
+	<string id="esc_army_base_vova_vist_name">
+		<text>ヴォーヴァ・ヴィスト</text>
+	</string>
+
+	<string id="kat_duty_squad_soldier_1_name">
+		<text>コスマチ大佐</text>
+	</string>
+
+	<string id="kat_duty_squad_soldier_2_name">
+		<text>ブンチュク中尉</text>
+	</string>
+
+	<string id="kat_duty_squad_soldier_3_name">
+		<text>ザハルチュク中尉</text>
+	</string>
+
+	<string id="kat_duty_squad_soldier_4_name">
+		<text>チェプルノイ少佐</text>
+	</string>
+
+	<string id="kat_duty_squad_soldier_leader_name">
+		<text>タチェンコ将軍</text>
+	</string>
+
+	<string id="unknown_name">
+		<text>不明</text>
+	</string>
+
+	<string id="bar_arena_final_boss_name">
+		<text>ドミトリー・マク</text>
+	</string>
+
+	<string id="st_bar_security_1_name">
+		<text>ジョーリク</text>
+	</string>
+
+	<string id="st_bar_security_2_name">
+		<text>プィジ</text>
+	</string>
+
+	<string id="st_bar_barmen_security">
+		<text>ガリク</text>
+	</string>
+
+	<string id="nsp_friends_samart_name">
+		<text>サマルト</text>
+	</string>
+	
+	<string id="nsp_friends_kostya_name">
+		<text>コンスト</text>
+	</string>
+	
+	<string id="nsp_friends_danya_name">
+		<text>ドロシュ</text>
+	</string>
+	
+	<string id="nsp_friends_emil_name">
+		<text>エミク</text>
+	</string>
+	
+	<string id="nsp_friends_denya_name">
+		<text>チロル</text>
+	</string>
+
+	<string id="bar_first_cyden_damba_name">
+		<text>ツィデン＝ダンバ・シレトロフ</text>
+	</string>
+	
+	<string id="bar_first_scientist_name">
+		<text>セルゲーエフ助手</text>
+	</string>
+
+	<string id="st_bar_soc_team_vorobey_name">
+		<text>スパロウ</text>
+	</string>
+
+	<string id="st_bar_soc_team_oleg_name">
+		<text>オレグ「フィーンド」グサロフ</text>
+	</string>
+
+	<string id="st_bar_soc_team_brom_name">
+		<text>ブロム</text>
+	</string>
+
+	<string id="st_bar_soc_team_krot_name">
+		<text>モール</text>
+	</string>
+
+	<string id="st_mil_wolf_corp_name">
+		<text>ウルフ</text>
+	</string>
+
+	<string id="st_val_stalker_base_stalker_1_name">
+		<text>ヴラド・ロード</text>
+	</string>
+
+	<string id="st_val_stalker_base_stalker_2_name">
+		<text>リョーニカ・チクメンタオ</text>
+	</string>
+
+	<string id="st_val_stalker_base_stalker_3_name">
+		<text>ヴォロージャ・ジャイアント</text>
+	</string>
+
+	<string id="st_val_stalker_base_stalker_4_name">
+		<text>サーニャ・モデレーター</text>
+	</string>
+
+	<string id="st_val_stalker_base_stalker_5_name">
+		<text>アルチョム・ヒーラー</text>
+	</string>
+
+	<string id="st_val_stalker_base_stalker_6_name">
+		<text>ユルカ・ライター</text>
+	</string>
+
+	<string id="st_val_stalker_base_stalker_7_name">
+		<text>ロジカ・ゼルノフ</text>
+	</string>
+
+	<string id="st_esc_proso_name">
+		<text>リョーシカ・ウルフ</text>
+	</string>
+
+</string_table>

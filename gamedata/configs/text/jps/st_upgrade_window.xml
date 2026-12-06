@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+    <string id="ui_upgrade_window_modification_installed">
+        <text>改造済み</text>
+    </string>
+
+    <string id="ui_upgrade_window_modification_unavailable">
+        <text>改造不可</text>
+    </string>
+
+    <string id="ui_upgrade_window_modification_unavailable_for_technic">
+        <text>この技術者では対応不可</text>
+    </string>
+
+    <string id="ui_upgrade_window_modification_unavailable_need_previous_module">
+        <text>前段の改造が必要</text>
+    </string>
+
+    <string id="ui_upgrade_window_repair">
+        <text>修理</text>
+    </string>
+
+</string_table>

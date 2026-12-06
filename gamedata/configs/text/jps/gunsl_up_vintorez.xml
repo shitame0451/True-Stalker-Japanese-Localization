@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_vintorez_up_rail1_name">
+		<text>ウィーバーマウント・タイプ1</text>
+	</string>
+	<string id="gunsl_vintorez_up_rail1_descr">
+		<text>タクティカルライトとレーザー照準器を取り付けられる。形状の都合で、スコープなどの照準器やタクティカルグリップは装着できない。</text>
+	</string>
+	<string id="gunsl_vintorez_up_laser_name">
+		<text>レーザー照準器</text>
+	</string>
+	<string id="gunsl_vintorez_up_laser_descr">
+		<text>狙った着弾点を光で示すため、素早く照準を合わせやすい。相手をひるませる効果もある。タクティカルライトと併用できる。</text>
+	</string>
+	<string id="gunsl_vintorez_up_torch_name">
+		<text>タクティカルライト</text>
+	</string>
+	<string id="gunsl_vintorez_up_torch_descr">
+		<text>遠くまで集中的に照らせるライト。夜間の探索や照明のない場所の捜索に欠かせない。レーザー照準器と併用できる。</text>
+	</string>
+	<string id="gunsl_vintorez_up_rail2_name">
+		<text>ウィーバーマウント・タイプ2</text>
+	</string>
+	<string id="gunsl_vintorez_up_rail2_descr">
+		<text>タクティカルグリップや各種照準器を装着できる。レーザー照準器とタクティカルライトは取り付けられない。</text>
+	</string>
+	<string id="gunsl_vintorez_up_handle_name">
+		<text>タクティカルグリップ</text>
+	</string>
+	<string id="gunsl_vintorez_up_handle_descr">
+		<text>銃身下にグリップを追加し、取り回しと反動の制御を改善する。</text>
+	</string>
+	<string id="gunsl_vintorez_up_mag20_name">
+		<text>マガジンの交換</text>
+	</string>
+	<string id="gunsl_vintorez_up_mag20_descr">
+		<text>装弾数20発の大容量マガジンにより、戦闘中の再装填の回数を大幅に減らし、敵に命中させる機会を増やす。</text>
+	</string>
+	<string id="gunsl_vintorez_up_lightdetails_name">
+		<text>軽量部品</text>
+	</string>
+	<string id="gunsl_vintorez_up_lightdetails_descr">
+		<text>部品をより軽量なものに交換し、銃の重量を減らす。</text>
+	</string>
+	<string id="gunsl_vintorez_up_usm_accuracy_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_vintorez_up_usm_accuracy_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_vintorez_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_vintorez_up_usm_rpm_descr">
+		<text>撃発機構の一部を交換して連射速度を高めるが、耐摩耗性はわずかに低下する。</text>
+	</string>
+	<string id="gunsl_vintorez_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_vintorez_up_barrel_accuracy_descr">
+		<text>弾のばらつきを抑え、集弾性と命中精度を高める。</text>
+	</string>
+	<string id="gunsl_vintorez_up_recoil_name">
+		<text>ストックパッド</text>
+	</string>
+	<string id="gunsl_vintorez_up_recoil_descr">
+		<text>射手が感じる発射時の反動を和らげる。</text>
+	</string>
+	<string id="gunsl_vintorez_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_vintorez_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所での照準を速め、射撃しやすくする。</text>
+	</string>
+	<string id="gunsl_vintorez_up_barrel_name">
+		<text>ライフリングの再加工</text>
+	</string>
+	<string id="gunsl_vintorez_up_barrel_descr">
+		<text>銃腔のライフリングピッチを変え、弾の初速を上げて着弾のばらつきを抑える。</text>
+	</string>
+</string_table>

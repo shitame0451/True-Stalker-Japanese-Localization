@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="mlab_start_scientist_first_dialog_0">
+		<text>教授、終わりました！アーティファクトが安定しました。もう輸送できます！</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_1">
+		<text>よくやった！</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_2">
+		<text>私たちは最後の仕上げをしただけです。肝心の作業は、変異合成をしたストーカーが全部やってくれました！</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_3">
+		<text>ああ、今後も力を貸してくれるといいね！ここの機材は最新式で申し分ないが、自然環境でしかできない変異合成もあるから。</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_4">
+		<text>そのことでお話が。あのストーカーが死んだという噂を聞きました。</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_5">
+		<text>死んだ？どこでそんな話を聞いた？</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_6">
+		<text>職員の一人が、本人から聞いたそうです…その、ターマイトから。どういうわけか、今も名前を口にするだけで怖くて。自分が殺したと、警備の部下たちに得意げに話していたそうです。</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_7">
+		<text>ばかげている。何のためにそんなことを？</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_8">
+		<text>分かりません。ただ、いざという時は私から聞いたことは内密に。お願いします、教授。これから先、職員に何かあっては困りますから。</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_9">
+		<text>私が話をつけよう。アーティファクトの輸送の準備ができたなら、依頼主に送ってくれ。</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_10">
+		<text>分かりました、教授。では試験でお会いしましょう！</text>
+	</string>
+	<string id="mlab_start_scientist_first_dialog_11">
+		<text>では後ほど。</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_0">
+		<text>教授！聖下が直々のお出ましとは、一体何の用だ？</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_1">
+		<text>あれは本当か？私の変異合成を手伝ってくれたストーカーのことだ。</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_2">
+		<text>何のことだ？</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_3">
+		<text>殺されたと聞いた。殺したのは、君たちだと！</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_4">
+		<text>自業自得だよ。奴は仕事を終えて、あとはアーティファクトをこちらに渡すだけだった。なのに追いかける羽目になってな。俺は走るのが大嫌いなんだ！やるしかなかったんだよ。さもなければ教授、今頃あんたはおそらく鉄格子の向こうだったぞ！</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_5">
+		<text>信頼できる男だった。今後の研究でも力を貸してくれたはずだ！施設の外に協力者が何人いると思っている？貴重な人材をそう簡単に切り捨てられるほど、たくさんはいないんだ！</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_6">
+		<text>奴は愚か者だったからな！俺がここに配属されたのは、ああいう人間からお前たちの仕事を守るためだ。俺たちの仕事を邪魔する人間からな。ああ、俺が殺したとも！少しでも脅威になる奴には、誰だろうと同じことをする。先生、あんた自身の安全のためでもあるんだぞ。</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_7">
+		<text>…</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_8">
+		<text>おいおい、そんな目で見るなよ！俺を人殺しの悪党だと思うな。お前たちが上から任された目標に邪魔されず取り組めるよう、俺はここにいるんだ。ある日、自動小銃を持った連中が乗り込んできて、遠くの刑務所に何年もぶち込まれるようなことがないようにな。お前たちが無事なのは、俺がきちんと仕事をこなしている証拠だ！</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_9">
+		<text>今後はせめて私に相談してくれ！</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_10">
+		<text>もちろんだとも、アインシュタイン先生！</text>
+	</string>
+	<string id="mlab_merc_leader_scientist_boss_dialog_11">
+		<text>結構！</text>
+	</string>
+	<string id="mlab_start_scientist_after_zombie_scene_dialog_0">
+		<text>いかがでしたか、教授？</text>
+	</string>
+	<string id="mlab_start_scientist_after_zombie_scene_dialog_1">
+		<text>気を落とさないでくれ。今日は最初の一歩を踏み出しただけだ。明日には調整に入れるよう、できるだけ早くデータを処理してくれ。</text>
+	</string>
+	<string id="mlab_start_scientist_after_zombie_scene_dialog_2">
+		<text>分かりました！本当に実現できると思いますか？教授のお話は聞きましたが、どれも空想みたいで。</text>
+	</string>
+	<string id="mlab_start_scientist_after_zombie_scene_dialog_3">
+		<text>ここでは何もかもが空想みたいなものだ！どう思うかは分からないが、私がここに来たのはまさにそのためだ。私たちをここに連れてきた人たちは、空想を信じている。私たちを信じているんだ。なら、私たちにできることに限界はない。もう少し時間があればいい。</text>
+	</string>
+	<string id="mlab_start_scientist_after_zombie_scene_dialog_4">
+		<text>そうかもしれませんね。それでは作業に取りかかります。</text>
+	</string>
+	<string id="mlab_start_scientist_after_zombie_scene_dialog_5">
+		<text>よろしく。何か分かったら、その都度知らせてくれ！</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_0">
+		<text>荷物をまとめろ。ここを引き払うぞ。</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_1">
+		<text>何だって？どういうことだ！？</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_2">
+		<text>言った通りだ！研究データを全部持って、テレポーターのある部屋へ行け。お客が来るまで二時間ほど。あんたの元上司のクズどもにここが知れるまで、あと二日ほどだ。</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_3">
+		<text>どうしてそんなことに？居場所を突き止められたのか？</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_4">
+		<text>ああ。だが、連中がここへ来る頃には、こっちはもう別の場所に移っている。心配するな、きっと気に入るさ。</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_5">
+		<text>この機材はどうする？全部運ぶことなんてできないぞ！</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_6">
+		<text>問題ない。新しい機材が用意される。</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_7">
+		<text>この先も、研究所を転々として逃げ続けるのか？ \nほかに手はないのか？</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_8">
+		<text>教授の捜索を指揮しているジュラヴリョフは、最後までやり抜く気だ。奴のボーイスカウト部隊では、もう何人かがその代償を払った。奴にもきっちりツケを払ってもらうさ。</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_9">
+		<text>ジュラヴリョフ、ジュラヴリョフ…ああ、あの男か！話をさせてくれないか？上層部とは折り合いが悪かった男だ。私たちの邪魔はしないかもしれない。うまく話を持っていけるよう、言葉を選んでみる。</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_10">
+		<text>好きにしろ、教授。奴はじきにここへ来る。腹を割って話し合うといい。ただし、あの馬鹿が俺たちに逆らったら…俺を止めようなどと思うな。</text>
+	</string>
+	<string id="mlab_mid_final_merc_leader_dialog_11">
+		<text>止めない…分かっている。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_0">
+		<text>こんにちは！</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_1">
+		<text>ドゥビニン教授？ここで何をしている？</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_2">
+		<text>研究だ。私たちの仕事の邪魔はしないでほしい。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_3">
+		<text>契約を破って研究施設を出たうえに、今は人の命を何とも思わない連中の下で働いている。俺に見過ごせと言うのか？一緒に来てもらう、教授。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_4">
+		<text>誰を悪人と呼ぶか、変わった基準を持っているな、ジュラヴリョフ！君が見たのは、おそらく氷山の一角だ。正直、私もその一面は気に入らない。もう会っただろうが、ターマイトはひどい男だ！彼を見て、私たちまで悪く思ったのかもしれないな。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_5">
+		<text>なら、あんたたちは何者なんだ？</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_6">
+		<text>ゾーンが人類に与えてくれた可能性を、きちんと生かせる者だ。私は研究者としての五年をあの施設に捧げたが、上層部は自分たちの都合しか考えない。世界を驚かせるような発見につながる研究には、関心を示さないか、予算をつけない。そのくせ軍事開発は真っ先に進める！そんなものに関わりたくはない。アグロプロムの研究所では足踏みばかりだ！ゾーンでの研究が医療に応用され、普通に暮らす人々の役に立つまで、何十年もかかるだろう。だから、自分の研究をもっと生かせる場所へ来たんだ。軍事開発の道具で終わらず、人の役に立てる場所へ。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_7">
+		<text>それで、あの連中を信じているのか？世界中の人を助けたがってる善人だと？</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_8">
+		<text>誰もかれも助けられるわけではない。だが、代金を払う気のある人には力になれる。この研究所で合成したアーティファクトで、何百人もの人が回復した。その力で、天然資源を使い潰さずに動いている工場もいくつかある。ゾーンが生んだ奇跡を境界の内側で朽ちさせず、人々の手に届けているんだ。ああ、売って金を得ているさ！その金が次の研究に回るんだ！</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_9">
+		<text>俺が知る限り、アーティファクトはゾーンの外に持ち出すとじきに力を失う。持っている人間は放射線を浴びる。教授たちはその害を世界中に広めてるんだ！これ以上、何を話し合うっていうんだ！？</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_10">
+		<text>ジュラヴリョフ、私が金のために悪事に手を染める人間だと思わないでくれ。もう一度言う。私を敵だと思うのも、私やここの科学者全員を人類の敵だと思うのも、誤解だ。私たちはアーティファクトの性質を組み合わせて安定させている。受け取った人たちは満足しているよ。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_11">
+		<text>それでも研究を続ける気か？いつまでも隠れてはいられないぞ。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_12">
+		<text>永遠にとはいかない。それでも、続けられる限り研究を続けるつもりだ。そのために今、ターマイトの代わりに私が来たんだ。ジュラヴリョフ、君はつく側を間違えている。無茶な話に聞こえるのは分かっているが、考えてみてくれ。君たちが私たちを追い始めるまでは、誰も傷ついていなかった。今引き返して、公式の報告書に私が死んだと書けば、今後も誰も傷つかずに済む。研究を続けさせてくれれば、じきに正しい判断だったと自分で分かるはずだ。私たちはこの研究所で、短い間に多くを成し遂げた。時間と機会さえあれば、もっと先へ進める。政府の研究機関では、これだけの成果は望めない！君自身もよく分かっているだろう？君は何か月も、君や私が才能を持つ分野とは別の仕事に費やしていた。あの上層部は泥沼にはまっている。話がどう転んでも、あそこを去ったことに悔いはない。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_13_1">
+		<text>行ってくれ、教授。ただ、また誰かに知られたら、その時はもう力になれない。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_first_dialog_13_2">
+		<text>ドゥビニン教授、尊敬はしている。だが、新しい仲間も含め、法の裁きは受けてもらう。話は全部、本当かもしれない。それでも、目的を果たすために選んだやり方は間違っている。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_second_dialog_0">
+		<text>何て無駄なことを…結局、何も分かっていなかったんだな！</text>
+	</string>
+	<string id="mlab_scientist_boss_final_second_dialog_1">
+		<text>また会ったな、教授。ターマイトはどこへ行った？</text>
+	</string>
+	<string id="mlab_scientist_boss_final_second_dialog_2">
+		<text>彼は携帯型テレポーターを持っていた。あれと同じ物はほかにない。今どこにいるか、見当もつかないな。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_second_dialog_3">
+		<text>こんなことになって残念だ。人を助けたという話が全部本当なら、なおさらだ。だが、教授を逃がすわけにはいかなかった。教授の処遇を決めるのは、俺の役目じゃない。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_second_dialog_4">
+		<text>私なら自分の行く末を決められる。すまないが、君は私から夢を奪ったんだ。</text>
+	</string>
+	<string id="mlab_scientist_boss_final_second_dialog_5">
+		<text>待ってくれ！</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_0">
+		<text>殺さないでくれ！頼む、殺さないでくれ！</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_1">
+		<text>落ち着け。そのために来たんじゃない。なぜほかの連中と一緒に逃げなかった？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_2">
+		<text>嫌だ！もうあんな連中とは一緒にいたくない！刑務所にも入りたくないんだ！</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_3">
+		<text>奴らはどこだ？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_4">
+		<text>容器が並んでいる部屋だ！テレポートの準備をしている！もういつ始まってもおかしくない！</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_5">
+		<text>テレポート？どういうことだ？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_6">
+		<text>分からない。この研究所で開発したものの一つだ。</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_7">
+		<text>どこへテレポートするんだ？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_8">
+		<text>知らない。私たちには何も教えてくれなかったんだ。</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_9">
+		<text>こうしよう。手を貸してくれれば、無事にここから出られるようにする。どうだ？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_10">
+		<text>そのあとは？逃がしてくれるのか？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_11">
+		<text>ああ。もともと、お前を追って来たわけじゃない。</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_12">
+		<text>分かった。何をすればいい？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_13">
+		<text>ドゥビニン教授とターマイトを逃がすわけにはいかない。どうすれば止められる？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_14">
+		<text>テレポーターは電気で動く。電源を落とせば使えなくなる。</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_15">
+		<text>よし。どこで電源を落とせるか案内してくれないか？</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_16">
+		<text>ああ、案内する。</text>
+	</string>
+	<string id="mlab_scientist_laborant_start_dialog_17">
+		<text>じゃあ行こう。</text>
+	</string>
+	<string id="mlab_scientist_laborant_second_dialog_0">
+		<text>壁に遮断器がある。あとは分かるだろう。</text>
+	</string>
+	<string id="mlab_scientist_laborant_second_dialog_1">
+		<text>よし、そこにいろ。顔を出すな。</text>
+	</string>
+	<string id="mlab_scientist_laborant_final_dialog_0">
+		<text>もういいのか？こっちは約束を果たしたよな？</text>
+	</string>
+	<string id="mlab_scientist_laborant_final_dialog_1">
+		<text>ああ、ここで待ってろ。迎えに来る。</text>
+	</string>
+</string_table>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_subtitles_bandit">
+		<text>バンディット</text>
+	</string>
+	<string id="st_subtitles_soldier">
+		<text>兵士</text>
+	</string>
+	<string id="st_subtitles_merc">
+		<text>傭兵</text>
+	</string>
+	<string id="st_subtitles_scientist">
+		<text>科学者</text>
+	</string>
+	<string id="st_subtitles_stalker">
+		<text>ストーカー</text>
+	</string>
+	<string id="st_subtitles_digger">
+		<text>ディガー</text>
+	</string>
+</string_table>

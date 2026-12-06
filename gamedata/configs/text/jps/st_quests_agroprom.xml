@@ -1,0 +1,330 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="agroprom_docs">
+		<text>鍵のかかったケース</text>
+	</string>
+	<string id="agr_diggers_reach_base_name">
+		<text>ディガーの拠点へ向かう</text>
+	</string>
+	<string id="agr_diggers_reach_base_text">
+		<text>ディガーの金庫の暗証番号を手に入れた。あとはアグロプロムにある連中の拠点に忍び込むだけだ。見つからずにやろう。</text>
+	</string>
+	<string id="agr_diggers_speak_leader_name">
+		<text>ディガーのリーダーと話す</text>
+	</string>
+	<string id="agr_diggers_speak_leader_text">
+		<text>何かもっともらしいことを言って、連中に敵意はないと思わせよう。あとはその場で考えるしかない。</text>
+	</string>
+	<string id="agr_diggers_speak_leave_base_name">
+		<text>部屋を出る</text>
+	</string>
+	<string id="agr_diggers_speak_leave_base_text">
+		<text>あの変わり者を何とか納得させたみたいだ。あとはどうなるか待とう。</text>
+	</string>
+	<string id="agr_diggers_go_open_safe_name">
+		<text>金庫を開ける</text>
+	</string>
+	<string id="agr_diggers_go_open_safe_text">
+		<text>金庫を開けて書類を取ったら、さっさとずらかろう。</text>
+	</string>
+	<string id="agr_diggers_not_full_take_case_name">
+		<text>金庫から書類を持ち出す</text>
+	</string>
+	<string id="agr_diggers_not_full_take_case_text">
+		<text>金庫が開いた。さあ、ブツをいただこう。</text>
+	</string>
+	<string id="diggers_take_weapons">
+		<text>銃</text>
+	</string>
+	<string id="agr_diggers_weapons_take_start_name">
+		<text>武器を取り戻す</text>
+	</string>
+	<string id="agr_diggers_weapons_take_start_text">
+		<text>ディガーの拠点に入る時、預けさせられた武器を取り戻そう。</text>
+	</string>
+	<string id="agr_diggers_speak_patron_name">
+		<text>シューターに報告する</text>
+	</string>
+	<string id="agr_diggers_speak_patron_text">
+		<text>ケースは手に入った。依頼主に報告しよう。</text>
+	</string>
+	<string id="agr_diggers_speak_trader_name">
+		<text>手に入れたケースをクラッチに渡す</text>
+	</string>
+	<string id="agr_diggers_speak_trader_text">
+		<text>最後にケースをトレーダーに渡そう。これで俺を少しは信用してくれるといいな。</text>
+	</string>
+	<string id="agroprom_docs_new_attempt">
+		<text>ケースの争奪戦</text>
+	</string>
+	<string id="agr_diggers_go_attack_case_name">
+		<text>力ずくでケースを奪う</text>
+	</string>
+	<string id="agr_diggers_go_attack_case_text">
+		<text>穏便にはケースを取れなかった。こうなったら力ずくだ。あれを持ち帰らなきゃ、トレーダーに信用してもらえない。</text>
+	</string>
+	<string id="agroprom_docs_not_full">
+		<text>金庫の暗証番号</text>
+	</string>
+	<string id="agr_diggers_not_full_go_attack_leader_name">
+		<text>ディガーのリーダーを倒す</text>
+	</string>
+	<string id="agr_diggers_not_full_go_attack_leader_text">
+		<text>穏便にはいかなかった。押し通るしかないな。暗証番号はリーダーが持ってるはずだ。</text>
+	</string>
+	<string id="agr_stalker_help_sos_task">
+		<text>SOS信号</text>
+	</string>
+	<string id="agr_stalker_help_sos_task_start_name">
+		<text>ストーカーを助けに行く</text>
+	</string>
+	<string id="agr_stalker_help_sos_task_start_text">
+		<text>レッドというストーカーからSOSが入った。何かあったらしい。アグロプロム地下の入口に行ってみよう。</text>
+	</string>
+	<string id="agr_stalker_help_sos_task_under_start_name">
+		<text>レッドの仲間を救い出す</text>
+	</string>
+	<string id="agr_stalker_help_sos_task_under_start_text">
+		<text>レッドの仲間をアノマリーから救い出すのを手伝おう。どうなることやら…</text>
+	</string>
+	<string id="agr_stalker_help_sos_task_follow_name">
+		<text>レッドについていく</text>
+	</string>
+	<string id="agr_stalker_help_sos_task_follow_text">
+		<text>レッドについて、仲間が救助を待っている場所まで行こう。</text>
+	</string>
+	<string id="agr_stalker_help_sos_task_speak_final_name">
+		<text>レッドと話す</text>
+	</string>
+	<string id="agr_stalker_help_sos_task_speak_final_text">
+		<text>どうやら着いたようだ。だが、あるのは死体だけだ…</text>
+	</string>
+	<string id="agr_stalker_perch_task">
+		<text>危険な仕事</text>
+	</string>
+	<string id="agr_stalker_perch_task_start_name">
+		<text>バーでパーチと会う</text>
+	</string>
+	<string id="agr_stalker_perch_task_start_text">
+		<text>パーチというストーカーに、仲間に混じってバーテンダーの仕事をしないかと誘われた。払いはいいらしい。バーに行ったら顔を出そう。</text>
+	</string>
+	<string id="agr_soldier_post_task">
+		<text>腹を空かせた見張り</text>
+	</string>
+	<string id="agr_soldier_post_start_name">
+		<text>兵隊に渡す食料を手に入れる</text>
+	</string>
+	<string id="agr_soldier_post_start_text">
+		<text>科学者の拠点の兵隊に、食い物を持ってこないとドゥビニンを呼ばないと言われた。パンか缶詰か、何か食えるものを四つも持っていけば足りるだろう。</text>
+	</string>
+	<string id="agr_soldier_post_final_name">
+		<text>兵隊に食料を渡す</text>
+	</string>
+	<string id="agr_soldier_post_final_text">
+		<text>これであの兵隊が、ドゥビニンに会えるよう話をつけてくれるといいな。</text>
+	</string>
+	<string id="agr_drunk_medic_search">
+		<text>酔っ払いの医者</text>
+	</string>
+	<string id="agr_drunk_medic_search_start_name">
+		<text>アレクサンドルを捜す</text>
+	</string>
+	<string id="agr_drunk_medic_search_start_text">
+		<text>ストーカーの野営地にはどうしても医者が要る。元研究員に来てもらうのが一番手堅い。まず見つけて、酒瓶から引き離さないとな。</text>
+	</string>
+	<string id="agr_scientific_job">
+		<text>科学研究</text>
+	</string>
+	<string id="agr_scientific_job_start_speak_scientist_task_name">
+		<text>ドゥビニンと話す</text>
+	</string>
+	<string id="agr_scientific_job_start_speak_scientist_task_text">
+		<text>頭ががんがんするが、起きてドゥビニンに会いに行こう。ガムザトの記録のことで話があるらしい。</text>
+	</string>
+	<string id="agr_scientific_job_start_speak_assistant_name">
+		<text>ドゥビニンの助手と話す</text>
+	</string>
+	<string id="agr_scientific_job_start_speak_assistant_text">
+		<text>アーティファクトの変異合成の研究を手伝うことになった。通行証は出たし、払いもいい。そこまで骨が折れる仕事でもなさそうだし、何をするかも分かってる。ミュータントから逃げ回ったり、バンディットのケースを運んだりするよりは、アノマリーに潜る方がましだ。</text>
+	</string>
+	<string id="agr_scientific_job_start_go_name">
+		<text>アノマリーのある沼へ向かう</text>
+	</string>
+	<string id="agr_scientific_job_start_go_text">
+		<text>アノマリーのある沼で、選別合成でできたアーティファクトを回収する。カラヴァエフが手伝ってくれる。</text>
+	</string>
+	<string id="agr_scientific_job_kill_stalkers_name">
+		<text>ストーカーを倒す</text>
+	</string>
+	<string id="agr_scientific_job_kill_stalkers_text">
+		<text>アノマリーのそばで、変異合成に使うアーティファクトを狙う連中と出くわした。そう簡単には手を引かないらしい…</text>
+	</string>
+	<string id="agr_scientific_job_relax_speak_name">
+		<text>カラヴァエフと話す</text>
+	</string>
+	<string id="agr_scientific_job_relax_speak_text">
+		<text>カラヴァエフと、この先どうするか相談しよう。</text>
+	</string>
+	<string id="agr_scientific_job_relax_wait_assistant_name">
+		<text>カラヴァエフが経路を見つけるのを待つ</text>
+	</string>
+	<string id="agr_scientific_job_relax_wait_assistant_text">
+		<text>カラヴァエフがアーティファクトまでの安全な道を探す。うまくいくか見てみよう。</text>
+	</string>
+	<string id="agr_scientific_job_detector_broken_speak_name">
+		<text>カラヴァエフと話す</text>
+	</string>
+	<string id="agr_scientific_job_detector_broken_speak_text">
+		<text>どうやら、あの先生の目算が外れたらしい…</text>
+	</string>
+	<string id="agr_scientific_job_take_artefact_name">
+		<text>アーティファクトを手に入れる</text>
+	</string>
+	<string id="agr_scientific_job_take_artefact_text">
+		<text>機材なしで、昔ながらのやり方で行くしかない。安全な道を見つけて、アーティファクトを取ってこよう。</text>
+	</string>
+	<string id="agr_scientific_job_speak_final_assistant_name">
+		<text>カラヴァエフと話す</text>
+	</string>
+	<string id="agr_scientific_job_speak_final_assistant_text">
+		<text>アーティファクトは手に入った。これで研究施設に戻れる。</text>
+	</string>
+	<string id="agr_scientific_job_go_base_name">
+		<text>ドゥビニンのところへ戻る</text>
+	</string>
+	<string id="agr_scientific_job_go_base_text">
+		<text>研究施設に戻って、手に入れたアーティファクトについてドゥビニンと話そう。</text>
+	</string>
+	<string id="agr_scientific_job_second">
+		<text>新天地</text>
+	</string>
+	<string id="agr_scientific_job_second_start_name">
+		<text>ユロクにノヴォシェペリチへの道を聞く</text>
+	</string>
+	<string id="agr_scientific_job_second_start_text">
+		<text>まだ行ったことのない土地まで長旅だ。まずはコルドンを通って、昔なじみのところに寄ろう。ノヴォシェペリチへ一番安全に行ける道をユロクに聞かないと。</text>
+	</string>
+	<string id="agr_scientific_job_second_change_level_name">
+		<text>ノヴォシェペリチへ向かう</text>
+	</string>
+	<string id="agr_scientific_job_second_change_level_text">
+		<text>そろそろ新しい土地を見に行くか。ノヴォシェペリチはガーベジより危ないってユロクが言ってた。覚えておこう。</text>
+	</string>
+	<string id="agr_mid_final_task">
+		<text>護衛</text>
+	</string>
+	<string id="agr_mid_final_task_follow_the_scientists_name">
+		<text>研究施設へ向かう科学者たちを護衛する</text>
+	</string>
+	<string id="agr_mid_final_task_follow_the_scientists_text">
+		<text>科学者たちが調査を終えるまで、護衛を続ける。</text>
+	</string>
+	<string id="agr_colonel_task">
+		<text>指揮官の呼び出し</text>
+	</string>
+	<string id="agr_colonel_task_go_talk_name">
+		<text>大佐と話す</text>
+	</string>
+	<string id="agr_colonel_task_go_talk_text">
+		<text>クリンスキフ大佐から呼び出しだ。科学者の付き添いよりは重要な用件だといいが。</text>
+	</string>
+	<string id="agr_before_sending">
+		<text>出発前</text>
+	</string>
+	<string id="agr_before_sending_talk_with_squad_name">
+		<text>部隊と話す</text>
+	</string>
+	<string id="agr_before_sending_talk_with_squad_text">
+		<text>ようやく部隊に本格的な作戦が回ってきた。契約が切れるまで科学者の宿舎を守るか、ゾーン中心部の仕事に戻れるかは、この作戦次第だ。出発の支度をして、隊員と話しておこう。</text>
+	</string>
+	<string id="agr_before_sending_talk_with_koval_name">
+		<text>コヴァリと話す</text>
+	</string>
+	<string id="agr_before_sending_talk_with_koval_text">
+		<text>作戦前に、コヴァリがどういう男か見ておきたい。妙な奴だ。ほかの軍のストーカーとはろくに話さず、一人でいる。時々、施設から姿を消す。大佐はどうしてそれを黙認して、あいつをうちの部隊にまで押し込むんだ？アグロプロムの外れで奴の信号を拾った。様子を見に行こう。</text>
+	</string>
+	<string id="agr_before_sending_go_sleep_name">
+		<text>朝まで休む</text>
+	</string>
+	<string id="agr_before_sending_go_sleep_text">
+		<text>部隊は出発できる状態だ。今のうちに眠って、体を休めておこう。ヤンター周辺にはいつも妙な圧迫感があった。湿気と絶望と死の臭いだ。移動ラボが動いていて、仕事やアーティファクトを求めるストーカーが集まっていた頃からそうだった。今はどうなっている？湖の噂はひと月も前から絶えない。ストーカーは近づかず、科学者とは連絡が取れない。アノマリー活動も活発になった。サハロフは何を研究していたのか。科学者はまだ生きているのか。明日になれば、多くが分かる。</text>
+	</string>
+	<string id="agr_after_yantar_task">
+		<text>目覚め</text>
+	</string>
+	<string id="agr_after_yantar_task_talk_with_xottab_name">
+		<text>ホッターブと話す</text>
+	</string>
+	<string id="agr_after_yantar_task_talk_with_xottab_text">
+		<text>作戦の成功を大佐に報告してから、あんな危険な場所を無事に切り抜けた祝いをやった。ずいぶん盛り上がったな。みんなはまだ寝ているが、ホッターブは起きている。少し話しておこう。</text>
+	</string>
+	<string id="agr_after_yantar_task_to_wash_name">
+		<text>洗面所へ行く</text>
+	</string>
+	<string id="agr_after_yantar_task_to_wash_text">
+		<text>大佐のところへ行く前に、身なりを整えよう。</text>
+	</string>
+	<string id="agr_scientist_boss_info_task">
+		<text>上からの呼び出し</text>
+	</string>
+	<string id="agr_scientist_boss_info_task_start_name">
+		<text>大佐の執務室へ向かう</text>
+	</string>
+	<string id="agr_scientist_boss_info_task_start_text">
+		<text>朝から大佐が俺を捜していたらしい。何の話か聞いてこよう。</text>
+	</string>
+	<string id="agr_scientist_boss_search_task">
+		<text>行方不明の科学者</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_start_name">
+		<text>部隊と話す</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_start_text">
+		<text>大佐から、行方不明の科学者ドゥビニンを見つけ出せと命じられた。余計な騒ぎを起こさないよう、捜索は一人で行う。必要なときに協力してもらえるよう、部隊には先に知らせておこう。</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_talk_with_soldiers_name">
+		<text>軍のストーカーたちと話す</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_talk_with_soldiers_text">
+		<text>ドゥビニンの現地調査に同行した軍のストーカーなら、失踪について何か知っているかもしれない。事情を聞こう。</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_check_tonnel_name">
+		<text>アグロプロムのトンネルを調べる</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_check_tonnel_text">
+		<text>ストーカーの話では、アグロプロムのトンネルで科学者がアノマリーに巻き込まれたという。ドゥビニンかもしれん。現場を調べよう。</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_go_back_name">
+		<text>遺体を鑑定に出す</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_go_back_text">
+		<text>アノマリー付近で人の遺体と、ドゥビニンの名入り防護服の切れ端が見つかった。本人かどうか確かめるため、検体を研究施設に持ち帰る。</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_heli_name">
+		<text>コルドンへ向かう</text>
+	</string>
+	<string id="agr_scientist_boss_search_task_heli_text">
+		<text>研究班がディチャトキへ飛ぶらしい。同乗できれば、シドロヴィッチのところまで歩かずに済むかもしれない。</text>
+	</string>
+	<string id="agr_scientist_boss_global_state_name">
+		<text>ドゥビニン失踪の手掛かりを探す</text>
+	</string>
+	<string id="agr_scientist_boss_global_state_text">
+		<text>捜索の進め方は一任されたも同然だ。ドゥビニン教授の行方につながりそうな手掛かりは、残らず拾っておく。</text>
+	</string>
+	<string id="agr_tonnel_dogs_task">
+		<text>犬の襲撃</text>
+	</string>
+	<string id="agr_tonnel_dogs_task_kill_dogs_name">
+		<text>現地調査班の防衛を手伝う</text>
+	</string>
+	<string id="agr_tonnel_dogs_task_kill_dogs_text">
+		<text>調査班がミュータントに襲われるのは珍しいことじゃない。同僚に手を貸し、科学者たちを守る。</text>
+	</string>
+	<string id="agr_tonnel_dogs_task_talk_name">
+		<text>クリドフと話す</text>
+	</string>
+	<string id="agr_tonnel_dogs_task_talk_text">
+		<text>出発する前に、もう一度クリドフと少し話しておこう。</text>
+	</string>
+</string_table>

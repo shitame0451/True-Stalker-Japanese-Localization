@@ -1,0 +1,1326 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_agr_anomaly_task_scene_stalker_1_phrase_1">
+		<text>で どうやって\nあれを取るんだ？</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_1_phrase_2_1">
+		<text>ほら 一人思いついたぞ</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_1_phrase_2_2">
+		<text>宇宙を探検中だ</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_1_phrase_3_1">
+		<text>何で俺なんだよ？</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_1_phrase_3_2">
+		<text>お前が取りに行けよ！</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_1">
+		<text>そう騒ぐな\n今なんとか考えるよ</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_2_1">
+		<text>じゃあ どうしろっていうんだ？</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_2_2">
+		<text>アーティファクトは諦めろって？</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_2_3">
+		<text>見たこともねえお宝が\n転がってんだぞ！</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_2_4">
+		<text>大もうけできるぞ 相棒！</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_2_5">
+		<text>ほら 行くぞ\n俺がボルトを投げるから</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_2_6">
+		<text>お前がアノマリーに入れ</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_3">
+		<text>お前のスーツの方が新しい\n何かあっても耐えられるよ</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_4_1">
+		<text>しっ 静かに</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_4_2">
+		<text>誰かいるぞ</text>
+	</string>
+	<string id="st_agr_anomaly_task_scene_stalker_2_phrase_5">
+		<text>あそこだ！</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_talk_with_koval_1">
+		<text>これで全部か？</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_talk_with_koval_2_1">
+		<text>さえないな</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_talk_with_koval_2_2">
+		<text>手つかずの場所なら</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_talk_with_koval_2_3">
+		<text>もっと稼げると思ったがな</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_talk_with_koval_3_1">
+		<text>まあいい 取り分だ</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_talk_with_koval_3_2">
+		<text>連絡がつくように</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_1_1">
+		<text>どうやらまずいことになった</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_1_2">
+		<text>下へ降りて\n傭兵を迎え撃つ準備をするぞ</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_1_3">
+		<text>お前は西の入口へ\n援護に回れ</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_1_4">
+		<text>俺は東に行く</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_1_5">
+		<text>いいな 急げ！</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_2">
+		<text>分かった すぐ行く！</text>
+	</string>
+	<string id="st_agr_diggers_info_safe_open_1">
+		<text>金庫が開いてる 書類が消えたぞ！</text>
+	</string>
+	<string id="st_agr_diggers_info_safe_open_2">
+		<text>隊長 金庫が開いてる\n書類がないぞ！</text>
+	</string>
+	<string id="st_agr_diggers_leader_cover_phrase_1_2">
+		<text>行け 行け ストーカー</text>
+	</string>
+	<string id="st_agr_diggers_leader_cover_phrase_1_2">
+		<text>あとは俺たちで何とかする</text>
+	</string>
+	<string id="st_agr_diggers_leader_cover_phrase_2_1">
+		<text>目障りだ</text>
+	</string>
+	<string id="st_agr_diggers_leader_cover_phrase_2_2">
+		<text>背中でも押さなきゃ\nここから出ていけないのか？</text>
+	</string>
+	<string id="st_agr_diggers_leader_cover_phrase_3_1">
+		<text>まいったな 足手まといが来たぞ</text>
+	</string>
+	<string id="st_agr_diggers_leader_cover_phrase_3_2">
+		<text>邪魔ばっかしやがって　バカが</text>
+	</string>
+	<string id="st_agr_diggers_leader_robbery_1">
+		<text>よう アックス　待ってたぜ 相棒\nケースを盗んで のうのうとゾーンを歩き回れるとでも？\nただで済むと思ったか？</text>
+	</string>
+	<string id="st_agr_diggers_leader_robbery_2">
+		<text>いいか 殺しはしねえ\nケースの分はきっちり払ってもらう　それとな…</text>
+	</string>
+	<string id="st_agr_diggers_leader_robbery_3">
+		<text>地下で銃を手に入れたら解放してやる\n手ぶらなら アックスの柄をへし折るぞ！</text>
+	</string>
+	<string id="st_agr_diggers_leader_robbery_final">
+		<text>もうとっとと消えろ</text>
+	</string>
+	<string id="st_agr_diggers_leader_start_meet">
+		<text>よう ストーカー\nどうしたんだ？</text>
+	</string>
+	<string id="st_agr_diggers_leader_thanx_1">
+		<text>情報をありがとう</text>
+	</string>
+	<string id="st_agr_diggers_leader_thanx_2">
+		<text>頭には入れとく\nあんたはもう行っていい</text>
+	</string>
+	<string id="st_agr_diggers_leader_thanx_3">
+		<text>迎撃の準備を\nしないといけないんだ</text>
+	</string>
+	<string id="st_agr_diggers_leader_threat">
+		<text>覚悟しろよ クソ野郎！</text>
+	</string>
+	<string id="st_agr_diggers_passage_1_1">
+		<text>モルチク 訪ねてきた\nストーカーがいるぞ</text>
+	</string>
+	<string id="st_agr_diggers_passage_1_2">
+		<text>急ぎだそうだ 通すか？</text>
+	</string>
+	<string id="st_agr_diggers_passage_2_1">
+		<text>モルチク ストーカーが一人\n押しかけてきたぞ</text>
+	</string>
+	<string id="st_agr_diggers_passage_2_2">
+		<text>急ぎだそうだ 通すか？</text>
+	</string>
+	<string id="st_agr_diggers_passage_leader">
+		<text>ああ 通せ 何の話か聞こう</text>
+	</string>
+	<string id="st_agr_diggers_abuse">
+		<text>二度とここに現れるな クズが！</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_3">
+		<text>隊長 ケースが見当たらない\n盗まれたみたいだ</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_4_1">
+		<text>ヴォロージャ ちくしょう！</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_4_2">
+		<text>あのストーカーの仕業だろうな！</text>
+	</string>
+	<string id="st_agr_diggers_case_phrase_4_3">
+		<text>くそっ　もう取り返せねえ！</text>
+	</string>
+	<string id="st_agr_diggers_threat_1_1">
+		<text>おい ストーカー！</text>
+	</string>
+	<string id="st_agr_diggers_threat_1_2">
+		<text>ここから離れた方がいいぞ</text>
+	</string>
+	<string id="st_agr_diggers_threat_1_3">
+		<text>お前が気にするもんは\nここにはねえ</text>
+	</string>
+	<string id="st_agr_diggers_threat_2_1">
+		<text>おい あんた\nここからとっとと離れろ！</text>
+	</string>
+	<string id="st_agr_diggers_threat_2_2">
+		<text>ここに用はねえだろ</text>
+	</string>
+	<string id="st_agr_diggers_volodya_cover_phrase_1">
+		<text>知らせてくれて助かった\nもう行け ストーカー</text>
+	</string>
+	<string id="st_agr_diggers_volodya_cover_phrase_2">
+		<text>巻き込まれても知らねえぞ！</text>
+	</string>
+	<string id="st_agr_diggers_volodya_threat">
+		<text>覚悟しろよ このクズ！</text>
+	</string>
+	<string id="st_agr_drunk_medic_sleep_use_1">
+		<text>ああ？何だ…</text>
+	</string>
+	<string id="st_agr_drunk_medic_sleep_use_2">
+		<text>おい あっち行けよ…\n寝かせてくれ</text>
+	</string>
+	<string id="st_agr_drunk_medic_sleep_use_3">
+		<text>放っとけ 寝かせてくれよ…</text>
+	</string>
+	<string id="st_age_heli_radio_1">
+		<text>- 815 こちら基地 状況は？\n- 基地 こちら815 異常なし ボロヴィクを通過中 到着予定まで2分\n- 815 了解 着陸を許可する</text>
+	</string>
+	<string id="st_agr_scientists_base_koval_talk_with_colonel_1">
+		<text>トレーダーから受け取った分は\n全部お渡ししました</text>
+	</string>
+	<string id="st_agr_scientists_base_koval_talk_with_colonel_2_1">
+		<text>アーティファクトを探す時間が\nあまり取れなかったんです</text>
+	</string>
+	<string id="st_agr_scientists_base_koval_talk_with_colonel_2_2">
+		<text>そこはどうか\nご容赦ください</text>
+	</string>
+	<string id="st_agr_scientists_base_koval_talk_with_colonel_actor_hello">
+		<text>失礼します</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_1_1">
+		<text>ブラッドサッカーはプサイ能力を持つ\nそう分類すべきだと確信している</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_1_2">
+		<text>姿を消せる理由は\nそれでしか説明できない</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_1_3">
+		<text>獲物にそう思い込ませるんだ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_2_1">
+		<text>ええ その報告では\n教授はこの個体を</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_2_2">
+		<text>進化の行き止まりで\n遺伝的な廃棄物だと評している</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_2_3">
+		<text>あんな古い研究は\nあまり信用できないな</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_2_4">
+		<text>とっくに追試を\nするべきだったんだ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_2_5">
+		<text>そうすれば\nこの問題に決着がつく</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_2_6">
+		<text>生きたブラッドサッカーを\n施設に連れてこられたらなあ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_1_talk_2_7">
+		<text>そうすれば\nすべて調べられるのに！</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_2_talk_1_1">
+		<text>ふむ 悪いが言わせてもらうと\nまったくの見当違いだ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_2_talk_1_2">
+		<text>サハロフ教授の報告には\nはっきり書いてある</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_2_talk_1_3">
+		<text>ブラッドサッカーは特殊な粘液を出す\nそれで姿を消すんだよ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_2_talk_1_4">
+		<text>解剖までしたんだからな！</text>
+	</string>
+	<string id="st_agr_mid_final_scene_scientist_2_talk_2">
+		<text>上が認めるとは…</text>
+	</string>
+	<string id="st_agr_mid_final_scene_vuslich_talk_1">
+		<text>何を怒鳴ってんだ？好きに話させとけ\nまた態度が悪いとか 仕事の邪魔だとか言われるぞ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_xottab_talk_1_1">
+		<text>いい加減 黙らねえか？</text>
+	</string>
+	<string id="st_agr_mid_final_scene_xottab_talk_1_2">
+		<text>さっきから頭が割れそうだ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_xottab_talk_2_1">
+		<text>しゃべりたきゃ研究室でやれ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_xottab_talk_2_2">
+		<text>ゾーンでは静かにするもんだ</text>
+	</string>
+	<string id="st_agr_mid_final_scene_xottab_talk_2_3">
+		<text>そんなにわめいてりゃ\nブラッドサッカーが出てくるぞ</text>
+	</string>
+	<string id="st_agr_otzimani_vuslich_hello">
+		<text>おっ 隊長！</text>
+	</string>
+	<string id="st_agr_otzimani_vuslich_talk">
+		<text>93…94…95…ほら もっと速く！\n缶詰食いすぎで体が重いんだろ！</text>
+	</string>
+	<string id="st_agr_otzimani_xottab_talk">
+		<text>お前が少し黙ってりゃ\nもっと楽なんだよ！</text>
+	</string>
+	<string id="st_agr_soldier_true_story_actor_angry">
+		<text>おい 少し静かにしてくれないか？</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_1_1">
+		<text>着いた途端 学者どもが棒立ちになって\nこう言いやがるんだ</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_1_2">
+		<text>先に行って中を調べてくれ\nその後で機材を置くからってな</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_2_1">
+		<text>だから建物までは送ったから\nここからは自分でやれって言った</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_2_2">
+		<text>俺たちの仕事じゃない\n自分たちで入れってな</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_2_3">
+		<text>なあ 俺は間違っちゃいねえよな？</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_3_1">
+		<text>ところが科学者の奴が 建物に入った奴には\n手当を出すなんて言い出してな</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_3_2">
+		<text>それを聞いたアリファンは\n銃を背負うなり入ってった</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_4_1">
+		<text>待て バカ！せめてボルトを投げろ！</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_4_2">
+		<text>もう片足は入ってたが\nボルトを出して あちこちに投げた</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_4_3">
+		<text>異常はなさそうだった</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_5_1">
+		<text>俺も思ったよ　バカだよな\n行ってりゃ手当がもらえて</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_5_2">
+		<text>家族に送れたのにな…</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_5_3">
+		<text>その瞬間だ！</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_6_1">
+		<text>とにかく そいつは中に入った</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_6_2">
+		<text>こっちを振り向いて言ったんだ\n何ともないぞ 入ってこいって</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_6_3">
+		<text>科学者が一歩踏み出した途端\nアリファンは目の前で崩れて骨になった…</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_7_1">
+		<text>俺たちは学者をつかんで引き返した\nクソ食らえって言ってやったよ</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_7_2">
+		<text>残りたきゃ残れ 俺たちは帰るってな</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_7_3">
+		<text>あれ 一体何だったんだろうな？</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_8_1">
+		<text>時間のアノマリーだと\n科学者は言ってたな</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_8_2">
+		<text>入ったら 一瞬で年を取るんだと</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_8_3">
+		<text>あの建物には今も奴の装備と\n骨と銃が転がってる…</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_9_1">
+		<text>まったくな お前ら この話も聞いたか？</text>
+	</string>
+	<string id="st_agr_soldier_true_story_part_9_2">
+		<text>科学者を連れて\nガーベジの道を歩いてたときの話だが…</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_technic_bye_1">
+		<text>道中気をつけてな！</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_technic_bye_2">
+		<text>じゃあな 兄弟！</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_technic_hello_1">
+		<text>まっとうな奴は歓迎するぞ！</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_technic_hello_2">
+		<text>よう 兄弟！</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_trader_bye_1">
+		<text>探し物がなかったなら 悪いな</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_trader_bye_2">
+		<text>後でまた寄ってくれ\nそれまでに何か手に入るかもな</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_trader_bye_3">
+		<text>誠実なストーカーと\n取引できてうれしいよ</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_trader_hello_1">
+		<text>欲しいものを選んでくれ ストーカー</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_trader_hello_2">
+		<text>何が入り用だ？</text>
+	</string>
+	<string id="st_agr_scientists_base_stalker_trader_hello_3">
+		<text>何か売り物はあるか？</text>
+	</string>
+	<string id="st_agr_tonnel_scientist_1_material_1">
+		<text>これは運がいい</text>
+	</string>
+	<string id="st_agr_tonnel_scientist_1_material_2">
+		<text>これだけの遺伝子試料が\n手に入るとは！</text>
+	</string>
+	<string id="st_agr_tonnel_scientist_1_material_3">
+		<text>こりゃ今日は\n忙しくなるな</text>
+	</string>
+	<string id="st_agr_tonnel_soldier_1_see_actor_1">
+		<text>隊長 前方に動きがあります</text>
+	</string>
+	<string id="st_agr_tonnel_soldier_1_see_actor_2">
+		<text>一人です　こちらに向かってきます</text>
+	</string>
+	<string id="st_agr_tonnel_soldier_1_see_actor_3">
+		<text>照準に捉えました</text>
+	</string>
+	<string id="st_agr_tonnel_soldier_boss_start">
+		<text>やめろ 味方だ\n何をしに来たんだろうな</text>
+	</string>
+	<string id="st_agr_tonnel_soldier_1_see_dogs">
+		<text>隊長 犬の大群が\nこっちへ走ってきます！</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_hello_1">
+		<text>よく来たな ジュラヴリョフ</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_hello_2">
+		<text>どうした ジュラヴリョフ？</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_hello_3">
+		<text>何の用件か聞こう</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_bye_1">
+		<text>また用があれば\nこちらから連絡する</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_bye_2">
+		<text>また連絡する</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_bye_3">
+		<text>よし 行っていい\n必要なら連絡する</text>
+	</string>
+	<string id="st_agr_scientists_base_colonel_good_luck">
+		<text>健闘を祈る\nお前たちが頼りだ</text>
+	</string>
+	<string id="st_agr_soldier_sky_hello_1">
+		<text>よう</text>
+	</string>
+	<string id="st_agr_soldier_sky_hello_2">
+		<text>よう 隊長 調子はどうだ？</text>
+	</string>
+	<string id="st_agr_soldier_sky_hello_3">
+		<text>さあ 話してくれ</text>
+	</string>
+	<string id="st_agr_soldier_sky_hello_4">
+		<text>話してみな 相棒 何があった？</text>
+	</string>
+	<string id="st_agr_soldier_sky_hello_5">
+		<text>どうした？聞かせてくれ</text>
+	</string>
+	<string id="st_agr_soldier_sky_bye_1">
+		<text>じゃあ また連絡する！</text>
+	</string>
+	<string id="st_agr_soldier_sky_bye_2">
+		<text>道中気をつけてな！</text>
+	</string>
+	<string id="st_agr_soldier_sky_bye_3">
+		<text>じゃあ うまくやれよ！</text>
+	</string>
+	<string id="st_agr_soldier_sky_bye_4">
+		<text>またな！</text>
+	</string>
+	<string id="st_agr_soldier_sky_bye_5">
+		<text>じゃあ また会おう！</text>
+	</string>
+	<string id="st_agr_heli_start_1">
+		<text>815 こちら基地 状況は？</text>
+	</string>
+	<string id="st_agr_heli_start_2">
+		<text>基地 こちら815 異常なし\nボロヴィクを通過中 到着まで2分</text>
+	</string>
+	<string id="st_agr_heli_start_3">
+		<text>815 了解 着陸を許可する</text>
+	</string>
+	<string id="st_agr_mid_final_scene_colonel_message">
+		<text>ジュラヴリョフ 戻ったら顔を出せ\n話がある</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_task_start_1">
+		<text>私を捜していたそうだな</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_task_start_2">
+		<text>部隊と一緒に施設の近くにいる</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_task_start_3">
+		<text>来てくれ そこで話そう</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_task_second_1">
+		<text>やあ 君が持ってきた記録を調べた</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_task_second_2">
+		<text>大事な話がある</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_task_second_3">
+		<text>昨日会った場所まで来てくれ\nそこで話そう</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_hello_1">
+		<text>どうも ストーカーさん</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_hello_gas_1">
+		<text>どうも ストーカーさん</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_hello_2">
+		<text>何か用か？</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_hello_gas_2">
+		<text>何か用か？</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_hello_3">
+		<text>聞こう ストーカー</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_hello_gas_3">
+		<text>聞こう ストーカー</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_bye_1">
+		<text>また会おう</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_bye_gas_1">
+		<text>また会おう</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_bye_2">
+		<text>幸運を祈る</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_bye_gas_2">
+		<text>幸運を祈る</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_bye_3">
+		<text>道中気をつけて！</text>
+	</string>
+	<string id="st_agr_scientists_base_scientist_bye_gas_3">
+		<text>道中気をつけて！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_give_me_access_1">
+		<text>爆弾？いやいや 爆弾じゃない！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_give_me_access_2">
+		<text>もっと厄介だ\n何もしなくていい</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_give_me_access_3">
+		<text>PDAへの全アクセスを許可して\n箱の上に置いてくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_give_me_access_4">
+		<text>2分ほしい</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_1">
+		<text>装置を安定させた</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_2">
+		<text>これでふたを開けて\nユニット同士を切り離せる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_3">
+		<text>配線を外すだけだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_4">
+		<text>外したら3人で\nユニットを1つずつ持ってくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_5">
+		<text>その方が身軽に動けるし\n装置の害も受けない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_6">
+		<text>軽いめまいや\n後頭部の痛みが出るかもしれない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_7">
+		<text>心配は要らない\n一時的な症状だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_8">
+		<text>荷物を届ければ\n具合はよくなる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_9">
+		<text>コルドンで待っている</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_10">
+		<text>ユニットのそばにいられるのは\n8時間までだ　忘れないでくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_instruction_info_11">
+		<text>だから急いでくれ！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_panic_1_1">
+		<text>ああ 早く！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_panic_1_2">
+		<text>状況が悪化する前に\n装置を安定させなくては！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_panic_2_1">
+		<text>ほら 始まった…\n待っていられる場合か！？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_panic_2_2">
+		<text>死にたくないだろう？\nなら早く指示に従ってくれ！</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_scientist_connect_1">
+		<text>スムィシロフ バーディーだ！</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_scientist_connect_2">
+		<text>あんたの部下が撃ち合って死んだ\n箱は俺が持ってる</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_scientist_connect_3">
+		<text>ここにストーカーが二人いる\n荷物を運んでた奴らの仲間だと</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_scientist_ok_1">
+		<text>ああ 分かったよ！</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_scientist_ok_2">
+		<text>爆弾の解除なんかできねえ\nどうすりゃいい？</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_scientist_stop">
+		<text>おい 先生 ちょっと待て…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_warn_1">
+		<text>ストーカー トゥロフだ\n荷物は私のものだ　返した方がいい</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_warn_2">
+		<text>揉めたくなければ\n私の部下に荷物を渡すんだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_1_1">
+		<text>ヴィジア ありがとう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_1_2">
+		<text>この人たちと話をさせてくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_1_3">
+		<text>しばらく休んでいてくれ\nただし1人はここに残すように</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_2_1">
+		<text>まあ 若い人 そうカッカせずに</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_2_2">
+		<text>神経細胞というのはね…\n再生しないんだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_2_3">
+		<text>まだ先は長いんだろう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_2_4">
+		<text>もちろん 正しい選択をすればの話だが</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_3_1">
+		<text>やっと本題に入ったな\n無駄話は嫌いでね</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_3_2">
+		<text>では順を追って</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_3_3">
+		<text>そちらが箱と呼んだこれは…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_3_4">
+		<text>携帯型プサイ装置の試作機だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_4">
+		<text>望みなら\n被験者になってもらってもいいぞ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_5_1">
+		<text>さて 同僚のスムィシロフとは\nもう会ったな</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_5_2">
+		<text>装置を安定させてくれたことには\n感謝しなくてはね</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_5_3">
+		<text>彼とは長年\nこの装置の研究をしてきた</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_5_4">
+		<text>科学者にはよくあることだが\nお互い進め方が違ったんだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_5_5">
+		<text>ここまでは分かるか？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_1">
+		<text>ふむ…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_2">
+		<text>かみ砕いて説明する羽目になるとはね</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_3">
+		<text>いいだろう 慣れている</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_4">
+		<text>ブレイン・スコーチャーは\n人体に有害なプサイフィールドを発生させる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_5">
+		<text>けいれんで済む者もいるが\n正気を失う者や 死ぬ者もいる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_6">
+		<text>プサイフィールドを作れるのは\nブレイン・スコーチャーかコントローラーだけか？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_7">
+		<text>そこで私とスムィシロフ教授は\nプサイ放射を発する携帯型装置を開発した</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_8">
+		<text>ただし この放射を浴びた結果は\nまったく違う</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_6_9">
+		<text>これで分かったか？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_7_1">
+		<text>ストーカーとは なんと無知な連中だ…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_7_2">
+		<text>製鋼所やその将来性を語っても…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_7_3">
+		<text>火は痛いよ やけどするよ 怖いよ\nと返すようなものだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_7_4">
+		<text>目先のことしか見えていない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_8_1">
+		<text>この計画が秘める無限の可能性など\n想像もつかないだろう！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_8_2">
+		<text>これを使えば…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_8_3">
+		<text>ああ 何を話してるんだか！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_8_4">
+		<text>目的はプサイ放射の解明だけでなく\nその制御にもある</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_8_5">
+		<text>この力を人類のために使いこなすんだ！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_8_6">
+		<text>この装置があれば どんな科学者でも\n調査中にあらゆる脅威から身を守れる！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_8_7">
+		<text>ミュータントにゾンビ\nあるいは招かれざる客からもね！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_8_8">
+		<text>科学者を護衛するのは忠実で\n完全に制御された武装要員だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_9_1">
+		<text>なぜって？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_9_2">
+		<text>科学が明るい未来を築く手助けだ！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_10_1">
+		<text>もちろんだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_10_2">
+		<text>まだ正気だし\n記憶も まあ確かなはずだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_10_3">
+		<text>ただね…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_1">
+		<text>さっき言ったとおり この装置は\nスムィシロフと私で作った</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_2">
+		<text>工学面は私が コアは彼が担当した</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_3">
+		<text>これがなければプサイ装置は動かない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_4">
+		<text>ある試験で スムィシロフは安全手順を守らず\n自分が放射を浴びた</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_5">
+		<text>以来 私が私欲のため あるいは危険な目的で\n装置を使うと思い込んでいるんだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_6">
+		<text>しかも まだ始まりにすぎない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_7">
+		<text>スムィシロフの被害妄想は\nこれから悪化する一方だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_8">
+		<text>だが私は どこまでも研究者だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_9">
+		<text>プサイ放射の研究を続けたいんだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_11_10">
+		<text>どんなことをしてでもね</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_12">
+		<text>装置の製作に必要な残りの資料を\nスムィシロフから取り戻してほしい</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_13_1">
+		<text>装置の設計図は手元にある</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_13_2">
+		<text>だが主要部品の合成方法が分からない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_13_3">
+		<text>これだけは分かっている\n実験中に何か起きて</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_13_4">
+		<text>プサイ装置のコアが故障すれば…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_13_5">
+		<text>研究が数か月遅れる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_13_6">
+		<text>永久に止まるかもしれない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_13_7">
+		<text>スムィシロフはおかしくなったが\n優秀な科学者には違いない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_14_1">
+		<text>もう試したよ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_14_2">
+		<text>あの愚か者は 私がプサイ装置で\n人もミュータントも操る気だと思い込んでいる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_15_1">
+		<text>私たちがなぜこの計画を始めたか\nまだ伝わっていないようだな</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_15_2">
+		<text>だが協力してくれれば プサイ装置で\nスムィシロフの精神を治療できる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_15_3">
+		<text>そうすればまた彼と協力し\n次の段階の実験に進める</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_15_4">
+		<text>解明すべきことは山ほどあるのに 時間が…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_16_1">
+		<text>バーディーさん！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_16_2">
+		<text>スムィシロフのところへ行く前に\n測定を2回する必要がある</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_16_3">
+		<text>アックスとクラスターを\n手伝ってくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_17_1">
+		<text>こうしよう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_17_2">
+		<text>そこまで筋を通すと言うのなら\nこうしよう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_17_3">
+		<text>私が頼む仕事をこなしてくれ\nその代わり 報酬は弾もう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_17_4">
+		<text>さもなくばヴィジアが 部下の死と\nその原因がクラスターだったことを思い出すだろう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_17_5">
+		<text>その先は自分で想像するといい</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_18_1">
+		<text>言っただろう 測定が必要だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_18_2">
+		<text>測定するのはプサイ放射だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_18_3">
+		<text>これが測定器だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_18_4">
+		<text>まずこの座標へ行き\n最初のプサイフィールドを測定してくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_18_5">
+		<text>こちらはコントローラーの活動が\n最後に確認された座標だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_18_6">
+		<text>そこでも測定してくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_18_7">
+		<text>その後 私のところへお戻りを</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_19_1">
+		<text>大げさに考えるな</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_19_2">
+		<text>早く始めれば 早く終わるぞ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_19_3">
+		<text>それにヴィジアが\n遠くから様子を見ている</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_captive_scene_20">
+		<text>ヴィジア この人たちに荷物と武器を返してくれ</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_greet_1">
+		<text>よう ダルタニャンさんよ</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_greet_2">
+		<text>今度は銃士まで揃えたのか\n小物のくせに ずいぶん厄介だな！</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_greet_3">
+		<text>グリーニャの仇と 無駄にした時間の分\n3人まとめて始末したいところだが</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_greet_4">
+		<text>トゥロフがまだ生かしておけってさ\nさあ 来い</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_greet_5">
+		<text>逆らう奴には\n後頭部に鉛のアーティファクトをくれてやる</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_greet_6">
+		<text>何か質問は？</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_greet_7">
+		<text>そうこなくちゃな！</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_greet_8">
+		<text>おい お客さんの武器を取り上げろ\nもう必要ねえだろうからな</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_leader_captive_scene_1">
+		<text>へへ…金さえもらえりゃ\n何でもお望みどおりに 教授！</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_1_1">
+		<text>おいおい 何だこりゃ？</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_1_2">
+		<text>どいつもこいつも教授じゃねえか！</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_1_3">
+		<text>研究所じゃ給料も出ねえのか？\nゾーンにまで来やがって</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_2_1">
+		<text>言っただろ ストーカー\nあのバーディーはうさんくさいってな</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_2_2">
+		<text>あのふてぶてしいハト野郎…</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_3_1">
+		<text>こりゃ参った…</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_3_2">
+		<text>今度は俺たちが実験台か？</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_4">
+		<text>結構だ　ピンクのブラッドサッカーが\n見えるまでウォッカをあおる方がマシだ！</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_5_1">
+		<text>『ただのマリア』も『奴隷イザウラ』も\n俺にゃ同じことだ</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_captive_scene_5_2">
+		<text>どうだ 分かりやすかったか？なあ？</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_captive_scene_1_1">
+		<text>なあ 教授 俺たちに何の用だ？</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_captive_scene_1_2">
+		<text>ここで別れようぜ\n俺はこの二人すら知らねえんだ</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_captive_scene_2">
+		<text>おっぱじまったな！</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_captive_scene_3_1">
+		<text>トゥロフ この二人でやれると思う\nそっちにはヴィジアもいるしな</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_captive_scene_3_2">
+		<text>話はどうも！じゃあな！</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_captive_scene_4_1">
+		<text>ああ くそ…</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_captive_scene_4_2">
+		<text>クソ野郎が　とことんついてねえな…</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_1_1">
+		<text>もう回りくどい話はやめないか？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_1_2">
+		<text>俺たちに何をさせたいんだ？\nはっきり言ってくれ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_1_3">
+		<text>それと この箱は一体どうなってるんだ？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_2_1">
+		<text>いまひとつ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_2_2">
+		<text>ブレイン・スコーチャーじゃ足りなかったのか？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_3">
+		<text>で その計画の目的は何だ？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_4_1">
+		<text>似たような話を聞いたことがあるが\nそれで何もかもクソみたいな…</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_4_2">
+		<text>とにかく ろくなことにならなかった</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_4_3">
+		<text>教授 まだ答えを聞いてないぞ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_4_4">
+		<text>なぜここに？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_5_1">
+		<text>アンドロメダ星雲並みに曖昧な答えはやめてくれ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_5_2">
+		<text>大事な装置は渡したし\n俺たちはもう帰っていいよな？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_5_3">
+		<text>部下は通してくれるのか？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_6_1">
+		<text>教授 もう訳が分からん…</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_6_2">
+		<text>俺たちが運んできた装置は\nもう手に入っただろ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_6_3">
+		<text>まだ資料が要るのか？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_7_1">
+		<text>本人と直接話せばいいだろ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_7_2">
+		<text>友人で 同僚なんだろう？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_7_3">
+		<text>仲直りできるかもな？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_8_1">
+		<text>この代物のせいで もう何人も\n撃ち合って死んでるんだぞ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_8_2">
+		<text>俺ならそんな計画はぶっ潰すね！</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_9_1">
+		<text>おい 待てよ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_9_2">
+		<text>測定は約束してないぞ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_9_3">
+		<text>俺たちには関係ねえ\nそっちで何とかしろ！</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_9_4">
+		<text>バーディーの言うとおりだ\nあんたには部下がいるだろ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_10_1">
+		<text>ちくしょう やってやるよ\n何をすりゃいい？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_10_2">
+		<text>また装置の調整とか言うなよ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_11_1">
+		<text>コントローラーだと！？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_captive_scene_11_2">
+		<text>もういっそ俺を撃ち殺してくれよ\nその方が楽だ！</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_1_1">
+		<text>さて ベテランの先生方</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_1_2">
+		<text>そろそろ みんなで話をつけよう</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_1_3">
+		<text>折り合いをつけて\nそれぞれ帰るんだ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_1_4">
+		<text>もううんざりなんだ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_2_1">
+		<text>つまり スムィシロフの言うとおり</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_2_2">
+		<text>ゾンビやら何やらの軍隊が欲しいんだな</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_2_3">
+		<text>何のためにそんなことを？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_3_1">
+		<text>いいだろう トゥロフ　仮にそうだとして</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_3_2">
+		<text>だが装置で生きたストーカーや\nミュータントまで操れない理由は？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_3_3">
+		<text>ソーセージやパン アーティファクトまで運ばせて\n境界で顔をさらさずに済むってわけだ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_4_1">
+		<text>すげえ…</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_4_2">
+		<text>ドッゴは元の人間に戻れるのか？完全に？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_4_3">
+		<text>その前の…つまりゾーンに来る前みたいに？</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_5_1">
+		<text>いやだ</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_5_2">
+		<text>誰かの利益のために\n人間をただの道具にするなんて許さない</text>
+	</string>
+	<string id="st_agr_composer_task_actor_final_scene_6">
+		<text>スムィシロフ！無事か？</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_final_scene_1_1">
+		<text>こいつはたまげた！</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_final_scene_1_2">
+		<text>ゾンビどもの頭を本当に治せるのか？</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_final_scene_2">
+		<text>少しかすったが 大丈夫だ…</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_final_scene_3_1">
+		<text>おい そこの汚ねえ頭！</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_final_scene_3_2">
+		<text>何をぶつぶつ言ってやがる？</text>
+	</string>
+	<string id="st_agr_composer_task_bandit_savior_final_scene_4">
+		<text>体が動かねえ…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_1">
+		<text>いいだろう その前に\n辺りを見て回っていた間の成果を見せよう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_2">
+		<text>被験者のドッゴだ\n私の指示だけに反応する</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_3_1">
+		<text>残念ながら ドッゴができるのは\nごく簡単な指示に従うことだけだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_3_2">
+		<text>ブレイン・スコーチャーで\n脳がひどく損傷している</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_3_3">
+		<text>どうにか平衡感覚が\n残っているだけでも幸いだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_4_1">
+		<text>分かってくれ\nこの哀れなゾンビ化した人々は治せない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_4_2">
+		<text>だが まだ何度でも科学に役立てる\n二つの意味でね</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_4_3">
+		<text>プサイ放射の実験台にもできるし</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_4_4">
+		<text>ストーカーが近づきたがらない場所で\n試料を採取させることもできる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_4_5">
+		<text>野外実験で科学者を護衛させることもね</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_5">
+		<text>やっぱり そうなると思ったよ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_6_1">
+		<text>何のために？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_6_2">
+		<text>同じ手順を繰り返して\n違う結果を期待するつもりか？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_6_3">
+		<text>何か思い当たらないか？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_7_1">
+		<text>何を言ってるんだ こいつは？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_7_2">
+		<text>どうやったんだ？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_8_1">
+		<text>実に興味深いが\n本題に戻ろう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_8_2">
+		<text>コアとその派生型を作るための資料を\n手に入れたいんだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_8_3">
+		<text>スムィシロフ 論文には\n君を共同研究者として載せると約束する</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_8_4">
+		<text>名誉は山分けだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_8_5">
+		<text>ヴィジア 教授を連れていくぞ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_9_1">
+		<text>アックス 君には大いに助けられた</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_9_2">
+		<text>邪魔さえしなければ\nここでお別れにしよう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_10_1">
+		<text>君もすでに道具だよ\n別のやり方で操られているだけだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_10_2">
+		<text>ゾーンの中であろうと 外であろうとね</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_10_3">
+		<text>だが自分で選んだことだ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_boss_final_scene_come">
+		<text>さあ ストーカー諸君\n一緒に入って 武器はしまっておけ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_1_1">
+		<text>都合がいいことだ！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_1_2">
+		<text>それに彼らは法的に死亡している</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_2">
+		<text>言っただろう コアがそれを阻んでいる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_3">
+		<text>よし もう一度試そう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_4_1">
+		<text>まったく…君はいつもそうだ…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_4_2">
+		<text>少し手を加えてあるから\n時間をくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_5_1">
+		<text>被験者の最後の記憶だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_5_2">
+		<text>どうやったかは\n言わないでおこう</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_6_1">
+		<text>何とも言えないな</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_6_2">
+		<text>何しろまだ実験だから…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_7_1">
+		<text>いや みんな待ってくれ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_7_2">
+		<text>みんなの話は聞いた\n今度は私の番だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_8_1">
+		<text>君はそんなことを望んでいるのか？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_8_2">
+		<text>少し知識があるだけの技術者が\n何百人も操れるようになる</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_8_3">
+		<text>何千人になるかもしれないぞ？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_8_4">
+		<text>分かってくれ ストーカー\nゾーンの外でも使えるんだ！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_9_1">
+		<text>いや 私は大丈夫だ</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_9_2">
+		<text>少しめまいがするが\nずいぶん楽になった</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_9_3">
+		<text>みんなは大丈夫か？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_10_1">
+		<text>信じられない！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_10_2">
+		<text>ちょっと待ってくれ\n君のご主人とは？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_11_1">
+		<text>待ってくれ 君…\nいや 君たちか？</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_11_2">
+		<text>話し合おう！</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_12_1">
+		<text>こんな…こんなことはあり得ない…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_12_2">
+		<text>実験体が自我を持つなんて</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_12_3">
+		<text>聞いてくれ…</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_12_4">
+		<text>危険じゃないかもしれない</text>
+	</string>
+	<string id="st_agr_composer_task_scientist_final_scene_12_5">
+		<text>彼を捜して…話をしてくれ…</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_final_scene_1">
+		<text>振り切れてないぞ\n正常範囲…</text>
+	</string>
+	<string id="st_agr_composer_task_stalker_bird_final_scene_2">
+		<text>なんてこった…死人がしゃべった！</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_1">
+		<text>い…痛い…</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_2_1">
+		<text>周りが暗い…</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_2_2">
+		<text>線量計が振り切れている…</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_3_1">
+		<text>教授…</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_3_2">
+		<text>起こしてくれてありがとう…</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_3_3">
+		<text>僕のご主人は…君を解放します…</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_4_1">
+		<text>僕たちをどう呼ぶかは自由です</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_4_2">
+		<text>じきに僕とご主人は一つになります</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_4_3">
+		<text>ご主人が感謝しています 教授…</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_4_4">
+		<text>ご主人に逆らわず</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_4_5">
+		<text>その望みどおりにしてくれたことに</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_5_1">
+		<text>この二人の科学者が\n僕のご主人を作りました</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_5_2">
+		<text>ご主人は二人に感謝しています\nでも仕えるつもりはありません</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_5_3">
+		<text>僕たちを追わないでください</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_5_4">
+		<text>そうすれば 危害は加えません</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_6_1">
+		<text>ごめんなさい 教授…</text>
+	</string>
+	<string id="st_agr_composer_task_zombie_final_scene_6_2">
+		<text>でも警告はしましたよ…</text>
+	</string>
+</string_table>

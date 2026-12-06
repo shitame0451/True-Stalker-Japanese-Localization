@@ -1,0 +1,177 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="encyclopedia_tasks_agr_diggers_safe_code">
+		<text>ディガーの金庫の暗証番号</text>
+	</string>
+	<string id="encyclopedia_tasks_agr_diggers_safe_code_descr">
+		<text>アグロプロムにあるディガーの金庫の暗証番号。\n %c[ts_pda_color]127625%c[default]。</text>
+	</string>
+	<string id="encyclopedia_tasks_labx18_door_code">
+		<text>ラボX18の扉の暗証番号</text>
+	</string>
+	<string id="encyclopedia_tasks_labx18_door_code_descr">
+		<text>ストーカーのPDAにあった情報。\n %c[ts_pda_color]1243%c[default]は上層の扉の暗証番号。\n %c[ts_pda_color]9524%c[default]は下層の扉の暗証番号。</text>
+	</string>
+	<string id="encyclopedia_tasks_kat_boss_notes">
+		<text>主の書き置き</text>
+	</string>
+	<string id="encyclopedia_tasks_kat_boss_notes_descr">
+		<text>どうやら地下の主が娘に宛てて残した書き置きらしい。 \n \n%c[ts_pda_color]「学校から帰ったら、ちゃんとご飯を食べて、宿題を済ませるんだよ。ちょっと用事ができて、2時間ほど出かけてくる。何かの調査に来た科学者たちが住民向けの集会を開くらしいから、行かなくちゃならない。みんなで働きかけたおかげで、どうやらあの人たちにここから出ていってもらえそうだ。すぐ戻るよ。愛してる。%c[default] \n \n［以下は別の筆跡で書き足されている］ \n \n%c[ts_pda_color]お父さん！避難することになったから、私とお母さんとサーシャはここを出るね。また何かが爆発して、村から出なさいって言われたの。みんなはお父さんが死んだかもしれないって言うけど、私は生きてるって信じてる。きっと後で私たちを見つけてくれるよね。お父さん、大好きだよ…」</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_1">
+		<text>死者のメモ</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_2">
+		<text>死者のメモ</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_3">
+		<text>死者のメモ</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_1_descr">
+		<text>正体不明の地下道で見つかった、ストーカーの遺体のPDAにあった記録。\n \n%c[ts_pda_color]「ここには出口がないみたいだ。どっちへ行っても元の場所に戻る。あの化け物はどこにでもいる。パールィチ、ブレット、俺を見つけたら、ダークバレーのアノマリーの木の下にため込んだ俺の財産を持っていってくれよ、相棒たち…」</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_2_descr">
+		<text>正体不明の地下道で見つかった、ストーカーの遺体のPDAにあった記録。\n \n%c[ts_pda_color]「やつは何がしたいんだ？俺を殺す気なら、あの哀れな使い走りたちみたいにとっくに殺してるだろう。俺を怖がらせて、自分からおかしくなるよう仕向けてるみたいだ。今は静かになったようだし、少し休んでから先へ行く。明かりが見えた。出口かもしれない…」</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_3_descr">
+		<text>正体不明の地下道で見つかった、ストーカーの遺体のPDAにあった記録。\n \n%c[ts_pda_color]「こんな穴に入らなきゃよかった！仲間のうち三人は入ってすぐにやられたが、俺とフェージャは生き残って、二日ほどさまよった。その後、あいつもやられた。ゾンビ化したやつらに手を出した途端、目の前でばらばらにされた。ゾンビには『X-18』と書いた札がついていた。たぶん実験個体だったんだろう。この地下で俺は客だ。『親切な』主の言うとおりにしてみよう。うまくいけば、外に出られるかもしれない…」</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_1_sms_text">
+		<text>%c[ts_pda_color]「ここには出口がないみたいだ。どっちへ行っても元の場所に戻る。あの化け物はどこにでもいる。パールィチ、ブレット、俺を見つけたら、ダークバレーのアノマリーの木の下にため込んだ俺の財産を持っていってくれよ、相棒たち…」</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_2_sms_text">
+		<text>%c[ts_pda_color]「やつは何がしたいんだ？俺を殺す気なら、あの哀れな使い走りたちみたいにとっくに殺してるだろう。俺を怖がらせて、自分からおかしくなるよう仕向けてるみたいだ。今は静かになったようだし、少し休んでから先へ行く。明かりが見えた。出口かもしれない…」</text>
+	</string>
+	<string id="encyclopedia_other_kat_corpse_notes_3_sms_text">
+		<text>%c[ts_pda_color]「こんな穴に入らなきゃよかった！仲間のうち三人は入ってすぐにやられたが、俺とフェージャは生き残って、二日ほどさまよった。その後、あいつもやられた。ゾンビ化したやつらに手を出した途端、目の前でばらばらにされた。ゾンビには『X-18』と書いた札がついていた。たぶん実験個体だったんだろう。この地下で俺は客だ。『親切な』主の言うとおりにしてみよう。うまくいけば、外に出られるかもしれない…」</text>
+	</string>
+	<string id="encyclopedia_other_kat_duty_leader_notes">
+		<text>タチェンコ将軍の記録</text>
+	</string>
+	<string id="encyclopedia_other_kat_duty_leader_notes_descr">
+		<text>ダークバレーの地下道で、デューティーの理念を打ち立てた創設者で初代指導者のタチェンコ将軍が遺体で発見された。PDAには記録が一つ残っていた。\n \n%c[ts_pda_color]「どっちへ行っても同じ場所に戻っちまう。この忌々しい霧…いつまでたっても慣れない…チェプルノイは消えたきりだ。変だな。出口を見つけたのか？\n \n6日目、水はもうない…大佐はおかしくなった。二人を撃ち殺して、自分の額にも一発…残ったのは俺だけだ。このクソったれなアノマリーに、一人きり…俺もどうして司令部との通信を切ったんだ！迎えに来てくれたかもしれないのにな。\n \n退役して、別荘で釣りでもしていれば、デューティーなんか存在しなかった…どう転んだか、ちょっと気になるな！だが、もうどうでもいい。タチェンコ大尉はとうの昔に死んだ…デューティーのタチェンコ将軍も、もうすぐ逝く。まったく、天のツンドラへ…獲物がいくらでもいるところへな。これが…正義ってもんか…」</text>
+	</string>
+	<string id="encyclopedia_other_agru_corpse_pda_info">
+		<text>バザードの記録</text>
+	</string>
+	<string id="encyclopedia_other_agru_corpse_pda_info_descr">
+		<text>バザードのPDAにあった記録。\n \n%c[ts_pda_color]「あの使い走りのクズめ！慌てやがって、俺をフルーツポンチのど真ん中に突き飛ばしやがった。あの腰抜けが！自分はおっ死んで、俺は両脚が焼けただれた！あのクソアーティファクトのせいだ！こんな危険な目に遭うって知ってりゃ、あのアノマリーには絶対入らなかった！もうレッドだけが頼りだ。近くにいるはずだし、助けてくれると言ってた。くそっ、痛え…」</text>
+	</string>
+	<string id="encyclopedia_other_gar_chase_bandits_info">
+		<text>モンゴルの命令</text>
+	</string>
+	<string id="encyclopedia_other_gar_chase_bandits_info_descr">
+		<text>ガーベジのバンディットのPDAにあった記録。\n \n%c[ts_pda_color]「トンネルの仲間がどうしてるか確かめろ。長いこと音沙汰がねえ。たぶんくたばってるだろうが、行って何があったか確かめるんだ。あんないい場所を失うのは惜しい。それと、ガーベジを通るときは辺りに目を配れ。拠点で仲間に毒を盛ったクズが、その辺をうろついてるはずだ。コルドンへの道をふさいでみろ。見つけたら目玉をくり抜いてやれ」</text>
+	</string>
+	<string id="encyclopedia_other_gar_new_medic_treasure_info">
+		<text>科学者の荷物</text>
+	</string>
+	<string id="encyclopedia_other_gar_new_medic_treasure_info_descr">
+		<text>ストーカーの新しい医師、サーニャによると、ガーベジのどこかにエレクトロがたくさん集まっている場所があり、科学者の一団が慌てて荷物を置いていったそうだ。探してみる価値はある。</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_suicide_stalker_notes">
+		<text>カイトの書き置き</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_suicide_stalker_notes_descr">
+		<text>ストーカーが危うく俺の頭の上に落ちてくるところだった…そいつが持っていた書き置きには、こうあった。\n \n%c[ts_pda_color]「無理だ。もうこんなのは耐えられない！あいつらが追ってくる。俺の中にいるみたいだ！ここで暮らすのはもう限界だ。あいつらは俺をここから出してくれない。どうやら道は一つしかない。死ね！俺もお前らと一緒に死んでやる！」</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_village_letter">
+		<text>フェレットの書き置き</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_village_letter_descr">
+		<text>フェレットが自らを撃った家で見つかった書き置き。\n \n%c[ts_pda_color]「五つの影…誰のところにもやって来る…」</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_village_leader_letter">
+		<text>ユスタスの書き置き</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_village_leader_letter_descr">
+		<text>ユスタスが自ら命を絶った後、身につけていた書き置きが見つかった。\n \n%c[ts_pda_color]「手遅れになる前に逃げろ！」</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_soldier_polter_notes">
+		<text>兵士の記録</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_soldier_polter_notes_1">
+		<text>兵士の記録</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_soldier_polter_notes_1_descr">
+		<text>バスの中で見つけた、おそらく兵士の記録。\n \n%c[ts_pda_color]「やあ、マーシャ！アンドレイカと元気にしてるか？インフルエンザはもう治ったかい？二週間の休暇が出たから、明日そっちへ飛ぶよ。アンドレイカが学校に行きたがらないって言ってたね。お父さんがもうすぐいい土産を持ってくるって言って、元気づけてやってくれ。おとといキーウのおじさんが送ってくれた、ほんとに貴重な品だ。めったにない物で、家宝と言ってもいい。まあ着いたら見せるよ。それじゃ、また！」\n \n%c[default]記録の中に、何かの印がついた周辺地図がある。おそらく兵士はそこに何か貴重な物を置いていたのだろう。</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_soldier_polter_notes_2">
+		<text>兵士の記録</text>
+	</string>
+	<string id="encyclopedia_tasks_nsp_soldier_polter_notes_2_descr">
+		<text>兵士の別の記録。\n \n%c[ts_pda_color]「考えた末、この前の装置試験で起きたことは誰にも話さないと決めた。もう三日も過ぎたし、体調は悪くない。運がよかった。命拾いしたらしい。でも、あの発電装置から球状の稲妻が飛び出して胸を直撃した瞬間は、死ぬまで忘れない。みんな操作盤のところにいたから、誰も気づかなかった。もう忘れよう。安全規則に違反したといって降格されたらかなわない！」</text>
+	</string>
+	<string id="encyclopedia_other_esc_atp_bandits_found_device">
+		<text>「なんてこった」</text>
+	</string>
+	<string id="encyclopedia_other_esc_atp_bandits_found_device_descr">
+		<text>車両基地でバンディットの死体から拾ったPDAに、送信済みのメッセージがあった。 \n \n%c[ts_pda_color]「こっちの連中がなんで連絡してこねえのかと思ってた。見に来たら全員くたばってたよ。屋根裏で妙な機械も見つけた。あれを置いたのは俺たちじゃねえと思う。いつも化け物がこんなに押し寄せるのも、機械のせいか？念のため、粉々にぶっ壊しといた」</text>
+	</string>
+	<string id="encyclopedia_tasks_hunter_corp_boar_record_1">
+		<text>グリークの記録1</text>
+	</string>
+	<string id="encyclopedia_tasks_hunter_corp_boar_record_1_descr">
+		<text>この辺りでシュトック将軍と呼ばれる巨大なボアの巣で遺体が見つかった、ハンターのグリークの記録。\n \n%c[ts_pda_color]「あのクソ野郎シュトックが、今日マザイの腹を切り裂いた。ジャグは朝になったら人を集めてボアを探すって言う。朝まで待ってられるか！暗くなる前に一人で行って、あいつの牙を引っこ抜いてやる！俺たちはハンターか、それとも腰抜けか！？」</text>
+	</string>
+	<string id="encyclopedia_tasks_hunter_corp_boar_record_2">
+		<text>グリークの記録2</text>
+	</string>
+	<string id="encyclopedia_tasks_hunter_corp_boar_record_2_descr">
+		<text>グリークの別の記録。\n \n%c[ts_pda_color]「まずい…獣の跡を追ってたら、どこからともなく飛び出してきて突き倒された。気を失ってるうちに、あいつは俺を巣穴に引きずり込んだ。くそ、痛え…体が動かねえ。このクソ穴じゃ通信も届かない。散弾銃はどこかに落としたが、徹甲弾の入ったピストルはまだある。シュトックが戻ってきたら、思い知らせてやる…」</text>
+	</string>
+	<string id="encyclopedia_other_yan_friend_jurok_notes">
+		<text>ヴィチカの記録</text>
+	</string>
+	<string id="encyclopedia_other_yan_friend_jurok_notes_descr">
+		<text>ヤンターの科学者の移動ラボ付近で遺体が見つかった、ストーカーのヴィチカの記録。\n \n%c[default]2012年9月8日\n%c[ts_pda_color]「昨日はユロクとしこたま飲んだ。朝起きたら最悪の気分だった。はした金で缶詰を運ぶ毎日には、もううんざりだ。夜になれば、また能なしどもとウォッカをあおりながら、初めてアーティファクトを見つけたときのすごい話とやらを聞かされる。まともな仕事で、まともな金を稼ぎたい。ユロクはうまくやってる。ちゃんと稼いでるし、わざわざどこかへ行く理由もない。だから俺だけここを出ると決めた。科学者のところへ行く。ヤンターならいつだって仕事はある」\n \n%c[default]2012年11月18日\n%c[ts_pda_color]「長いこと日記を書かなかった。それだけの理由があったんだ。ヤンターには本当に仕事がいくらでもあった。科学者を護衛したり、ラボの警備隊とスノーク狩りに出かけたり。寒くなる前にひと稼ぎできた。今度はゾーンの外へ出る。冬をやり過ごして、春になったらまたヤンターだ」\n \n%c[default]2012年11月19日\n%c[ts_pda_color]「ユロクに会いにコルドンへ寄ったが、村にはいなかった。何人かのストーカーをダークスケープの方へ案内していったそうだ。土産にウォッカを置いて、俺は家へ帰った」\n \n%c[default]2013年3月4日\n%c[ts_pda_color]「冬眠明けで、今日ヤンターに戻った。びっくりしたなんてもんじゃない。何もかも変わっちまった。科学者どもが何かの計画を進めてる。工場を封鎖して、俺を近づけさせない。科学者はみんな大事な仕事をしてて、こっちに回るのはおこぼれだけだ。移動ラボの警備をやってるが、当然、金は前ほどよくない。そのうえ、ひどい頭痛までし始めた。春だからビタミンが足りないのか？」\n \n%c[default]2013年4月25日\n%c[ts_pda_color]「ミュータントの活動がかなり活発になった。絶え間ない襲撃をどうにかしのいでる。上は警備の増員を約束したが、来るまでは休みなしでラボを見張るしかない。給料が上がったのが唯一の救いだ。だが、この調子なら出ていく。誓ってもいい」\n \n%c[default]2013年5月30日\n%c[ts_pda_color]「あの工場で科学者どもは何をやってるんだ？頭痛が一向に引かない。しかも、みんな同じことを言ってる。今朝、ここを出ると決めた。給料の残りを受け取ったら、コルドンへ戻る」</text>
+	</string>
+	<string id="encyclopedia_other_global_actor_treasure">
+		<text>個人用保管箱</text>
+	</string>
+	<string id="encyclopedia_other_global_actor_treasure_descr">
+		<text>余った戦利品や貴重品は、個人用保管箱に預けられる。中身はどの地域からでも取り出せる。別の地域に移動したら、地図で同じアイコンが付いた箱を探すといい。預けた物を取り出したり、荷物を追加で預けたりできる。預けた物には誰も手をつけない。個人用保管箱があるのは中立地帯だけだ。</text>
+	</string>
+	<string id="encyclopedia_tasks_zombie_scientist_door_code">
+		<text>工場の扉の暗証番号</text>
+	</string>
+	<string id="encyclopedia_tasks_zombie_scientist_door_code_descr">
+		<text>スィチャノフ教授のPDAから、ヤンターに深刻な問題を引き起こしている放射装置の位置が判明した。\n \nその装置へ通じる扉の暗証番号も分かった。%c[ts_pda_color]439478%c[default]。</text>
+	</string>
+	<string id="encyclopedia_tasks_mil_mercs_base_safe_code">
+		<text>傭兵の金庫の暗証番号</text>
+	</string>
+	<string id="encyclopedia_tasks_mil_mercs_base_safe_code_descr">
+		<text>軍事倉庫にいた傭兵の遺体から金庫の暗証番号を入手した。中には傭兵の荷物と、地下道で彼らと戦ったストーカーの荷物が入っている。\n \n暗証番号は%c[ts_pda_color]128947%c[default]。</text>
+	</string>
+	<string id="encyclopedia_tasks_gar_composer_task_merc_info">
+		<text>傭兵の記録</text>
+	</string>
+	<string id="encyclopedia_tasks_gar_composer_task_merc_info_descr">
+		<text>ストーカーの一団に同行していた傭兵のPDAに、メモが残っていた。\n \n%c[ts_pda_color]「トゥロフってのは何者だ？科学者なのか技術者なのか、さっぱり分からん。だが契約はでかい。報酬は倍、急ぎの割増までつく。うちの隊長はやっぱりやり手だ。いいコネを持ってる。\n \n荷物を運び始めて二日目。ストーカー三人が運び、俺たちは護衛だ。連中が言うには、荷物の重さが変わるらしい。一人で運べるときもあれば、三人がかりでやっとのときもある…妙だな。合流地点まではもうすぐだ。予定どおりいかなければ、別の場所へ向かってヴィジアに荷物を渡す。その後は拠点に戻って、少し寝てまともな飯を食える。\n \n一日中頭が痛い。よく眠れなかった…どうも気に入らん。早く終わってほしい。念のため書いとくが、これを拾ったなら、よくない結末を迎えたってことだ。その場合、規定じゃこのPDAはヴィジアに渡すことになってる。もちろん、礼は出る」</text>
+	</string>
+	<string id="encyclopedia_other_labx18_rakoffka_stalker_note">
+		<text>リーマーの記録</text>
+	</string>
+	<string id="encyclopedia_other_labx18_rakoffka_stalker_note_descr">
+		<text>ラボX18の内部で見つかった、リーマーと呼ばれるストーカーのPDA。記録を1件閲覧できる。\n \n%c[ts_pda_color]「アルチョムと俺はバンディットの猛攻をどうにか突破した。連中は全員片づけた。書類はどうやら大広間のどこかにあるが、あそこから変な音がする。一獲千金のチャンスでもなきゃ、あの地質屋とこんなところまで絶対来なかった。念のため、このラボで見つけた科学者用スーツと、狙撃スコープを付けた俺のライフルは置いていく。この先どうなるか、分かったもんじゃない」</text>
+	</string>
+	<string id="encyclopedia_tasks_val_stalker_technic_merc_pda">
+		<text>依頼人からのメッセージ</text>
+	</string>
+	<string id="encyclopedia_tasks_val_stalker_technic_merc_pda_descr">
+		<text>傭兵ピューマのPDAに、ある依頼人からのメッセージが残っている。\n \n%c[ts_pda_color]「いいか、ピューマ。豚舎の方へ向かって、そこでストーカーを待て。ゾンビ化した連中とは見分けがつくだろう。放射を切り抜けても、地元の連中にやられるはずだ。ヘマするなよ。報酬をケチったことはないだろ。仕事が済んだらガソリンスタンドへ来い。金を用意して待ってる」</text>
+	</string>
+	<string id="encyclopedia_tasks_bar_stalker_goose_note">
+		<text>グースの書き置き</text>
+	</string>
+	<string id="encyclopedia_tasks_bar_stalker_goose_note_descr">
+		<text>ストーカーのグースがアリーナで命を落とした後、アーニーから受け取った書き置き。\n \n%c[ts_pda_color]「やあ、友よ。これを読んでるなら、俺はもう死んでる。話したとおり、今となっては、たいしたことじゃない。気にかけてくれて、励ましてくれて、ありがとう。本当にうれしかったし、驚いた。話を聞いてくれる人がいるとは思わなかった。お前と話した後は、どこか遠くへ逃げて、昔のつらいことを忘れて、人生をやり直そうかとさえ思った。だけど、俺はバーまで来るのがやっとだった。一人でゾーンを生き抜けるはずがない。それに、助けてくれた人から逃げるなんて、人としてしたくない。\n \nコブラは無口で危ない男だけど、みんなが俺を見放したときに助けてくれた。一生働いて借りを返すことになっても、俺はかまわなかった。母さんが何より大事だったから。遠征で稼いだ取り分をあの私立病院に全額渡した後、コブラはさらに大金を払ってくれた。それから母さんは死んだ。振り込んでもらった金は全部戻らなかった。『返金はできません』と言われたよ。もう一度コブラに仕事をくれとは言えなかった。俺なんか、あの人にとっては何でもないのに、すでに借りがあった。アリーナに出るほかに、何をしたらいいのか分からなかった。コブラに礼を伝えてくれ。それから借りを返せなかったことを謝ってほしい。じゃあな」</text>
+	</string>
+	<string id="encyclopedia_tasks_esc_first_actor_photo">
+		<text>ストーカーの写真</text>
+	</string>
+	<string id="encyclopedia_tasks_esc_first_actor_photo_descr">
+		<text>%c[ts_pda_color]「こちらの情報では、ドゥビニンと関わりのあるストーカーが一人いる。警備員の一人が、二人が一緒にいるところを何度か見たと証言している。映像記録を洗ったら、アグロプロム施設の監視カメラの記録が見つかった。写真を添付する。干し草の山から針を探すようなものだが、顔が分かれば見つけやすいだろう」</text>
+	</string>
+</string_table>

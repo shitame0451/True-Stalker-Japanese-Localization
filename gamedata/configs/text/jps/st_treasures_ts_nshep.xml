@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="nsp_treasure_1_name">
+		<text>テントのバックパック</text>
+	</string>
+
+	<string id="nsp_treasure_1_descr">
+		<text>ハンターのテントに目をつけた。あいつはもう一週間も姿を見せていない。遠出から戻らなければ、荷物は俺の物になりそうだ。</text>
+	</string>
+
+	<string id="nsp_treasure_2_name">
+		<text>廃便所</text>
+	</string>
+
+	<string id="nsp_treasure_2_descr">
+		<text>もう一週間この村にいるが、村外れに用を足しに行くやつは一人も見てない。仮の隠し場所には悪くない。</text>
+	</string>
+
+	<string id="nsp_treasure_3_name">
+		<text>家の廃墟</text>
+	</string>
+
+	<string id="nsp_treasure_3_descr">
+		<text>殺されたストーカーを見つけた。バンディットにやられたらしい。PDAは残っていて、どこかの隠し場所の座標が入ってた。確かめに行こう。</text>
+	</string>
+
+	<string id="nsp_treasure_4_name">
+		<text>村のザポロージェツ</text>
+	</string>
+
+	<string id="nsp_treasure_4_descr">
+		<text>地元の器用なやつが、ぼろぼろのザポロージェツを直そうと奮闘し始めて二週目だ。もう車の中に住んでるみたいだ！ボンネットの下にまで少しずつ荷物を運び込んでるぞ。</text>
+	</string>
+
+	<string id="nsp_treasure_5_name">
+		<text>傾いた十字架</text>
+	</string>
+
+	<string id="nsp_treasure_5_descr">
+		<text>殺されたストーカーが、荷物ごと埋められた。何考えてるんだ？戦利品まで死ぬのか？まったく間抜けだな。騒ぎが収まったら、いい物は全部もらおう。</text>
+	</string>
+
+	<string id="nsp_treasure_6_name">
+		<text>鋼の箱</text>
+	</string>
+
+	<string id="nsp_treasure_6_descr">
+		<text>軍事基地でエレクトロアノマリーが荒れ狂い始めて二か月目だ。その近くに少し荷物を隠してみるか。さすがに誰も来ないよな。</text>
+	</string>
+
+	<string id="nsp_treasure_7_name">
+		<text>金庫のスタッシュ</text>
+	</string>
+
+	<string id="nsp_treasure_7_descr">
+		<text>ある男から、隠し場所を一つ教えてもらった。役立つ物が入ってるといいな。</text>
+	</string>
+
+	<string id="nsp_treasure_8_name">
+		<text>デューティー隊員のバックパック</text>
+	</string>
+
+	<string id="nsp_treasure_8_descr">
+		<text>ガーベジで引き裂かれたデューティー隊員の死体を見つけた。仲間が探してる間に荷物入りのバックパックをいただく。何があるか分からないし、ひとまずどこかに隠しておこう。</text>
+	</string>
+
+	<string id="nsp_treasure_9_name">
+		<text>脱走兵の秘密</text>
+	</string>
+
+	<string id="nsp_treasure_9_descr">
+		<text>偶然会った脱走兵から、境界線を越える手助けをすれば大金と隠し場所の情報をやると言われた。金は受け取ったが、隠し場所にはまだ行けてない。</text>
+	</string>
+
+	<string id="nsp_treasure_10_name">
+		<text>墓地</text>
+	</string>
+
+	<string id="nsp_treasure_10_descr">
+		<text>地元の墓地で、戦利品がぎっしり詰まった誰かのバックパックを見つけた。しばらくそのままにして、持ち主が現れなきゃもらおう。</text>
+	</string>
+
+	<string id="nsp_treasure_11_name">
+		<text>いざというときの備え</text>
+	</string>
+
+	<string id="nsp_treasure_11_descr">
+		<text>戦利品でバックパックがはち切れそうだ。そろそろ隠し場所が要る。石油貯蔵所にいい所を一つ見つけた。</text>
+	</string>
+
+	<string id="nsp_treasure_12_name">
+		<text>ハンターのスタッシュ</text>
+	</string>
+
+	<string id="nsp_treasure_12_descr">
+		<text>ハンターが遠出のたびに、プールへ向かう曲がり角の左にある小屋へ入っていくのを何度も見た。次に誰の隠し場所をいただくか、もう決まったな！</text>
+	</string>
+
+	<string id="nsp_treasure_13_name">
+		<text>森の奥</text>
+	</string>
+
+	<string id="nsp_treasure_13_descr">
+		<text>近くの茂みの奥まで入って、戦利品を少し隠した。後で場所が分からなくならなきゃいいが。目印は森の縁にある丸太一本だ。</text>
+	</string>
+
+	<string id="nsp_treasure_14_name">
+		<text>トンネル脇の切り株</text>
+	</string>
+
+	<string id="nsp_treasure_14_descr">
+		<text>盗みを働いたクズを締め上げて、どうにか盗品を置いてる場所を吐かせたようだ。暇ができたら、俺たちの荷物を取り返しに行く。</text>
+	</string>
+
+	<string id="nsp_treasure_15_name">
+		<text>バンディットのスタッシュ</text>
+	</string>
+
+	<string id="nsp_treasure_15_descr">
+		<text>二人組の話を立ち聞きしたら、一人がトンネル脇の上等な隠し場所を漏らした。今はちょっと遠いから、近くまで行ったら必ず確かめよう。</text>
+	</string>
+
+	<string id="nsp_treasure_16_name">
+		<text>小屋の金庫</text>
+	</string>
+
+	<string id="nsp_treasure_16_descr">
+		<text>このクソ金庫を開けようとして、思いつく限りの悪態をついた。どこか引っ掛かってるのか？後で必ず戻って、もう一度試す。</text>
+	</string>
+
+	<string id="nsp_treasure_17_name">
+		<text>橋の下</text>
+	</string>
+
+	<string id="nsp_treasure_17_descr">
+		<text>テントの野営地のそばに、荷物の一部を隠せそうな場所を見つけた。このままじゃ戦利品でバックパックが破れちまう。</text>
+	</string>
+
+	<string id="nsp_treasure_18_name">
+		<text>忘れられた船</text>
+	</string>
+
+	<string id="nsp_treasure_18_descr">
+		<text>この前、廃船でストーカーが自分のバックパックをいじってた。あそこに隠し場所があるらしい。入り込んでいいものか。後で俺を追ってきたりしないか？</text>
+	</string>
+
+	<string id="nsp_treasure_19_name">
+		<text>岸辺のボート</text>
+	</string>
+
+	<string id="nsp_treasure_19_descr">
+		<text>道の真ん中で戦利品がぎっしり詰まったバックパックを見つけた！軽くて値打ちがある物はもらって、残りはしばらくボートに置いておこう。</text>
+	</string>
+
+	<string id="nsp_treasure_20_name">
+		<text>沼のそば</text>
+	</string>
+
+	<string id="nsp_treasure_20_descr">
+		<text>いい考えかは分からないが、この重いバックパックはもう運べない。何かを置いていくしかない。沼の真ん中の丸太なんて誰も気にしないだろうし、あそこに荷物を押し込んでみる。</text>
+	</string>
+
+	<string id="nsp_quest_treasure_1_name">
+		<text>手の届かないスタッシュ</text>
+	</string>
+
+	<string id="nsp_quest_treasure_1_descr">
+		<text>この辺りにいいお宝が眠ってる隠し場所が一つある。持ち主はとうの昔に死んだから気にしなくていい。残した荷物はほこりをかぶってるだけだ。</text>
+	</string>
+
+	<string id="nsp_quest_treasure_2_name">
+		<text>ハンターのスタッシュ</text>
+	</string>
+
+	<string id="nsp_quest_treasure_2_descr">
+		<text>ハンターの一人に隠し場所を教えてもらった。中身は言わなかったが、貧乏そうには見えなかったし、何か値打ち物があるだろう。</text>
+	</string>
+
+	<string id="nsp_quest_treasure_3_name">
+		<text>配電盤</text>
+	</string>
+
+	<string id="nsp_quest_treasure_3_descr">
+		<text>ハンターのリーダーに代わって、俺たちの隠し場所を一つ教える。どうせ俺たちはあの辺りにめったに行かないし、あんたにはずいぶん助けられた。見つけた物は全部持ってってくれ。</text>
+	</string>
+
+	<string id="nsp_quest_treasure_4_name">
+		<text>装甲車脇の切り株</text>
+	</string>
+
+	<string id="nsp_quest_treasure_4_descr">
+		<text>軍事基地の近くの目立たない場所に、いい戦利品が隠してある。この辺で隠し場所を買えるなら断る手はない。役に立たない物はめったに入ってないからな。</text>
+	</string>
+
+	<string id="nsp_quest_treasure_5_name">
+		<text>ストーカーのスタッシュ</text>
+	</string>
+
+	<string id="nsp_quest_treasure_5_descr">
+		<text>カードで負けたストーカーが、隠し場所の座標を渡す羽目になった。翌日には酒の飲みすぎでくたばったから、中身はそのままのはずだ。</text>
+	</string>
+
+</string_table>

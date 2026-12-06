@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_mp5_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_mp5_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_mp5_up_mag40_name">
+		<text>大容量マガジン（40発）</text>
+	</string>
+	<string id="gunsl_mp5_up_mag40_descr">
+		<text>大容量マガジンに換え、戦闘中の再装填を減らす。</text>
+	</string>
+	<string id="gunsl_mp5_up_rail_name">
+		<text>マウントレール</text>
+	</string>
+	<string id="gunsl_mp5_up_rail_descr">
+		<text>各種照準器を装着できるようにする。</text>
+	</string>
+	<string id="gunsl_mp5_up_handle_name">
+		<text>タクティカルグリップ</text>
+	</string>
+	<string id="gunsl_mp5_up_handle_descr">
+		<text>銃身下にグリップを追加することで、銃が扱いやすくなり、反動も制御しやすくなる。ハンドガードもウィーバーレール付きのタクティカル仕様に換えるため、追加の装備を取り付けられる。</text>
+	</string>
+	<string id="gunsl_mp5_up_laser_name">
+		<text>レーザー照準器</text>
+	</string>
+	<string id="gunsl_mp5_up_laser_descr">
+		<text>狙った着弾点を光で示すため、素早く照準を合わせやすい。相手をひるませる効果もある。タクティカルライトと併用できる。</text>
+	</string>
+	<string id="gunsl_mp5_up_torch_name">
+		<text>タクティカルライト</text>
+	</string>
+	<string id="gunsl_mp5_up_torch_descr">
+		<text>遠くまで狭い範囲を照らすライト。夜間の探索や照明のない場所の捜索に欠かせない。レーザー照準器と併用できる。</text>
+	</string>
+	<string id="gunsl_mp5_up_plastic_stock_name">
+		<text>樹脂製ストック</text>
+	</string>
+	<string id="gunsl_mp5_up_plastic_stock_descr">
+		<text>樹脂製ストックで銃を軽くし、射手が感じる反動も抑えて扱いやすくする。</text>
+	</string>
+	<string id="gunsl_mp5_up_max_fixator_name">
+		<text>給弾機構の改良</text>
+	</string>
+	<string id="gunsl_mp5_up_max_fixator_descr">
+		<text>給弾機構の部品を個別にすり合わせ、弾が送られなかったり斜めに詰まったりする不具合を減らす。</text>
+	</string>
+	<string id="gunsl_mp5_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_mp5_up_usm_rpm_descr">
+		<text>撃発機構に手を加えて連射速度を上げるが、信頼性はやや下がる。</text>
+	</string>
+	<string id="gunsl_mp5_up_usm_accuracy_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_mp5_up_usm_accuracy_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_mp5_up_barrel_speed_name">
+		<text>ライフリングの再加工</text>
+	</string>
+	<string id="gunsl_mp5_up_barrel_speed_descr">
+		<text>弾の初速が上がり、想定した弾道からそれにくく、目標への到達も早くなる。長距離射撃に有効。</text>
+	</string>
+	<string id="gunsl_mp5_up_barrel_compensator_name">
+		<text>反動軽減装置</text>
+	</string>
+	<string id="gunsl_mp5_up_barrel_compensator_descr">
+		<text>銃口コンペンセーターで装薬ガスの流れを変え、射手が感じる反動を抑える。</text>
+	</string>
+	<string id="gunsl_mp5_up_zatvor_balancer_name">
+		<text>ボルトのバランス調整</text>
+	</string>
+	<string id="gunsl_mp5_up_zatvor_balancer_descr">
+		<text>ボルト周りの部品のバランスを調整し、発射時に銃身が照準線からずれるのを抑え、弾のばらつきも減らす。</text>
+	</string>
+	<string id="gunsl_mp5_up_body_coating_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_mp5_up_body_coating_descr">
+		<text>標準部品を高強度合金製に換え、機構に特殊な保護処理を施すことで、銃の耐摩耗性を高める。</text>
+	</string>
+	<string id="gunsl_mp5_up_extractor_name">
+		<text>改良型エキストラクター</text>
+	</string>
+	<string id="gunsl_mp5_up_extractor_descr">
+		<text>排きょう機構を改良し、発射後に薬きょうが引っ掛かる不具合を減らす。</text>
+	</string>
+	<string id="gunsl_mp5_up_body_weight_name">
+		<text>軽合金製部品</text>
+	</string>
+	<string id="gunsl_mp5_up_body_weight_descr">
+		<text>標準部品を軽合金製に換え、銃を大幅に軽量化する。</text>
+	</string>
+</string_table>

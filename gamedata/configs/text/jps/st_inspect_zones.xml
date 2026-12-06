@@ -1,0 +1,432 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="st_hidden_place">
+		<text>未探索の地域</text>
+	</string>
+
+	<string id="st_hidden_place_inspected">
+		<text>探索完了</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_1">
+		<text>アノマリートンネル</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_2">
+		<text>ボアの前哨基地</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_3">
+		<text>死の林間広場</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_4">
+		<text>森</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_5">
+		<text>「ボロヴィク」共同利用施設</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_6">
+		<text>アノマリーのある台地</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_7">
+		<text>さび色の湖</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_8">
+		<text>アグロプロム研究所</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_9">
+		<text>アノマリーフィールド</text>
+	</string>
+
+	<string id="st_agr_inspect_zone_10">
+		<text>「カトルガ」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_bar_inspect_zone_1">
+		<text>車庫</text>
+	</string>
+
+	<string id="st_bar_inspect_zone_2">
+		<text>西の検問所</text>
+	</string>
+
+	<string id="st_bar_inspect_zone_3">
+		<text>デューティー本部</text>
+	</string>
+
+	<string id="st_bar_inspect_zone_4">
+		<text>アリーナ</text>
+	</string>
+
+	<string id="st_bar_inspect_zone_5">
+		<text>100ラッズ・バー</text>
+	</string>
+
+	<string id="st_bar_inspect_zone_6">
+		<text>南の検問所</text>
+	</string>
+
+	<string id="st_bar_inspect_zone_7">
+		<text>休憩所</text>
+	</string>
+
+	<string id="st_bar_inspect_zone_8">
+		<text>犬の渡り場</text>
+	</string>
+
+	<string id="st_val_inspect_zone_1">
+		<text>放棄された豚舎</text>
+	</string>
+
+	<string id="st_val_inspect_zone_2">
+		<text>「テレグラフ」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_val_inspect_zone_3">
+		<text>獣のたまり場</text>
+	</string>
+
+	<string id="st_val_inspect_zone_4">
+		<text>アノマリーのある沼</text>
+	</string>
+
+	<string id="st_val_inspect_zone_5">
+		<text>西の検問所</text>
+	</string>
+
+	<string id="st_val_inspect_zone_6">
+		<text>バス停</text>
+	</string>
+
+	<string id="st_val_inspect_zone_7">
+		<text>工場</text>
+	</string>
+
+	<string id="st_val_inspect_zone_8">
+		<text>川岸</text>
+	</string>
+
+	<string id="st_val_inspect_zone_9">
+		<text>バンディットの拠点</text>
+	</string>
+
+	<string id="st_val_inspect_zone_10">
+		<text>ガソリンスタンド</text>
+	</string>
+
+	<string id="st_val_inspect_zone_11">
+		<text>「チーヒエ・ゾーリ」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_1">
+		<text>ディチャトキ検問所</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_2">
+		<text>沼地へのトンネル</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_3">
+		<text>ルーキー村</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_4">
+		<text>放射能に汚染された沼</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_5">
+		<text>アノマリーのある通路</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_6">
+		<text>製粉所</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_7">
+		<text>車両基地</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_8">
+		<text>アノマリートンネル</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_9">
+		<text>前哨基地</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_10">
+		<text>エレクトロアノマリーのトンネル</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_11">
+		<text>下の農家</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_12">
+		<text>アノマリーのある機関車</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_13">
+		<text>秘密の通路</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_14">
+		<text>農場</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_15">
+		<text>上の農家</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_16">
+		<text>「死のトラック」</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_17">
+		<text>製材所</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_18">
+		<text>「ペクロ」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_esc_inspect_zone_19">
+		<text>検問所</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_1">
+		<text>軍事基地</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_2">
+		<text>射撃場</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_3">
+		<text>地雷原</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_4">
+		<text>小さな沼</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_5">
+		<text>バリア</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_6">
+		<text>近づきにくいヘリ</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_7">
+		<text>北の農家</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_8">
+		<text>検問所</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_9">
+		<text>ブラッドサッカー村</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_10">
+		<text>南の入口</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_11">
+		<text>熟練者たちの休憩所</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_12">
+		<text>南の農家</text>
+	</string>
+
+	<string id="st_mil_inspect_zone_13">
+		<text>アノマリーのあるトラクター</text>
+	</string>
+
+	<string id="st_yan_inspect_zone_1">
+		<text>休憩所</text>
+	</string>
+
+	<string id="st_yan_inspect_zone_2">
+		<text>陥没地</text>
+	</string>
+
+	<string id="st_yan_inspect_zone_3">
+		<text>「スムラド」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_yan_inspect_zone_4">
+		<text>ヤンター生産施設</text>
+	</string>
+
+	<string id="st_yan_inspect_zone_5">
+		<text>「蒸気」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_yan_inspect_zone_6">
+		<text>台地</text>
+	</string>
+
+	<string id="st_yan_inspect_zone_7">
+		<text>科学者の移動ラボ</text>
+	</string>
+
+	<string id="st_yan_inspect_zone_8">
+		<text>ヤンター湖</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_1">
+		<text>アノマリーのある貯蔵施設</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_2">
+		<text>ノヴォシェペリチ村</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_3">
+		<text>バー</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_4">
+		<text>バス停</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_5">
+		<text>軍の研究基地</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_6">
+		<text>ハンターの休憩所</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_7">
+		<text>石油貯蔵所</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_8">
+		<text>「プール」研究施設</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_9">
+		<text>小さな沼</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_10">
+		<text>野原</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_11">
+		<text>「サハラ」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_12">
+		<text>コルドンへのトンネル</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_13">
+		<text>検問所</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_14">
+		<text>踏切</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_15">
+		<text>セミホディ橋</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_16">
+		<text>橋のそばの休憩所</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_17">
+		<text>テントの野営地</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_18">
+		<text>渡り損ねた場所</text>
+	</string>
+
+	<string id="st_nsp_inspect_zone_19">
+		<text>「ポゴスト」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_1">
+		<text>廃村</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_2">
+		<text>変電所脇の沼</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_3">
+		<text>謎めいた森</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_4">
+		<text>車両墓場</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_5">
+		<text>アノマリーのある前哨基地</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_6">
+		<text>ヘリの墓場</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_7">
+		<text>道端の休憩所</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_8">
+		<text>列車格納庫</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_9">
+		<text>バンディットの野営地</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_10">
+		<text>トンネル</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_11">
+		<text>「テスラ」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_12">
+		<text>デューティーの前哨基地</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_13">
+		<text>「ポーレ」アノマリーフィールド</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_14">
+		<text>岩場の野営地</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_15">
+		<text>細長い林</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_16">
+		<text>フリーマーケット</text>
+	</string>
+
+	<string id="st_gar_inspect_zone_17">
+		<text>「ムソルカ」アノマリーフィールド</text>
+	</string>
+
+</string_table>

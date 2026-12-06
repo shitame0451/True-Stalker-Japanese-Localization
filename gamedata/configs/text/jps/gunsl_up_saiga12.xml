@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+<string id="gunsl_saiga12_up_barrel_narezka_name">
+     <text>ライフリング付き銃身</text>
+</string>
+<string id="gunsl_saiga12_up_barrel_narezka_descr">
+     <text>ライフリングにより命中精度が大幅に上がり、弾の初速も上がるが、散弾は使えなくなる。</text>
+</string>
+<string id="gunsl_saiga12_up_barrel_dtk_name">
+     <text>マズルブレーキ</text>
+</string>
+<string id="gunsl_saiga12_up_barrel_dtk_descr">
+     <text>マズルブレーキを装着し、射手が感じる反動を抑える。</text>
+</string>
+<string id="gunsl_saiga12_up_sights_name">
+     <text>トリチウムインサート</text>
+</string>
+<string id="gunsl_saiga12_up_sights_descr">
+     <text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+</string>
+<string id="gunsl_saiga12_up_handle_name">
+     <text>人間工学に基づくグリップ</text>
+</string>
+<string id="gunsl_saiga12_up_handle_descr">
+     <text>右手で握りやすくなる。</text>
+</string>
+<string id="gunsl_saiga12_up_titan_details_name">
+     <text>高強度部品</text>
+</string>
+<string id="gunsl_saiga12_up_titan_details_descr">
+     <text>主要機構の標準部品を耐摩耗合金製に換え、銃の寿命を延ばして射撃中の作動不良を減らす。</text>
+</string>
+<string id="gunsl_saiga12_up_lightdetails_name">
+     <text>軽合金製部品</text>
+</string>
+<string id="gunsl_saiga12_up_lightdetails_descr">
+     <text>部品を軽合金製に換え、銃を軽量化する。</text>
+</string>
+<string id="gunsl_saiga12_up_light_stock_name">
+     <text>軽量ストック</text>
+</string>
+<string id="gunsl_saiga12_up_light_stock_descr">
+     <text>標準ストックを軽量品に換え、銃を軽くする。</text>
+</string>
+<string id="gunsl_saiga12_up_stock_nakladka_name">
+     <text>バットプレートパッド</text>
+</string>
+<string id="gunsl_saiga12_up_stock_nakladka_descr">
+     <text>射手が感じる発射時の反動を抑える。</text>
+</string>
+<string id="gunsl_saiga12_up_mag10_name">
+     <text>大容量マガジン</text>
+</string>
+<string id="gunsl_saiga12_up_mag10_descr">
+     <text>戦闘中の再装填が減り、生き残る可能性が高まる。</text>
+</string>
+<string id="gunsl_saiga12_up_mag_fix_name">
+     <text>給弾機構の改良</text>
+</string>
+<string id="gunsl_saiga12_up_mag_fix_descr">
+     <text>マガジンから薬室に次弾を送り込む際の作動不良を減らす。</text>
+</string>
+<string id="gunsl_saiga12_up_patronnik_name">
+     <text>薬室の精密調整</text>
+</string>
+<string id="gunsl_saiga12_up_patronnik_descr">
+     <text>部品を入念にすり合わせ、がたつきを最小限に抑えて命中精度を高める。</text>
+</string>
+<string id="gunsl_saiga12_up_usm_rpm_name">
+     <text>撃発機構の高速化</text>
+</string>
+<string id="gunsl_saiga12_up_usm_rpm_descr">
+     <text>より速い間隔で射撃できるようになる。</text>
+</string>
+<string id="gunsl_saiga12_up_light_foregrip_name">
+     <text>軽量ハンドガード</text>
+</string>
+<string id="gunsl_saiga12_up_light_foregrip_descr">
+     <text>銃全体を軽くする。</text>
+</string>
+<string id="gunsl_saiga12_up_usm_recoil_name">
+     <text>滑らかなトリガー機構</text>
+</string>
+<string id="gunsl_saiga12_up_usm_recoil_descr">
+     <text>反動を抑え、命中精度を高める。</text>
+</string>
+<string id="gunsl_saiga12_up_accurate_details_name">
+     <text>機構のすり合わせ</text>
+</string>
+<string id="gunsl_saiga12_up_accurate_details_descr">
+     <text>主要機構の部品を入念にすり合わせ、がたつきを最小限に抑えて命中精度を高める。</text>
+</string>
+</string_table>

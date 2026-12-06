@@ -1,0 +1,492 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="name_bandit_0">
+		<text>サニョーク</text>
+	</string>
+	<string id="name_bandit_1">
+		<text>シューリク</text>
+	</string>
+	<string id="name_bandit_10">
+		<text>ヴァージャ</text>
+	</string>
+	<string id="name_bandit_11">
+		<text>ヴァシャン</text>
+	</string>
+	<string id="name_bandit_12">
+		<text>ヴァショーク</text>
+	</string>
+	<string id="name_bandit_13">
+		<text>ヴィチューハ</text>
+	</string>
+	<string id="name_bandit_14">
+		<text>ヴェタリ</text>
+	</string>
+	<string id="name_bandit_15">
+		<text>ヴォヴァン</text>
+	</string>
+	<string id="name_bandit_16">
+		<text>ジョールカ</text>
+	</string>
+	<string id="name_bandit_17">
+		<text>グリシュカ</text>
+	</string>
+	<string id="name_bandit_18">
+		<text>グリシュコ</text>
+	</string>
+	<string id="name_bandit_19">
+		<text>ジモン</text>
+	</string>
+	<string id="name_bandit_2">
+		<text>リョーハ</text>
+	</string>
+	<string id="name_bandit_20">
+		<text>ジムーハ</text>
+	</string>
+	<string id="name_bandit_21">
+		<text>ジェーカ</text>
+	</string>
+	<string id="name_bandit_22">
+		<text>フィムカ</text>
+	</string>
+	<string id="name_bandit_23">
+		<text>イリューハ</text>
+	</string>
+	<string id="name_bandit_24">
+		<text>コスチャン</text>
+	</string>
+	<string id="name_bandit_25">
+		<text>ミチカ</text>
+	</string>
+	<string id="name_bandit_26">
+		<text>ミハル</text>
+	</string>
+	<string id="name_bandit_27">
+		<text>ミハ</text>
+	</string>
+	<string id="name_bandit_28">
+		<text>ミハシ</text>
+	</string>
+	<string id="name_bandit_29">
+		<text>コリャン</text>
+	</string>
+	<string id="name_bandit_3">
+		<text>トリャン</text>
+	</string>
+	<string id="name_bandit_30">
+		<text>パヴルーハ</text>
+	</string>
+	<string id="name_bandit_31">
+		<text>サショーク</text>
+	</string>
+	<string id="name_bandit_32">
+		<text>スチョプカ</text>
+	</string>
+	<string id="name_bandit_33">
+		<text>ステプーハ</text>
+	</string>
+	<string id="name_bandit_34">
+		<text>チモーハ</text>
+	</string>
+	<string id="name_bandit_35">
+		<text>フェリカ</text>
+	</string>
+	<string id="name_bandit_36">
+		<text>ユラシ</text>
+	</string>
+	<string id="name_bandit_37">
+		<text>ヤーシカ</text>
+	</string>
+	<string id="name_bandit_4">
+		<text>アンドリューハ</text>
+	</string>
+	<string id="name_bandit_5">
+		<text>トーハ</text>
+	</string>
+	<string id="name_bandit_6">
+		<text>アルカーシャ</text>
+	</string>
+	<string id="name_bandit_7">
+		<text>チョムカ</text>
+	</string>
+	<string id="name_bandit_8">
+		<text>ボリャン</text>
+	</string>
+	<string id="name_bandit_9">
+		<text>ボージャ</text>
+	</string>
+	<string id="name_captain_0">
+		<text>大尉</text>
+	</string>
+	<string id="name_lieutenant_0">
+		<text>中尉</text>
+	</string>
+	<string id="name_private_0">
+		<text>二等兵</text>
+	</string>
+	<string id="name_science_0">
+		<text>アンドレイ</text>
+	</string>
+	<string id="name_science_1">
+		<text>アントン</text>
+	</string>
+	<string id="name_science_10">
+		<text>オレグ</text>
+	</string>
+	<string id="name_science_11">
+		<text>ロマン</text>
+	</string>
+	<string id="name_science_12">
+		<text>アレクサンドル</text>
+	</string>
+	<string id="name_science_13">
+		<text>セルゲイ</text>
+	</string>
+	<string id="name_science_14">
+		<text>アナトーリー</text>
+	</string>
+	<string id="name_science_15">
+		<text>ユーリー</text>
+	</string>
+	<string id="name_science_2">
+		<text>ボグダン</text>
+	</string>
+	<string id="name_science_3">
+		<text>ヴェニアミン</text>
+	</string>
+	<string id="name_science_4">
+		<text>ヴィタリー</text>
+	</string>
+	<string id="name_science_5">
+		<text>ヴラジーミル</text>
+	</string>
+	<string id="name_science_6">
+		<text>ドミトリー</text>
+	</string>
+	<string id="name_science_7">
+		<text>イヴァン</text>
+	</string>
+	<string id="name_science_8">
+		<text>コンスタンチン</text>
+	</string>
+	<string id="name_science_9">
+		<text>アレクセイ</text>
+	</string>
+	<string id="name_stalker_0">
+		<text>サーニャ</text>
+	</string>
+	<string id="name_stalker_1">
+		<text>サニョーク</text>
+	</string>
+	<string id="name_stalker_10">
+		<text>アルトゥル</text>
+	</string>
+	<string id="name_stalker_100">
+		<text>ヤーシカ</text>
+	</string>
+	<string id="name_stalker_101">
+		<text>ヤーリク</text>
+	</string>
+	<string id="name_stalker_102">
+		<text>ヤーラ</text>
+	</string>
+	<string id="name_stalker_103">
+		<text>スラヴァ</text>
+	</string>
+	<string id="name_stalker_11">
+		<text>ボーリャ</text>
+	</string>
+	<string id="name_stalker_12">
+		<text>ボリカ</text>
+	</string>
+	<string id="name_stalker_13">
+		<text>ボグダン</text>
+	</string>
+	<string id="name_stalker_14">
+		<text>スラヴィク</text>
+	</string>
+	<string id="name_stalker_15">
+		<text>ヴァジム</text>
+	</string>
+	<string id="name_stalker_16">
+		<text>ヴァージャ</text>
+	</string>
+	<string id="name_stalker_17">
+		<text>ヴァジク</text>
+	</string>
+	<string id="name_stalker_18">
+		<text>ヴァリク</text>
+	</string>
+	<string id="name_stalker_19">
+		<text>ヴァレーラ</text>
+	</string>
+	<string id="name_stalker_2">
+		<text>シューリク</text>
+	</string>
+	<string id="name_stalker_20">
+		<text>ヴァーシャ</text>
+	</string>
+	<string id="name_stalker_21">
+		<text>ヴァシカ</text>
+	</string>
+	<string id="name_stalker_22">
+		<text>ヴァシコ</text>
+	</string>
+	<string id="name_stalker_23">
+		<text>ヴェーニャ</text>
+	</string>
+	<string id="name_stalker_24">
+		<text>ヴィチャ</text>
+	</string>
+	<string id="name_stalker_25">
+		<text>ヴィチカ</text>
+	</string>
+	<string id="name_stalker_26">
+		<text>ヴィタリク</text>
+	</string>
+	<string id="name_stalker_27">
+		<text>ヴラド</text>
+	</string>
+	<string id="name_stalker_28">
+		<text>ヴォーヴァ</text>
+	</string>
+	<string id="name_stalker_29">
+		<text>ヴォフカ</text>
+	</string>
+	<string id="name_stalker_3">
+		<text>リョーニャ</text>
+	</string>
+	<string id="name_stalker_30">
+		<text>セーヴァ</text>
+	</string>
+	<string id="name_stalker_31">
+		<text>セフカ</text>
+	</string>
+	<string id="name_stalker_32">
+		<text>ゲーナ</text>
+	</string>
+	<string id="name_stalker_33">
+		<text>ゲンカ</text>
+	</string>
+	<string id="name_stalker_34">
+		<text>ゲオルグ</text>
+	</string>
+	<string id="name_stalker_35">
+		<text>ゴーシャ</text>
+	</string>
+	<string id="name_stalker_36">
+		<text>ジョーラ</text>
+	</string>
+	<string id="name_stalker_37">
+		<text>マルク</text>
+	</string>
+	<string id="name_stalker_38">
+		<text>グレブ</text>
+	</string>
+	<string id="name_stalker_39">
+		<text>グリーシャ</text>
+	</string>
+	<string id="name_stalker_4">
+		<text>アレクス</text>
+	</string>
+	<string id="name_stalker_40">
+		<text>グリシュカ</text>
+	</string>
+	<string id="name_stalker_41">
+		<text>グリシュコ</text>
+	</string>
+	<string id="name_stalker_42">
+		<text>ダーニャ</text>
+	</string>
+	<string id="name_stalker_43">
+		<text>キリューハ</text>
+	</string>
+	<string id="name_stalker_44">
+		<text>ダニコ</text>
+	</string>
+	<string id="name_stalker_45">
+		<text>デニス</text>
+	</string>
+	<string id="name_stalker_46">
+		<text>ジーマ</text>
+	</string>
+	<string id="name_stalker_47">
+		<text>ジムカ</text>
+	</string>
+	<string id="name_stalker_48">
+		<text>ドミトロ</text>
+	</string>
+	<string id="name_stalker_49">
+		<text>ジェーニャ</text>
+	</string>
+	<string id="name_stalker_5">
+		<text>リョーシュカ</text>
+	</string>
+	<string id="name_stalker_50">
+		<text>ジェニカ</text>
+	</string>
+	<string id="name_stalker_51">
+		<text>エゴール</text>
+	</string>
+	<string id="name_stalker_52">
+		<text>エゴールカ</text>
+	</string>
+	<string id="name_stalker_53">
+		<text>フィーマ</text>
+	</string>
+	<string id="name_stalker_54">
+		<text>ヴァーニャ</text>
+	</string>
+	<string id="name_stalker_55">
+		<text>ヴァニカ</text>
+	</string>
+	<string id="name_stalker_56">
+		<text>イゴリョーク</text>
+	</string>
+	<string id="name_stalker_57">
+		<text>イリヤ</text>
+	</string>
+	<string id="name_stalker_58">
+		<text>コースチャ</text>
+	</string>
+	<string id="name_stalker_59">
+		<text>コスチク</text>
+	</string>
+	<string id="name_stalker_6">
+		<text>トーリク</text>
+	</string>
+	<string id="name_stalker_60">
+		<text>リョーヴァ</text>
+	</string>
+	<string id="name_stalker_61">
+		<text>リョーニャ</text>
+	</string>
+	<string id="name_stalker_62">
+		<text>リョーニカ</text>
+	</string>
+	<string id="name_stalker_63">
+		<text>マックス</text>
+	</string>
+	<string id="name_stalker_64">
+		<text>マトヴェイ</text>
+	</string>
+	<string id="name_stalker_65">
+		<text>ミーチャ</text>
+	</string>
+	<string id="name_stalker_66">
+		<text>ミーシャ</text>
+	</string>
+	<string id="name_stalker_67">
+		<text>ミシュカ</text>
+	</string>
+	<string id="name_stalker_68">
+		<text>ニキータ</text>
+	</string>
+	<string id="name_stalker_69">
+		<text>ニク</text>
+	</string>
+	<string id="name_stalker_7">
+		<text>アントン</text>
+	</string>
+	<string id="name_stalker_70">
+		<text>コーリャ</text>
+	</string>
+	<string id="name_stalker_71">
+		<text>オレグ</text>
+	</string>
+	<string id="name_stalker_72">
+		<text>パーシャ</text>
+	</string>
+	<string id="name_stalker_73">
+		<text>パーシカ</text>
+	</string>
+	<string id="name_stalker_74">
+		<text>ペトロ</text>
+	</string>
+	<string id="name_stalker_75">
+		<text>ペーチャ</text>
+	</string>
+	<string id="name_stalker_76">
+		<text>ペチカ</text>
+	</string>
+	<string id="name_stalker_77">
+		<text>ローマ</text>
+	</string>
+	<string id="name_stalker_78">
+		<text>ロムカ</text>
+	</string>
+	<string id="name_stalker_79">
+		<text>ロスチク</text>
+	</string>
+	<string id="name_stalker_8">
+		<text>トーシカ</text>
+	</string>
+	<string id="name_stalker_80">
+		<text>ルス</text>
+	</string>
+	<string id="name_stalker_81">
+		<text>サーヴァ</text>
+	</string>
+	<string id="name_stalker_82">
+		<text>セミョーン</text>
+	</string>
+	<string id="name_stalker_83">
+		<text>ショーマ</text>
+	</string>
+	<string id="name_stalker_84">
+		<text>セリョーガ</text>
+	</string>
+	<string id="name_stalker_85">
+		<text>ルシク</text>
+	</string>
+	<string id="name_stalker_86">
+		<text>ステパン</text>
+	</string>
+	<string id="name_stalker_87">
+		<text>スチョーパ</text>
+	</string>
+	<string id="name_stalker_88">
+		<text>チーマ</text>
+	</string>
+	<string id="name_stalker_89">
+		<text>チムカ</text>
+	</string>
+	<string id="name_stalker_9">
+		<text>アルチョム</text>
+	</string>
+	<string id="name_stalker_90">
+		<text>フョードル</text>
+	</string>
+	<string id="name_stalker_91">
+		<text>フェージャ</text>
+	</string>
+	<string id="name_stalker_92">
+		<text>フェジカ</text>
+	</string>
+	<string id="name_stalker_93">
+		<text>フィーリャ</text>
+	</string>
+	<string id="name_stalker_94">
+		<text>フィリカ</text>
+	</string>
+	<string id="name_stalker_95">
+		<text>エージク</text>
+	</string>
+	<string id="name_stalker_96">
+		<text>ユルカ</text>
+	</string>
+	<string id="name_stalker_97">
+		<text>ユーリク</text>
+	</string>
+	<string id="name_stalker_98">
+		<text>ユルコ</text>
+	</string>
+	<string id="name_stalker_99">
+		<text>ヤーシャ</text>
+	</string>
+	<string id="name_private_1">
+		<text>曹長</text>
+	</string>
+	<string id="name_sergeant_0">
+		<text>軍曹</text>
+	</string>
+</string_table>

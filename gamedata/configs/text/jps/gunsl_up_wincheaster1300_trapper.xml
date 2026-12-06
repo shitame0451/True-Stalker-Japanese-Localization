@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+<string id="gunsl_wincheaster1300_trapper_up_barrel_short_name">
+     <text>短縮銃身</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_barrel_short_descr">
+     <text>銃が小さく軽くなるが、命中精度は落ち、弾が広範囲に散る。消音器も装着できなくなる。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_barrel_voronenie_name">
+     <text>銃身の黒染め</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_barrel_voronenie_descr">
+     <text>特殊な耐熱コーティングで銃身を厳しい環境から守り、銃の信頼性を高める。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_barrel_speed_name">
+     <text>銃腔の改良</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_barrel_speed_descr">
+     <text>弾の初速が上がることで、弾道のずれが小さくなり、目標にも早く到達する。長距離射撃に有効。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_body_reliability_name">
+     <text>保護コーティング</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_body_reliability_descr">
+     <text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_usm_reliability_details_name">
+     <text>耐摩耗性の高い撃発機構</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_usm_reliability_details_descr">
+     <text>標準の撃発機構の部品を高強度のものに交換し、銃の寿命を延ばす。ゾーンの過酷な環境でも確実に作動する。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_tactical_handle_name">
+     <text>タクティカルグリップ</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_tactical_handle_descr">
+     <text>銃身下にグリップを追加し、取り回しを改善する。射撃しやすくなり、反動も制御しやすくなる。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_usm_accuracy_name">
+     <text>撃発機構の調整</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_usm_accuracy_descr">
+     <text>撃発機構の部品を個別にすり合わせ、命中精度を高めながら反動を抑える。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_flashlaser_name">
+     <text>タクティカルモジュール</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_flashlaser_descr">
+     <text>レーザー照準器とタクティカルライトを兼ねる専用モジュールを取り付ける。夜戦には欠かせない。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_mag_name">
+     <text>マガジンの容量拡張</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_mag_descr">
+     <text>マガジンを延長して装弾数を増やし、再装填の回数を減らす。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_rail_name">
+     <text>マウントレール</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_rail_descr">
+     <text>各種照準器を装着できるようにする。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_pompa_kompensator_name">
+     <text>反動軽減装置</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_pompa_kompensator_descr">
+     <text>専用のポリマーダンパーを組み込み、射手が感じる反動を少し抑える。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_usm_recoil_name">
+     <text>撃発機構のバランス調整</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_usm_recoil_descr">
+     <text>撃発機構の標準部品のバランスを調整し、発射時に銃身が照準線からずれるのを抑える。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_shell_ejector_name">
+     <text>改良型排きょう機構</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_shell_ejector_descr">
+     <text>排きょう機構を改良し、発射後に薬きょうが引っ掛かる不具合を減らす。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_sights_name">
+     <text>トリチウムインサート</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_sights_descr">
+     <text>照準器に発光インサートを組み込み、暗所での照準を速め、射撃しやすくする。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_light_stock_name">
+     <text>軽量ストック</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_light_stock_descr">
+     <text>ストックに空洞を設け、銃を軽くする。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_soft_trigger_name">
+     <text>トリガープルの軽量化</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_soft_trigger_descr">
+     <text>反動を抑え、命中精度を高める。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_usm_light_details_name">
+     <text>軽合金製部品</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_usm_light_details_descr">
+     <text>標準部品を軽合金製に換え、ほかの性能をほとんど落とさずに銃を軽くする。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_patronnik_accuracy_name">
+     <text>薬室の精密調整</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_patronnik_accuracy_descr">
+     <text>気密性を高め、命中精度を向上させる。</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_barrel_dispersion_name">
+     <text>銃身の精密調整</text>
+</string>
+<string id="gunsl_wincheaster1300_trapper_up_barrel_dispersion_descr">
+     <text>弾のばらつきを抑え、命中精度を高める。</text>
+</string>
+</string_table>

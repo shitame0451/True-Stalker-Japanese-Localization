@@ -1,0 +1,2847 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="esc_trader_start_dialog_phrase">
+		<text>何の用だ？</text>
+	</string>
+	<string id="esc_provodnik_dialog_start_0">
+		<text>ふう…撒けたみたいだな。妙なことになったもんだ。今日は金を握らせた兵士が当番で、見つかるはずがなかったんだ。向こうで何か手違いがあったんだろう。別の兵士が見張りに立ってた。あとで話をつけとくよ。このままじゃルーキーを案内できないからな。</text>
+	</string>
+	<string id="esc_provodnik_dialog_start_1">
+		<text>まあ、そういうこともあるさ。それにしても外の世界でなまったな…ちょっと走っただけでもう息切れだ！</text>
+	</string>
+	<string id="esc_provodnik_dialog_start_2">
+		<text>悪かったな。今回はうまく抜けられなかった。残念だが、これでしばらくこの道は使えないな。次は、話をつけた兵士が見張りに立ってるか、ちゃんと確かめないと。</text>
+	</string>
+	<string id="esc_provodnik_dialog_start_3">
+		<text>気にするなよ。生きてるんだ、それが一番さ。幸先がいいじゃないか。</text>
+	</string>
+	<string id="esc_provodnik_dialog_start_4">
+		<text>よし、焚き火のそばでひと息つこう。命拾いした祝いに一杯やろうぜ。どうせこんな天気じゃ、どこにも出られないしな。</text>
+	</string>
+	<string id="esc_provodnik_dialog_start_5">
+		<text>ああ、乗った！</text>
+	</string>
+	<string id="esc_provodnik_camp_0">
+		<text>さて、聞かせてくれよ。どうしてまたゾーンに戻ってくる気になったんだ？</text>
+	</string>
+	<string id="esc_provodnik_camp_1">
+		<text>大した話じゃないんだが…何度か足を踏み入れたら、もう離れられなくなってさ。ここにいたいんだよ。</text>
+	</string>
+	<string id="esc_provodnik_camp_2">
+		<text>みんなそう言うんだよ。お前ら、どこか似てるんだろうな。いや、俺たちか。俺だって、どうしてここを離れられないのか分からない。コルドンの先へ出るのは怖いけど、ルーキーの案内で結構稼がせてもらってる。ほとんど毎日来るんだ。残念だけど、行方不明になったり死んじまったりする奴も多くてな…これ以上そんなことが起きないように、乾杯だ！</text>
+	</string>
+	<string id="esc_provodnik_camp_3">
+		<text>乾杯！</text>
+	</string>
+	<string id="esc_provodnik_camp_4">
+		<text>ああ、うまい！俺はダチのヴィチカとゾーンに来たんだ。あの頃、息子を事故で亡くしてな…女房は外で浮気してた。ったく…もともとこういうことには弱くてな。あのときは本当につらかった。ヴィチカに会って、今のお前と俺みたいに瓶を一、二本空けたら口が軽くなって、悩みを洗いざらい話した。もう家に引き留めるものもなかった。それで、気晴らしにゾーンに行こうって誘いに乗ったんだ。あいつは前からここに来てて、面白い話もいろいろ聞かせてくれた。俺はさほど興味もなかったし、自分には縁がないと思ってたけどな。でもいろいろあったあとで気を紛らわせたくて、二人でコルドンまで来たんだ。 \n \nほら、ほら、お前もつまみを食えって！</text>
+	</string>
+	<string id="esc_provodnik_camp_5">
+		<text>そうだったのか…随分と辛い目に遭ったんだな。もう一杯やろう…</text>
+	</string>
+	<string id="esc_provodnik_camp_6">
+		<text>ヴィチカはコルドンの先に行くって飛び出してな。気の毒に、それが仇になっちまった。もう半年も音沙汰がない。ガーベジから来たストーカーに聞いても、肩をすくめるばかりだ。ガーベジに入った途端、ろくなことがない。バンディットのクズどもがうじゃうじゃいて、どこもかしこもアノマリーだ。そんな場所だって分かってるのに、この忌々しいゾーンに何が俺を引き留めてるんだろうな…あいつが奇跡的に生きてて、また会えるって、心のどこかで期待してるのかもな。 \n \nもう一杯つぐよ…</text>
+	</string>
+	<string id="esc_provodnik_camp_7">
+		<text>つらい話だな。なんて言えばいいか…</text>
+	</string>
+	<string id="esc_provodnik_camp_8">
+		<text>お前まで気に病むなよ。もうちょっと飲もう！</text>
+	</string>
+	<string id="esc_provodnik_camp_9">
+		<text>なんかもうふらついてるな。普段はほとんど飲まないけど、今日はもう一本くらい付き合うぞ！</text>
+	</string>
+	<string id="esc_trader_take_job_0">
+		<text>よう。何の用だ？</text>
+	</string>
+	<string id="esc_trader_take_job_1">
+		<text>よう、シドロヴィッチ！ゾーンに戻ってきたぞ。早速仕事がしたいんだが、何かないか？</text>
+	</string>
+	<string id="esc_trader_take_job_2">
+		<text>戻ってきた？お前の顔を見るのは初めてだがな。</text>
+	</string>
+	<string id="esc_trader_take_job_3">
+		<text>勘弁してくれよ、シド！俺だよ、アックスだ！</text>
+	</string>
+	<string id="esc_trader_take_job_4">
+		<text>ああ！そうだ、アックスか！斧を持ってゾーンに押しかけてきた奴だな！</text>
+	</string>
+	<string id="esc_trader_take_job_5">
+		<text>でも、斧で犬を一匹仕留めたんだぞ！</text>
+	</string>
+	<string id="esc_trader_take_job_6">
+		<text>斧で仕留めたって？うちの連中が手負いにしたんだ。お前は、かわいそうなミュータントにとどめを刺しただけだろ。</text>
+	</string>
+	<string id="esc_trader_take_job_7">
+		<text>はいはい、じゃれ合ってる暇はないんだ。俺に回せる仕事はあるか？</text>
+	</string>
+	<string id="esc_trader_take_job_8">
+		<text>昨日あれだけ飲んだんだ。仕事を探すなら、まずはしっかり寝て酔いをさましてこい！</text>
+	</string>
+	<string id="esc_trader_take_job_9">
+		<text>ちょっと飲んだだけさ…</text>
+	</string>
+	<string id="esc_trader_take_job_10">
+		<text>まあいい。仕事が二つほどある。うちでアーティファクトを集めてる奴が、採りに出たきり行方知れずでな。値打ちもんを見つけてずらかったか、近くの犬どもが値打ちもんを見つけてそいつを食っちまったかだろう。ひとっ走り見てきてくれ。橋の下のトンネルのそばにアノマリーがある。そいつはそこへ向かったんだ。</text>
+	</string>
+	<string id="esc_trader_take_job_11">
+		<text>報酬は？</text>
+	</string>
+	<string id="esc_trader_take_job_12_1">
+		<text>片づけてから話そう。装備はあるな。兵隊にだけは見つかるなよ。昨晩、警報を鳴らして誰かを捜してたそうだ。ルーキーのバカどもめ！検問所をそっと抜けることもできんのか。</text>
+	</string>
+	<string id="esc_trader_take_job_12_2">
+		<text>片づけてから話そう。とりあえず、この銃を持ってけ。兵隊にだけは見つかるなよ。昨晩、警報を鳴らして誰かを捜してたそうだ。ルーキーのバカどもめ！検問所をそっと抜けることもできんのか。</text>
+	</string>
+	<string id="esc_trader_take_job_13">
+		<text>まったく、間抜けな連中だな！じゃ、トンネルに行ってくる。</text>
+	</string>
+	<string id="esc_kutek_dialog_0">
+		<text>ちくしょう、バレたか！</text>
+	</string>
+	<string id="esc_kutek_dialog_1">
+		<text>どうなってんだ？あの死体からお前のPDAが出てきたんだ。死んだと思ったぞ！</text>
+	</string>
+	<string id="esc_kutek_dialog_2">
+		<text>そのつもりだったんだ…死んだって、みんなに思わせたくてな。タダでシドのために働くのはもううんざりだ！借金があるんだよ。それも相当な額だ。そう簡単には足を洗えないし、返すにはまだ何か月も働かなきゃならなかった。それで一芝居打つことにした。犬にかじられた死体を見つけて、俺のスーツを着せてPDAを入れといたんだ。</text>
+	</string>
+	<string id="esc_kutek_dialog_3">
+		<text>よくやるよ！で、なんで戻ってきたんだ？</text>
+	</string>
+	<string id="esc_kutek_dialog_4">
+		<text>トンネルの近くで検出器を落としたんだ。もったいなくて置いていけないだろ。</text>
+	</string>
+	<string id="esc_kutek_dialog_5">
+		<text>分かった。ビビるなよ、シドには黙っとく。</text>
+	</string>
+	<string id="esc_kutek_dialog_6">
+		<text>本当か？助かるよ！何か礼ができりゃいいんだが、今は何も持ってなくてな。アグロプロムのほうへ行くつもりだ。あっちで何か拾えればいいんだが。ほら、エナジードリンクが一缶あった。気持ちだけだけど、受け取ってくれ！</text>
+	</string>
+	<string id="esc_kutek_dialog_7">
+		<text>ああ…この一缶があればさぞ長生きできるだろうな。じゃあ、気をつけてな！</text>
+	</string>
+	<string id="esc_kutek_idle_dialog_0">
+		<text>ストーカー、頼むからトレーダーには言わないでくれよ！</text>
+	</string>
+	<string id="esc_kutek_idle_dialog_1">
+		<text>落ち着けって。言わないから。</text>
+	</string>
+	<string id="esc_trader_collector_arts_0">
+		<text>シド…お前んとこのクチョークはもうおしまいだ。</text>
+	</string>
+	<string id="esc_trader_collector_arts_1">
+		<text>何があった？</text>
+	</string>
+	<string id="esc_trader_collector_arts_2_1">
+		<text>犬にやられた。トンネルのそばに、食い荒らされた死体が転がってる。ほら、あいつのPDAだ。</text>
+	</string>
+	<string id="esc_trader_collector_arts_2_2">
+		<text>ブラインドドッグにやられた。トンネルのそばに転がってる。あいつのPDAと、トンネルにあったアーティファクトを持ってきた。</text>
+	</string>
+	<string id="esc_trader_collector_arts_2_3">
+		<text>まだ何も。けど、あんたなら手は打てる。そいつ、あんたをだまそうとしたんだ。</text>
+	</string>
+	<string id="esc_trader_collector_arts_3_1">
+		<text>そうか…惜しいな、腕のいい回収役だった。いざとなれば三人分の仕事をこなしたもんだ。何より正直な奴でな。どこで代わりを見つけりゃいいんだ？</text>
+	</string>
+	<string id="esc_trader_collector_arts_3_2">
+		<text>アーティファクトの分は500ルーブル上乗せだ。それ以上は出せん。よくやった。惜しいな、腕のいい回収役だった。いざとなれば三人分の仕事をこなしたもんだ。何より正直な奴でな。どこで代わりを見つけりゃいいんだ？</text>
+	</string>
+	<string id="esc_trader_collector_arts_3_3">
+		<text>何をたくらんだんだ？</text>
+	</string>
+	<string id="esc_trader_collector_arts_4_1">
+		<text>さあな。よかったら俺が代わりにやってみたいんだが、雇ってくれるか？</text>
+	</string>
+	<string id="esc_trader_collector_arts_4_2">
+		<text>誰かの死体に自分のPDAを突っ込んで、ずらかるつもりだったんだ。あんたに借金がたんまりあるから身を隠すってさ。検出器を取りに戻ってきたところを、たまたま捕まえたんだ。</text>
+	</string>
+	<string id="esc_trader_collector_arts_4_3">
+		<text>誰かの死体に自分のPDAを突っ込んで、ずらかるつもりだったんだ。あんたに借金がたんまりあるから身を隠すってさ。検出器を取りに戻ってきたところを、たまたま捕まえた。あと、あんたに渡すアーティファクトも持ってきた。</text>
+	</string>
+	<string id="esc_trader_collector_arts_5_1">
+		<text>ああ、いいぞ。ただし、報酬は期待するな。アーティファクトは一つにつき、出しても1500ルーブルだ。実際いくらになるかは持ってきた物を見てからだな。ほら、まともな検出器を貸してやる。お前のオンボロじゃ何も見つからんだろう。返すのを忘れるなよ！</text>
+	</string>
+	<string id="esc_trader_collector_arts_5_2">
+		<text>あの食わせ者め！あいつがそんなことをするとはな。まあいい、見つけ出してやる。正直に話した分、報酬は少し上乗せしといたぞ。</text>
+	</string>
+	<string id="esc_trader_collector_arts_5_3">
+		<text>あの食わせ者め！あいつがそんなことをするとはな。まあいい、見つけ出してやる。正直に話した分と、アーティファクトの分も合わせて、報酬は少し上乗せしといたぞ。</text>
+	</string>
+	<string id="esc_trader_collector_arts_6_1">
+		<text>よし、決まりだ。座標を教えてくれ。</text>
+	</string>
+	<string id="esc_trader_collector_arts_6_2">
+		<text>よかったら俺が代わりにやってみたいんだが、雇ってくれるか？</text>
+	</string>
+	<string id="esc_trader_collector_arts_7">
+		<text>ふむ、いいだろう。ただし、報酬は期待するな。アーティファクトは一つにつき、出しても1500ルーブルだ。実際いくらになるかは持ってきた物を見てからだな。ほら、まともな検出器を貸してやる。お前のオンボロじゃ何も見つからんだろう。返すのを忘れるなよ！</text>
+	</string>
+	<string id="esc_trader_collector_arts_8">
+		<text>引き受けよう。座標を教えてくれ。</text>
+	</string>
+	<string id="esc_trader_find_arts_0">
+		<text>ふう、アーティファクト探しは終わりだ。</text>
+	</string>
+	<string id="esc_trader_find_arts_1">
+		<text>上出来だ。さあ、何を見つけてきたか見せてみろ。</text>
+	</string>
+	<string id="esc_trader_find_arts_2">
+		<text>ほら、見つけられたのはこれで全部だ。</text>
+	</string>
+	<string id="esc_trader_find_arts_3">
+		<text>よし、十分だ！ほら、お前が汗水流して稼いだ報酬だぞ。</text>
+	</string>
+	<string id="esc_trader_find_arts_4">
+		<text>正気かよ？このアーティファクトの価値の半分にもならないじゃないか！こいつらを取るのに命まで落としかけたのに、はした金しか出さないつもりか！</text>
+	</string>
+	<string id="esc_trader_find_arts_5">
+		<text>アックス、そうカッカするなよ。これ以上は出せないんだ。そもそも俺がまともな検出器を貸してやっただろ？あれがなかったらどうやって見つけたんだ。また見つけてきたら、今度はちゃんとした値で買ってやるよ。そうだ、ファナティックがお前を待ってるぞ、会いたいそうだ！犬の巣を片付けたいらしくてな、もう一人応援が欲しいんだと。急いで行ってやれ！</text>
+	</string>
+	<string id="esc_trader_find_arts_6">
+		<text>やれやれ、相変わらずのドケチめ…</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_0">
+		<text>シド、お前のノートPCはどうしたんだ？去年はまだあったよな、まさか壊れたのか？</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_1">
+		<text>ああ、壊れちまってな。おかげで今はこんなボロ箱で仕事する羽目になってる。やってられん！よく思い出させてくれた。なあ、村の技術者のところまでひとっ走り行ってくれないか。2か月も前に修理に出したんだよ！もう直ってるに決まってるんだが、あいつ腰が重くて持ってきやしないんだ。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_2">
+		<text>腰が重いのはどっちだよ、シド！自分はそこに座って指図してるだけじゃないか。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_3">
+		<text>タダで頼んでるわけじゃないだろ！ほら、行ってこい。この程度の用事だから大金は出せないが、損はさせない。どうせ通り道だろ！</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_4_1">
+		<text>分かったよ、引き受けた。すぐ戻ってくる。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_4_2">
+		<text>いや、シド、お使いみたいな雑用はごめんだ。もっとまともな仕事はないのか…</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_second_0">
+		<text>ちょっと考え直したんだが…さっきは悪かった。ノートPC、まだ取ってくる必要あるか？</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_second_1">
+		<text>いいさ、気にするな！ああ、ノートPCはまだ必要だ。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_second_2">
+		<text>すぐ行ってくる。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_mechanic_0">
+		<text>よう、ミハリチ！シドのノートPCを取りに来たんだ。もう直ったか？</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_mechanic_1">
+		<text>おう、ちょうどよかった。あいつんとこまで届けてる暇がなくてな。ノートPCを持っていってくれ、あと俺からよろしく伝えておいてくれよ。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_mechanic_2">
+		<text>了解、じゃあまたな。</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_0">
+		<text>おい、マヌケ！アノマリーで見つけたもんを全部出しな。さっさとしろ！</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_1">
+		<text>ここはあんたのアノマリーなのか？</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_2">
+		<text>「あんたのアノマリー」だと？ふざけんな、これは強盗だよ、間抜けが！</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_3_1">
+		<text>持ってけよ。だが、ただじゃ済まないぞ。</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_3_2">
+		<text>そんなボロい豆鉄砲で無理すんなよ。そもそも弾は出るのか？</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_4_1">
+		<text>心配ご無用だ。さっさと失せな！</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_4_2">
+		<text>まあ、その…警告はしたからな。俺がお前なら、もうこの辺りは怖くて出歩けねえけどな。</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_5_1">
+		<text>あばよ。</text>
+	</string>
+	<string id="esc_robbery_bandit_dialog_5_2">
+		<text>俺がお前なら、もう口を閉じてるがな。</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_0">
+		<text>また同じセリフかよ！ファナティックの紹介で来たんだ。銃を直してるって聞いたぞ。俺のAKを修理してくれないか？</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_1">
+		<text>後にしてくれ、今は仕事が山積みなんだって言っただろ。今は修理してる暇がない。後でやってやるから、そこに置いていけ！</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_2">
+		<text>ほらよ。なあ、何か俺にできる仕事はないか？修理の間に手伝えることがあればと思ってな。修理代を払う金もほとんどないんだ。</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_3">
+		<text>そういや、ちょうど頼みたいことがある！すごく面白い仕事が一つな…</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_4">
+		<text>焦らすなよ、どんな話なんだ？</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_5">
+		<text>毎晩、放射能沼のある低地で奇妙な光が浮かんでるのが見えるんだ。アーティファクトに違いない！それも、とびきり珍しいやつかもしれん！昼間に行ってみたんだが何も見つからなくてな。どうやら夜にしか現れないらしい。だが夜に行くのは勘弁だ。俺は技術者であって戦闘員じゃない。最近はミュータントもやたら増えてるしな。お前が自分の目で確かめてアーティファクトを取ってきてくれたら、銃を直してやる上に、次からの注文も割引してやる。どうだ？</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_6_1">
+		<text>引き受けるよ。他に手もないし、カラシニコフがなきゃきつい。</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_6_2">
+		<text>夜に行ったことがある。あれは間違いなくポルターガイストだ。でも念のため、もう一度見に行くよ。</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_6_3">
+		<text>夜に行ったことがある。ポルターガイストの仕業だ。そいつらはもう始末した。残念だけど、あんたのアーティファクトはなかったよ。</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_7_1">
+		<text>なら、抗放射線薬を2つ持っていけ。長居するなよ。気をつけてな！</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_7_2">
+		<text>ああ、確かめてくれ。抗放射線薬を2つ持ってけ。なるべく早く頼む。気をつけてな！</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_7_3">
+		<text>期待しちまったよ…まあいい。カラシニコフはここに置いてけ。直ったら連絡する。</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_8_1">
+		<text>すぐ戻る。</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_8_2">
+		<text>なるべくな。じゃあ。</text>
+	</string>
+	<string id="esc_mechanic_repair_dialog_8_3">
+		<text>それでいい。</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_day_0">
+		<text>まだ何か用か？夜になってから来いって言っただろ！</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_day_1">
+		<text>いや、別に…もう行くよ。</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_night_0">
+		<text>よし、今がちょうどいい時間だ。ほら、抗放射線薬を2つ持っていけ。さっさと行ってこい、待ってるぞ。</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_night_1">
+		<text>すぐ行って戻ってくるさ。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_complete_0">
+		<text>ほらよ、爺さん。ノートPCだ。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_complete_1">
+		<text>やっと戻ってきたか！これでまともに仕事ができるぞ。今の作業を片付けて保存しとかないとな。ほら、ささやかな礼だ。受け取ったらゆっくり休んでこい。</text>
+	</string>
+	<string id="esc_trader_notebook_dialog_complete_2">
+		<text>そりゃどうも。</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_1">
+		<text>よし、今がちょうどいい時間だ！ほら、抗放射線薬を2つ持っていけ。アーティファクトが消えないうちにアノマリーへ急げ！</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_2">
+		<text>すぐ行ってくる！</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_0">
+		<text>アーティファクトはどうだった？</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_1_1">
+		<text>まだ調べてるところだ。</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_1_2">
+		<text>おいミハリチ！何がアーティファクトだよ！あそこにいたのはポルターガイストだぞ！それも3体もだ！</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_2">
+		<text>マジかよ…参ったな…</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_3_1">
+		<text>「参ったな」じゃねえよ！こっちはギリギリで仕留めたんだぞ。</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_3_2">
+		<text>「参ったな」じゃねえよ！こっちは命からがら逃げ帰ってきたんだぞ！</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_4">
+		<text>うーん…あんなに光ってたのにな…</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_5">
+		<text>とにかく、何が光ってようがもうどうでもいい。俺のAKを直してくれ！</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_6">
+		<text>分かった、直すって。しばらくその辺をぶらついててくれ。終わったら連絡するよ。</text>
+	</string>
+	<string id="esc_mechanic_quest_polters_compl_7">
+		<text>よし、頼んだぞ。</text>
+	</string>
+	<string id="esc_mechanic_repair_ar_fialog_final_0">
+		<text>さて、俺のボロAKはどうなった？見せてくれ。</text>
+	</string>
+	<string id="esc_mechanic_repair_ar_fialog_final_1_1">
+		<text>ほらよ、新品同様だ！また何か直すもんがあったら持ってこい。今なら時間にも少し余裕ができたからな。</text>
+	</string>
+	<string id="esc_mechanic_repair_ar_fialog_final_1_2">
+		<text>ほらよ、新品同様だ！ポルターガイストを片付けてくれた礼だ。この弾も持ってけ。これでもう、あのアノマリーに近づこうなんて気も起きねえな。何か直すもんがあったらまた持ってこい。今なら時間にも少し余裕ができたからな。</text>
+	</string>
+	<string id="esc_mechanic_repair_ar_fialog_final_2">
+		<text>ありがとう、またそのうち顔を出すよ！</text>
+	</string>
+	<string id="fanat_logovo_dialog_0">
+		<text>よう！シドロヴィッチから聞いたぞ、ミュータントを片付けに行くんだってな。もう一人応援が要るか？</text>
+	</string>
+	<string id="fanat_logovo_dialog_1">
+		<text>助かるな！手伝ってくれるか？</text>
+	</string>
+	<string id="fanat_logovo_dialog_2">
+		<text>手伝う気はあるさ。で、報酬はどれくらい出るんだ？</text>
+	</string>
+	<string id="fanat_logovo_dialog_3">
+		<text>報酬だと？俺たち自身のためだろ。村に連中を入り込ませないためだ！</text>
+	</string>
+	<string id="fanat_logovo_dialog_4">
+		<text>なら悪いな。俺にはちょっと別の予定があるんだ。</text>
+	</string>
+	<string id="fanat_logovo_dialog_5">
+		<text>まあ、もちろん村の共有資金から装備と少しばかりの金は出すつもりだったがな…</text>
+	</string>
+	<string id="fanat_logovo_dialog_6">
+		<text>そいつは話が別だ！</text>
+	</string>
+	<string id="fanat_logovo_dialog_7">
+		<text>じゃあよく聞け。俺たち4人で、しょっちゅう村を襲ってくるシュードドッグどもを撃ち殺しに行く。連中、化け物みたいに増えやがるからな！たいてい車両基地の向こうあたりに溜まってる。だが、ただ撃ち殺すだけじゃ足りない。巣を見つけ出して木っ端微塵に吹き飛ばすんだ！</text>
+	</string>
+	<string id="fanat_logovo_dialog_8">
+		<text>作戦は？</text>
+	</string>
+	<string id="fanat_logovo_dialog_9">
+		<text>ウルフが機関車の近くにダイナマイトを隠してある。村から道なりに真っ直ぐ線路の盛り土まで行って、右に曲がって歩けば遠くからでも機関車が見えるから、その辺りを探せ。ダイナマイトを取ったら指定した地点へ来い。俺たちが犬どもを撃って援護している間に、お前が巣穴のそばにダイナマイトを仕掛ける。そしたら起爆だ。簡単だろ。まあ、言うほど楽じゃないがな。ぐずぐずするなよ！</text>
+	</string>
+	<string id="fanat_logovo_dialog_10">
+		<text>分かった。行ってくる。</text>
+	</string>
+	<string id="fanat_logovo_wait_dialog_0">
+		<text>ダイナマイトはもう手に入れたか？急げ、こっちはもう出発するところだぞ！</text>
+	</string>
+	<string id="fanat_idle_dialog_0">
+		<text>ん、何か用か？</text>
+	</string>
+	<string id="fanat_idle_dialog_good_0">
+		<text>よう、アックス！何か用か？</text>
+	</string>
+	<string id="fanat_logovo_complete_0">
+		<text>ふう！激しい撃ち合いだったが、意外と早く片付いたな！これでしばらくは連中も増えまい！ほら、約束通り少しばかりの金とAKだ。ただ、修理が必要だぞ。ボロボロすぎて、1発撃つたびにジャムる始末なんでな。</text>
+	</string>
+	<string id="fanat_logovo_complete_1">
+		<text>どこで直せるんだ？腕の立つ奴がいるのか？</text>
+	</string>
+	<string id="fanat_logovo_complete_2">
+		<text>村に技術者がいる。ミハリチって呼ばれてる奴だ。そいつに頼んでみろ。タダじゃ直してくれないが、まあ話はつくだろ。</text>
+	</string>
+	<string id="fanat_logovo_complete_3">
+		<text>分かった、ありがとう！</text>
+	</string>
+	<string id="fanat_logovo_complete_4">
+		<text>俺たちは村へ戻るつもりだ。お前も一緒に来るか？</text>
+	</string>
+	<string id="fanat_logovo_complete_5_1">
+		<text>ああ、行こう。ちょうど銃のことでミハリチに顔を出しておくよ。</text>
+	</string>
+	<string id="fanat_logovo_complete_5_2">
+		<text>俺はもう少しこの辺りを見て回るよ。先に行ってくれ、また後でな。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_0">
+		<text>ちょっといいか、あんた。頼みがあるんだが、今ヒマか？俺のこと覚えてるよな、ファナティックと一緒に犬の巣を片付けた仲間だ。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_1_1">
+		<text>ああ、話してみな。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_1_2">
+		<text>また今度にしてくれ。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_2_1">
+		<text>ユロクを知ってるか？ほら、うちのガイドだよ！実を言うと、最近あいつがある野郎に金を踏み倒されてな、相手が返そうとしないんだ。簡単な話さ。昔ユロクに命を救われたことがあるから力になってやりたいんだが、俺はキャンプから遠くへ離れられないんでな、規律ってやつだよ、くそっ。相手が誰で、普段どこに溜まってるかは分かってる。お前にはそいつから金を絞り取ってきてもらいたいだけだ。大人しく払わなかったら、どうすりゃいいか分かるな。8000ルーブル持ってきてくれたら俺がユロクに渡す。命の恩返しってやつさ。残りは自分の懐に入れていいし、俺からも別に礼を出す。座標は今すぐ送るよ。引き受けてくれ！</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_2_2">
+		<text>時間ができたらまた声をかけてくれ。いつでも頼みたいからな。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_3_1">
+		<text>座標をよこせ。いい奴のためなら手を貸してやるよ。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_3_2">
+		<text>いやいや、ごめんだな！他の奴に頼んでくれ。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_4_1">
+		<text>たいてい製粉所のあたりをうろついて何か嗅ぎ回ってる。何を探してるんだか知らんがな…健闘を祈るぞ！</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_4_2">
+		<text>気が変わったらまた来いよ。まだ頼みたいことに変わりはないからな。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_5">
+		<text>すぐ行ってくる！</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_6_1">
+		<text>さあ、どうかな。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_6_2">
+		<text>考えとくよ。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_second_dialog_0">
+		<text>さっき言ってた仕事ってなんだ？話してみな。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_dialog_1">
+		<text>ユロクを知ってるか？ほら、うちのガイドだよ！実を言うと、最近あいつがある野郎に金を踏み倒されてな、相手が返そうとしないんだ。簡単な話さ。昔ユロクに命を救われたことがあるから力になってやりたいんだが、俺はキャンプから遠くへ離れられないんでな、規律ってやつだよ、くそっ。相手が誰で、普段どこに溜まってるかは分かってる。お前にはそいつから金を絞り取ってきてもらいたいだけだ。大人しく払わなかったら、どうすりゃいいか分かるな。8000ルーブル持ってきてくれたら俺がユロクに渡す。命の恩返しってやつさ。残りは自分の懐に入れていいし、俺からも別に礼を出す。座標は今すぐ送るよ。引き受けてくれ！</text>
+	</string>
+	<string id="esc_fanat_friend_quest_second_dialog_2_1">
+		<text>座標をよこせ。いい奴のためなら一肌脱ぐさ。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_second_dialog_2_2">
+		<text>もっと別の話を期待してたんだがな。そういうのは興味ない。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_second_dialog_3_1">
+		<text>たいてい製粉所の周辺に溜まって何か嗅ぎ回ってるみたいだ…</text>
+	</string>
+	<string id="esc_fanat_friend_quest_second_dialog_3_2">
+		<text>まあ、やる気になったらまた顔を出してくれ。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_second_dialog_4_1">
+		<text>すぐ行ってくる！</text>
+	</string>
+	<string id="esc_fanat_friend_quest_second_dialog_4_2">
+		<text>さあ、どうかな。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_third_dialog_0">
+		<text>金を踏み倒した奴の件、まだ引き受けられるか？</text>
+	</string>
+	<string id="esc_fanat_friend_quest_third_dialog_1">
+		<text>ああ、もちろんだ。たいていあのクズは製粉所のそばをうろついてる。何か嗅ぎ回ってるらしいがな、くそっ。金を絞り取ってくれば報酬を出す。前にも言った通り、必要なのは8000だ。残りは好きにしていい、それに俺からも別に礼を出す。</text>
+	</string>
+	<string id="esc_fanat_friend_quest_third_dialog_2">
+		<text>待ってろ、すぐ戻る。</text>
+	</string>
+	<string id="esc_provodnik_buhaem_0">
+		<text>おお、よく来たな、座れよ！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_1">
+		<text>よう。今までどこにいたんだ？何か新しい話はあるか？</text>
+	</string>
+	<string id="esc_provodnik_buhaem_2_1">
+		<text>どこって？ポンコツ連中を案内してたんだよ、俺の仕事を忘れたのか？ニュースなんてほとんどないな、最近新しい銃を手に入れたくらいで、あとはいつも通りだ。ほら、注ぐぞ、へへへ。</text>
+	</string>
+	<string id="esc_provodnik_buhaem_2_2">
+		<text>どこって？ポンコツ連中を案内してたんだよ、俺の仕事を忘れたのか？ニュースなんてほとんどないな、最近新しい銃を手に入れたくらいで、あとはいつも通りだ。そうだ、この無線機を持っていけ。前に話した兵士の死体から見つけたんだ。残ってたのはこれだけだが、役に立つだろ。連中の銃や荷物は誰かが先に拝借していったみたいでな、どういうわけか無線機だけ残ってたんだ。気づかなかったのかもしれないな。秘密の話があるときはPDAの代わりにこれで連絡してくれよ、はは。</text>
+	</string>
+	<string id="esc_provodnik_buhaem_3_1">
+		<text>注いでくれ！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_3_2">
+		<text>ありがとな！よし、飲むか？</text>
+	</string>
+	<string id="esc_provodnik_buhaem_4">
+		<text>くうっ、効くねえ！\n \nお前のほうはどうだ？ガーベジへ行く気はまだ変わってないのか？俺は今でもちょっと怖くてな、あそこはバンディットだらけだろ！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_5_1">
+		<text>まあボチボチさ、シドの下で働いてる。あそこまでのドケチもなかなかいないぞ！ガーベジか？ずっとゾーンの新しい土地を見てみたかったんだよ。面白そうじゃないか？それにガーベジだけじゃない、まだまだ面白い場所がたくさんあるんだ！あ、言い忘れてた、兵士たちの情報をくれて助かったよ。あの場所を調べてみたら、死体の一つから頑丈な無線機を見つけてな、お前のと同じやつだ。これでPDAの電波が届かないときでも連絡が取れるぞ。</text>
+	</string>
+	<string id="esc_provodnik_buhaem_5_2">
+		<text>まあボチボチさ、シドの下で働いてる。あそこまでのドケチもなかなかいないぞ！ガーベジか？ずっとゾーンの新しい土地を見てみたかったんだよ。面白そうじゃないか？それにガーベジだけじゃない、まだまだ面白い場所がたくさんあるんだ！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_6_1">
+		<text>無線機は間違いなく役に立つな。あの仏さんたちはもう丸裸だと思ってたよ。どうやら俺の方が後から見に行ったみたいだな。それで、何の話だったっけ…新しい土地か？そんなもん、何が面白いんだよ？どこもただの廃墟だらけだ、外の世界にもいくらでもあるだろ。ただ、厄介な違いが一つある。ちょっと油断しただけで、すぐ背中に何か飛んでくるんだ！そんな目にあいたいのか？</text>
+	</string>
+	<string id="esc_provodnik_buhaem_6_2">
+		<text>そんなもん、何が面白いんだよ？どこもただの廃墟だらけだ、外の世界にもいくらでもあるだろ。ただ、厄介な違いが一つある。ちょっと油断しただけで、すぐ背中に何か飛んでくるんだ！そんな目にあいたいのか？</text>
+	</string>
+	<string id="esc_provodnik_buhaem_7">
+		<text>大げさだな！それより俺と一緒に行かないか？金を貯めてまともな装備を買いそろえて、コルドンの先へ行こうぜ！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_8">
+		<text>いや、遠慮しとくよ相棒、俺はここで十分だ。稼ぎはいいし、食うにも着るにも困ってない、これ以上何が要る？だから俺はパスだ、悪いな。\n \nなんだ、間が空きすぎだろ！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_9">
+		<text>ほら、さっさと注げよ、はは！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_10">
+		<text>はあ、アックス、本気で行くつもりなら本当に気をつけろよ。あそこはリゾートじゃないんだ、どれだけの奴が命を落としたか知ったらゾッとするぞ！ほら、俺のダチのヴィチカだってそうだ。あいつとは赤ん坊の頃からの付き合いだったのに、コルドンの外へ出るって言い出してな。2、3日は連絡が取れてたんだが、もう半年も音沙汰なしだ。間違いなく死んじまったんだろう…\n \n飲もう…</text>
+	</string>
+	<string id="esc_provodnik_buhaem_11">
+		<text>よし、飲もうぜ！\n \nで、あんたはどうしてそんなに大勢死んだって分かるんだ？どうせ作り話だろ。俺が自分の目で確かめてくるよ、へへ、ついでにお前のヴィチカも見つけてきてやる。俺が無事に戻ってきたら、危険だなんて話は全部デタラメってことだな。</text>
+	</string>
+	<string id="esc_provodnik_buhaem_12">
+		<text>こうして座って考えてるとさ、俺にはお前しか話す相手がいないんだよ、本当に誰もいないんだ…お前はもう実の兄弟みたいなもんなんだよ！コルドンの外になんて出るな、後悔するぞ！実際にそういう例がいくつもあるだろ！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_13">
+		<text>しんみりするなよ！大丈夫だって。ちょっと行って帰ってくるだけさ、そしたら感想を聞かせてやる。「実際にあった」だって？俺なら切り抜けられる、運がいいんだから。それに俺だって、お前以外に誰もいないんだ…\n \nもう1杯くれ！</text>
+	</string>
+	<string id="esc_provodnik_buhaem_14">
+		<text>そんな危険を冒すことはないぞ。お前はまだ若くて血気盛んなんだよ…あっという間に命を落とすぞ。あっちじゃベテランだって死んでるんだ、お前みたいなのが行ってどうする！目を覚ませ、あんな場所に行く理由なんてない！\n \nもう1杯やるか？</text>
+	</string>
+	<string id="esc_provodnik_buhaem_15">
+		<text>ううっ、また気持ち悪くなってきた、飲みすぎたか、くそっ…頭が…</text>
+	</string>
+	<string id="esc_trader_take_second_job_0">
+		<text>よう！仕事はあるか？</text>
+	</string>
+	<string id="esc_trader_take_second_job_1">
+		<text>おお、よく来たな！実は一つあるんだ。お前、なかなかうまくやってくれたからな、この仕事を任せて後悔しないといいが…</text>
+	</string>
+	<string id="esc_trader_take_second_job_2">
+		<text>聞こう。</text>
+	</string>
+	<string id="esc_trader_take_second_job_3">
+		<text>もうすぐ軍の検問所に科学者の一団が到着する。連中がこんなところで何の用なんだかさっぱり分からん！分かってるのは、もうすぐ兵士たちを連れて野外調査に出かけるってことだけだ。</text>
+	</string>
+	<string id="esc_trader_take_second_job_4">
+		<text>野外調査って何をするんだ？</text>
+	</string>
+	<string id="esc_trader_take_second_job_5">
+		<text>それを突き止めたいんだよ。もしかしたらストーカーどもに不利なことを企んでるのかもしれん、そうなれば俺の商売にも響くからな。何もかも知っておく必要がある。だから連中の後をつけろ。尾行するんだ、くれぐれも慎重にな。どこへ行って何をするのか見てこい。終わったら報告だ。よし、行け！報酬は後で払う。</text>
+	</string>
+	<string id="esc_trader_take_second_job_6">
+		<text>分かった、きっちりやってくるよ。</text>
+	</string>
+	<string id="esc_trader_scients_task_complete_0">
+		<text>科学者たちを尾行してきたぞ。車両基地の裏の空き地まで行って、変な機械を設置してた。</text>
+	</string>
+	<string id="esc_trader_scients_task_complete_1">
+		<text>変な機械だと？</text>
+	</string>
+	<string id="esc_trader_scients_task_complete_2">
+		<text>ほら、これだ！</text>
+	</string>
+	<string id="esc_trader_scients_task_complete_3">
+		<text>正気かお前！？なんでそんなもんをここに持ち込んだんだ？何の機械かも分からんのだぞ！お前がこんな真似をするとは思わなかった…</text>
+	</string>
+	<string id="esc_trader_scients_task_complete_4">
+		<text>まずったな。そこまで考えてなかった…</text>
+	</string>
+	<string id="esc_trader_scients_task_complete_5">
+		<text>手の中で爆発しなかっただけ感謝しろ！まったく…いいか、技術者のところへ持っていけ。あいつなら見て何の機械か分かるかもしれん。それに、後で元の場所に戻しておいたほうがいいぞ！</text>
+	</string>
+	<string id="esc_technic_inspect_obj_first_0">
+		<text>よう！シドロヴィッチがこいつを見てくれってさ。何の機械か分からなくてな。あんたなら分かるかと思って。</text>
+	</string>
+	<string id="esc_technic_inspect_obj_first_1">
+		<text>ふーむ…ちょっと見てみよう。待ってろ…</text>
+	</string>
+	<string id="esc_technic_inspect_obj_first_2">
+		<text>…</text>
+	</string>
+	<string id="esc_technic_inspect_obj_second_0">
+		<text>ちくしょう！スイッチを入れた途端に…</text>
+	</string>
+	<string id="esc_technic_inspect_obj_second_1">
+		<text>電源を切れ！</text>
+	</string>
+	<string id="esc_technic_inspect_obj_second_2">
+		<text>今やってる！</text>
+	</string>
+	<string id="esc_technic_inspect_obj_second_3">
+		<text>急げ！俺はみんなと襲撃を食い止めてくる！</text>
+	</string>
+	<string id="esc_technic_inspect_obj_third_0">
+		<text>撃退できたか！？</text>
+	</string>
+	<string id="esc_technic_inspect_obj_third_1">
+		<text>なんとかな！それで、あの機械の電源は切れたのか？</text>
+	</string>
+	<string id="esc_technic_inspect_obj_third_2">
+		<text>ああ、助かったよ。ようやく止め方が分かった！</text>
+	</string>
+	<string id="esc_technic_inspect_obj_third_3">
+		<text>正体は分からんが、こいつがミュータントをここに引き寄せたんだ。あんたが電源を切った途端、あいつら嘘みたいに消えたぞ！</text>
+	</string>
+	<string id="esc_technic_inspect_obj_third_4">
+		<text>どうやらそうらしいな…</text>
+	</string>
+	<string id="esc_technic_inspect_obj_third_5">
+		<text>シドロヴィッチのところへ行ってくる。そいつをよこしてくれ。</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_0">
+		<text>何と言ったらいいか…</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_1">
+		<text>お前は黙って聞いてろ！このドジで間抜けな野郎が！なんであんなもんをここに持ち帰ったんだ！？よく覚えておけ。俺と仕事がしたいなら、その空っぽの頭をちゃんと使え！</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_2">
+		<text>二度とこんな真似はしない！</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_3">
+		<text>いいか…お前のやらかしを知ってるのは、このキャンプで俺と技術者だけだ。このまま伏せておいてやる。だがその代わり、仕事がある。最後の仕事だ。悪いが、もうお前とは関わりたくないんでな。報酬もなしだ！</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_4">
+		<text>分かった…何をすればいい？</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_5">
+		<text>汚名返上する唯一のチャンスは、あの代物を車両基地のバンディットどもに押し付けて起動させることだ。うまくいけばあのクズどもを片付けられるかもしれん。もちろん普通に撃ち殺しても構わんが、そんなのは俺の知ったことじゃない。とにかくあそこに装置を置いてこい、あんな連中が二度と棲みつかないようにな。</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_6">
+		<text>いい作戦だな！</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_7">
+		<text>よし、さっさと行け！忘れるな、この仕事をしくじったら、今回の騒ぎがお前のせいだって全員にバラしてやるからな！</text>
+	</string>
+	<string id="esc_trader_techic_complete_dialog_8">
+		<text>分かった…</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_0">
+		<text>ううー…</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_1">
+		<text>よう。なんで寝転がってんだ？</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_2">
+		<text>あんなに飲むんじゃなかった…気分最悪だ。</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_3">
+		<text>そうか。話があったんだけど、今はやめといた方がよさそうだな。</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_4">
+		<text>話なら聞くよ。その前に、ひとつ頼まれてくれないか？</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_5">
+		<text>何だ？</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_6">
+		<text>せっかくの稼ぎがふいになりそうだ。こんな酔っぱらった状態でルーキーを迎えに行けねえよ。代わりに行ってくれないか？金は全部お前がもらっていい。</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_7">
+		<text>いいぜ、行ってくるよ！</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_8">
+		<text>今度は検問所に金を握らせた兵隊がいるはずだ。そいつなら問題ないが、行くなら朝早くがいい。他の兵隊も眠くて一番気が緩む頃だからな。</text>
+	</string>
+	<string id="esc_provodnik_dialog_no_job_9">
+		<text>任せとけ、きっちりやってくる！</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_0">
+		<text>あんた誰だ？ガイドか？てっきりハゲが来ると思ってたんだが。俺が話をつけたやつはどこだ？</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_1">
+		<text>ハゲならエロ動画に出てるよ。俺がガイドだ。手短にいくぞ。下に降りたら、倒木の手前で左に曲がれ。そこから村が見える。よし、行くぞ。</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_stop_0">
+		<text>おっと…あんたがガイドか？ハゲが来ると思ってたんだが…俺たちが話をつけたやつはどこだ？</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_stop_1">
+		<text>ハゲならエロ動画にでも出てるよ。今は俺が案内する。で、用意はいいか？行こうか？</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_stop_2">
+		<text>正気かよ？行くのは朝だ！夜は何も見えねえし、朝ならちょうどいい。4時から8時までなら行ける。それを過ぎたら無理だ。危ない橋は渡りたくねえし、兵隊も油断しちゃいねえ。</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_stop_3">
+		<text>分かった。</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_stop_wait_0">
+		<text>朝にしか行かねえって、さっきはっきり言ったろ。まだ何か用か？</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_stop_wait_1">
+		<text>分かったよ。</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_wait_start_0">
+		<text>で、準備はいいか？行こうか？</text>
+	</string>
+	<string id="esc_actor_provodnik_dialog_wait_start_1">
+		<text>俺はいいけど、お前らはな…とにかくトンネルを出たら、有刺鉄線沿いに倒木まで進め。そこから左に曲がって、静かに村へ向かう。行くぞ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_dialog_0">
+		<text>ふざけんな、なんて奴らを寄こしやがったんだ！顔面を殴られて、バックパックを取られた。隠しといた金は見つからなかったけどな。クソ野郎どもめ！</text>
+	</string>
+	<string id="esc_provodnik_robbery_dialog_1">
+		<text>なんだって？まいったな。俺が行くべきだった。</text>
+	</string>
+	<string id="esc_provodnik_robbery_dialog_2">
+		<text>あいつら、どこを探しゃいい？装備を取り返さないと。やっと稼げるようになって、ガーベジに行くつもりだったのに…このざまだ！</text>
+	</string>
+	<string id="esc_provodnik_robbery_dialog_3">
+		<text>落ち着け！あいつらは確かに新入りだ。慣れた奴ならベテランのストーカーから盗もうなんて考えねえ。だから遠くへは行ってない。製粉所か農場を探せ。コルドンの外までは逃げてないから安心しろ。悪いが、捜すのは手伝えそうにない。立ってるのもやっとだ。飲みすぎるもんじゃねえな…</text>
+	</string>
+	<string id="esc_provodnik_robbery_dialog_4">
+		<text>捜してみるよ。装備もなしでどうすりゃいいんだ？</text>
+	</string>
+	<string id="esc_provodnik_robbery_dialog_5">
+		<text>悪いな。俺の拳銃くらいしか貸せるもんがない。</text>
+	</string>
+	<string id="esc_provodnik_robbery_dialog_6">
+		<text>それでいい。</text>
+	</string>
+	<string id="esc_novice_robbery_0">
+		<text>殺さないでくれ、頼むから殺さないでくれ！</text>
+	</string>
+	<string id="esc_novice_robbery_1">
+		<text>いいぜ、見逃してやるよ、クソども！だが覚えとけよ、チンピラども。次に俺の前に顔出したら、こうはいかねえぞ！</text>
+	</string>
+	<string id="esc_novice_robbery_2">
+		<text>分かった、もうやらない！装備は箱の中だ、そこの隅にある！ブラックストーカーのご加護を！</text>
+	</string>
+	<string id="esc_novice_robbery_3">
+		<text>何がブラックストーカーだ。与太話を真に受けやがって、このバカどもが！</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_0">
+		<text>あのクズども、ようやく見つけたぜ。ほら、拳銃を返すよ。助かった！</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_1">
+		<text>礼なんかいいさ、相棒！遠くまでは逃げねえって言ったろ。で、荷物は取り返せたか？銃は使わずに済んだんだろうな？</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_2_1">
+		<text>懲らしめるために一人やった。もう一人は農場に残ってる。小僧、震え上がってやがった。まあこれでストーカーを襲うとどうなるか分かっただろ！</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_2_2">
+		<text>二度とやらかさないように二人ともやった。あいつら調子に乗りすぎなんだよ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_2_3">
+		<text>手は出してない。話をつけて別れたよ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_3_1">
+		<text>よくやった！それでこそストーカーだ。見直したぜ！ほら、これをやるよ。ここじゃ俺には必要ないんだ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_3_2">
+		<text>そりゃやりすぎだ、アックス。あいつらが何を考えてお前を殴ったのかなんて分からん。追い詰められてたのかもしれんしな。お前を殺すことだってできたのに、そうはしなかった。まあ、お前が決めたことだ。俺がとやかく言うことじゃない。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_4_1">
+		<text>おお、ありがとな！実はその、話があって来たんだ…</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_4_2">
+		<text>もうその話はいい。話したいことがあって来たんだ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_5">
+		<text>お前の失敗なら知ってるよ。シドロヴィッチが俺に漏らしたんだ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_6">
+		<text>あのデブめ…</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_7">
+		<text>心配すんな。これ以上、誰にも知られないさ。俺はお前を責める気なんかない。失敗から学ぶもんだよ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_8">
+		<text>ああ、ありがとな。俺はガーベジに行くつもりだ。ここでやることはもうないし、そろそろお別れだな…</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_9">
+		<text>よせよ…別れだなんて。どうせまた会うさ！また一緒に飲もうぜ！</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_dialog_10">
+		<text>もちろんだ！じゃあ、またな！</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_0">
+		<text>あのクズども、ようやく見つけたぜ。ほら、拳銃を返すよ。本当に助かった！</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_1">
+		<text>礼なんかいいさ、相棒！遠くまでは逃げねえって言ったろ。荷物は取り返せたか？銃は使わずに済んだんだろうな？</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_2_1">
+		<text>懲らしめるために一人やった。もう一人は農場に残ってる。小僧、震え上がってやがった。まあこれでストーカーを襲うとどうなるか分かっただろ！</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_2_2">
+		<text>二度とやらかさないように二人ともやった。あいつら調子に乗りすぎなんだよ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_2_3">
+		<text>手は出してない。穏便に済ませたよ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_3_1">
+		<text>よくやった！それでこそストーカーだ。見直したぜ！ほら、これをやるよ。ここじゃ俺には必要ないんだ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_3_2">
+		<text>そりゃやりすぎだ、アックス。あいつらが何を考えてお前を殴ったのかなんて分からん。追い詰められてたのかもしれんしな。お前を殺せたのに、そうはしなかった。まあ、お前が決めたことだ。俺がとやかく言うことじゃない。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_4_1">
+		<text>よかった、ありがとな！実はその、話があって来たんだ…</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_4_2">
+		<text>もうその話はいい。話したいことがあったんだ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_5">
+		<text>だいたい分かるよ。シドロヴィッチのところにもう仕事がないって聞いた。今度はガーベジに行くんだろ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_6">
+		<text>ああ、どうやらここでやることはもうないみたいだ。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_7">
+		<text>俺にできるのは、幸運を祈ることくらいだな。一緒に過ごせて楽しかったよ。ありがとな。</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_8">
+		<text>そろそろお別れかな…</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_9">
+		<text>よせよ…別れだなんて。どうせまた会うさ！また一緒に飲もうぜ！</text>
+	</string>
+	<string id="esc_provodnik_robbery_complete_second_dialog_10">
+		<text>もちろんだ！じゃあ、またな！</text>
+	</string>
+	<string id="esc_stalker_car_dialog_0">
+		<text>おい、ちょっと手を貸してくれないか？</text>
+	</string>
+	<string id="esc_stalker_car_dialog_1">
+		<text>よう、こんなところで何してるんだ？</text>
+	</string>
+	<string id="esc_stalker_car_dialog_2">
+		<text>それがよ、道を歩いてたら車が停まってたんだ！しかもほぼ新品だぞ！軍が置いていったのかもな。エンジンかけようとしたらガソリンが空でさ。だからここに乗り捨てたんだろうな。</text>
+	</string>
+	<string id="esc_stalker_car_dialog_3">
+		<text>そんな鉄くず、放っとけよ。ゾーンで車なんか何に使うんだ？</text>
+	</string>
+	<string id="esc_stalker_car_dialog_4">
+		<text>ちょっと考えがあってな。なあ、手を貸してくれないか？</text>
+	</string>
+	<string id="esc_stalker_car_dialog_5">
+		<text>悪いけど、村まで押してやる気はないぞ。</text>
+	</string>
+	<string id="esc_stalker_car_dialog_6">
+		<text>押さなくていい。村の技術者がガソリンを持ってる。ひとっ走り取ってきてくれ。その間、俺は車を見張ってる。礼はするからさ。どうだ？</text>
+	</string>
+	<string id="esc_stalker_car_dialog_7_1">
+		<text>しょうがないな…ガソリン取ってきてやるよ…礼は期待してるぜ。</text>
+	</string>
+	<string id="esc_stalker_car_dialog_7_2">
+		<text>いやだね。あんたのガソリンのために何キロも歩くほど暇じゃない。じゃあな。</text>
+	</string>
+	<string id="esc_stalker_car_dialog_8">
+		<text>だったらとっとと行けよ！俺はここで親切な奴が通るのを待つからな！</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_0">
+		<text>ミハリチ、ガソリンをひと缶分けてくれないか？</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_1">
+		<text>何に使うんだ？何する気だよ？</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_2">
+		<text>ある男がいい車を見つけたんだけど、ガソリンが空でさ…ひと缶もらえないか？</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_3">
+		<text>なんだそりゃ！車を拾ったからって、俺のガソリンまでタダでもらう気か？1000ルーブルくれりゃ話は済む。どうだ？</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_4_1">
+		<text>ケチくせえな！ほら、1000だ…</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_4_2">
+		<text>ちぇっ、そんなに持ってないな…ちょっと待っててくれ。金を持ってすぐ戻る。</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_4_3">
+		<text>知るかよ！よそで何とかする。</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_5_1">
+		<text>貴重なガソリンだってのに、ケチ呼ばわりかよ…ほら、缶だ。中身はそんなに入ってねえぞ！</text>
+	</string>
+	<string id="esc_stalker_car_technic_dialog_6_1">
+		<text>分かった。じゃあな。</text>
+	</string>
+	<string id="esc_stalker_car_technic_has_money_0">
+		<text>ガソリンの件なんだけど。</text>
+	</string>
+	<string id="esc_stalker_car_technic_has_money_1">
+		<text>金は持ってきたか？</text>
+	</string>
+	<string id="esc_stalker_car_technic_has_money_2_1">
+		<text>持ってきた。</text>
+	</string>
+	<string id="esc_stalker_car_technic_has_money_2_2">
+		<text>おっと、また足りないな…</text>
+	</string>
+	<string id="esc_stalker_car_technic_has_money_2_3">
+		<text>持ってきてない。あんなストーカー、知るかよ。</text>
+	</string>
+	<string id="esc_stalker_car_technic_has_money_3_1">
+		<text>ほら、缶だ。たくさんは入ってないが、お前には足りるだろ。</text>
+	</string>
+	<string id="esc_stalker_car_technic_has_money_3_3">
+		<text>好きにしな。何か要るもんがあったらまた来い。</text>
+	</string>
+	<string id="esc_stalker_car_dialog_9">
+		<text>せいぜい頑張れ…</text>
+	</string>
+	<string id="esc_novice_robbery_wound_0">
+		<text>うっ、くそ…</text>
+	</string>
+	<string id="esc_novice_robbery_wound_1">
+		<text>どうした？おい、立てよ。村までもうすぐだぞ！</text>
+	</string>
+	<string id="esc_novice_robbery_wound_2">
+		<text>気分が悪くなってきた。うう…</text>
+	</string>
+	<string id="esc_novice_robbery_wound_3">
+		<text>ほら、手を貸すから、ゆっくり起きろ…</text>
+	</string>
+	<string id="esc_technic_default_no_meet">
+		<text>悪いな、あんた。今は手が離せないんだ。また今度来てくれ。</text>
+	</string>
+	<string id="esc_fanat_dialog_start_no_meet_0">
+		<text>悪いな、今は手が離せないんだ。あとで来てくれ。シドロのところにでも行って、邪魔しないでくれ。</text>
+	</string>
+	<string id="esc_fanat_dialog_start_no_meet_1">
+		<text>分かったよ…</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_0">
+		<text>どうだ、ガソリンは手に入ったか？</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_1_1">
+		<text>ああ、ほら。</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_1_2">
+		<text>まだだ。待っててくれ。</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_1_3">
+		<text>気が変わった。悪いな。</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_2_1">
+		<text>やるじゃねえか、ありがとよ！ほら、礼だ！</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_3_1">
+		<text>こんなにもらっていいのか？ありがとな！で、この車はどうするんだ？</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_2_3">
+		<text>だったらもういい！別の奴を探す。</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_3_3">
+		<text>せいぜい頑張れ…</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_4_1">
+		<text>もう少しここで知り合いを待つよ。そいつが来たら一緒に考える。とにかく、あんたは頼んだことをやってくれた。それで十分さ。じゃあな。</text>
+	</string>
+	<string id="esc_stalker_car_wait_dialog_5_1">
+		<text>ああ、気をつけてな！</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_0">
+		<text>くそっ、痛え！</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_1">
+		<text>何があった？誰にやられた？</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_2">
+		<text>バンディットのクソどもだ！俺を見るなり…いきなり撃ってきやがった！</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_3">
+		<text>待ってろ、傷を見せてくれ。</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_4">
+		<text>奴ら、車のエンジンをかけようとしてた。ガソリンがないと気づいて、携行缶を取りに自分らの野営地へ戻ったよ。廃車置き場にあるらしい…</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_5">
+		<text>運がいいな。弾は貫通してるし、大事なところは外れたみたいだ。傷口は軽く手当てしといた。あのクズどもがガソリンを持って戻る前に、村へ行け。</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_6">
+		<text>なんとか歩いてみる。あんたも気をつけろよ。奴らに見つかるな。</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_7">
+		<text>ガソリン缶も持っていけるか？俺にはもう必要ないんだ。</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_8">
+		<text>ああ、そうだった…あんたがバンディットを片付けてくれりゃ車に戻れると思う。缶をくれ…奴ら、いつ来てもおかしくないから食い止めてくれ。俺は急いで歩けない…それと、忘れるところだった。これ、手間賃だ！</text>
+	</string>
+	<string id="esc_stalker_car_wound_dialog_9">
+		<text>ありがとな！じゃあ、気をつけて。ゾーンで縁があればまた会おう。</text>
+	</string>
+	<string id="esc_stalker_car_wound_reversed_task_dialog_0">
+		<text>くそっ…痛え…ちくしょう…</text>
+	</string>
+	<string id="esc_stalker_car_wound_reversed_task_dialog_1">
+		<text>何があった？あのクソどもはどこに行った？</text>
+	</string>
+	<string id="esc_stalker_car_wound_reversed_task_dialog_2">
+		<text>どこって…ガソリンを取りに行ったんだよ。車が空だと分かってな。俺をいきなり撃って、死んだと思ったらしい…じきに戻る。急がないと…来てくれてありがとな。この恩は忘れねえよ、ストーカー。</text>
+	</string>
+	<string id="esc_stalker_car_wound_reversed_task_dialog_3">
+		<text>大したことじゃない。どうだ、歩けそうか？ちょっと見せろ。弾は貫通してる。運がよかったな。とにかく、村に行くんだ。</text>
+	</string>
+	<string id="esc_stalker_car_wound_reversed_task_dialog_4">
+		<text>心配すんな。どうにか歩けるよ…改めてありがとな。あとこれ、来てくれた礼だ。気をつけてな。</text>
+	</string>
+	<string id="esc_stalker_car_wound_reversed_task_dialog_5">
+		<text>礼なんかいいよ。俺の立場なら誰でもそうしたさ。じゃあ、気をつけて。ゾーンで縁があればまた会おう。</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_0">
+		<text>怖がらなくていい。こっちに来いよ。何か用か？</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_1_1">
+		<text>いや、その…通りかかっただけなんだけど。すげえな、全員エクソスケルトンじゃないか。しかもコルドンで！</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_1_2">
+		<text>いや、後でまた来るよ。</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_2">
+		<text>別に珍しいことじゃない。つい最近遠征から戻ったところでな。よくここで骨休めしてるんだよ。</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_3">
+		<text>あんたたちの装備、本当にすげえな…それで、どこから戻ってきたんだ？</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_4">
+		<text>信じねえだろうが、チョルノービリ原発まで行ってきた。放射線が強すぎて引き返したが、その先が気になる。どう抜けたもんか。アーティファクトでもあるかねえ。俺たちは元々5人だ。俺がブルートで、たき火のそばにいるのがグレイブディガーとゲリラ。あとはウォーホースとミュートだ。安らかに眠ってくれ…ウォーホースは原発でモノリスに撃たれた。俺たちが逃げてたプサイフィールドの真ん中で倒れてな。あの場所でなきゃ助かったかもしれねえ。ミュートは軍事倉庫へ偵察に行ったきり、2か月も連絡がない。たぶん死んだんだろうが…ウォーホースと違ってまだ望みはある。本人か遺体を見つけたら知らせてくれ。大事なことなんだ。</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_5">
+		<text>もちろんだ！すごい話だな。で、チョルノービリ原発ってどんなところなんだ？何か面白いものはあるのか？</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_6">
+		<text>見るようなもんはねえよ！若いの、あそこには近づくな。何が待ってるか分からねえ。俺たちはダチを失って、あんな呪われた場所に行ったことを後悔してる。とはいえ、めったに見ないアーティファクトが一面に転がってる。厄介なのはモノリスと放射線だが、装備さえあれば抜けられる場所もある。やっぱり奥まで行ってみてえな…そうだ、願望機って聞いたことあるか？光る石で、願いをかなえてくれるそうだ。ゾーンの中心、チョルノービリ原発の石棺の下にあるらしい。与太話だとは思うが、じゃあモノリスは何を守ってるんだ？そう考えると、まだ見に行く理由はあるな。ところで、お前は何者だ？</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_7">
+		<text>あ、アックスっていうんだ。よろしく。俺もチョルノービリ原発には一度行ってみたい。かなり危ないだろうけど、アーティファクトを一生分拾えるかもしれないだろ！願望機ってのもあるって言ってたな。そっちはあまり信じてないけど、話を聞いたらますます行きたくなったよ。質問攻めにして悪かったな。あんたみたいなベテランにはめったに会えないからさ。いろいろ教えてくれてありがとう。話せてよかったよ。</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_8">
+		<text>じゃあ、こうしよう、アックス。暇ができて気が向いたら顔を出せ。楽な仕事ならあるぞ。</text>
+	</string>
+	<string id="esc_stalker_most_leader_dialog_start_9">
+		<text>必ず寄るよ。改めてありがとう。</text>
+	</string>
+	<string id="esc_stalker_most_leader_def_dialog_phrase">
+		<text>おう、アックス。仕事の話か？それとも顔を出しに来ただけか？</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_0">
+		<text>ここは通行禁止だ、ストーカー。</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_1">
+		<text>この先に用がある。</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_2">
+		<text>通せねえな！\nだがどうしてもってんなら…話は別だ。そうだな、500ルーブルで通してやるよ。</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_3_1">
+		<text>ほら。</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_3_2">
+		<text>金はない。</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_4_1">
+		<text>よく聞けよ。今だけ、ここを通ったのは蚊と蝶だけってことにしてやる。この先は何があっても知らねえぞ。</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_4_2">
+		<text>だったら来た道を戻れ。金ができたら来い。こっそり抜けようとしたら、犬みてえに撃ち殺すぞ。</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_5_1">
+		<text>分かったよ。じゃあな、隊長。</text>
+	</string>
+	<string id="esc_bridge_soldiers_start_5_2">
+		<text>それじゃ…</text>
+	</string>
+	<string id="esc_bridge_soldiers_wait_0">
+		<text>とっとと行け。もたもたするな！</text>
+	</string>
+	<string id="esc_bridge_soldiers_wait_1">
+		<text>もう行くよ。そういきり立つな！</text>
+	</string>
+	<string id="esc_bridge_dialog_patrol_0">
+		<text>どこへ行く気だ、ストーカー！ここは通行禁止だ。倍払うか、引き返すかだ！</text>
+	</string>
+	<string id="esc_bridge_dialog_patrol_1_1">
+		<text>揉め事はごめんだ、隊長。ほら、金だ。</text>
+	</string>
+	<string id="esc_bridge_dialog_patrol_1_2">
+		<text>金なんか持ってない。</text>
+	</string>
+	<string id="esc_bridge_dialog_patrol_1_3">
+		<text>クソ食らえ！</text>
+	</string>
+	<string id="esc_bridge_dialog_patrol_2">
+		<text>よし、とっとと消えろ。</text>
+	</string>
+	<string id="esc_bridge_dialog_patrol_3">
+		<text>もう行く。</text>
+	</string>
+	<string id="esc_village_novice_dialog_00">
+		<text>何か用か？</text>
+	</string>
+	<string id="esc_village_novice_dialog_0">
+		<text>よう！どうだ、誰もいないか？</text>
+	</string>
+	<string id="esc_village_novice_dialog_1">
+		<text>よう！どうだろうな…兵隊がしょっちゅう巡回してる。撃ってこなきゃいいけどな。</text>
+	</string>
+	<string id="esc_village_novice_dialog_2">
+		<text>だよな。この前も出くわすところだった。どうにか逃げたけど。</text>
+	</string>
+	<string id="esc_village_novice_dialog_3">
+		<text>運がよかったな！</text>
+	</string>
+	<string id="esc_village_novice_dialog_4">
+		<text>ここでずっと見張ってんのか？</text>
+	</string>
+	<string id="esc_village_novice_dialog_5">
+		<text>いや、交代でな。あんたもやるか？</text>
+	</string>
+	<string id="esc_village_novice_dialog_6">
+		<text>今は遠慮しとくよ。自分のことで手いっぱいだ。あんたは？何か目的があってゾーンに来たんだろ。村の見張りに来たわけじゃないよな？</text>
+	</string>
+	<string id="esc_village_novice_dialog_7">
+		<text>そりゃそうだ。経験を積んで金を稼いで、ゾーンの奥まで行ってみたい。チョルノービリ原発をこの目で見るのが夢なんだ！思うだけでわくわくするよ！</text>
+	</string>
+	<string id="esc_village_novice_dialog_8">
+		<text>俺もまだ行ったことがない。すげえ見てみたいよ。</text>
+	</string>
+	<string id="esc_village_novice_dialog_9">
+		<text>たどり着くのは大変そうだ。ゾーンは危険だらけだしな…</text>
+	</string>
+	<string id="esc_village_novice_dialog_10">
+		<text>俺たちも覚悟して来たからな。じゃあ、もう行くよ。またな！</text>
+	</string>
+	<string id="esc_village_novice_dialog_11">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_0">
+		<text>この辺の奴じゃないのか？去年ここに来たときは見かけなかったな。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_1">
+		<text>俺と仲間はたいていコルドンをうろついてる。前は橋の向こうに野営地を張って休んでたんだけどな。今は橋に兵隊が戻ってきて、向こうへ渡りにくくなった。金を払うか、アノマリーだらけのトンネルを抜けるか。どっちも御免だから、当分ここにいるよ。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_2">
+		<text>そうか。コルドンの外には行ったことあるか？どんなところだった？</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_3">
+		<text>何度かある。シドロヴィッチに頼まれて、アグロプロムの科学者にアーティファクトを届けたことがあってな。報酬はよかったし、科学者ともいろいろ話せて退屈はしなかった。だが用もないのに近づくもんじゃない。流れ弾を食らったり、とんでもない場所に踏み込んだりする。それにゾーンじゃ、ほかにどんな目に遭うか分からねえしな…</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_4">
+		<text>どんな目だ？</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_5">
+		<text>いろいろあるさ！仲間の話だけど、デューティーの前哨基地で妙なことが起きてるんだと。夜な夜な、何か得体の知れないものが現れるらしい。俺もそういう話は信じない方だが、ゾーンじゃ当事者に近い奴からそんな話を聞くと気味が悪くなる…一体何なんだって、つい考えちまうよ。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_6_1">
+		<text>たぶん作り話さ。とはいえ、本当かもな。近くまで行くことがあったら聞いてみるよ。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_6_2">
+		<text>作り話なんかじゃない！俺もあの前哨基地に行ったが、本当に妙なことが起きてた。煙の塊みたいな奴だ。害はないし、消灯の頃に少しだけ出てくる。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_7_1">
+		<text>まあ、信じるかどうかはあんた次第だ。俺は知ってることを話したまでさ。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_7_2">
+		<text>まいったな！そろそろ遠出はやめるべきかな。コルドンならまだ割に合う。たいして稼げないが、死んだり頭がおかしくなったりする危険もずっと少ない。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_8_1">
+		<text>ありがとな。覚えとくよ。</text>
+	</string>
+	<string id="esc_shaiba_actor_story_dialog_8_2">
+		<text>違いない。じゃ、俺は行くよ。こういう話は今日はもう十分だ。またな。</text>
+	</string>
+	<string id="esc_shaiba_start_dialog_0">
+		<text>よう！線路の土手の向こうに行くつもりだって聞いた。ちょっと頼みを聞いてもらえないか？</text>
+	</string>
+	<string id="esc_shaiba_start_dialog_1">
+		<text>何をすればいい？</text>
+	</string>
+	<string id="esc_shaiba_start_dialog_2">
+		<text>ダチのキリューハが数日前、金目のもんを探しに橋の向こうへ行ったきり、戻ってこない。何があったか分からなくてな。いいもんを拾って、バーで飲んだくれてるだけならいいんだが。あいつにはよくあることだからな。もし途中で会ったら知らせてくれないか？</text>
+	</string>
+	<string id="esc_shaiba_start_dialog_3">
+		<text>約束はできないが、見かけたら知らせるよ。</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_0">
+		<text>キリューハのこと、何か分かったか？</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_1">
+		<text>まだだ。</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_2">
+		<text>すまない。キリューハは死んだ…</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_3">
+		<text>何だって？何があったんだ？</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_4">
+		<text>待て、最後まで聞いてくれ。死ぬ前に話してくれたんだ。しゃべるフレッシュに放棄された製粉所へおびき寄せられたってな。俺もだまされて、やっとのことで倒した。一匹だけで助かったよ。だが土手の向こうのくぼ地には群れでいるんだ。分かるか？</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_5">
+		<text>何だって？どういうことだ？</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_6">
+		<text>奴らのせいで、もう大勢死んでるってことだ。製粉所は死体の山だ。俺たちが倒さなきゃ、いずれ村まで来るぞ。分かったか？ファナティックに話そう。</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_7">
+		<text>何人かのストーカーと遠出してる。戻るのは2、3日後だってさ。</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_8">
+		<text>じゃあ、俺たちで片付けるしかない。いつ野営地を襲ってきてもおかしくないからな。手を貸してくれそうな仲間はいるか？</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_9">
+		<text>いると思う。キリューハはみんなの知り合いだ。断りはしないさ。</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_10_1">
+		<text>よし、じゃあ出発だ。キリューハは土手の向こうで見たって言ってた。何匹いるかは知らんがな。無事に済むといいな！</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_10_2">
+		<text>よし、じゃあ朝に出発だ。キリューハは土手の向こうで見たって言ってた。何匹いるかは知らんがな。無事に済むといいな！</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_11">
+		<text>準備してくる。それから行こう。</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_2_0">
+		<text>準備はできたか？早くあの化け物どもに借りを返してやりたいよ。</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_2_1">
+		<text>ああ、出発しよう。</text>
+	</string>
+	<string id="esc_shaiba_wait_dialog_2_2">
+		<text>まだだ、待ってくれ。</text>
+	</string>
+	<string id="esc_task_for_trailer_shaiba_final_dialog_0">
+		<text>くそっ、漏らすかと思ったぜ。おい、大丈夫か？気はついたか？なんでこんなことになったんだか…村に戻って、化け物はおそらく片付いたとみんなに知らせよう。それから仲間を埋葬してやらないとな。</text>
+	</string>
+	<string id="esc_task_for_trailer_shaiba_final_dialog_1">
+		<text>どうもすっきりしないな…村に戻ろう…</text>
+	</string>
+	<string id="esc_task_for_trailer_shaiba_final_village_dialog_0">
+		<text>よし、着いた。あんな目に遭ったんだ、しばらく休まないとな。じゃあな、ストーカー。助けてくれて本当にありがとう。あんたがいなきゃ、俺もあそこで死んでたと思う…これを受け取ってくれ。もうあんたのもんだ。</text>
+	</string>
+	<string id="esc_task_for_trailer_shaiba_final_village_dialog_1">
+		<text>ありがとう。気にすんな。またな。</text>
+	</string>
+	<string id="esc_village_fanat_dialog_questions_0">
+		<text>ちょっと聞きたいことがある。</text>
+	</string>
+	<string id="esc_village_fanat_dialog_questions_1">
+		<text>何だ？</text>
+	</string>
+	<string id="esc_village_fanat_dialog_questions_2">
+		<text>また今度にするよ…</text>
+	</string>
+	<string id="esc_village_fanat_dialog_burnt_home_0">
+		<text>村の家が一軒減ってるけど、どうやって燃やしたんだ？去年はあそこで夜を明かしてた。今じゃ湿っぽい地下室で寝る羽目になってるよ。</text>
+	</string>
+	<string id="esc_village_fanat_dialog_burnt_home_1">
+		<text>聞かねえ方がよかったぞ。何人か連れて2日ほど出かける用があって、残りはここにいた。まともな連中だから、問題は起こさないと思ったんだがな。あのバカども、家の前で火をたいて、夕方にはべろべろになってた。詳しいことは知らんが、夜のうちに家が燃えたよ。検問所の兵隊が来なかったのは幸いだ。暗くて煙が見えなかったんだろう。戻ってみたら村中が臭くてな。死ぬかと思ったよ。それからは長く留守にしない。次は何をやらかすか分かったもんじゃねえ。</text>
+	</string>
+	<string id="esc_village_fanat_dialog_burnt_home_2">
+		<text>まったく、よくやるよ。あんたがいないと誰も村を仕切れないのか？</text>
+	</string>
+	<string id="esc_village_fanat_dialog_burnt_home_3">
+		<text>見込みはねえな。あのバカどもを見回しても、そろってだんまりだ。誰が家を燃やしたって聞いたら、みんなで燃やしましただと。これで信用しろってか。</text>
+	</string>
+	<string id="esc_village_fanat_dialog_burnt_home_4">
+		<text>仲良しだな。責任までみんなで取るなんて。立派な班だな、まったく。</text>
+	</string>
+	<string id="esc_village_fanat_dialog_burnt_home_5">
+		<text>とっとと行け、班長さん。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_0">
+		<text>よう。ちょっとした縁で、この銃が手に入ったんだけど状態がひどくてさ。見てくれるか？</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_1">
+		<text>5.45口径のGrozaか？こりゃすごい、どこで見つけたんだ？今まで人が持ってるのを見ただけだが、こうして目の前にあるとはな。しかも特別な代物だ！いじるのは初めてだが、酒が一本ありゃ2日で快調にしてやる。ただ、この世じゃタダでできることなんてない。分かるな？</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_2">
+		<text>いくらだ？</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_3">
+		<text>いや、今は金はいらねえ。金なんかに価値を感じなくなってな。代わりに、修理に使う材料がいくつか欲しい。前はセリョーガ・コンチェクルィガってストーカーが持ってきてくれたが、1週間ほど前にどこかへ消えた。あいつの話じゃ、ガーベジの格納庫の下にある地下で必要なもんが全部手に入るそうだ。お前もあの辺は知ってるだろ。あそこを探って、見つけたもんを全部持ってこい。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_4_1">
+		<text>俺に選択肢はあるのか？</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_4_2_1">
+		<text>奇遇だな。もう行ってきたよ。ガラクタがいくつかある。持ち歩いたかいがあったみたいだな。これでいいか？</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_4_2_2">
+		<text>奇遇だな。もう行ってきたよ。ガラクタがいくつかある。持ち歩いたかいがあったみたいだな。これでいいか？ああ、そのストーカーも見つけたよ。死んでた…林でエレクトロに突っ込んだんだ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_5_1">
+		<text>選択肢はないと思うがな。だがその銃にこだわりがないなら、3500ルーブルで買ってもいい。どうだ？そんな目で見るなよ。ボロボロじゃねえか。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_5_2_1">
+		<text>助かったよ！これが欲しかったんだ。ライフルはここに置いとけ。1日か2日で直す。仕上がったら連絡するよ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_5_2_2">
+		<text>そうか、教えてくれてありがとな。頼みなんか放り出したのかと思ってたよ…それで何を持ってきたんだ？おっ、これでいける。助かったぜ！ライフルは置いてってくれ。1日か2日で直す。仕上がったら連絡するよ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_6_1_1">
+		<text>いや、安すぎる。材料を取ってくるよ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_6_1_2">
+		<text>ガラクタを探して歩くのも面倒だ。この珍品は持ってってくれ…</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_6_2">
+		<text>よし、待ってるぞ。また連絡する。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_7_1">
+		<text>その武器もどきはここに置け。今はまともに撃てもしないんだ。俺が言った場所へ行ってこい。きっちり直しとくよ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_7_2">
+		<text>よし、代金だ。ゾーンでの幸運を祈ってるよ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_8_1">
+		<text>これ以上壊すなよ。すぐ戻るから…</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_start_8_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_final_0">
+		<text>どうだ、直ったか？</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_final_1">
+		<text>苦労したが、なんとかなった。持ってっていいぞ。約束は覚えてるな？頼んだもんは？</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_final_2_1">
+		<text>ほら、頼まれたガラクタだ。何が腐ったのか知らんが、バックパックじゅうに臭いが染みついちまった…</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_final_2_2">
+		<text>ほら、頼まれたガラクタだ。何が腐ったのか知らんが、バックパックじゅうに臭いが染みついちまった…それと、あんたの知り合いを見つけた。コンチェクルィガとかいったな…正確にはそいつの亡骸だけど。ガーベジの林で遺体を見つけた。エレクトロにやられたんだ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_final_3_1">
+		<text>ああ、これだけあれば足りる。ほら、お前の銃だ。大事にしろよ。同じものは二度と見つからないぞ。試し撃ちしたが、犬なんかあっという間に倒せたよ。持ってけ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_final_3_2">
+		<text>そりゃ驚いた！何があったんだ？ミュータントにやられたか、それとも頭を撃ち抜かれたか？まあ、いいか…ほら、お前の銃だ。大事にしろよ。同じものは二度と見つからないぞ。試し撃ちしたが、犬なんかあっという間に倒せたよ。持ってけ。</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_final_4">
+		<text>ありがとな、助かったよ。この銃がありゃゾーンの中心にだって行ける！じゃあ、元気でな！</text>
+	</string>
+	<string id="esc_technic_repair_groza_nimble_final_5">
+		<text>難しかったけど、半日で何とかなったよ。俺も驚いた。ほら、持ってけ。</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_0">
+		<text>おや、珍しい奴が護衛もつけずに来たな！よう！</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_1">
+		<text>よう！久しぶりだな。</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_2">
+		<text>てっきりアックスは死んじまったかと思ったぜ。で、コルドンの外での暮らしはどうだ？</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_3">
+		<text>ここには休暇に来たようなもんさ。向こうは何もかも違うよ。いろいろあってな…</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_4_1">
+		<text>だから言っただろ！ここにいりゃ無理せずに済んだのに。お、新しいスーツか。稼いでるじゃねえか！</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_4_2">
+		<text>だから言っただろ！ここにいりゃ無理せずに済んだのに。ずいぶんボロいスーツ着てんな。たいして稼げてないらしいな！</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_4_3">
+		<text>だから言っただろ！ここにいりゃ無理せずに済んだのに。スーツもなしで出歩いてるのか？正気かよ？</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_5_1">
+		<text>そりゃそうさ。あれだけアノマリーの中を歩き回ってりゃな！</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_5_2">
+		<text>そのうちまともなスーツが手に入るよ。心配すんな。</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_5_3">
+		<text>遅かれ早かれ新しいスーツは手に入れるよ。心配はいらないよ。</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_6">
+		<text>もっと話してたいとこだが、こっちは厄介事が起きてな。お前ももう一人前のストーカーだし、力を貸してくれないか。</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_7">
+		<text>何があったんだ？</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_8_1">
+		<text>ファナティックのところへ行ってくれ。あいつが全部話すよ。</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_8_2">
+		<text>ファナティックのところへ行ってくれ。あいつが全部話すよ。あっ、忘れてた！あの兵隊の件、お前の取り分だ。気前よく払ってくれたぜ！</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_9_1">
+		<text>分かったよ。</text>
+	</string>
+	<string id="esc_jurok_new_meet_start_dialog_9_2">
+		<text>そいつはありがたい、助かるよ！ファナティックと話してくる。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_0">
+		<text>よう！</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_1">
+		<text>何かあったってユロクに聞いたよ。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_2">
+		<text>ああ。近くで傭兵の一団が目撃された。何しに来たんだか知らんが、もう2日も居座ってる。気に入らねえ。前にも奴らが俺たちの野営地を奪おうとしたことがあった。あんときはあるストーカーがよくやってくれて、追い払えたけどな。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_3">
+		<text>わざわざ藪をつつくこともないんじゃないか？居座ってるだけだろ。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_4">
+		<text>それだけじゃないんだ。奴らが居座る前に、うちのストーカーが3人、あそこで休憩してた。遠出の帰りで収穫もあったし、たき火に当たって昼飯でも食って帰ろうとな。そこに傭兵が来た。口を開く暇も与えず撃ちやがったんだ。一人だけどうにか逃げて、傷だらけで村までたどり着いた。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_5">
+		<text>そいつは助かったのか？</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_6">
+		<text>残念だが死んだ。死ぬ前に、傭兵どもが相当物騒な様子だったと話してくれたよ。今や村中が大騒ぎで、誰も外に出ようとしねえ。あのクズどもが怖いんだ。どうにかするしかない。奴らがいつまでここにいるのか、何をたくらんでるのかも分からない。奴らがいる限り、俺たちは安心できない。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_7">
+		<text>どうするつもりだ？</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_8">
+		<text>不意を突いて襲う。相手は5人だ。野営地まで気をつけて近づけば、そう苦労はしない。だがこの仕事に連れていける奴がいなくてな。村の連中はまだ青い。実戦経験もねえ。行けるのは俺とユロクだけだ。ほかの奴らは銃を突きつけたって行かねえよ。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_9">
+		<text>3人で傭兵の野営地を襲うのか？危険だぞ。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_10">
+		<text>ルーキーを連れてったら足手まといになる。こっちには不意打ちと、村の連中がこの間兵隊からくすねたロケットランチャーがある。そっと近づいて連中を吹っ飛ばす。前にもやったことがあるんだ。傭兵の部隊が俺たちを村から追い出そうとしたが、どうにか守り切った。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_11">
+		<text>相変わらずだな。何でも爆破で解決か。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_12">
+		<text>間違いのない手だからな！一緒に来るか？</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_13">
+		<text>行くよ。二人だけに任せられるか。どう動く？</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_14">
+		<text>夜明けを待って、現地へ向かう。</text>
+	</string>
+	<string id="esc_fanat_new_meet_start_dialog_15">
+		<text>了解。</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_ready_dialog_0">
+		<text>準備はいいか？</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_ready_dialog_1">
+		<text>いいぞ。出発だ。</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_relax_dialog_0">
+		<text>何だこりゃ！</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_relax_dialog_1">
+		<text>奴ら、どこに行ったんだ？</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_relax_dialog_2">
+		<text>さっぱり分からん。</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_relax_dialog_3">
+		<text>地下室でもあるのか？</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_relax_dialog_4">
+		<text>そんなものは見当たらねえ。だが、まぶしい光が走ったのははっきり見えた。</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_relax_dialog_5">
+		<text>どうする？</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_relax_dialog_6">
+		<text>どうするもこうするも、野営地に戻る。あいつらが何者でどこに消えたのか知らんが、ここは気味が悪い。途中で仲間を埋葬するぞ。ほったらかしにはできねえ。</text>
+	</string>
+	<string id="esc_fanat_new_meet_attack_relax_dialog_7">
+		<text>行こう…</text>
+	</string>
+	<string id="esc_jurok_new_meet_second_dialog_0">
+		<text>まいったな。もうあいつらが現れなきゃいいが。念のためシドロヴィッチにも知らせとこう。自分の身は大事だろうし、何か手を打つはずだ。</text>
+	</string>
+	<string id="esc_jurok_new_meet_second_dialog_1">
+		<text>何かあったら声かけてくれ。昔なじみならいつだって力になるよ。</text>
+	</string>
+	<string id="esc_jurok_new_meet_second_dialog_2">
+		<text>お前も音沙汰なしになるなよ！助かったぜ、俺たちもお前に借りができたな！次はどこへ行く？</text>
+	</string>
+	<string id="esc_jurok_new_meet_second_dialog_3">
+		<text>ノヴォシェペリチだ。ちょっと用があってな。実は道を聞きに寄ったんだが、今になってやっと聞けるな。それで、どっちへ行けばいい？</text>
+	</string>
+	<string id="esc_jurok_new_meet_second_dialog_4">
+		<text>面白いところだぞ。何度か行ったことがある。ファナティックと化け物を吹っ飛ばした巣穴の近くに道がある。その道を右寄りに進むと崩れた鉄道トンネルに出る。そこから下へ降りりゃノヴォシェペリチだ。帰りは上までよじ登らずに、トンネルの保守用か何かの地下通路を通れる。コルドン側は扉のところに出るが、外からだと引っかかって開かない。だから行きは別の道を使うんだ。気をつけろよ。あの辺はガーベジより危ねえからな。</text>
+	</string>
+	<string id="esc_jurok_new_meet_second_dialog_5">
+		<text>ありがとな。みんなも元気でな！また会おう！</text>
+	</string>
+	<string id="esc_mid_final_mercs_merc_leader_start_dialog_0">
+		<text>また会ったな。</text>
+	</string>
+	<string id="esc_mid_final_mercs_merc_leader_start_dialog_1">
+		<text>クソ野郎！先に撃ってきたのはそっちだろ！お前らのアーティファクトなんか欲しくもねえよ！</text>
+	</string>
+	<string id="esc_mid_final_mercs_merc_leader_start_dialog_2">
+		<text>バックパックには入っていなかった。どこだ？</text>
+	</string>
+	<string id="esc_mid_final_mercs_merc_leader_start_dialog_3">
+		<text>教えたところで、解放してくれる保証はどこにある？</text>
+	</string>
+	<string id="esc_mid_final_mercs_merc_leader_start_dialog_4">
+		<text>俺たちは善人なんだよ。一度で言うことを聞く奴にはな。こうしようか。お前はブツの隠し場所を教える。俺たちはそれを回収する。あとはお前の好きにしろ。普段は何をしてたんだ？ミュータント退治か？アーティファクト拾いか？また今までどおりの生活に戻ればいい。何事もなかったかのようにな。</text>
+	</string>
+	<string id="esc_mid_final_mercs_merc_leader_start_dialog_5">
+		<text>ここから離れて安全な場所に着いてからでなきゃ教えない。自分で言っただろ、お前らは何だってできるって。俺が嘘をつけば、どうせ見つけられる。</text>
+	</string>
+	<string id="esc_forestry_stalker_1_start_dialog_0">
+		<text>おい、ここで何か見つけられるか試してくれ。俺はどうもうまくいかなくてな。使い方が悪いのか、検出器がいかれてるのか…</text>
+	</string>
+	<string id="esc_forestry_stalker_1_start_dialog_1">
+		<text>今見てみるよ。</text>
+	</string>
+	<string id="esc_forestry_stalker_1_second_dialog_0_1">
+		<text>アーティファクトを全部取っちまいやがったな、この野郎！こっちは一文なしで立ち往生か。まあいい、別の場所に行こう…</text>
+	</string>
+	<string id="esc_forestry_stalker_1_second_dialog_0_2">
+		<text>ん、何か用か？</text>
+	</string>
+	<string id="esc_forestry_stalker_1_second_dialog_1_1">
+		<text>次は運が向くさ。</text>
+	</string>
+	<string id="esc_forestry_stalker_1_second_dialog_1_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_forestry_stalker_2_second_dialog_0_1">
+		<text>どうも。</text>
+	</string>
+	<string id="esc_forestry_stalker_2_second_dialog_0_2">
+		<text>話を聞こうか。</text>
+	</string>
+	<string id="esc_forestry_stalker_2_second_dialog_1_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_forestry_stalker_2_second_dialog_1_2">
+		<text>またな。</text>
+	</string>
+	<string id="esc_village_jurok_idle_dialog_0_1">
+		<text>よう、アックス。</text>
+	</string>
+	<string id="esc_village_jurok_idle_dialog_0_2">
+		<text>よく来たな！</text>
+	</string>
+	<string id="esc_village_jurok_idle_dialog_0_3">
+		<text>よう、相棒！</text>
+	</string>
+	<string id="esc_village_jurok_idle_dialog_0_4">
+		<text>おう、アックス！何のご用で？</text>
+	</string>
+	<string id="esc_village_jurok_idle_dialog_0_5">
+		<text>何か要るか、兄弟？</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_0">
+		<text>ガーベジでミシュガンってストーカーの遺体を見つけた。最期の記録が残ってる。PDAをルーキー村に届けてほしいってさ。</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_1">
+		<text>ミシュガンか！あのクソったれなガーベジには行くなって言ったのに！何があったんだ？</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_2_1">
+		<text>バンディットに捕まった仲間を助けたいって、手を貸してくれと頼まれた。こっちに勝ち目はないと思って断ったよ。そしたらミシュガンは俺の頭をぶん殴って、一人で飛び出してった…気がついて車両墓場に行ったら、あいつと仲間二人の死体があった。バンディットはもういなかった…</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_2_2">
+		<text>さっぱり分からん…</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_3_1">
+		<text>仲間のストーカーが困ってるのに、見捨てる奴だとは思わなかったよ！お前がついてけば仲間を取り返せたし、全員無事で済んだ。怖じ気づいたのか？まったく、コルドンでトレーダーの使い走りするのとは違うんだぞ…</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_3_2">
+		<text>惜しい奴を亡くした。こんな小さな村じゃ、みんなのいい仲間だったよ。仲間もろとも、放射線だらけの鉄くずの墓場で死んじまうとはな…</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_4_1">
+		<text>仕方なかったんだ…</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_4_2">
+		<text>気の毒にな…</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_5">
+		<text>ともかく、知らせてくれてありがとう。余ってるもんがある。持ってけ、役に立つだろ。</text>
+	</string>
+	<string id="esc_village_fanat_mishgan_pda_dialog_6">
+		<text>ありがとよ。またな。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_0">
+		<text>よう！仕事はあるか？</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_1_1">
+		<text>おお、よく来たな！実は一つあるんだ。お前、なかなかうまくやってくれたからな、この仕事を任せて後悔しないといいが…</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_1_2">
+		<text>よう。一つ仕事が入りそうだったんだがな。科学者が兵隊とコルドンで何か野外調査をする予定でな。尾行を頼もうと思ってたんだが、検問所で何か問題があったらしい。撃ち合いでもあったのかね。今はちょっとした仕事しか回せねえな。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_2">
+		<text>聞こう。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_3_1">
+		<text>もうすぐ軍の検問所に科学者の一団が到着する。連中がこんなところで何の用なんだかさっぱり分からん！分かってるのは、もうすぐ兵士たちを連れて野外調査に出かけるってことだけだ。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_3_2">
+		<text>パックって若いストーカーが少し前に知らせてきた。近くのエレクトロだらけのトンネルの辺りに、また化け物がわいたそうだ。片付けなきゃならん。お前にできるか？</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_4_1">
+		<text>野外調査って何をするんだ？</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_4_2_1">
+		<text>任せとけ。何かして金を稼がないとな。コルドンで長居する気はないんだ。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_4_2_2">
+		<text>あそこにはもう一匹もいないよ。ついさっき全部片付けたところだ。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_5_1">
+		<text>それが知りたいんだ。ストーカーに対して何か企んでるなら、俺の商売にも響く。全部知っときたい。だから奴らの後をつけろ。気づかれないようにな。どこに行って何をするのか見てこい。それから報告だ。さあ、行け！勘定は後で済ませる。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_5_2_1">
+		<text>なら仕事にかかれ。一匹残らず片付けろよ。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_5_2_2">
+		<text>そりゃ上出来だ。報酬を持っていけ。もう行っていいぞ。お前に回せる仕事はもうない。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_6_1">
+		<text>分かった、きっちりやってくるよ。</text>
+	</string>
+	<string id="esc_trader_second_job_dialog_start_6_2">
+		<text>ありがとよ。じゃあな、シドロ。</text>
+	</string>
+	<string id="esc_trader_scientists_jobs_cancel_dialog_0">
+		<text>シド、話がある…結局、野外調査はやらないそうだ。中止になった。俺は兵隊から命からがら逃げてきたよ。</text>
+	</string>
+	<string id="esc_trader_scientists_jobs_cancel_dialog_1">
+		<text>中止だと？そいつはいいが、お前はとんだ間抜けだな。いずれ帰ってきて、実験をやるかもしれねえだろ。その頃には当然、お前はコルドンにいない。代わりを探すしかないじゃねえか。</text>
+	</string>
+	<string id="esc_trader_scientists_jobs_cancel_dialog_2">
+		<text>まあ、そうなっちまったもんは…</text>
+	</string>
+	<string id="esc_trader_scientists_jobs_cancel_dialog_3">
+		<text>調査を遅らせた分だ。持ってけ。あとはとっとと失せろ。</text>
+	</string>
+	<string id="esc_trader_scientists_jobs_cancel_dialog_4">
+		<text>じゃあな、シドロ。</text>
+	</string>
+	<string id="esc_trader_scientists_fail_dialog_0">
+		<text>シド、あのクソどもに見つかっちまったよ。こっそりやるつもりだったが、どうにか逃げてきた。野外調査は間違いなく当分お預けだ。</text>
+	</string>
+	<string id="esc_trader_scientists_fail_dialog_1">
+		<text>このことが誰かに知られたら、お前の信用はガタ落ちだぞ。もうまともな仕事を任せてもらえると思うなよ。</text>
+	</string>
+	<string id="esc_trader_scientists_fail_dialog_2">
+		<text>頼む、俺がしくじったことは誰にも言わないでくれ、シド。少なくとも、野外調査で起こりかねなかった問題は防げたろ！報酬をくれよ！</text>
+	</string>
+	<string id="esc_trader_scientists_fail_dialog_3">
+		<text>厚かましいな、ストーカー。報酬どころか、ぶん殴っても足りねえくらいだ。もういい、失せろ。</text>
+	</string>
+	<string id="esc_trader_scientists_fail_dialog_4">
+		<text>じゃあな、シドロ…</text>
+	</string>
+	<string id="esc_scientist_1_fail_dialog_0">
+		<text>撃たないでくれ！何が欲しいんだ？</text>
+	</string>
+	<string id="esc_scientist_1_fail_dialog_1">
+		<text>こうなっちまったからな…ここで何をしてた？どこへ行くつもりだった？</text>
+	</string>
+	<string id="esc_scientist_1_fail_dialog_2">
+		<text>この近くで新しい装置を試験する予定だったんだ。殺さないでくれ、装置は持っていっていいから、殺さないでくれ！</text>
+	</string>
+	<string id="esc_scientist_1_fail_dialog_3_1">
+		<text>俺がここを離れるまで動くなよ、お前ら。</text>
+	</string>
+	<string id="esc_scientist_1_fail_dialog_3_2">
+		<text>俺がここを離れるまで動くなよ。</text>
+	</string>
+	<string id="esc_scientist_2_fail_dialog_0">
+		<text>頼む、殺さないでくれ！何でも渡す！</text>
+	</string>
+	<string id="esc_scientist_2_fail_dialog_1">
+		<text>そういうつもりで来たんじゃない。ここに何の用だ？どこへ向かってた？</text>
+	</string>
+	<string id="esc_scientist_2_fail_dialog_2">
+		<text>新しい機材を試すように言われたんだ。正確には装置一つだ。ほら、必要なら持っていっていい。だから殺さないでくれ、頼む！</text>
+	</string>
+	<string id="esc_scientist_2_fail_dialog_3_1">
+		<text>俺がここを離れるまで全員そこにいろ。勝手に動くなよ。</text>
+	</string>
+	<string id="esc_scientist_2_fail_dialog_3_2">
+		<text>俺がここを離れるまでそこにいろ。勝手に動くなよ。</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_0_1">
+		<text>殺さないで！</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_0_2">
+		<text>撃たないでくれ、頼む！</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_0_3">
+		<text>やめろ、撃たないでくれ！</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_0_4">
+		<text>お願いだ、撃たないで！</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_0_5">
+		<text>頼む、殺さないでくれ！</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_1_1">
+		<text>わめくな、動くな。</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_1_2">
+		<text>わめくのも動くのもやめろ。</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_1_3">
+		<text>泣き言はいい。黙ってろ。</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_1_4">
+		<text>黙ってた方が身のためだ。</text>
+	</string>
+	<string id="esc_scientists_fail_idle_dialog_1_5">
+		<text>生きて帰りたきゃ大声を出すな。</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_dialog_0">
+		<text>ほら、科学者の装置だ。何なのかはまだ分からん。</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_dialog_1">
+		<text>よし、どんなもんか見てみよう…</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_dialog_2">
+		<text>電源は入るか？</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_dialog_3">
+		<text>ああ、ちょっと待ってろ…</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_dialog_4">
+		<text>もったいぶらずに教えてくれよ。何なんだ？</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_active_dialog_0">
+		<text>くそっ、この機械が何らかの形で化け物に作用してるんだ！みんなと一緒に襲撃を食い止めてくれ。その間にこっちは電源を切る！</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_active_dialog_1">
+		<text>行ってくる。早く切れよ！</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_attack_compl_dialog_0">
+		<text>撃退できたか！？</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_attack_compl_dialog_1">
+		<text>なんとかな！それで、あの機械の電源は切れたのか？</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_attack_compl_dialog_2">
+		<text>ああ、助かったよ。ようやく止め方が分かった！</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_attack_compl_dialog_3">
+		<text>正体は分からんが、こいつがミュータントをここに引き寄せたんだ。あんたが電源を切った途端、あいつら嘘みたいに消えたぞ！</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_attack_compl_dialog_4">
+		<text>そうらしいな…なあ、こんな機械はいらねえ。何とかして車両基地のバンディットんとこにこいつを忍ばせてくれ。代わりにスーツをやる。どうだ？俺もほかのストーカーも助かるよ！</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_attack_compl_dialog_5">
+		<text>もうじきコルドンの外に出るから、スーツはありがたいな。やってみるよ。装置をよこしてくれ。</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_compl_dialog_0">
+		<text>バンディットのところに装置を忍ばせてきた。生きて帰れないかと思ったよ…</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_compl_dialog_1">
+		<text>よくやった、ストーカー。約束どおり、新品のストーカースーツだ。コルドンの外でも気をつけてな。直してほしいもんがあったら、誰を頼ればいいか分かってるな。</text>
+	</string>
+	<string id="esc_village_technic_scientists_device_compl_dialog_2">
+		<text>ありがとな、ミハリチ！じゃあ、また会おう！</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_0">
+		<text>科学者の後をつけた。兵隊と一緒に、車両基地の先の浮遊する村まで行ってたよ。一人がテレポートを抜けて、頂上の家までたどり着いた。そこで何か装置を設置してた。</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_1_1">
+		<text>それで、どんな装置だ？</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_1_2">
+		<text>もう分かったぞ。なんであんな機械を村に持ち込みやがった？俺が気づかないとでも思ったか、バカにしやがって。ミュータントにあんな襲われ方をしたのは初めてだぞ！</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_2_1">
+		<text>さっぱり分からん。</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_2_2">
+		<text>いや、あれは…まあ、そうなっちまったんだよ。</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_3_1">
+		<text>分かった。手間賃だ、持ってけ。ストーカーに害のあるもんを置いてなけりゃいいが。今のところ大きな仕事はない。もう行っていいぞ。</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_3_2">
+		<text>この間抜けめ、アックス。とっとと失せろ。仕事の分は払ってやるが、またまともな仕事を任せてもらえるとは思うな。</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_4_1">
+		<text>またな、シドロ。</text>
+	</string>
+	<string id="esc_trader_scientists_task_good_dialog_4_2">
+		<text>じゃあな、シドロ…</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_0">
+		<text>パックってストーカーから連絡があった。科学者と兵隊が車両基地の先の浮遊する村まで行ったそうだ。頭でっかちの一人がテレポートを抜けて、頂上の家に何か装置を置いたらしい。</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_1_1">
+		<text>そうか。どんな装置だ？</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_1_2">
+		<text>一つ聞きたい。なんであんな機械を村に持ち込みやがった？俺が気づかないとでも思ったか、バカにしやがって。ミュータントにあんな襲われ方をしたのは初めてだぞ！</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_2_1">
+		<text>さっぱり分からん。</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_2_2">
+		<text>いや、その…まあ、そうなっちまったんだ。</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_3_1">
+		<text>分かった。情報料だ、持ってけ。ストーカーに害のあるもんを置いてなけりゃいいが。今のところ大きな仕事はない。もう行っていいぞ。</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_3_2">
+		<text>この間抜けめ、アックス。とっとと失せろ。情報料は払ってやるが、またまともな仕事を任せてもらえるとは思うな。</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_4_1">
+		<text>またな、シドロ。</text>
+	</string>
+	<string id="esc_trader_scientists_task_actor_ran_away_dialog_4_2">
+		<text>じゃあな…</text>
+	</string>
+	<string id="esc_trader_esc_sweep_task_reward_dialog_0">
+		<text>犬どもは片付けた。しばらくはあそこに何も出ないさ。</text>
+	</string>
+	<string id="esc_trader_esc_sweep_task_reward_dialog_1">
+		<text>よし。仕事の分だ、持ってけ。当分、他に頼めることはないな。</text>
+	</string>
+	<string id="esc_trader_esc_sweep_task_reward_dialog_2">
+		<text>ありがとよ、シドロ。またな。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_0">
+		<text>話を聞こう。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_1">
+		<text>失礼します。軍のストーカーのジュラヴリョフです。近くの村に向かうつもりですが、その前に少し伺いたいことがあります。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_2">
+		<text>聞いてるぞ。話せ。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_3">
+		<text>この写真のストーカーを見かけませんでしたか？</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_4">
+		<text>拘束した連中に、こんな奴はいない。これまでもな。そいつを捜しに来たのか？何かしでかしたのか？</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_5_1">
+		<text>まだ分かりません。シドロヴィッチに聞いてみます。あの人なら何か知っているかもしれません。そちらで拘束している連中にも話を聞きます。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_5_2">
+		<text>まだ分かりません。シドロヴィッチに聞いてみます。あの人なら何か知っているかもしれません。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_6_1">
+		<text>聞き方には気をつけろ。あいつをあまり刺激するなよ。俺たちには近くにああいう男がいてもらわなきゃ困る。生きたままでな。分かったか？</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_6_2">
+		<text>聞き方には気をつけろ。あいつをあまり刺激するなよ。俺たちには近くにああいう男がいてもらわなきゃ困る。生きたままでな。分かったか？それと軍服で行くのはやめとけ。不法侵入者の留置場のそばに、連中から押収した服の箱がある。必要なのを取って、いらないものは置いていけ。ただし、境界を越えて死んだ連中から脱がせた服もあるぞ。冗談だ、そう固くなるな。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_7_1">
+		<text>シドロヴィッチには何もしません。ご安心を。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_dialog_7_2">
+		<text>シドロヴィッチには何もしません。ご安心を。服の件、ありがとうございます。着替えてみます。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_0">
+		<text>おい、あんた！助けてくれ！</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_1">
+		<text>何をしてほしい？</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_2">
+		<text>ここから出してくれ。頼む！</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_3">
+		<text>なぜ俺が？法を破って立入禁止区域に入ったんだろ。俺は裁判官じゃない。お前の処遇は決められない。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_4">
+		<text>悪いことはしてない！そりゃ立入禁止区域に入ったけど、誰も殺してないし、アーティファクトをゾーンの外へ流してもいない。俺たちは別の目的で来たんだ。犯罪をしに来たわけじゃない。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_5">
+		<text>その目的は何だ？ストーカーは金に釣られて来るものだと思っていたが。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_6">
+		<text>人を捜してる。いい奴だ。この土地に足を踏み入れた人間の中で、一番いい奴かもしれない。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_7">
+		<text>俺も人を捜してる。協力してくれれば、俺も力を貸す。どうだ？</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_8">
+		<text>もちろんだ！</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_9">
+		<text>写真だ。見覚えはあるか？</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_10">
+		<text>知ってる！こいつなら知ってるぞ！確か…アックスって呼ばれてる！村にいたが、その後ゾーンの中心へ向かった。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_11">
+		<text>連絡先は知ってるか？どう連絡を取ればいい？どこを捜せばいい？</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_12">
+		<text>いや、もう長いこと会ってない。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_13">
+		<text>居場所は分からないということか？</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_14">
+		<text>コルドンより北へ行った。それしか知らない。なあ、俺と兄弟のために口添えしてくれるか？本当にもう何も知らないんだ！</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_15">
+		<text>だが約束は約束だ。お前が俺の力になれなかった以上、俺も力にはなれない。悪いな。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_16">
+		<text>そいつを見つける手伝いならできる。だから、ここから出してくれ！</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_17">
+		<text>名前は？</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_18">
+		<text>シマーって呼ばれてる。</text>
+	</string>
+	<string id="esc_army_base_stalker_prisoner_help_dialog_19">
+		<text>ひとまず、そこにいろ。必要になったら戻ってくる。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_0_1">
+		<text>拘束した連中とは話したか？</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_0_2">
+		<text>拘束した連中とは話したか？服は合ったか？</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_1_1">
+		<text>残念ですが、新しい情報は得られませんでした。シドロヴィッチのところへ行きます。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_1_2">
+		<text>残念ですが、新しい情報は得られませんでした。シドロヴィッチのところへ行きます。服は合いました。ありがとうございます。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_2">
+		<text>村に行くなら、その格好でうちの兵隊に捕まらないようにしろよ。身分証はなくすな。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_3">
+		<text>もちろんです。ところで、あの不法侵入者たちはどうなりますか？</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_4">
+		<text>どうって、裁判にかける！ウクライナの法律に従ってな。いや、待て！その前に我らが検問所のために働いてもらう。車庫を塗り直して、作業場の壁にしっくいを塗らせないとな。それが済んだらゾーンの外へ送還する。何だ、お前んとこの施設も人手が要るのか？</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_5">
+		<text>頭を使う方の人手です。シマーと名乗った男に、近いうちに用ができるかもしれません。あまり手荒な真似はしないでください。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_6">
+		<text>塗料を吸い込みすぎなきゃ大丈夫さ。分かった。ただ、猶予は2日だぞ。それを過ぎたらゾーンの外へ護送する。</text>
+	</string>
+	<string id="esc_army_base_soldier_leader_clothes_second_dialog_7">
+		<text>了解しました。ありがとうございます、大尉！</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_0">
+		<text>何の用だ？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_1">
+		<text>いや、物資を買ったり、ちょっと情報を取引したりしたくてね。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_2">
+		<text>俺が応じるとでも思ったか？この辺じゃ見ない顔だな。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_3">
+		<text>ここじゃもうやることがない。とっくに隅々まで歩き尽くされてる。北へ行けば、まだ探りがいのある場所がある。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_4_1">
+		<text>その服じゃ、お前にとっての北はせいぜい橋の向こうの養豚場までだな。ははっ！</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_4_2">
+		<text>どのみち、お前のことは知らん。正直、知りたいとも思わん。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_5_1">
+		<text>エクソスケルトンをコルドンの泥で汚すのは惜しい。それに、ルーキーがよだれを垂らして汚すかもしれないだろ。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_5_2">
+		<text>皮肉はもういいだろう。そろそろ話を聞いてくれないか？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_6_1">
+		<text>賢いな、分かってるじゃないか！さて、何の用だ？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_6_2">
+		<text>で、何の用だ？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_7">
+		<text>あるストーカーの情報が欲しい。ここじゃ情報が何よりも高い値で取引されると分かってる。見返りは用意してある。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_8">
+		<text>ほう？何だ、それは。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_9">
+		<text>ヤンターの情報に興味はあるか？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_10">
+		<text>あんな所のことなんか知るか！もう3部隊も送ったが、一人も生きて帰ってこなかった！</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_11">
+		<text>詳しい地図があれば、生還できる確率は上がる。あんたにとっても、儲かる可能性が高くなる。どうだ？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_12">
+		<text>その代わりに、何が欲しい？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_13">
+		<text>この写真のストーカーを捜してる。ここではアックスと呼ばれているらしい。知ってるか？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_14">
+		<text>ああ…見覚えのある顔だな…いいか、地図をよこせ。そしたら居場所を教える。だが詳しい話は俺に聞くな。何も知らんし、知りたくもない。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_15">
+		<text>どういうことだ？居場所は確かなんだろうな？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_16">
+		<text>確かだ。地図を出せ！</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_17">
+		<text>PDAに送る。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_18">
+		<text>うん、これならいい。さて、この近くに崩れた鉄道橋がある。見たか？</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_19">
+		<text>ああ、見た。</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_20">
+		<text>そこへ行け。お前が捜してるもんがある。ただ、さっき言ったとおり、詳しい話を聞きに来るな。そもそも俺はお前に会ってないし、お前も俺に会ってない。話は終わりだ。行け！</text>
+	</string>
+	<string id="esc_trader_search_first_actor_dialog_21">
+		<text>ふむ…分かった。じゃあな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_dialog_0">
+		<text>こんなところで何してる？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_dialog_1">
+		<text>シドロヴィッチにちょっと用があってな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_dialog_2">
+		<text>ならシドロヴィッチのとこへ行け。ここで変なことはするなよ！</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_dialog_3">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_dialog_0">
+		<text>何うろついてんだ？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_dialog_1">
+		<text>シドロヴィッチに用があるだけだ。そういきり立つな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_dialog_2">
+		<text>なら行けよ。地下室はあんたの後ろだ。ここで勝手なことをするなよ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_dialog_3">
+		<text>またな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_dialog_0">
+		<text>ここに何の用だ？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_dialog_1">
+		<text>そう熱くなるな。シドロヴィッチに用がある。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_dialog_2">
+		<text>シドロヴィッチなら反対側だ。ここじゃ行儀よくしろよ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_dialog_3">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_angry_dialog_0">
+		<text>おい、その格好で来たのが誰だろうと、ここには近づくな。あんたみたいな奴に用はない。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_angry_dialog_1">
+		<text>落ち着け。シドロヴィッチに用がある。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_angry_dialog_2">
+		<text>シドロヴィッチには会えないと思え。何を企んでるか分からないから、もう知らせてある。ここで暴れるようなら撃つぞ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_angry_dialog_3">
+		<text>そうか、分かった…待ってくれ。会えないなら、せめてこの写真のストーカーをどこで捜せばいいか教えてくれないか？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_angry_dialog_4">
+		<text>こいつは…いや、知らないな。出ていけ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_1_angry_dialog_5">
+		<text>分かった。じゃあな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_angry_dialog_0">
+		<text>おい、よく聞け。その格好で来たのが誰だろうと、ここから出ていった方がいいぞ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_angry_dialog_1">
+		<text>騒ぐな。俺はシドロヴィッチに用がある。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_angry_dialog_2">
+		<text>あいつにはもう会えねえよ。とっくに知らせてある。ここで変な真似をするな。すぐに懲らしめてやるぞ…</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_angry_dialog_3">
+		<text>待て…トレーダーに会えないなら、この写真のストーカーがどこにいるか教えてくれないか？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_angry_dialog_4">
+		<text>そんな奴は知らねえ。来た道を戻れ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_2_angry_dialog_5">
+		<text>そうか、じゃあな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_angry_dialog_0">
+		<text>おい、その格好で来るなら出ていけ。あんたみたいな奴はお断りだ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_angry_dialog_1">
+		<text>騒ぎ立てるな。シドロヴィッチに用があるだけだ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_angry_dialog_2">
+		<text>甘いな。あんたみたいな奴は絶対に通さねえよ。あんたが来たことはもう伝えてある。諦めろ、会えやしねえ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_angry_dialog_3">
+		<text>くそっ。なんでそんなことをした？なら、あんたが力を貸してくれ。この写真のストーカーを知ってるか？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_angry_dialog_4">
+		<text>初めて見る顔だ。地元の連中に絡んでないで、用事があるならよそでやれ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohr_3_angry_dialog_5">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_technic_default_meet_dialog_0_1">
+		<text>よう、アックス。何か用か？</text>
+	</string>
+	<string id="esc_technic_default_meet_dialog_0_2">
+		<text>アックス、どうした？</text>
+	</string>
+	<string id="esc_technic_default_meet_dialog_0_3">
+		<text>何だ、聞くぞ。</text>
+	</string>
+	<string id="esc_technic_default_meet_after_yantar_dialog_0_1">
+		<text>よそ者さん、何の用だ？</text>
+	</string>
+	<string id="esc_technic_default_meet_after_yantar_dialog_0_2">
+		<text>修理に来たのか？それとも別件か？</text>
+	</string>
+	<string id="esc_technic_default_meet_after_yantar_dialog_0_3">
+		<text>何か用か？</text>
+	</string>
+	<string id="esc_fanat_after_yantar_idle_dialog_0_1">
+		<text>何をうろついてる、よそ者。</text>
+	</string>
+	<string id="esc_fanat_after_yantar_idle_dialog_0_2">
+		<text>この辺に何の用だ？</text>
+	</string>
+	<string id="esc_fanat_after_yantar_idle_dialog_0_3">
+		<text>何か用か？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_1">
+		<text>ここに何の用だ？どっか行けよ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_2">
+		<text>邪魔だ。どいてろ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_3">
+		<text>放っておいてくれ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_4">
+		<text>ここをうろつかないでくれるか？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_5">
+		<text>邪魔しないでくれないか？</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_6">
+		<text>邪魔だ。とっとと行け。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_7">
+		<text>あっち行けよ。目の前をうろつくな。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_8">
+		<text>今度は何だ？自分の用事を片付けてこい。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_9">
+		<text>邪魔だ。どっか行けよ。</text>
+	</string>
+	<string id="esc_village_after_yantar_ohrs_idle_dialog_0_10">
+		<text>さあ、ここから出てけ。邪魔なんだよ。</text>
+	</string>
+	<string id="esc_trader_composer_task_start_dialog_0">
+		<text>ガーベジへ行く前に、何か仕事を回してくれないか？向こうでやることはないか？</text>
+	</string>
+	<string id="esc_trader_composer_task_start_dialog_1">
+		<text>仕事なら一つある。お前もゾーンに来たばかりじゃないし、やれるだろう！ガーベジに行って、犬を片付けたり小物のアーティファクトを拾ったりする連中を手伝ってやれ。簡単な仕事だ。背中を守ってやりゃ、その場で金を払ってくれる。同じストーカー仲間だからな。</text>
+	</string>
+	<string id="esc_trader_composer_task_start_dialog_2">
+		<text>引き受ける。座標をくれ。</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_0">
+		<text>何か用か、あんた？</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_1">
+		<text>よう。こんなとこで一人、何してんだ？</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_2">
+		<text>俺、やらかしちまってさ…</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_3">
+		<text>隅っこに立たされるほどのことでもしたのか？</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_4">
+		<text>そういうんじゃない。バカなまねをしなきゃよかった。</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_5">
+		<text>何をしたんだよ？</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_6">
+		<text>知らないのか？みんなを怖がらせたんだよ！ある晩、みんなで酔っ払ってさ。酔った連中が寝床に散ってから、ちょっとからかってやろうと思った。あんただって子どもの頃、キャンプでやったことないか？村中に聞こえるように叫んだよ。「シュードドッグだ！シュードドッグに襲われた！」ってな。そりゃ大騒ぎさ。みんな慌てて持ち場についた。俺はバカみたいに笑って、冗談だって言った。殴られたのは当然だし、翌朝も言い返さなかった。だけど今じゃ誰も口をきいてくれねえ。ゴバーって呼ばれて、俺の言うことは一言も信じてもらえない。</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_7_1">
+		<text>何か話したいことでもあるのか？</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_7_2">
+		<text>そりゃ当然だ。お前、今どこにいるか分かってるのか！？冗談で済む場所じゃない。お前の悪ふざけはシュードドッグよりたちが悪いぞ！</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_8_1">
+		<text>あるけど、今じゃ誰も相手にしてくれねえ。土手の向こうでシドロヴィッチの仕事をしてた時、双眼鏡であるもんを見つけたんだけどな。</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_8_2">
+		<text>分かってるよ…でも今じゃ誰も俺を信じないんだ！あれから土手の向こうでシドロヴィッチの仕事をしてた時、双眼鏡であるもんを見つけたんだが。</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_9">
+		<text>何を見つけた？</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_10">
+		<text>アーティファクトだ。俺も見たことがないやつで、誰に聞いても知らねえって。だが一人で行くには怖くてな。養豚場のすぐ先だ。知ってのとおり、あそこはフレッシュだらけだろ。誰もついてきてくれないし、ここのまとめ役なんか信じもしねえで笑ってやがる。</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_11_1">
+		<text>俺が一緒に行こうか？</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_11_2">
+		<text>俺もお前とどこかに行く気はない。じゃあな。</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_12">
+		<text>本当か！？援護してくれるなら大歓迎だ。ここの連中より、あんたの方がずっと頼りになりそうだし。今から行くか？</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_13_1">
+		<text>行こう。そのアーティファクト、どんなもんか見てみたい。</text>
+	</string>
+	<string id="esc_stalker_liar_start_dialog_13_2">
+		<text>用事があるから後で来る。</text>
+	</string>
+	<string id="esc_stalker_liar_after_start_dialog_0">
+		<text>またあんたか。何の用だ？</text>
+	</string>
+	<string id="esc_stalker_liar_after_start_dialog_1_1">
+		<text>例のアーティファクトを探しに、一緒に行こうか？</text>
+	</string>
+	<string id="esc_stalker_liar_after_start_dialog_1_2">
+		<text>通りかかっただけだ。</text>
+	</string>
+	<string id="esc_stalker_liar_wait_dialog_0">
+		<text>出発できるか？</text>
+	</string>
+	<string id="esc_stalker_liar_wait_dialog_1_1">
+		<text>ああ、行こう。</text>
+	</string>
+	<string id="esc_stalker_liar_wait_dialog_1_2">
+		<text>まだだ。</text>
+	</string>
+	<string id="esc_stalker_liar_start_task_dialog_0">
+		<text>よし、着いたぞ。行くか？</text>
+	</string>
+	<string id="esc_stalker_liar_start_task_dialog_1">
+		<text>ああ、案内してくれ。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_take_dialog_0">
+		<text>まさかここに本当にシュードドッグの群れがいたとはな。あんな冗談、もう二度と言わねえ！さて、アーティファクトをひと目見せてくれよ。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_take_dialog_1_1">
+		<text>ほら。受け取るだけの働きはしただろ。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_take_dialog_1_2">
+		<text>アーティファクトは俺がもらう。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_take_dialog_2_1">
+		<text>確かに面白い代物だ。どんな性質があるんだろうな。シドロヴィッチに相談してみるか。野営地に戻ろうぜ。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_take_dialog_2_2">
+		<text>おい、話が違うだろ！頼むから俺に渡してくれよ！</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_take_dialog_3_1">
+		<text>ああ、行こう。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_take_dialog_3_2">
+		<text>知るかよ。アーティファクトは俺のもんだ。それで終わりだ。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_end_dialog_0">
+		<text>やれやれ、帰ってきたぞ。ちょっと野営地で休んで、売るもんを集めてからシドロヴィッチんとこに行く。アーティファクトも一緒に売ってくるよ。遠くには行くな。話がついたら連絡する。アーティファクトの売値の半分はあんたの取り分だ。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_end_dialog_1">
+		<text>分かった。俺をだまそうなんて考えるなよ。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_end_dialog_2">
+		<text>こんなことがあった後で、どうしてあんたをだますんだ。このところ俺を信じてくれたのはあんただけなんだぞ！</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_end_dialog_3">
+		<text>ゴバー、忠告しとくよ。村のルーキーたちに一杯おごって、埋め合わせしとけ。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_end_dialog_4">
+		<text>そうだな。俺のおごりで酒とつまみを出して、みんなに謝るよ。今回のことを話したら信じてくれるかもしれないしな。</text>
+	</string>
+	<string id="esc_stalker_liar_artefact_end_dialog_5">
+		<text>じゃあ、またな。</text>
+	</string>
+	<string id="esc_stalker_liar_reward_dialog_0">
+		<text>おっ、相棒が来た！改めてありがとな。ほら、あんたの取り分だ！</text>
+	</string>
+	<string id="esc_stalker_liar_reward_dialog_1">
+		<text>ありがとよ、ゴバー…それとも、もうそう呼ばない方がいいか？</text>
+	</string>
+	<string id="esc_stalker_liar_reward_dialog_2">
+		<text>まあ、すっかり定着しちまったからな。でも見てのとおり、みんなとは仲直りしたよ。あんたも座っていかないか？一緒に与太話でもしようぜ…</text>
+	</string>
+	<string id="esc_stalker_liar_reward_dialog_3">
+		<text>いや、そろそろ行かないと。元気でな、ストーカー。今回のこと、いい勉強になったといいな。</text>
+	</string>
+	<string id="esc_stalker_liar_idle_dialog_0_1">
+		<text>よく来たな！</text>
+	</string>
+	<string id="esc_stalker_liar_idle_dialog_0_2">
+		<text>よう、ストーカー！</text>
+	</string>
+	<string id="esc_stalker_liar_idle_dialog_0_3">
+		<text>何の用で来たんだ？</text>
+	</string>
+	<string id="esc_stalker_liar_idle_dialog_1_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_stalker_liar_idle_dialog_1_2">
+		<text>またな。</text>
+	</string>
+	<string id="esc_stalker_liar_idle_dialog_1_3">
+		<text>またな。</text>
+	</string>
+	<string id="esc_army_base_vova_vist_idle_dialog_0_1">
+		<text>お疲れさん！何か壊れたか？</text>
+	</string>
+	<string id="esc_army_base_vova_vist_idle_dialog_0_2">
+		<text>よう！修理が必要か？</text>
+	</string>
+	<string id="esc_army_base_vova_vist_idle_dialog_0_3">
+		<text>改造か、修理か？青い絶縁テープで何でもやってやるよ、ははっ！</text>
+	</string>
+	<string id="esc_army_base_vova_vist_idle_dialog_1_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="esc_army_base_vova_vist_idle_dialog_1_2">
+		<text>そのうちまた寄る。</text>
+	</string>
+	<string id="esc_army_base_vova_vist_idle_dialog_1_3">
+		<text>またな。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_start_dialog_0">
+		<text>ミハリチ、俺の装備を改造してくれないか？</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_start_dialog_1">
+		<text>少しいじるくらいならな。修理はお安い御用だが、改造には工具が要る。見つけてくれりゃ、まともに装備を改造できるし、代金もだいぶまけてやる。粗作業用工具と精密作業用工具、それと校正用工具が要る。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_start_dialog_2">
+		<text>いいね！見かけたら持ってくるよ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_0">
+		<text>頼まれてた工具を見つけたよ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_1">
+		<text>さあ、見せてくれ！</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_2_1">
+		<text>粗作業用工具だ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_2_2">
+		<text>精密作業用工具だ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_2_3">
+		<text>校正用工具だ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_2_4">
+		<text>頼まれた工具、全部そろったよ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_2_5">
+		<text>また後で来るよ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_3_1">
+		<text>ありがとな！これで基本的な改造がやりやすくなる。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_3_2">
+		<text>こいつはいいぞ！ほら、報酬だ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_3_3">
+		<text>こりゃ最高だ！手の込んだ改造もできるようになる！ほら、報酬だ。</text>
+	</string>
+	<string id="esc_village_technic_toolkit_task_final_dialog_3_4">
+		<text>助かったよ！ほら、報酬だ、ストーカー。これからは代金もたっぷりまけてやるよ。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_0">
+		<text>驚いたか？</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_1">
+		<text>話してもらうことがありそうだな。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_2">
+		<text>ああ。俺はアレクセイ・クチェレンコ。事情があってゾーンで身分を隠して働いてる。いろんな派閥に入り込んで、この中で起きることを探るんだ。かなりのことを…知ってる。俺自身のことはこれ以上話せない。分かるだろ！</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_3">
+		<text>軍の人間だったのか…なら、ちゃんと名乗らないとな。俺は…</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_4">
+		<text>お前が誰かは知ってる。俺は軍人じゃないが、いろんな件で軍と協力してる。まあ、ゾーンには俺が「腕の立つクラスター」以外の何者か知ってる奴もいる。数は少ないが、頼りになる連中だ。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_5">
+		<text>なら、本当は何が起きてるのか知ってるな。話を聞かせてくれ。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_6">
+		<text>まあ、知っちゃいるが、話せることはほんの少しだ。いいか、知らなけりゃ長生きできる。情報ってのは…人を傷つけることだってあるからな…</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_7">
+		<text>分かった。少しは事情が分かる話をしてくれよ。あと、バーディーはどこだ？</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_8">
+		<text>バーディーか…お前は好きにすりゃいいが、俺は信用できない。荷物の件は単純だ。ゾーンで二人の科学者がプサイ装置を開発していた。天才かは知らんが、優秀な連中だ。俺たちも両方と話したことがある。よくある話だが、一人は人類のため、もう一人は…もっと純粋な研究への興味だな。俺は自分の任務を遂行する。それがお前の目的と一致してる間は相棒だ。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_9">
+		<text>当ててみようか？目的が食い違ったら、俺を始末するのか？</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_10">
+		<text>はあ！？軍の物騒な噂なら俺には関係ねえ。それぞれ別の道を行くって意味だ。あと、バーディーにはクラスターは本物の追いはぎだと思わせとけ。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_11">
+		<text>ところで、なんでバンディットなんだ？</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_12">
+		<text>そうしてりゃ、まともに相手にされないからな。見くびられてる方が都合がいいんだよ！今日はバンディットのクラスター、明日はまた別人だ。あまり考え込むな。スムィシロフのとこに行け。バーディーとまだ話が済んでないから、俺は後から行く。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_13">
+		<text>その前に、牢の扉を開けてくれ。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_14">
+		<text>少し待ってろ。ただ、またここに入れられたら、俺が近くにいるとは限らないぞ。</text>
+	</string>
+	<string id="esc_composer_task_bandit_savior_army_base_dialog_15">
+		<text>分かってる。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_0">
+		<text>やあ、ストーカー。みんな無事で何よりだ！装置はどこだ？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_1">
+		<text>どいつもこいつも同じことばっかり…今回は答えられるけどな。トゥロフが持ってる。分かったか？あいつが差し向けた手下に奪われたんだ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_2">
+		<text>何だって！？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_3">
+		<text>あのデカブツのせいで何人も死んだ。俺も二度ほど死にかけたぜ。俺はおたくらの配達屋か？一人は装置を持ってこい、もう一人は書類を持ってこい。後頭部に銃を突きつけられないだけありがたいな！あんたらは科学者で、真理を追い求める立派な先生方のはずなのに、子どもみたいに話もつけられない。あんたは何をしたいんだ？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_4">
+		<text>説明が欲しいようだね。よし、順番に話そう。大学3年のときにトゥロフと出会ってね…</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_5">
+		<text>教授、回顧録を聞きに来たわけじゃないぞ。俺は出版社の人間じゃないんだ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_6_1">
+		<text>分かった、手短に話そう。少し前、当時は友人だったトゥロフと私で、研究の構想を実現しようと考えたんだ。立入禁止区域は研究テーマの宝庫だった。論文どころか、ゾーンの自然やアノマリー、動植物の研究で学界に認められ、ノーベル賞だって狙えた！最も興味を引かれたのは、今も正体を解明し切れていないプサイ放射だ。当時の私は、治療用の携帯型プサイ装置を作っているつもりだった。プサイ放射を浴びて脳が正常に働かなくなった人々を治したかった。そこで携帯型プサイ装置の試作機を作ったんだ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_6_2">
+		<text>続けてくれ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_6_3">
+		<text>目的はゾーンのプサイ放射からの防護と、さっき話したゾンビ化した人々の治療だ。ゾーンの外での医療応用も考えていた。試作機はプサイ放射を発生させるだけでなく、性質や出力も変えられる。残念ながら、開発や使い方を巡ってトゥロフとは次第に意見が合わなくなった。彼は治療より、装置で動物やミュータント、ひいては人間の意識を操れるかどうかに関心があったんだ。それで共同研究をやめた。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_7">
+		<text>そのプサイ装置は良いことにも悪いことにも使えるってことか？誰が使うか次第だと？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_8">
+		<text>残念というべきか、幸いというべきか…そういうことだ。だが、何もかも善と悪に分けて考えないでくれ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_9">
+		<text>はあ…いい歳したベテランの先生方が揃いも揃って。話し合いで解決できないのか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_10">
+		<text>その必要があるのか？いや、当ててみよう。トゥロフは試験中の事故の話をして、私は被害妄想に取りつかれていると言ったんだろう？科学と啓蒙に尽くす立派な研究者が、私利私欲のためにプサイ装置で人を操ると、私が妄想から疑っている。そして私を治す望みをつなぐため、書類を取りに来させた。違うか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_11">
+		<text>まあ…だいたいそんなところだ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_12">
+		<text>いいか、確かに私は放射を浴びたが、悪影響はなかった。むしろ以前になく落ち着いている。あれは双方向の精神感応だった。トゥロフのことが頭から離れなくなったのは、放射を浴びたあとじゃない。彼が生きたものも死んだものも意識を操る実験に熱を入れ始めた頃だ。時間は過ぎ、ブレイン・スコーチャーの放射を浴びた人たちも年を取る。まず彼らを助けるべきだ。トゥロフは、研究者がゾーンを安心して移動できるよう、怪物の襲撃を防ぐ特別な放射を作っていると説明していた。よく考えてみてくれ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_13">
+		<text>ゾーンにいる全員がそんな魔よけを持てるなら、いいことじゃないのか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_14">
+		<text>それはもちろんいいことだ！だが、ダイナマイトが元々何のために作られたか知っているか？発明は直接にも間接にも、良い目的にも悪い目的にも使えてしまう。歴史に例はいくらでもある。問題は、プサイ装置が怪物にも人間にも効くことだ！自分の意思に反して、ゾーンで一番危険な場所へ行かされたらどうする？ボタンやスイッチで、自分やほかの誰かが操られてもいいのか？見知らぬ者の操り人形になりたいか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_15">
+		<text>あんたら、正気か？なんでそんなものを開発したんだ？神にでもなりたかったのか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_16">
+		<text>どれほどのことができるか、想像もつかないだろう！この開発のため、私は多くを犠牲にしたんだ。あまりにも多くを！</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_17">
+		<text>あんたが何を犠牲にしたかなんて知るかよ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_18">
+		<text>分かっていない…生涯をかけた研究なんだ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_19">
+		<text>教授、自分が何を言ってるか分かってるのか？装置は丸ごとトゥロフの手にある！それなら、どうしてあんたの書類が要るんだ？</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_20">
+		<text>簡単な話だ。装置は近距離でも不安定なんだ。数キロ先まで安定して作動させ、5分おきに出力が落ちるのを防ぐには、コアを強化する必要がある。その方法を知っているのは私だけだ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_21">
+		<text>もう勝手にしろ！トゥロフもあんたの装置も知らねえよ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_22">
+		<text>気持ちは分かる。だが、起きたことは取り消せない。今は後始末をしないと。よく考える時間をくれ。その間にシドロヴィッチからプサイ防護薬を一式受け取ってきてほしい。私の使いだと伝えれば分かる。</text>
+	</string>
+	<string id="esc_composer_task_scientist_start_dialog_23">
+		<text>分かった、教授。ただ、書類がなきゃ俺たちは殺される。あんたも危ないってことは覚えといてくれ。</text>
+	</string>
+	<string id="esc_composer_task_trader_psy_blockade_dialog_0">
+		<text>よう、シドロ。あの先生に頼まれて薬を取りに来た。</text>
+	</string>
+	<string id="esc_composer_task_trader_psy_blockade_dialog_1">
+		<text>何の薬だ？</text>
+	</string>
+	<string id="esc_composer_task_trader_psy_blockade_dialog_2">
+		<text>プサイ防護薬をいくつか。</text>
+	</string>
+	<string id="esc_composer_task_trader_psy_blockade_dialog_3">
+		<text>それならほら、持ってけ。お前らのせいでまた村に化け物が来たら、首をへし折ってやる。一度で十分だ。</text>
+	</string>
+	<string id="esc_composer_task_trader_psy_blockade_dialog_4">
+		<text>そう心配すんなよ、じいさん。手は打ってある。じゃあな。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_00">
+		<text>さて、薬は持ってきたか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_01_1">
+		<text>ああ、ここに。どうぞ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_01_2">
+		<text>まだだ。トレーダーのところへ行ってくる。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_02">
+		<text>二つほど手元に残しておいてくれ。役に立つかもしれない。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_03">
+		<text>ありがたい。そろそろトゥロフの手下が俺を狩りに来る。あんたの考えた計画を聞くなら今のうちだな。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_1">
+		<text>よく考えた。書類は渡さない！</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_2">
+		<text>教授、俺の立場は分かってるだろ。渡してくれないなら、力ずくで取り上げるしかない！</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_3">
+		<text>その必要はない。私も一緒にトゥロフのところへ行く。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_4">
+		<text>なるほど…それで、何を考えてるのか詳しく聞かせてくれ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_5">
+		<text>昔の同僚、そして友人と話すんだ。考え直してもらいたくて…</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_6">
+		<text>教授、何か隠してるだろ。トゥロフの方が、拳銃かあんたの携帯型プサイ装置で考え直させに来るかもしれない。何をするつもりか、はっきり言ってくれ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_7">
+		<text>話は簡単だ。いいか、コアはただの部品じゃない。プサイの影響を受けた生き物の脳だ。正確には、プサイの影響で死んだ生き物の脳だ。その生き物が生前何だったかで、装置が使うプサイ放射の波長域が決まる。それが作用の強さや届く距離だけでなく…</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_8">
+		<text>教授、俺たちはストーカーだ。科学者じゃない。何を言ってるか、さっぱり分からん！</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_9">
+		<text>じゃあ、何のために聞いたんだ？</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_10">
+		<text>これからどうするつもりか聞いたんだ。その…機械の仕組みじゃない。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_11">
+		<text>ただの機械じゃない！ほとんど生き物だ。装置を通じて自らのプサイエネルギーを放出し、増幅して、狙った生物に向けられるんだ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_12">
+		<text>ええと…ポケットに入るコントローラーでも飼ってるのか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_13">
+		<text>そこまで単純に言うなら、そういうことにしておこう。ただ、コントローラーじゃない。その生き物は周囲の感情を感じ取って、何が起きているか理解する。だが、まだ学習が足りず、何が良くて何が悪いか分からないんだ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_14">
+		<text>そういうことか…その携帯用の何とかは、容器の中で電源が入ってない間は眠ってる。そうだな？電源を入れたら起きて、周りにいる奴を片っ端から殺すのか？あのデカブツを運んでたストーカーや傭兵みたいに。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_15">
+		<text>半分は合っている！容器を運んでいたストーカーたちはミュータントに襲われた。恐怖や痛み、衝撃といった負の感情がわいたんだ。中の生き物はその感情を理解し、自らも同じ感情を抱く。そうした感情で傷ついたから、身を守ろうと一部のストーカーを操って排除した。その時、残りは近くにコントローラーがいると思い、容器を持って逃げたんだ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_16">
+		<text>とんだデタラメ話も、ずいぶんきれいに締めくくるんだな…「排除した」か。つまりやっぱりコントローラーじゃないか…</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_17">
+		<text>違う！いや、似ているが違うんだ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_18">
+		<text>分かった。話をまとめよう。三つある箱の一つに、プサイ放射でいろいろできる脳が入ってる。それがコアってことだよな？で、あんたにはその脳のどこを変えられるんだ？</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_19">
+		<text>細かい話はいいと言っただろう！無線機を貸してくれ。トゥロフと話す。</text>
+	</string>
+	<string id="esc_composer_task_scientist_second_dialog_20">
+		<text>なるべく早く頼む。</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_0">
+		<text>これで話は済んだ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_1">
+		<text>それで、どうする？</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_2">
+		<text>では訪ねに行こう！まず持ち物をそろえる。それから、数分ずらして出発しよう。私が先に出るから、その後で来てくれ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_3">
+		<text>まったく、すごいじいさんだ。あんた一人じゃ着けないよ。いつもコンクリートの箱にこもって、顕微鏡をのぞいてピンセットを動かしてるような人じゃないか！検出器と線量計くらいは持ってるのか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_4">
+		<text>あの放射を浴びてから、検出器はいらなくなった。ゾーンの罠なら肌で分かる。ただ、銃は持っていこう。</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_5">
+		<text>俺もそんな放射なら浴びてみたいね。すごいな！それはそうと、先生。あんた一人じゃ行かせないよ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_6">
+		<text>どうしてだ？</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_7">
+		<text>あんたが逃げ出したら、後で俺たちがトゥロフとヴィジアの相手をする羽目になる。連中は鉛玉をたっぷりお見舞いしてくれそうだ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_8">
+		<text>心配はいらない。私は誠実な人間だ。約束は守るよ！</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_9">
+		<text>誠実なのは結構だが、ゾーンじゃ何をもって誠実とするかなんて曖昧なもんだ。皆で行こう。四つ足の獣も、もっと厄介な奴も、俺たちが食い止めるよ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_10">
+		<text>分かった。言うとおりにしよう。</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_11_1">
+		<text>よし、決まりだ。行こう。</text>
+	</string>
+	<string id="esc_composer_task_scientist_final_dialog_11_2">
+		<text>トレーダーから買うものを忘れてた。ひとっ走り行って戻る。一人で抜け出そうとしても、クラスターが行かせてくれないぞ。</text>
+	</string>
+	<string id="esc_composer_task_scientist_wait_dialog_0">
+		<text>トゥロフのところへ向かう準備はできたか？</text>
+	</string>
+	<string id="esc_composer_task_scientist_wait_dialog_1_1">
+		<text>出発しよう。</text>
+	</string>
+	<string id="esc_composer_task_scientist_wait_dialog_1_2">
+		<text>まだだ。</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_0">
+		<text>おっ！あんた、どっから現れたんだ？</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_1">
+		<text>何がそんなに意外なんだ？</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_2">
+		<text>こんなひでえ所まで自分から来るのはバカか、でなきゃ…そうか、分かったぞ！あんたもシドロヴィッチに雇われたんだろ？</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_3">
+		<text>まあ、そんなとこだ。</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_4">
+		<text>やめときゃよかったのに、相棒！</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_5">
+		<text>何がだ？あのじいさん、いつもぶつぶつ言ってるけど金は払うだろ！</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_6">
+		<text>払うのは確かだが、あんな苦労して稼げるのがはした金だぞ！製材所がどれだけひどいか見たか？アノマリーだらけで足の踏み場もない！</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_7">
+		<text>ストーカーになったからにはゾーンに潜るもんだろ。何か問題でも？</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_8">
+		<text>そりゃそうだが、危険な場所で働くんだから、あのじいさんも手当くらい出していいだろ！まあいい。ビアードならアーティファクトを高く買うって聞いた。あと2週間ほど仲間とここで我慢して、装備を買いそろえたら北へ行くぞ！</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_9">
+		<text>それってザトンだろ！かなり遠いぞ…</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_10">
+		<text>ここに残ってはした金でこき使われるのもごめんだ。危ない橋を渡ってアノマリーに潜り、放射能まみれのガラクタを運ぶ覚悟はある。だが、それに見合う金をもらわねえとな。あのじいさんじゃ、まともな額は出さねえよ。</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_11">
+		<text>あの人の事情も分からなくはない。軍と揉めずにやっていくには、ずいぶん金がかかるそうだ。コルドンのアーティファクトだって、大金になるわけじゃない。</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_12">
+		<text>誰が何にいくら使おうが知るかよ。俺の話だ。この辺じゃ危険に見合うだけの稼ぎがない。だから長居する気はないし、あんたにも勧めない。</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_13">
+		<text>俺もいずれ北へ行くつもりだ。ザトンに着いたら、どんなところか連絡してくれないか？</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_14">
+		<text>もちろん連絡するさ！</text>
+	</string>
+	<string id="esc_forestry_stalker_1_idle_dialog_15">
+		<text>じゃあ決まりだ！</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_0">
+		<text>くそ、どうする…屋根からなら…</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_1">
+		<text>何をぶつぶつ言ってるんだ？</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_2">
+		<text>くそっ、製材所に行くのは俺の番なんだよ！</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_3">
+		<text>どの製材所だ？</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_4">
+		<text>ほら、あそこにあるだろ！アノマリーだらけの製材所だよ、くそっ！怖くてな…</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_5">
+		<text>大丈夫さ。ボルトを持ってって、あちこちに投げて反応を見るんだ。検出器の音を頼りに、少しずつ進め。</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_6">
+		<text>くそっ、アノマリーが近いってだけで目が回るよ。</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_7">
+		<text>びびるな！初めてか？</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_8">
+		<text>実は、初めてなんだ…</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_9">
+		<text>そうか…少しは安心できるなら、俺を見ろ。もうアーティファクトは十個くらい取ったが生きてる。手も足も無事だ。この先も無事でいられるといいがな！俺も石を取りに初めて入ったときは、怖くて震えたよ。アーティファクトにたどり着くまでに、ボルトを300本くらい投げたんじゃないかな！危ないと思ったら立ち止まって、息を整えて、それから進んだ。肝心なのは急がないことだ。最初の一個が見つかったときのうれしさといったらないぞ。ちょっとは自分を誇らしく思えるさ！</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_10">
+		<text>くそっ、何か棒でその石を外に押し出せないか？</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_11">
+		<text>棒って、何言ってんだ！</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_12">
+		<text>ああもう、くそっ！</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_13">
+		<text>くそくそ言うのはもういい。行って取ってこい。すぐそばに仲間がいる。何かあったら助けてくれる。コルドンのアノマリーはまだたいして強くない。すぐに死にゃしないさ。たぶん…</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_14">
+		<text>製材所の近くに転がってる死体にそう言ってこいよ、くそっ！</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_15">
+		<text>誰なんだ？</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_16">
+		<text>知るかよ。俺たちが来たときにはもう転がってたよ。</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_17">
+		<text>調べてみたのか？</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_18">
+		<text>そんなことできるかよ、くそっ…ただ妙なのは、そばに食いもんとエナジードリンクが置いてあったことだ。弾もあった。死ぬ前に休んで、腹ごしらえしながらマガジンに弾でも詰めてたんだろう。それから死んじまったんだ…</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_19">
+		<text>じゃあ、光熱放射が起きる前で、まだアノマリーがなかった頃の話だ。でなきゃ、なんでそんな場所でのんきに飯を食う？</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_20">
+		<text>だから何だよ？</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_21">
+		<text>アノマリーで死んだわけじゃなさそうだってことだ！近くにフレッシュがうろついてるだろ。そいつらにやられたかもしれない。ほら、やってみろよ！</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_22">
+		<text>くそっ、分かった。ちょっと座ってから行くよ！</text>
+	</string>
+	<string id="esc_forestry_stalker_2_idle_dialog_23">
+		<text>うまくいくといいな！</text>
+	</string>
+	<string id="esc_trader_radio_dialog_0">
+		<text>ラジオから流れてる、この古くさい曲は何だ？</text>
+	</string>
+	<string id="esc_trader_radio_dialog_1">
+		<text>何が古くさいだ、この若造！ソ連時代の名曲だ。俺が若い頃の歌だよ！あの頃は本物の音楽があった。今はラジオをつける気にもならん。流行りの曲ばかりで、歌もリズムもありゃしない。売るためだけに作ったクソみたいな曲だ！</text>
+	</string>
+	<string id="esc_trader_ggwp_dialog_0">
+		<text>何か面白い話はないか？</text>
+	</string>
+	<string id="esc_trader_ggwp_dialog_1">
+		<text>車両墓場に行くなら気をつけろ。バンディットの連中が、すっかり怖いもの知らずになったそうだ。沼の先のアノマリーフィールドは知ってるか？あそこはもう忘れろ。奴らは釣りでもするみたいに待ち伏せしてる。釣るのはアーティファクトじゃないぞ！自分でアノマリーに入るのは御免らしくてな。ストーカーが来るのを待って、銃を突きつけてアーティファクトを取らせるんだ。腐れ外道どもめ！追い払ってやりたいが、誰が行く？まったく…</text>
+	</string>
+	<string id="esc_proso_dialog_0">
+		<text>よう！あんたは？</text>
+	</string>
+	<string id="esc_proso_dialog_1">
+		<text>よう！ウルフっていうんだ。どうした？俺に何か聞きたいことでも？</text>
+	</string>
+	<string id="esc_proso_dialog_2">
+		<text>一人で座って何か作ってるからさ。ストーカーの野営地から離れたところで、こんなのを見るのは珍しい。</text>
+	</string>
+	<string id="esc_proso_dialog_3">
+		<text>今はここもわりと安全でな。何かあっても銃はすぐ手に取れる。まだ野営地には行きたくないんだ。シドロヴィッチの仕事が終わってないし、向こうで顔をさらしたくなくてね。</text>
+	</string>
+	<string id="esc_proso_dialog_4">
+		<text>で、何を作ってるんだ？うまそうな匂いだな！</text>
+	</string>
+	<string id="esc_proso_dialog_5">
+		<text>プロフだよ。食うか？具を煮込んでから米を入れる。あと1時間ほどで食えるぞ！</text>
+	</string>
+	<string id="esc_proso_dialog_6">
+		<text>ありがとな、考えとく。ここで料理までする人は珍しい。みんなソーセージとパンばっかりだ…</text>
+	</string>
+	<string id="esc_proso_dialog_7">
+		<text>もうあんなもん食い飽きたんだ！大鍋いっぱい作れば、一週間は食える。もっとも、ムーンライトがあればの話だがな。あれはよく冷えるから、ゾーンじゃ冷蔵庫の代わりになる。なけりゃこの暑さでとっくに腐ってるよ！</text>
+	</string>
+	<string id="esc_proso_dialog_8">
+		<text>どうして料理を始めたんだ？</text>
+	</string>
+	<string id="esc_proso_dialog_9">
+		<text>始まりはゴードン・クックの冗談みたいな頼み事だ。知らないか？昔ガーベジにいたストーカーだよ。長いこと音沙汰がない。死んじまったのかもな。そいつがプロフの材料を全部バーキープから買ってこい、報酬は弾むって言ったんだ。俺も駆け出しだったから、冗談だと気づかなくてな。バーに着くと、バーキープにバカを見る目で見られたが、驚いたことに材料は全部そろったよ。持っていったらクックは笑って、金はくれたが材料は受け取らなかった。仕方ないから俺がプロフを作ったら、列車格納庫の連中が夢中で食ってな。それから2か月に一度くらいは作ってるんだ。</text>
+	</string>
+	<string id="esc_proso_dialog_10">
+		<text>面白い奴だな、あんた。具の煮汁がなくならないように気をつけろよ！じゃあ、元気でな！</text>
+	</string>
+</string_table>

@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+<string id="gunsl_bm16_up_accurate_stock_name">
+     <text>改良型バットプレート</text>
+</string>
+<string id="gunsl_bm16_up_accurate_stock_descr">
+     <text>標準のバットプレートを柔らかく衝撃を吸収しやすいものに換え、散弾銃を扱いやすくする。</text>
+</string>
+<string id="gunsl_bm16_up_short_stock_name">
+     <text>ストックの切り詰め</text>
+</string>
+<string id="gunsl_bm16_up_short_stock_descr">
+     <text>ストックがなくなることで大幅に軽くなり、取り回しもよくなるが、反動は強くなる。</text>
+</string>
+<string id="gunsl_bm16_up_sights_name">
+     <text>トリチウムインサート</text>
+</string>
+<string id="gunsl_bm16_up_sights_descr">
+     <text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+</string>
+<string id="gunsl_bm16_up_short_barrel_name">
+     <text>銃身の切り詰め</text>
+</string>
+<string id="gunsl_bm16_up_short_barrel_descr">
+     <text>銃身を大幅に短くすると軽くなり、取り回しがよくなる一方、弾のばらつきが大きくなり、射程と命中精度が低下する。</text>
+</string>
+<string id="gunsl_bm16_up_calibration_name">
+     <text>撃発機構の調整</text>
+</string>
+<string id="gunsl_bm16_up_calibration_descr">
+     <text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+</string>
+<string id="gunsl_bm16_up_barrel_dovodka_name">
+     <text>銃身の改良</text>
+</string>
+<string id="gunsl_bm16_up_barrel_dovodka_descr">
+     <text>銃身に総合的な改良を施し、弾の初速を上げるとともに銃身の摩耗を抑える。</text>
+</string>
+<string id="gunsl_bm16_up_light_tsevie_name">
+     <text>軽量ハンドガード</text>
+</string>
+<string id="gunsl_bm16_up_light_tsevie_descr">
+     <text>標準のハンドガードを軽量品に換え、銃全体を少し軽くする。</text>
+</string>
+<string id="gunsl_bm16_up_sharnir_name">
+     <text>チタン製ヒンジ</text>
+</string>
+<string id="gunsl_bm16_up_sharnir_descr">
+     <text>標準のヒンジを高強度品に換え、中折れ機構の耐摩耗性を大幅に高める。</text>
+</string>
+<string id="gunsl_bm16_up_kurki_name">
+     <text>撃鉄の交換</text>
+</string>
+<string id="gunsl_bm16_up_kurki_descr">
+     <text>雷管をたたく力が足りずに起こる不発を最小限に抑える。</text>
+</string>
+<string id="gunsl_bm16_up_korobka_name">
+     <text>バランス調整</text>
+</string>
+<string id="gunsl_bm16_up_korobka_descr">
+     <text>散弾銃のほぼすべての機構に手を加える。命中精度が向上し、反動も小さくなる。</text>
+</string>
+<string id="gunsl_bm16_up_barrel_narezka_name">
+     <text>ライフリング付き銃身</text>
+</string>
+<string id="gunsl_bm16_up_barrel_narezka_descr">
+     <text>ライフリングにより命中精度が大幅に上がり、弾の初速も上がるが、散弾は使えなくなる。</text>
+</string>
+<string id="gunsl_bm16_up_barrel_break_speed_name">
+     <text>保護コーティング</text>
+</string>
+<string id="gunsl_bm16_up_barrel_break_speed_descr">
+     <text>銃身に保護コーティングを施し、摩耗を大幅に抑えて銃の寿命を延ばす。</text>
+</string>
+</string_table>

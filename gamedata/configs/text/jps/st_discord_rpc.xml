@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+	<string id="ls_location">
+		<text>現在地</text>
+	</string>
+
+	<string id="ls_chapter_name_lwr">
+		<text>CHAPTER</text>
+	</string>
+
+	<string id="ls_main_menu">
+		<text>メインメニュー</text>
+	</string>
+
+</string_table>

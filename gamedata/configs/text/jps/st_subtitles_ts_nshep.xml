@@ -1,0 +1,543 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_nsp_brawl_task_actor_scene_speak_jurok_answer_1">
+		<text>聞こえてるぞ アックス　どうした？</text>
+	</string>
+	<string id="st_nsp_brawl_task_actor_scene_speak_jurok_answer_2">
+		<text>ああ…覚えてる　了解だ アックス　待ってるぞ</text>
+	</string>
+	<string id="st_nsp_brawl_task_actor_scene_speak_jurok_1">
+		<text>ユロク 応答してくれ　いるか？</text>
+	</string>
+	<string id="st_nsp_brawl_task_actor_scene_speak_jurok_2_1">
+		<text>力を貸してくれ　急いで境界の外に出たい</text>
+	</string>
+	<string id="st_nsp_brawl_task_actor_scene_speak_jurok_2_2">
+		<text>村には入れない　尾行されてるかもしれない</text>
+	</string>
+	<string id="st_nsp_brawl_task_actor_scene_speak_jurok_2_3">
+		<text>俺の戦利品を奪った二人組が隠れてた場所で会おう　覚えてるか？</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_boar_corp_end">
+		<text>よし もうすぐ終わる</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_bye_1">
+		<text>またな</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_bye_2">
+		<text>じゃあな</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_bye_3">
+		<text>じゃあ また会おう</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_check_bush">
+		<text>おっと こいつは誰だ？</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_dessert_1">
+		<text>食事は済んだか 獣ども？</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_dessert_2">
+		<text>さあ 今からデザートを出してやる</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_dog_dist">
+		<text>アムール！遠くへ行くな！</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_dog_eat_1">
+		<text>アムール だめだ！</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_dog_eat_2">
+		<text>野営地に戻ったら\nまともな餌をやる</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_dog_eat_3">
+		<text>腐った肉を食うな！</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_hear">
+		<text>静かに！何か聞こえた</text>
+	</string>
+	<string id="st_nsp_scientific_task_scientist_boss_complete_1">
+		<text>こんにちは　君のいる辺りでエネルギーの急増を検知した</text>
+	</string>
+	<string id="st_nsp_scientific_task_scientist_boss_complete_2">
+		<text>アーティファクトの変異合成に成功したのか？その場で待機してくれ</text>
+	</string>
+	<string id="st_nsp_scientific_task_scientist_boss_complete_3">
+		<text>近くに調査隊がいる　アーティファクトは彼らに渡してくれ</text>
+	</string>
+	<string id="st_nsp_scientific_task_scientist_boss_complete_4">
+		<text>よくやってくれた ストーカー</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_hello_1">
+		<text>調子はどうだ ハンター？</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_hello_2">
+		<text>聞こうか ストーカー</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_hello_3">
+		<text>何があったか話してみろ</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_hit_cc">
+		<text>［苦痛のうめき］</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_see_boars_1">
+		<text>しっ！ボアが寝てる</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_see_boars_2">
+		<text>なあ 静かに仕留めよう\nやつらが目を覚ます前にな</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_start_dog_1">
+		<text>アムール 起きろ</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_start_dog_2">
+		<text>散歩の時間だ</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_swamp_1">
+		<text>ふむふむ\nついさっきまでここにいたな</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_swamp_2">
+		<text>この湿地で暴れてたらしい</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_swamp_3">
+		<text>よし 先へ行くぞ</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_boss_swamp_4">
+		<text>静かにな！近くにいるぞ！</text>
+	</string>
+	<string id="st_nsp_masters_leader_hello">
+		<text>来いよ ストーカー\n座って話そう</text>
+	</string>
+	<string id="st_nsp_masters_stalker_car_flashback_start_1">
+		<text>よし 静かにやるぞ</text>
+	</string>
+	<string id="st_nsp_masters_stalker_car_flashback_start_2">
+		<text>まず見張りを気絶させる</text>
+	</string>
+	<string id="st_nsp_masters_stalker_car_flashback_start_3">
+		<text>それから残りを手早く片づけて</text>
+	</string>
+	<string id="st_nsp_masters_stalker_car_flashback_start_4">
+		<text>戦利品をいただく</text>
+	</string>
+	<string id="st_nsp_masters_stalker_car_flashback_start_5">
+		<text>分かったな？</text>
+	</string>
+	<string id="st_nsp_masters_stalker_car_flashback_start_6">
+		<text>よし 行くぞ</text>
+	</string>
+	<string id="st_nsp_masters_stalker_wanderer_stop_actor">
+		<text>おいあんた！何を考えてる！とっとと降りてこい！</text>
+	</string>
+	<string id="st_nsp_masters_whisper_1">
+		<text>ここに来るべきじゃなかったな…</text>
+	</string>
+	<string id="st_nsp_masters_whisper_2">
+		<text>お前は死ぬぞ ストーカー…</text>
+	</string>
+	<string id="st_nsp_masters_whisper_3">
+		<text>俺たちが何をしたっていうんだ？</text>
+	</string>
+	<string id="st_nsp_masters_whisper_4">
+		<text>これで終わりだ…</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_bye_1">
+		<text>じゃあな 元気で　また寄れよ！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_bye_2">
+		<text>じゃあな！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_bye_3">
+		<text>またすぐ会おう！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_hello_1">
+		<text>さて 何を弾いてほしい？</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_hello_2">
+		<text>やあ\n何か弾こうか？</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_hello_3">
+		<text>会えてうれしいぜ 相棒！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_order_1">
+		<text>今弾いてやる！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_order_2">
+		<text>よし いくぞ！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_order_3">
+		<text>そのまま聞いててくれ\nいい曲を弾いてみるよ</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_sad_1">
+		<text>ああ 弾いてやりたいんだが\nほら 穴が開いてる</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_sad_2">
+		<text>やれやれ</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_sad_3">
+		<text>はあ</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_sad_4_cc">
+		<text>［うめき声］</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_sad_start_1">
+		<text>あのクソ野郎どもめ</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_sad_start_2">
+		<text>ろくでなしどもめ\nこんないいギターを壊しやがって！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_thanks_1">
+		<text>助かったぜ ストーカー\nありがとな！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_thanks_2">
+		<text>これでいつだって\n気分を晴らせるぜ！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_try_play_1">
+		<text>さて さっそく\n新しいギターを試すか</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_try_play_2">
+		<text>おお\nこれだよ これ！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_try_play_3">
+		<text>いい音を出しやがる！</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_try_play_4">
+		<text>さて 今度は\nこの曲ならどうだ？</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_try_play_5">
+		<text>なるほど\nじゃあ こう弾いてみるか…</text>
+	</string>
+	<string id="st_nsp_musician_stalker_guitar_try_play_6">
+		<text>ああ すごくいい\nありがとな！</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_1">
+		<text>気をつけろ ストーカー\nゾーンは呪われた場所だ</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_2">
+		<text>俺の身に何が起きたか\n誰かに知ってほしかった</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_3_cc">
+		<text>［息を吐く音］</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_4">
+		<text>これで少し気が楽になった</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_5">
+		<text>基地であんなことがあってから\n日に日に感じていたんだ</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_6">
+		<text>何かに締めつけられる感覚を</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_7">
+		<text>今じゃ\nこの通りの姿になっちまった</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_8">
+		<text>あのクソ科学者どもには気をつけろ</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_9">
+		<text>さもないと お前も\n同じ目に遭うぞ</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_10">
+		<text>ほら アーティファクトとライフルを持っていけ</text>
+	</string>
+	<string id="st_nsp_soldier_polter_final_phrase_11">
+		<text>道中 無事でな 放浪者</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_1_1">
+		<text>フェレットはここに座って自分を撃ったんだろう</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_1_2">
+		<text>壁に大きな血の塊が残ってる…</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_2_1">
+		<text>フェレットの記録だ\nアノマリーフィールドを安全に抜ける道や</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_2_2">
+		<text>ミュータントが集まる場所\n光熱放射の間隔が書いてある…</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_2_3">
+		<text>ふむ 妙だな\nぽっくり死ぬつもりなんてなかったはずだ…</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_3_1">
+		<text>ふむ 壁に妙な絵が描いてある…</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_3_2">
+		<text>ストーカーが来る前からあったのか\nそれともフェレットが描いたのか？</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_4_1_1">
+		<text>ストーカーたちが窓を板で塞いだんだ\nこの場所が薄気味悪いからな</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_4_1_2">
+		<text>窓から入った風で 遺体から書き置きが飛ばされたのかも\nここにあったとすればだが…</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_4_2_1">
+		<text>窓が全部板で塞がれてる\nここが薄気味悪かったらしい</text>
+	</string>
+	<string id="st_nsp_village_actor_check_home_4_2_2">
+		<text>今見つけた書き置きは 風で飛ばされたんだろうな…</text>
+	</string>
+	<string id="st_nsp_village_stalker_check_scanner_pos_angry_1">
+		<text>おいあんた ここから出ていけ！</text>
+	</string>
+	<string id="st_nsp_village_stalker_check_scanner_pos_angry_2">
+		<text>俺たちの縄張りでまた\nスキャナーを置いてるのを見たら</text>
+	</string>
+	<string id="st_nsp_village_stalker_check_scanner_pos_angry_3">
+		<text>頭をかち割るぞ</text>
+	</string>
+	<string id="st_nsp_village_stalker_check_scanner_pos_angry_4">
+		<text>こんなガラクタはここに要らねえ！</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_2_mysterious_dialog_1_1">
+		<text>くそったれ</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_2_mysterious_dialog_1_2">
+		<text>ったく ただ事じゃねえぞ</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_2_mysterious_dialog_1_3">
+		<text>近くに化け物がいて\n人の頭をいじってるんじゃないか？</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_2_mysterious_dialog_2_1">
+		<text>何かおかしいな</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_2_mysterious_dialog_2_2">
+		<text>薄気味悪い ここはろくな場所じゃない</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_2_mysterious_dialog_3">
+		<text>生き延びるさ\nそうだといいな</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_3_mysterious_dialog_1_1">
+		<text>よく見張っとけよ 相棒！</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_3_mysterious_dialog_1_2">
+		<text>ここには俺たちしかいない\n助けなんか来ないぞ</text>
+	</string>
+	<string id="st_nsp_village_stalker_patrol_3_mysterious_dialog_2">
+		<text>生き延びたら\n二度と足を踏み入れねえ！</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_1">
+		<text>どうだ いい運動になったか すばしっこい奴め</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_2">
+		<text>いいか よく聞け</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_3">
+		<text>アーティファクトを渡せ　あとはどこへでも失せろ</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_4">
+		<text>お前には何の用もない</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_5">
+		<text>だんまりか？</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_6">
+		<text>後悔するのはお前だ　警告はしたぞ</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_1">
+		<text>聞こえてるのは分かってるぞ ストーカー</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_2">
+		<text>ゾーン中を追いかけさせるな</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_3">
+		<text>どうせお前を見つけて 欲しいものはいただく</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_4">
+		<text>俺たちのやり口は見ただろう　何ができるか分かってるはずだ</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_5">
+		<text>コルドンでストーカーどもと一緒にいたのはお前だな</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_6">
+		<text>いいだろう　部下を殺された件は水に流す</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_7">
+		<text>アーティファクトを渡すならな</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_8">
+		<text>そうすれば好きに歩き回れ　手は出さない</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_9">
+		<text>信じられないか アックスちゃん？</text>
+	</string>
+	<string id="st_nsp_brawl_task_merc_leader_angry_message_two_10">
+		<text>そうか　分かったよ</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_pot_start_message_sound_1">
+		<text>ストーカー ここはお前の縄張りじゃない</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_pot_start_message_sound_2">
+		<text>礼儀をわきまえれば 揉めることもない</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_pot_start_message_sound_3">
+		<text>聞きたいことがあれば寄ってくれ　話をしよう</text>
+	</string>
+	<string id="st_nsp_freedom_leader_first_meet_1">
+		<text>おい ストーカー！この辺は初めてか？</text>
+	</string>
+	<string id="st_nsp_freedom_leader_first_meet_2">
+		<text>こっちに来いよ　怖がるな　ちょいと仕事の話だ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_first_meet_cancel_1">
+		<text>なあ兄弟</text>
+	</string>
+	<string id="st_nsp_freedom_leader_first_meet_cancel_2">
+		<text>手を貸す気になったら顔を出せよ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_attack_prepare_1">
+		<text>ストーカー 黒いコートの奴を頼む　俺は茶色の奴をやる</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_attack_prepare_2">
+		<text>お前らも 各自で狙う相手を決めろ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_main_info_1">
+		<text>今は目に見える奴らを倒すのが先だ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_main_info_2">
+		<text>あとは隠れずに思いきり暴れよう</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_wait_fire_1">
+		<text>忘れるな　俺が合図するまで撃つな</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_wait_fire_2">
+		<text>いいか？</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_wait_time">
+		<text>3 2…</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_start_attack">
+		<text>奴らをやれ！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_all_death_1">
+		<text>まさか 全員倒したのか？まだ腕は落ちてないな！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_all_death_2">
+		<text>おい ストーカー　報酬の話をしようか</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_reward_complete_1">
+		<text>じゃあな</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_reward_complete_2">
+		<text>また何か仕事があったら\n連絡するよ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_actor_leave_1_1">
+		<text>おい兄弟 どこへ行く気だ？</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_actor_leave_1_2">
+		<text>戻ってこい！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bandits_task_actor_leave_2">
+		<text>来た方へ帰れ！俺たちだけでやる！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_1_1">
+		<text>ストーカー 大きな問題が起きた</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_1_2">
+		<text>うちの分隊だけじゃない　この辺一帯の問題だ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_1_3">
+		<text>気になるなら顔を出してくれ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_2_1">
+		<text>おい ストーカー　バンディットをやったのはお前か？</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_2_2">
+		<text>まったく イカれてるぜ　恐れ入ったよ！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_2_3">
+		<text>近くに来たら寄ってくれ　急ぎの仕事がある</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_2_4">
+		<text>お前なら興味があるかもな</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_3_1">
+		<text>ストーカー 大きな問題がある　腕の立つ奴の手を借りたい</text>
+	</string>
+	<string id="st_nsp_freedom_leader_big_problem_3_2">
+		<text>今度は寄ってくれるか？話がある</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_start_1">
+		<text>もうすぐ着く\nできるだけ慎重に進もう</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_start_2">
+		<text>よく見張ってろ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_start_3">
+		<text>仲間が反対側から来る\nあの化け物を取り囲むぞ</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_see_enemy">
+		<text>ほら あの美人だ　座って体をかいてる…</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_check_all_ready">
+		<text>みんな準備はいいか？</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_start_fire">
+		<text>撃て！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_actor_leave">
+		<text>ったく　こんな腰抜けのネズミだったとはな！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_enemy_death_1">
+		<text>やったぜ この辺じゃ俺らが最強だ！ハンターどもの仕事までやっちまった！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_monster_task_enemy_death_2">
+		<text>あいつら何の役に立つんだ？</text>
+	</string>
+	<string id="st_nsp_freedom_leader_hello_1">
+		<text>よお あんた</text>
+	</string>
+	<string id="st_nsp_freedom_leader_hello_2">
+		<text>アロハ 相棒</text>
+	</string>
+	<string id="st_nsp_freedom_leader_hello_3">
+		<text>おう よく来たな！\nどうだ 元気にしてたか？</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bye_1">
+		<text>じゃあな　また会おう！</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bye_2">
+		<text>元気でな 相棒</text>
+	</string>
+	<string id="st_nsp_freedom_leader_bye_3">
+		<text>じゃあな 兄弟\n用があったら寄ってくれ</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_1_1">
+		<text>あのクソったれのシュトックに 今日マザイが腹を裂かれた</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_1_2">
+		<text>ジャグは 朝になったら仲間を集めてボアを捜すってさ</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_1_3">
+		<text>誰が朝まで待つもんか！</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_1_4">
+		<text>暗くなる前に一人で行って あいつの牙を引っこ抜いてやる！</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_1_5">
+		<text>俺たちはハンターか それとも腰抜けか！？</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_1">
+		<text>くそったれ…</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_2">
+		<text>あの化け物を追ってたら いきなり横から飛び出してきて 俺をはね飛ばした</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_3">
+		<text>気絶してる間に あいつに巣穴まで引きずり込まれた</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_4">
+		<text>くそっ 痛え…体がぴくりとも動かせない</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_5">
+		<text>このクソみたいな穴じゃ無線がつながらない</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_6">
+		<text>銃をどこかで落としたが 徹甲弾入りのピストルは持ってる</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_7">
+		<text>シュトックの奴が戻ってきたら 思い知らせてやる…</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_8">
+		<text>くそっ！</text>
+	</string>
+	<string id="st_nsp_hunters_hunter_corp_general_boar_record_2_9">
+		<text>…</text>
+	</string>
+</string_table>

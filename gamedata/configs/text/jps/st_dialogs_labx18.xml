@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="labx18_bandits_dialog_first_0">
+		<text>着いたぞ。</text>
+	</string>
+	<string id="labx18_bandits_dialog_first_1">
+		<text>で、行くか？</text>
+	</string>
+	<string id="labx18_bandits_dialog_first_2">
+		<text>行くぞ。あんまり音を立てんなよ。どうせ化け物だらけだ。さっさと見て回って外に出る。こんな所に長居はごめんだ。</text>
+	</string>
+	<string id="labx18_bandits_dialog_first_3">
+		<text>じゃあ、行くぞ。</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_0">
+		<text>まいったな…</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_1">
+		<text>うまく仕留めたな！で、先へ進むか？</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_2">
+		<text>お前は行け。俺たちは残る。</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_3">
+		<text>どういうことだ？話が見えないぞ。</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_4">
+		<text>何が分からねえんだ、間抜け。お前が下に行って全部調べるんだよ。戻ったら何があったか聞かせろ…生きて帰れたらな。俺たちはそこまで体張る気はねえ。</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_5">
+		<text>お前ら、ここで手を引く気か？俺を見捨てて上の階から下りもしなかったって、ボスにばらしたらどうする？</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_6">
+		<text>ボスにチクる気か？フルーツポンチでツラを飾ってやろうか。顔をステーキにされたくなきゃ先へ行け。分かったな？俺たちはここで待ってる。</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_7">
+		<text>とんだクズどもだな！工場の掃討を手伝ってやったのに、この仕打ちか？</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_8">
+		<text>おい、誰にでかい口をきいてんだ？助けただと？仲間が死んでく間、お前は寝っ転がってたってうちの奴に聞いたぞ。救世主づらすんじゃねえ。</text>
+	</string>
+	<string id="labx18_bandits_dialog_second_9">
+		<text>分かったよ。そっちの言うとおりにする。</text>
+	</string>
+</string_table>

@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_val_up_rail1_name">
+		<text>ウィーバーマウント・タイプ1</text>
+	</string>
+	<string id="gunsl_val_up_rail1_descr">
+		<text>タクティカルライトとレーザー照準器を取り付けられる。形状の都合で、スコープなどの照準器やタクティカルグリップは装着できない。</text>
+	</string>
+	<string id="gunsl_val_up_laser_name">
+		<text>レーザー照準器</text>
+	</string>
+	<string id="gunsl_val_up_laser_descr">
+		<text>狙った着弾点を光で示すため、素早く照準を合わせやすい。相手をひるませる効果もある。タクティカルライトと併用できる。</text>
+	</string>
+	<string id="gunsl_val_up_torch_name">
+		<text>タクティカルライト</text>
+	</string>
+	<string id="gunsl_val_up_torch_descr">
+		<text>狭い範囲を遠くまで照らせるライト。夜間の探索や照明のない場所の捜索に欠かせない。レーザー照準器と併用できる。</text>
+	</string>
+	<string id="gunsl_val_up_rail2_name">
+		<text>ウィーバーマウント・タイプ2</text>
+	</string>
+	<string id="gunsl_val_up_rail2_descr">
+		<text>タクティカルグリップや各種照準器を装着できる。レーザー照準器とタクティカルライトは取り付けられない。</text>
+	</string>
+	<string id="gunsl_val_up_handle_name">
+		<text>タクティカルグリップ</text>
+	</string>
+	<string id="gunsl_val_up_handle_descr">
+		<text>銃身下にグリップを追加し、取り回しと反動の制御を改善する。</text>
+	</string>
+	<string id="gunsl_val_up_light_mag_name">
+		<text>軽量マガジン</text>
+	</string>
+	<string id="gunsl_val_up_light_mag_descr">
+		<text>専用のポリマー製マガジンを装着し、銃を軽くする。</text>
+	</string>
+	<string id="gunsl_val_up_reliability_barrel_name">
+		<text>放熱性能の向上</text>
+	</string>
+	<string id="gunsl_val_up_reliability_barrel_descr">
+		<text>一体型消音器の放熱機構を改良し、消音器の寿命を大幅に延ばす。</text>
+	</string>
+	<string id="gunsl_val_up_accuracy_usm_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_val_up_accuracy_usm_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_val_up_rpm_usm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_val_up_rpm_usm_descr">
+		<text>撃発機構の部品を交換して連射速度を高めるが、耐摩耗性はわずかに低下する。</text>
+	</string>
+	<string id="gunsl_val_up_body_reliability_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_val_up_body_reliability_descr">
+		<text>銃身や主要部に特殊な保護コーティングを施し、銃の寿命を延ばす。</text>
+	</string>
+	<string id="gunsl_val_up_tilnik_name">
+		<text>バットプレートパッド</text>
+	</string>
+	<string id="gunsl_val_up_tilnik_descr">
+		<text>発射時の反動を和らげる。</text>
+	</string>
+	<string id="gunsl_val_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_val_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、照準を素早く合わせられるようにする。暗所での射撃もしやすくなる。</text>
+	</string>
+	<string id="gunsl_val_up_barrel_speed_name">
+		<text>ライフリングの再加工</text>
+	</string>
+	<string id="gunsl_val_up_barrel_speed_descr">
+		<text>銃腔のライフリングピッチを変え、弾の初速を上げて着弾のばらつきを抑える。</text>
+	</string>
+</string_table>

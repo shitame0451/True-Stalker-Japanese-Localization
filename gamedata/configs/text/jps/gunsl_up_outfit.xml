@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_svoboda_exo_outfit_up_reductor_name">
+		<text>チタン製減速機</text>
+	</string>
+	<string id="gunsl_svoboda_exo_outfit_up_reductor_descr">
+		<text>減速機を補強し、エクソスケルトンの積載量をさらに増やす。</text>
+	</string>
+	
+</string_table>

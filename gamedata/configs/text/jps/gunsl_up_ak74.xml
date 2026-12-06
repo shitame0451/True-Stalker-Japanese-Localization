@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_ak74_up_mag45_brown_name">
+		<text>大容量マガジン（茶・45発）</text>
+	</string>
+	<string id="gunsl_ak74_up_mag45_brown_descr">
+		<text>戦闘中の再装填が減り、生き残る可能性が高まる。</text>
+	</string>
+	<string id="gunsl_ak74_up_mag45_black_name">
+		<text>大容量マガジン（黒・45発）</text>
+	</string>
+	<string id="gunsl_ak74_up_mag45_black_descr">
+		<text>戦闘中の再装填が減り、生き残る可能性が高まる。</text>
+	</string>
+	<string id="gunsl_ak74_up_mag60_name">
+		<text>大容量マガジン（60発）</text>
+	</string>
+	<string id="gunsl_ak74_up_mag60_descr">
+		<text>一度の連射で、さらに多くの敵をあの世に送れる。</text>
+	</string>
+	<string id="gunsl_ak74_up_nakladka_priklad_name">
+		<text>バットプレートパッド</text>
+	</string>
+	<string id="gunsl_ak74_up_nakladka_priklad_descr">
+		<text>発射時の反動を和らげる。</text>
+	</string>
+	<string id="gunsl_ak74_up_bayonet_name">
+		<text>銃剣</text>
+	</string>
+	<string id="gunsl_ak74_up_bayonet_descr">
+		<text>標準の6X5銃剣を取り付け、接近戦にも使えるようにする。構造上、アンダーバレルグレネードランチャーや消音器とは併用できない。</text>
+	</string>
+	<string id="gunsl_ak74_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_ak74_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_ak74_up_foregrip_rail_name">
+		<text>ガス機構カバーの交換</text>
+	</string>
+	<string id="gunsl_ak74_up_foregrip_rail_descr">
+		<text>新しいカバーのウィーバーレールに、各種照準器やライト、レーザー照準器を追加できる。</text>
+	</string>
+	<string id="gunsl_ak74_up_laser_name">
+		<text>レーザー照準器</text>
+	</string>
+	<string id="gunsl_ak74_up_laser_descr">
+		<text>狙った着弾点を光で示すため、素早く照準を合わせやすい。相手をひるませる効果もある。タクティカルライトと併用できる。</text>
+	</string>
+	<string id="gunsl_ak74_up_torch_name">
+		<text>タクティカルライト</text>
+	</string>
+	<string id="gunsl_ak74_up_torch_descr">
+		<text>狭い範囲を遠くまで照らせるライト。夜間の探索や暗い屋内の捜索・掃討に欠かせない。レーザー照準器と併用できる。</text>
+	</string>
+	<string id="gunsl_ak74_up_handle_name">
+		<text>人間工学に基づくグリップ</text>
+	</string>
+	<string id="gunsl_ak74_up_handle_descr">
+		<text>右手で握りやすくなる。</text>
+	</string>
+	<string id="gunsl_ak74_up_light_tsevie_name">
+		<text>ハンドガードの交換</text>
+	</string>
+	<string id="gunsl_ak74_up_light_tsevie_descr">
+		<text>改良型ハンドガードを取り付け、左手で銃を支えやすくする。</text>
+	</string>
+	<string id="gunsl_ak74_up_barrel_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_ak74_up_barrel_descr">
+		<text>弾の初速を高め、命中精度を向上させる。</text>
+	</string>
+	<string id="gunsl_ak74_up_usm_accuracy_name">
+		<text>撃発機構の調整</text>
+	</string>
+	<string id="gunsl_ak74_up_usm_accuracy_descr">
+		<text>撃発機構の標準部品を個別にすり合わせ、バランスを調整する。射撃精度が上がり、反動も小さくなる。</text>
+	</string>
+	<string id="gunsl_ak74_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_ak74_up_usm_rpm_descr">
+		<text>撃発機構に手を加えて連射速度を上げるが、信頼性はやや下がる。</text>
+	</string>
+	<string id="gunsl_ak74_up_usm_rpm_down_name">
+		<text>連射速度制限機構</text>
+	</string>
+	<string id="gunsl_ak74_up_usm_rpm_down_descr">
+		<text>弾のばらつきが減り、安定して射撃できる。弾薬消費を抑え、銃身の発熱も減るため、銃が長持ちする。</text>
+	</string>
+	<string id="gunsl_ak74_up_lightdetails_name">
+		<text>軽合金製部品</text>
+	</string>
+	<string id="gunsl_ak74_up_lightdetails_descr">
+		<text>部品を軽合金製に換え、銃を軽量化する。</text>
+	</string>
+	<string id="gunsl_ak74_up_reliability_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_ak74_up_reliability_descr">
+		<text>部品をより強度の高い合金製に換え、銃の信頼性を大幅に高める。</text>
+	</string>
+	<string id="gunsl_ak74_up_weight_priklad_name">
+		<text>軽量ストック</text>
+	</string>
+	<string id="gunsl_ak74_up_weight_priklad_descr">
+		<text>銃が軽くなるぶん、探索の際に弾薬を多めに持っていったり、アーティファクトをもう一つ携行したりできる。</text>
+	</string>
+</string_table>

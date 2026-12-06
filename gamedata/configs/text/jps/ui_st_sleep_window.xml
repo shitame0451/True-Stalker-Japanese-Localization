@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="ui_st_sleep_window_current_time">
+		<text>現在の時刻:</text>
+	</string>
+
+	<string id="ui_st_sleep_window_confirm">
+		<text>%c[info_orange][SPACE] %c[info_title]確定</text>
+	</string>
+</string_table>

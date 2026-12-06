@@ -1,0 +1,351 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+
+<!-- LASTOCHKA -->
+	<string id="gunsl_addon_scope_pso1m2">
+		<text>PSO-1M2 狙撃用スコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_pso1m2_short">
+		<text>ПСО-1М2</text>
+	</string>
+	<string id="gunsl_addon_scope_pso1m2_descr">
+		<text>固定倍率の光学スコープ。レティクルには遠距離狙撃用の目盛りがあり、夜間はレティクルの照明を点灯できる。取り付けには、ワルシャワ条約機構加盟国で標準的なダブテールマウントを使う。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_pso1m2_1">
+		<text>PSO-1M2-1 アサルトスコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_pso1m2_1_short">
+		<text>ПСО-1М2-1</text>
+	</string>
+	<string id="gunsl_addon_scope_pso1m2_1_descr">
+		<text>固定倍率の光学スコープ。レティクルには中距離射撃用の目盛りがあり、暗い場所では必要に応じて照明を点灯できる。主に、ワルシャワ条約機構加盟国で標準的なダブテールマウントを備えたアサルトライフルに装着する。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_1pn93_4">
+		<text>1PN93-4 夜間狙撃用スコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_1pn93_4_short">
+		<text>1ПН93-4</text>
+	</string>
+	<string id="gunsl_addon_scope_1pn93_4_descr">
+		<text>固定倍率の夜間用スコープ。レティクルには遠距離狙撃用の目盛りがある。取り付けには、ワルシャワ条約機構加盟国で標準的なダブテールマウントを使う。取り付け位置が高く、通常は銃のアイアンサイトを遮らないため、スコープが故障してもアイアンサイトを予備の照準器として使える。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_1pn93_1">
+		<text>1PN93-1 夜間アサルトスコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_1pn93_1_short">
+		<text>1ПН93-1</text>
+	</string>
+	<string id="gunsl_addon_scope_1pn93_1_descr">
+		<text>固定倍率の夜間用スコープ。レティクルには中距離射撃用の目盛りがある。通常は、ワルシャワ条約機構加盟国で標準的なダブテールマウントを備えたアサルトライフルに装着する。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_kashtan">
+		<text>1P78-1 汎用スコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_kashtan_short">
+		<text>1П78-1</text>
+	</string>
+	<string id="gunsl_addon_scope_kashtan_descr">
+		<text>中距離から遠距離の精密射撃向けに作られた、2.8倍の光学スコープ。ダブテールマウントを備えた銃に装着する。レティクルはアサルトライフルの射撃にも狙撃にも適している。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_cobra">
+		<text>Kobra コリメーターサイト</text>
+	</string>
+	<string id="gunsl_addon_scope_cobra_short">
+		<text>«Кобра»</text>
+	</string>
+	<string id="gunsl_addon_scope_cobra_descr">
+		<text>KobraのEKP-1S-03型。自然光の下で照準しやすく、照準マークは三角形。取り付けには、ワルシャワ条約機構加盟国で標準的なダブテールマウントを使う。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_pka">
+		<text>PK-A コリメーターサイト</text>
+	</string>
+	<string id="gunsl_addon_scope_pka_short">
+		<text>ПК-А</text>
+	</string>
+	<string id="gunsl_addon_scope_pka_descr">
+		<text>周囲の明るさを問わず素早く照準できるコリメーターサイト。照準マークは点状。ダブテールマウントを備えた銃に取り付けられる。</text>
+	</string>
+
+<!-- PICCATINY -->
+
+	<string id="gunsl_addon_scope_susat">
+		<text>SUSAT アサルトスコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_susat_short">
+		<text>SUSAT</text>
+	</string>
+	<string id="gunsl_addon_scope_susat_descr">
+		<text>英国で開発された4倍の光学スコープ。主に小火器で中距離から遠距離を狙う際に使う。光学部が故障した場合に備え、予備のアイアンサイトも備える。L85に設けられた特殊なダブテールマウントに取り付ける。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_aimpoint">
+		<text>Aimpoint CompM4s ドットサイト</text>
+	</string>
+	<string id="gunsl_addon_scope_aimpoint_short">
+		<text>Aimpoint CompM4s</text>
+	</string>
+	<string id="gunsl_addon_scope_aimpoint_descr">
+		<text>スウェーデンのAimpoint AB製の密閉型コリメーターサイト。近距離から中距離の精密射撃用で、照準マークは点状。ピカティニーレールに取り付ける。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_eotech">
+		<text>EOTech XPS3-0 ホロサイト</text>
+	</string>
+	<string id="gunsl_addon_scope_eotech_short">
+		<text>EOTech XPS3-0</text>
+	</string>
+	<string id="gunsl_addon_scope_eotech_descr">
+		<text>米国EOTech製のホログラフィックサイト。XPS3-0は比較的小型で、ストーカーの間でも人気がある。ピカティニーレールに取り付ける。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_elcan">
+		<text>Elcan Specter DR 1x/4x スコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_elcan_short">
+		<text>Elcan Specter DR 1x/4x</text>
+	</string>
+	<string id="gunsl_addon_scope_elcan_descr">
+		<text>カナダのELCAN Optical Technologies製の可変倍率光学スコープ。1倍・4倍を切り替えられ、ピカティニーレールに装着する。レティクルの照明は明るさを調整できる。光学部が故障した場合に備え、予備の照準器も付く。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_pn23">
+		<text>PN-23 夜間アサルトスコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_pn23_short">
+		<text>ПН-23</text>
+	</string>
+	<string id="gunsl_addon_scope_pn23_descr">
+		<text>ロシアのNPZ（ノヴォシビルスク計器製作所）製のコンパクトな夜間用スコープ。光学設定は3ディオプターで固定。ピカティニーレールに取り付ける。</text>
+	</string>
+
+<!-- Other scopes -->
+	<string id="gunsl_addon_scope_rakurs">
+		<text>Rakurs-PM アサルトスコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_rakurs_short">
+		<text>Ракурс-ПМ</text>
+	</string>
+	<string id="gunsl_addon_scope_rakurs_descr">
+		<text>広い視野を持つ光学スコープ。直射距離内（最大400m）で、動く標的にも静止した標的にも射撃の効果を高める。この型はウィーバーレール用。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_pu">
+		<text>PU 狩猟用スコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_pu_short">
+		<text>ПУ</text>
+	</string>
+	<string id="gunsl_addon_scope_pu_descr">
+		<text>3.5倍の狩猟用スコープ。専用ブラケットを備えた銃に取り付ける。ほかの火器には対応しない。</text>
+	</string>
+
+	<string id="gunsl_addon_scope_pgo7v">
+		<text>PGO-7V ランチャー用スコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_pgo7v_short">
+		<text>ПГО-7В</text>
+	</string>
+	<string id="gunsl_addon_scope_pgo7v_descr">
+		<text>1960年代にRPG-7系列専用としてソ連で開発された望遠照準器。訓練を十分に受けていないストーカーでは射撃精度はさほど上がらず、そもそもランチャーに高い精度を求めることは少ないが、照準器があれば射撃はずっと楽になる。暗い場所に備えてレティクルに照明を内蔵する。</text>
+	</string>
+	
+	<string id="gunsl_addon_scope_po4x34">
+		<text>PO 4x34 光学スコープ</text>
+	</string>
+	<string id="gunsl_addon_scope_po4x34_short">
+		<text>ПО 4х34</text>
+	</string>
+	<string id="gunsl_addon_scope_po4x34_descr">
+		<text>ソ連製の中距離用4倍スコープ。構造が単純で扱いやすいが、調整箇所が少ないため、狙撃手の間ではあまり人気がない。OTs-14 Grozaの標準付属品で、主に同銃と組み合わせて使う。</text>
+	</string>
+
+<!-- SILENCERS -->
+
+	<string id="gunsl_addon_silencer_pb">
+		<text>PB用消音器</text>
+	</string>
+	<string id="gunsl_addon_silencer_pb_short">
+		<text>Насадка</text>
+	</string>
+	<string id="gunsl_addon_silencer_pb_descr">
+		<text>9x18mmのピストルPBに組み込まれた消音器の前部。ほかの火器には対応しない。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_m4_2000">
+		<text>AAC M4-2000 消音器 5.56x45mm</text>
+	</string>
+	<string id="gunsl_addon_silencer_m4_2000_short">
+		<text>ПБС под 5.56х45</text>
+	</string>
+	<string id="gunsl_addon_silencer_m4_2000_descr">
+		<text>AAC M4-2000消音器。5.56x45mmのアサルトライフルやカービンの大半に装着できる。</text>
+	</string>
+
+	<string id="gunsl_addon_apb_silencer">
+		<text>APB用消音器</text>
+	</string>
+	<string id="gunsl_addon_apb_silencer_short">
+		<text>ПБС для АПБ</text>
+	</string>
+	<string id="gunsl_addon_apb_silencer_descr">
+		<text>9x18mmのピストルAPB用の消音器。ほかの火器には対応しない。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_svd">
+		<text>TGP-V 消音器</text>
+	</string>
+	<string id="gunsl_addon_silencer_svd_short">
+		<text>ТГП-В</text>
+	</string>
+	<string id="gunsl_addon_silencer_svd_descr">
+		<text>7.62mm用の戦術消音器で、発射光を抑える働きもある。SVD系列の狙撃銃に装着できる。</text>
+	</string>
+
+	<string id="gunsl_addon_tgpa">
+		<text>TGP-A 消音器</text>
+	</string>
+	<string id="gunsl_addon_tgpa_short">
+		<text>ТГП-А</text>
+	</string>
+	<string id="gunsl_addon_tgpa_descr">
+		<text>5.45mm用の戦術消音器で、発射光を抑える働きもある。AK系列の自動小銃の大半に装着できる。</text>
+	</string>
+
+	<string id="gunsl_addon_colt_p220_silencer">
+		<text>AAC Black Box 消音器 .45 ACP</text>
+	</string>
+	<string id="gunsl_addon_colt_p220_silencer_short">
+		<text>ПБС пистолетный .45ACP</text>
+	</string>
+	<string id="gunsl_addon_colt_p220_silencer_descr">
+		<text>Advanced Armament Corp.製のBLACK BOX .45消音器。銃身に専用のねじが切られた、ほとんどの.45 ACPピストルに対応する。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_hexagon12">
+		<text>Hexagon 12K 消音器</text>
+	</string>
+	<string id="gunsl_addon_silencer_hexagon12_short">
+		<text>Гексагон 12К</text>
+	</string>
+	<string id="gunsl_addon_silencer_hexagon12_descr">
+		<text>Hexagon社製の消音器。12ゲージのカービンや散弾銃向け。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_57x28">
+		<text>5.7x28mm 消音器</text>
+	</string>
+	<string id="gunsl_addon_silencer_57x28_short">
+		<text>ПБС 5.7х28 мм</text>
+	</string>
+	<string id="gunsl_addon_silencer_57x28_descr">
+		<text>短機関銃FN P90に装着できる消音器。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_57x28_pistol">
+		<text>GEMTECH SFN-57 消音器</text>
+	</string>
+	<string id="gunsl_addon_silencer_57x28_pistol_short">
+		<text>ПБС GEMTECH SFN57</text>
+	</string>
+	<string id="gunsl_addon_silencer_57x28_pistol_descr">
+		<text>消音器用のねじが銃身に切られた、FN Five-seveN専用の消音器。ほかの火器には対応しない。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_9x18smg">
+		<text>Bizon用消音器 9mm</text>
+	</string>
+	<string id="gunsl_addon_silencer_9x18smg_short">
+		<text>ПБС 9мм «Бизон»</text>
+	</string>
+	<string id="gunsl_addon_silencer_9x18smg_descr">
+		<text>9mmのBizon系列の短機関銃に装着する消音器。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_9x18">
+		<text>9x18mm ピストル用消音器</text>
+	</string>
+	<string id="gunsl_addon_silencer_9x18_short">
+		<text>ПБС пистолетный 9х18 мм</text>
+	</string>
+	<string id="gunsl_addon_silencer_9x18_descr">
+		<text>9x18mmピストル向けの汎用消音器。大半の銃に対応するが、一部の機種では銃身に専用のねじが必要。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_9x19">
+		<text>9x19mm ピストル用消音器</text>
+	</string>
+	<string id="gunsl_addon_silencer_9x19_short">
+		<text>ПБС пистолетный 9х19 мм</text>
+	</string>
+	<string id="gunsl_addon_silencer_9x19_descr">
+		<text>9x19mmピストル向けの汎用消音器。大半の銃に対応するが、一部の機種では銃身に専用のねじが必要。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_9x21">
+		<text>9x21mm ピストル用消音器</text>
+	</string>
+	<string id="gunsl_addon_silencer_9x21_short">
+		<text>ПБС пистолетный 9х21 мм</text>
+	</string>
+	<string id="gunsl_addon_silencer_9x21_descr">
+		<text>9x21mm用の消音器。装着には銃身に専用のねじが必要。</text>
+	</string>
+
+	<string id="gunsl_addon_silencer_groza">
+		<text>Groza用消音モジュール 9x39mm</text>
+	</string>
+	<string id="gunsl_addon_silencer_groza_short">
+		<text>Модуль глушителя 9х39 мм «Гроза»</text>
+	</string>
+	<string id="gunsl_addon_silencer_groza_descr">
+		<text>OTs-14 Grozaに付属する消音モジュール。ゴム製のカバーがあり、銃を構えるときのハンドガードとしても使える。</text>
+	</string>
+
+<!-- GRENADE LAUNCHERS -->
+
+	<string id="gunsl_addon_gl_gp25">
+		<text>GP-25 コスチョール</text>
+	</string>
+	<string id="gunsl_addon_gl_gp25_short">
+		<text>«Костёр»</text>
+	</string>
+	<string id="gunsl_addon_gl_gp25_descr">
+		<text>ワルシャワ条約機構加盟国で生産された自動小銃向けの、単発式アンダーバレルグレネードランチャー。ダブルアクション式で、手動の安全装置に加え、装着が不完全な場合に発射を防ぐ機構を備える。VOG-25およびVOG-25P弾を使用する。</text>
+	</string>
+
+	<string id="gunsl_addon_gl_l123a2">
+		<text>L123A2 UGL</text>
+	</string>
+	<string id="gunsl_addon_gl_l123a2_short">
+		<text>L123A2 UGL</text>
+	</string>
+	<string id="gunsl_addon_gl_l123a2_descr">
+		<text>L85A2専用に開発されたアンダーバレルグレネードランチャー。NATOが採用する各種40mmグレネード弾を使用する。</text>
+	</string>
+
+	<string id="gunsl_addon_gl_m203">
+		<text>M203</text>
+	</string>
+	<string id="gunsl_addon_gl_m203_short">
+		<text>M203</text>
+	</string>
+	<string id="gunsl_addon_gl_m203_descr">
+		<text>単発式グレネードランチャーM203の派生型。銃身を3インチ短くし、ピカティニーレール用のマウントを備えた。取り付け方式の変更により、世界各地で広く使われるようになった。</text>
+	</string>
+	
+	<string id="gunsl_addon_gl_groza">
+		<text>GP-5</text>
+	</string>
+	<string id="gunsl_addon_gl_groza_short">
+		<text>ГП-5</text>
+	</string>
+	<string id="gunsl_addon_gl_groza_descr">
+		<text>OTs-14 Groza専用のグレネードランチャーモジュール。アンダーバレルグレネードランチャーGP-25をベースに、各部を改良している。最も大きな違いは、グレネード弾の発射にも通常弾の射撃にも同じ引き金を使う点だ。銃身への取り付け方式も変更されており、ほかの火器には装着できない。</text>
+	</string>
+</string_table>

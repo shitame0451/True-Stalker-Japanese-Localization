@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_wpn_walther_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所での照準を速め、射撃しやすくする。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_usilinie_ramki_name">
+		<text>補強フレーム</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_usilinie_ramki_descr">
+		<text>ピストルの標準樹脂フレームを補強し、発射時の樹脂部品の変形を抑えて銃の寿命を延ばす。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_flashlaser_name">
+		<text>複合タクティカルモジュール</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_flashlaser_descr">
+		<text>狭い範囲を照らすタクティカルライトとレーザー照準器を一体化。特に夜間に役立つ。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_light_mag_name">
+		<text>軽量マガジン</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_light_mag_descr">
+		<text>銃を少し軽くする。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_shell_ejector_name">
+		<text>エキストラクターの改良</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_shell_ejector_descr">
+		<text>排出時に薬きょうが引っ掛かることによる作動不良を減らし、ピストルの信頼性を高める。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_zatvor_zapiratel_name">
+		<text>閉鎖機構のすり合わせ</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_zatvor_zapiratel_descr">
+		<text>銃身の閉鎖時の気密性を高め、弾の初速を上げる。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_zatvor_recoil_name">
+		<text>反動軽減装置</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_zatvor_recoil_descr">
+		<text>スライドに組み込まれた反動軽減機構により、射撃しやすくなり、精度も向上する。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_patronnik_name">
+		<text>薬室の改良</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_patronnik_descr">
+		<text>命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_barrel_sil_name">
+		<text>消音器用ねじ</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_barrel_sil_descr">
+		<text>9x19mm用の消音器を取り付けられるよう、ねじ付きの長い銃身に交換する。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_barrel_bullet_speed_name">
+		<text>ライフリングピッチを変更した銃身</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_barrel_bullet_speed_descr">
+		<text>弾の初速を高める。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_barrel_accuracy_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_barrel_accuracy_descr">
+		<text>銃の命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_usm_rpm_descr">
+		<text>撃発機構を再調整し、一部の部品にも手を加えて連射速度を上げる。そのぶん、銃の摩耗はやや早まる。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_body_name">
+		<text>保護コーティング</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_body_descr">
+		<text>内部部品に特殊なコーティングを施し、銃の摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_usm_recoil_name">
+		<text>トリガープルの軽量化</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_usm_recoil_descr">
+		<text>反動を抑え、命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_handle_name">
+		<text>人間工学に基づくグリップ</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_handle_descr">
+		<text>射手の手に合うグリップパネルを選んで取り付け、射撃精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_titan_details_name">
+		<text>高強度部品</text>
+	</string>
+	<string id="gunsl_wpn_walther_up_titan_details_descr">
+		<text>摩耗しにくい部品により、銃の信頼性が高まる。</text>
+	</string>
+</string_table>

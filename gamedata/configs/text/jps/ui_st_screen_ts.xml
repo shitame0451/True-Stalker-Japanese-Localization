@@ -1,0 +1,625 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_new_achievement">
+		<text>新しい実績</text>
+	</string>
+	<string id="st_general_in_item">
+		<text>アイテム入手</text>
+	</string>
+	<string id="st_general_in_items">
+		<text>アイテム入手</text>
+	</string>
+	<string id="st_general_in_money">
+		<text>所持金を獲得</text>
+	</string>
+	<string id="st_general_out_item">
+		<text>アイテムを失った</text>
+	</string>
+	<string id="st_general_out_items">
+		<text>アイテムを失った</text>
+	</string>
+	<string id="st_general_out_money">
+		<text>所持金を失った</text>
+	</string>
+	<string id="st_lock_save">
+		<text>現在セーブできません！</text>
+	</string>
+	<string id="esc_start_show_mesto">
+		<text>チョルノービリ立入禁止区域　コルドン</text>
+	</string>
+	<string id="esc_start_show_date">
+		<text>2013年6月4日</text>
+	</string>
+	<string id="chapter_title">
+		<text>CHAPTER</text>
+	</string>
+	<string id="chapter_1">
+		<text>«到着»</text>
+	</string>
+	<string id="chapter_2">
+		<text>«コルドンの先へ»</text>
+	</string>
+	<string id="chapter_3">
+		<text>«バンディットの谷»</text>
+	</string>
+	<string id="chapter_4">
+		<text>«地下の主»</text>
+	</string>
+	<string id="chapter_5">
+		<text>«トランスミューテーション»</text>
+	</string>
+	<string id="chapter_6">
+		<text>«死のアーティファクト»</text>
+	</string>
+	<string id="chapter_7">
+		<text>«暗い井戸の底で»</text>
+	</string>
+	<string id="chapter_8">
+		<text>«対峙»</text>
+	</string>
+	<string id="chapter_9">
+		<text>«決着»</text>
+	</string>
+	<string id="esc_task_for_trailer_text">
+		<text>しばらくして</text>
+	</string>
+	<string id="esc_nora_dinamit_explode">
+		<text>爆発まで</text>
+	</string>
+	<string id="st_ts_nosleep">
+		<text>寝てる場合か！？もう十分寝ただろ、仕事に行け！</text>
+	</string>
+	<string id="esc_scients_message_forward_time">
+		<text>10分経過</text>
+	</string>
+	<string id="sr_lc_possible">
+		<text>別の地域へ移動</text>
+	</string>
+	<string id="sr_lc_esc_to_gar_impossible">
+		<text>コルドンでやるべきことが残っています</text>
+	</string>
+	<string id="esc_to_nsp_level_changer_disabled">
+		<text>この先は未踏の地域です</text>
+	</string>
+	<string id="esc_to_mar_fake_level_changer_disabled">
+		<text>一人で沼地へ向かえば命はありません</text>
+	</string>
+	<string id="labx18_lc_to_val_impossible">
+		<text>今はここを離れられません</text>
+	</string>
+	<string id="agr_to_gar_level_changers_disabled">
+		<text>現在は実行できません</text>
+	</string>
+	<string id="esc_technic_repair_ar_compl">
+		<text>修理が終わったぞ。カラシニコフを取りに来い。</text>
+	</string>
+	<string id="default_clear">
+		<text>快晴</text>
+	</string>
+	<string id="default_rain">
+		<text>雨</text>
+	</string>
+	<string id="default_thunder">
+		<text>雷雨</text>
+	</string>
+	<string id="default_cloudy">
+		<text>曇り</text>
+	</string>
+	<string id="weather_surge">
+		<text>光熱放射！</text>
+	</string>
+	<string id="time_morning">
+		<text>朝</text>
+	</string>
+	<string id="time_day">
+		<text>昼</text>
+	</string>
+	<string id="time_evening">
+		<text>夕方</text>
+	</string>
+	<string id="time_night">
+		<text>夜</text>
+	</string>
+	<string id="weather_manager">
+		<text>天候</text>
+	</string>
+	<string id="esc_actor_message_not_pay_for_fuel">
+		<text>なあ、技術者がガソリン代をよこせってさ。俺は払う気ないから、自分で何とかしてくれ。じゃあな。</text>
+	</string>
+	<string id="esc_stalker_car_message_help">
+		<text>今はガソリンなんかどうでもいい！バンディットが向かってきてる。助けてくれ！</text>
+	</string>
+	<string id="esc_actor_message_for_help_stalker_car">
+		<text>くそっ…持ちこたえろ、今行く！</text>
+	</string>
+	<string id="gar_jurok_sms_soldier">
+		<text>よう、相棒！昨日は言いそびれたが、あの兵隊を案内してきた。ずいぶん気前よく払ってくれたぜ！仕事を回してくれてありがとな。この借りは返すよ！じゃあな！</text>
+	</string>
+	<string id="gar_stalker_medic_message_not_see_bloodsucker">
+		<text>見失った！くそっ、姿を消したらしい…早くこっちにおびき寄せろ。でなきゃお前がやられるぞ！</text>
+	</string>
+	<string id="gar_stalkers_meet_corpse_info">
+		<text>ストーカーの遺体から得た情報</text>
+	</string>
+	<string id="gar_actor_info_code">
+		<text>金庫の暗証番号: 127625</text>
+	</string>
+	<string id="agr_diggers_safe_locked">
+		<text>金庫には暗証番号が必要です</text>
+	</string>
+	<string id="safe_door_locked">
+		<text>鍵がかかっている</text>
+	</string>
+	<string id="agr_diggers_safe_locked_2">
+		<text>目をつけられないよう、部外者を排除する必要がある</text>
+	</string>
+	<string id="agr_diggers_box_locked">
+		<text>開けるには鍵が必要です</text>
+	</string>
+	<string id="labx18_monster_scene_door_tip">
+		<text>何かがドアを押さえている</text>
+	</string>
+	<string id="labx18_codedoor_locked">
+		<text>暗証番号が必要です</text>
+	</string>
+	<string id="ts_build_sender">
+		<text>Overfirst</text>
+	</string>
+	<string id="ts_build_text">
+		<text>このビルドはここまでです。残りのタスクは現在プレイできません。</text>
+	</string>
+	<string id="st_lchanger_disabled">
+		<text>閉鎖された通路</text>
+	</string>
+	<string id="st_lchanger_to_escape">
+		<text>コルドンへ</text>
+	</string>
+	<string id="st_lchanger_to_garbage">
+		<text>ガーベジへ</text>
+	</string>
+	<string id="st_lchanger_to_agroprom">
+		<text>アグロプロムへ</text>
+	</string>
+	<string id="st_lchanger_to_agroprom_underground">
+		<text>アグロプロム地下へ</text>
+	</string>
+	<string id="st_lchanger_to_darkvalley">
+		<text>ダークバレーへ</text>
+	</string>
+	<string id="st_lchanger_to_labx18">
+		<text>ラボX18へ</text>
+	</string>
+	<string id="level_changer_invitation">
+		<text>別の地域へ移動</text>
+	</string>
+	<string id="esc_to_gar_level_changer_disabled">
+		<text>コルドンでやるべきことが残っています</text>
+	</string>
+	<string id="val_to_labx18_level_changer_disabled">
+		<text>今は研究所に入れません</text>
+	</string>
+	<string id="agr_to_mar_level_changer_disabled">
+		<text>この先に道はありません</text>
+	</string>
+	<string id="agr_to_und_level_changers_disabled">
+		<text>この先に進むのは危険です</text>
+	</string>
+	<string id="esc_technic_repair_groza_complete">
+		<text>おい、ストーカー。ライフルの修理が終わったぞ。取りに来い。</text>
+	</string>
+	<string id="st_pda_change_spot_hint">
+		<text>名前を変更</text>
+	</string>
+	<string id="st_pda_add_spot">
+		<text>マーカーを追加</text>
+	</string>
+	<string id="st_pda_delete_spot">
+		<text>マーカーを削除</text>
+	</string>
+	<string id="kat_boss_note_text_1">
+		<text>学校から帰ってきたら、</text>
+	</string>
+	<string id="kat_boss_note_text_2">
+		<text>ちゃんとご飯を食べて、</text>
+	</string>
+	<string id="kat_boss_note_text_3">
+		<text>宿題をやるんだよ。科学者の</text>
+	</string>
+	<string id="kat_boss_note_text_4">
+		<text>おじさんたちが集まって</text>
+	</string>
+	<string id="kat_boss_note_text_5">
+		<text>会議をするそうで、父さんも行ってくる。</text>
+	</string>
+	<string id="kat_boss_note_text_6">
+		<text>2時間くらい遅くなるけど、心配しないでね。</text>
+	</string>
+	<string id="kat_boss_note_text_7">
+		<text>キスを送るよ。いい子にしてるんだよ。</text>
+	</string>
+	<string id="kat_boss_note_text_8">
+		<text>パパ！私もママもサーシャも、村から連れていかれるの！</text>
+	</string>
+	<string id="kat_boss_note_text_9">
+		<text>また何か爆発して、みんな出ていけって言われてる。</text>
+	</string>
+	<string id="kat_boss_note_text_10">
+		<text>ママはパパが帰ってこないと思ってるけど、私は信じない。</text>
+	</string>
+	<string id="kat_boss_note_text_11">
+		<text>パパはきっと帰ってきて、また一緒に暮らせるよね。</text>
+	</string>
+	<string id="kat_boss_note_text_12">
+		<text>パパ、大好きだよ！</text>
+	</string>
+	<string id="kat_boss_note_text_13">
+		<text>［以下は別の筆跡で書き足されている］</text>
+	</string>
+	<string id="gar_stalker_medic_after_katakomb">
+		<text>ストーカー、面白い話がある。用事を片付けたら来てくれ。待ってる。</text>
+	</string>
+	<string id="agr_stalker_help_sos_sms">
+		<text>近くに誰かいないか？今すぐ助けが必要だ！地下への入口で待ってる！</text>
+	</string>
+	<string id="nsp_masters_stalker_leader_hello_message">
+		<text>こっちへ来い、ストーカー。座って話でもしよう。</text>
+	</string>
+	<string id="nsp_to_esc_level_changer_disabled_one">
+		<text>今はノヴォシェペリチを出ると危険です</text>
+	</string>
+	<string id="nsp_to_esc_level_changer_disabled_two">
+		<text>先に変成アーティファクトを処分する必要がある</text>
+	</string>
+	<string id="nsp_to_esc_level_changer_disabled_three">
+		<text>今はコルドンに向かう必要がある</text>
+	</string>
+	<string id="level_changer_disabled_anomalies">
+		<text>この先の道にはアノマリーが多発しています</text>
+	</string>
+	<string id="agr_to_bar_level_changer_disabled">
+		<text>バーに入る許可がありません</text>
+	</string>
+	<string id="nsp_hunters_sleep_locked_text">
+		<text>寝てる場合か？ザハールは待ってくれないぞ！</text>
+	</string>
+	<string id="gar_to_bar_level_changer_locked">
+		<text>デューティーの通行許可がありません！</text>
+	</string>
+	<string id="esc_to_gar_level_changer_two_disabled">
+		<text>この先はがれきで塞がれています</text>
+	</string>
+	<string id="agru_to_agr_level_changer_lock">
+		<text>鍵がかかっている</text>
+	</string>
+	<string id="kat_to_val_level_changer_lock_message">
+		<text>バンディットの拠点に戻るのは自殺行為だ。別の道を探そう</text>
+	</string>
+	<string id="esc_scientists_task_fail_actor_message_device_taken">
+		<text>シドロ、何とか生きて帰れたよ。科学者の装置を手に入れたけど、持っていこうか？</text>
+	</string>
+	<string id="esc_scientists_task_fail_trader_message_device_taken">
+		<text>そこにあるもんは何も持ってくるな。どんな代物か分からねえんだからな！ここで待ってるから、何があったか聞かせろ。</text>
+	</string>
+	<string id="esc_scientists_task_fail_technic_message_device_taken">
+		<text>アックス！その機械、俺のところへ持ってきてくれないか。どんな代物か気になってな。</text>
+	</string>
+	<string id="esc_scientists_task_fail_actor_second_message_device_taken">
+		<text>ミハリチ？なんであんたがこの通信に入ってくるんだ？</text>
+	</string>
+	<string id="esc_scientists_task_fail_technic_second_message_device_taken">
+		<text>外の世界で通信に割り込むやり方を覚えてな。詳しくは後だ。装置を俺に持ってこい。それなりの礼はする。</text>
+	</string>
+	<string id="esc_trader_angry_message_for_attack_village">
+		<text>そっちで何が起きてるんだ？バカ野郎、科学者の装置を村に持ち込んだのか！？頭はついてんのか！</text>
+	</string>
+	<string id="esc_scientists_task_actor_message_see_device">
+		<text>シド、とんでもないことが起きてる。科学者が浮遊する村まで来た。一人がテレポートを抜けて上ってる。あんなの初めて見たぞ！何か持ってきた機材を設置するつもりらしい。</text>
+	</string>
+	<string id="esc_scientists_task_trader_message_for_actor_see_device">
+		<text>分かった。近づかない方がいい。バンカーに装置なんか持ってくるなよ。中に何が入ってるか分からんからな。</text>
+	</string>
+	<string id="esc_scientists_task_technic_message_for_actor_first">
+		<text>アックス！頼みがある。さっきトレーダーに話してた例のブツ、俺に取ってきてくれ。あいつらが何を企んでるのか、俺も気になってな。</text>
+	</string>
+	<string id="esc_scientists_task_actor_for_technic_message_first">
+		<text>ミハリチ！？どうして知ってるんだ？</text>
+	</string>
+	<string id="esc_scientists_task_technic_message_for_actor_second">
+		<text>俺には俺の手がある。外の世界で通信に割り込むやり方を覚えたんだ！今はその話じゃない。装置を取ってきてくれたら、礼は弾むぞ。</text>
+	</string>
+	<string id="esc_scientists_task_actor_for_technic_message_second">
+		<text>分かったよ。やってみる。科学者が帰るまで待つけどな。</text>
+	</string>
+	<string id="esc_scientists_task_tertiary_actor_message_see_device">
+		<text>シド、科学者は見失った。だがストーカーの通信で、連中が浮遊する村まで行ったと分かった。一人がテレポートを抜けて、何か装置を設置したらしい。取ってこようか？</text>
+	</string>
+	<string id="esc_scientists_task_tertiary_trader_message_for_actor_see_device">
+		<text>近づかない方がいい。バンカーに装置なんか持ってくるなよ。中に何が入ってるか分からんからな。</text>
+	</string>
+	<string id="esc_scientists_task_tertiary_technic_message_for_actor_first">
+		<text>アックス！頼みがある。さっきトレーダーに話してた例のブツ、俺に取ってきてくれ。あいつらが何を企んでるのか、俺も気になってな。</text>
+	</string>
+	<string id="esc_scientists_task_tertiary_actor_for_technic_message_first">
+		<text>ミハリチ！？どうして知ってるんだ？</text>
+	</string>
+	<string id="esc_scientists_task_tertiary_technic_message_for_actor_second">
+		<text>俺には俺の手がある。外の世界で通信に割り込むやり方を覚えたんだが、今はその話じゃない。装置を取ってきてくれたら、礼は弾むぞ。</text>
+	</string>
+	<string id="esc_scientists_task_tertiary_actor_for_technic_message_second">
+		<text>何ができるか考えてみるよ…</text>
+	</string>
+	<string id="overfirst">
+		<text>Overfirst</text>
+	</string>
+	<string id="agr_mid_final_build_complete">
+		<text>このビルドはここまでです。アックスの冒険もこれで終わりです！今後のビルドでは、操作が切り替わったもう一人の主人公で、物語の残り3章をプレイできるようになります！</text>
+	</string>
+	<string id="bar_arena_temp_lock">
+		<text>このビルドのアリーナでは2試合までプレイできます。新規ボイスを含む完全版は今後実装予定です。</text>
+	</string>
+	<string id="yan_xottab_breaking_the_door_start_message">
+		<text>扉を何とかしてみる…</text>
+	</string>
+	<string id="yan_actor_check_bunker_territory_message">
+		<text>こっちは中庭を調べておく。</text>
+	</string>
+	<string id="yan_vuslich_see_oddities_message">
+		<text>隊長、周辺を見張ってるんだけど、何か見えた気がする。妙なものが。</text>
+	</string>
+	<string id="yan_koval_can_handle_message">
+		<text>先に行ってくれ。こっちは一人で何とかする。心配するな。</text>
+	</string>
+	<string id="yan_actor_koval_start_connect_message">
+		<text>コヴァリ、応答しろ。機材の準備は済んだか？応答せよ、聞こえてるか？</text>
+	</string>
+	<string id="yan_actor_koval_lost_message">
+		<text>くそっ、あいつは問題を起こすと思ってたんだ！</text>
+	</string>
+	<string id="yan_decryption_process">
+		<text>解読</text>
+	</string>
+	<string id="yan_decryption_process_message">
+		<text>解読中です。お待ちください。</text>
+	</string>
+	<string id="yan_decryption_process_fail_message">
+		<text>エラー。装置が破損しています。</text>
+	</string>
+	<string id="yan_koval_actor_long_dist_1_message">
+		<text>隊長、遅れるなよ！</text>
+	</string>
+	<string id="yan_koval_actor_long_dist_2_message">
+		<text>追いついてくれ、ボス。どこではぐれたんだ？</text>
+	</string>
+	<string id="yan_koval_actor_long_dist_3_message">
+		<text>早く追いついてくれよ。何してるんだ？</text>
+	</string>
+	<string id="yan_koval_dogs_death_message">
+		<text>いいところに来たな！</text>
+	</string>
+	<string id="yan_koval_sorry_message">
+		<text>悪かった、隊長。もうこんなことはしないよ！</text>
+	</string>
+	<string id="yan_koval_devices_start_message">
+		<text>これから必要な機材を設置する。そっちはその間、周りを見ててくれ。頼むぞ。</text>
+	</string>
+	<string id="yan_vuslich_psy_talk_message">
+		<text>隊長、やっぱりおかしい。俺もちょっとふらついてる。</text>
+	</string>
+	<string id="yan_vuslich_see_zombie_message">
+		<text>隊長、ゾンビ化した連中だ！</text>
+	</string>
+	<string id="yan_vuslich_actor_go_off_switcher_message">
+		<text>隊長、上へ！こっちは援護するから急いでくれ。数が多すぎる！</text>
+	</string>
+	<string id="yan_help_message_name">
+		<text>共通通信網</text>
+	</string>
+	<string id="yan_vuslich_actor_switcher_compl_message">
+		<text>無事か、隊長？あと1分遅かったら、俺たちは終わりだった！あの厄介な機械を間一髪で止めてくれたな！</text>
+	</string>
+	<string id="yan_vuslich_condolence_1_message">
+		<text>気の毒にな。科学者も護衛もストーカーも…みんなここに置き去りだ。埋葬してくれる奴もいない。</text>
+	</string>
+	<string id="yan_vuslich_condolence_2_message">
+		<text>結局やりきれないよ。こんなばかげたことで、みんながあんな目に遭うなんて…</text>
+	</string>
+	<string id="yan_actor_final_scene_heli_start_message">
+		<text>急げ、急げ。離陸するぞ！</text>
+	</string>
+	<string id="val_stalker_base_gauss_message">
+		<text>おい、相棒、ちょっと来てくれ。仕事の話だ。</text>
+	</string>
+	<string id="quicksave">
+		<text>クイックセーブ</text>
+	</string>
+	<string id="autosave">
+		<text>オートセーブ</text>
+	</string>
+	<string id="st_level_change">
+		<text>地域間移動</text>
+	</string>
+	<string id="gar_to_val_level_changer_disabled">
+		<text>用もなくバンディットのところへ行くのはやめておこう</text>
+	</string>
+	<string id="st_agr_soldier_sky_scientist_tonnel_info">
+		<text>例の件で手掛かりをつかんだ。かなり有力だぞ！2日前、ストーカーが共通通信網に流した情報だと、トンネルで科学者がアノマリーに巻き込まれてバラバラになったらしい。俺たちが捜してる奴じゃないか？</text>
+	</string>
+	<string id="st_esc_soldier_sky_tonnel_remains_info">
+		<text>ジュラヴリョフ、応答を！鑑定結果が出た。アノマリーのそばで見つけた遺体はドゥビニンのものじゃない。捜索をやめさせようと誰かが仕組んだことだ。以上、通信終わり！</text>
+	</string>
+	<string id="ts_information_send">
+		<text>送信した情報:</text>
+	</string>
+	<string id="esc_actor_give_maps_for_trader_text">
+		<text>ヤンターの地図</text>
+	</string>
+	<string id="esc_to_nsp_level_changer_after_yantar_disabled">
+		<text>この先は未踏の地域です</text>
+	</string>
+	<string id="esc_to_gar_level_changer_after_yantar_disabled">
+		<text>コルドンに残る手掛かりを探そう</text>
+	</string>
+	<string id="agr_to_gar_level_changer_mid_final_disabled">
+		<text>アグロプロムから離れる命令は出ていない</text>
+	</string>
+	<string id="mil_to_bar_level_changer_danger_disabled">
+		<text>バーに戻るのは自殺行為だ</text>
+	</string>
+	<string id="agr_to_yan_level_changer_disabled">
+		<text>このルートについて新しい情報がありません</text>
+	</string>
+	<string id="yan_to_agr_level_changer_disabled">
+		<text>現在のタスクを終える必要があります</text>
+	</string>
+	<string id="mil_to_mkat_level_changer_disabled">
+		<text>穴はほぼ塞がれています</text>
+	</string>
+	<string id="mil_to_red_forest_fake_level_changer_disabled">
+		<text>赤い森へ続く道には、以前からミュータントがうろついています</text>
+	</string>
+	<string id="mil_to_radar_level_changer_disabled">
+		<text>レーダーまで行ったら二度と戻れません</text>
+	</string>
+	<string id="st_mil_skylight_device_name">
+		<text>SkyLight</text>
+	</string>
+	<string id="st_skylight_device_start_message">
+		<text>接続が切れました。</text>
+	</string>
+	<string id="st_skylight_device_reconnect_message">
+		<text>再接続中…</text>
+	</string>
+	<string id="st_skylight_device_error_message">
+		<text>接続エラー。</text>
+	</string>
+	<string id="st_key_action_use">
+		<text>[$$ACTION_USE$$]</text>
+	</string>
+	<string id="sleep_warning_all_pleasures">
+		<text>高線量の被ばく・大量出血</text>
+	</string>
+	<string id="sleep_warning_bleeding">
+		<text>大量出血</text>
+	</string>
+	<string id="sleep_warning_radiation">
+		<text>高線量の被ばく</text>
+	</string>
+	<string id="mlab_week_static_text">
+		<text>1週間後</text>
+	</string>
+	<string id="mlab_smart_clock">
+		<text>スマートウォッチ</text>
+	</string>
+	<string id="mlab_smart_call_info">
+		<text>着信（ドゥビニン教授の執務室）</text>
+	</string>
+	<string id="ls_chapter_name">
+		<text>CHAPTER</text>
+	</string>
+	<string id="ls_TS_chapter_1_name">
+		<text>«到着»</text>
+	</string>
+	<string id="ls_TS_chapter_1_desc">
+		<text>またゾーンに戻ってきた。まずはコルドンで少し稼いで、装備をそろえよう。
+		\n勘を取り戻したら、もっと奥へ進みたい。面白くて危険な場所へ…頼れるのは自分だけ、そんな場所へ。</text>
+	</string>
+	<string id="ls_TS_chapter_2_name">
+		<text>«コルドンの先へ»</text>
+	</string>
+	<string id="ls_TS_chapter_2_desc">
+		<text>思っていたよりも早く新しい土地に来られた。
+		\nまずはここでの暮らしに慣れて、ゾーンの奥でも稼げるようにならないとな。</text>
+	</string>
+	<string id="ls_TS_chapter_3_name">
+		<text>«バンディットの谷»</text>
+	</string>
+	<string id="ls_TS_chapter_3_desc">
+		<text>まさか本物のバンディットを相手に取引することになるとは。
+		\n何か得るものがあるといいが…せめて損だけはせずに済むといいな。</text>
+	</string>
+	<string id="ls_TS_chapter_4_name">
+		<text>«地下の主»</text>
+	</string>
+	<string id="ls_TS_chapter_4_desc">
+		<text>トゥルフリャイが死んだ。よりにもよって、こんな時に昔の仲間が襲ってくるなんて。
+		\n慌てて逃げ込んだ先は、バンディットの拠点の下に広がる地下道だった。
+		\n慎重に進もう…また面倒に巻き込まれるのはごめんだ。</text>
+	</string>
+	<string id="ls_TS_chapter_5_name">
+		<text>«トランスミューテーション»</text>
+	</string>
+	<string id="ls_TS_chapter_5_desc">
+		<text>バンディットとの一件が片付いたと思ったら、また面白い仕事が舞い込んできた。
+		\n今度は科学者の頼みであちこち走り回ることになりそうだ。
+		\nでも、報酬はいいし、約束どおりに払ってくれる。どの仕事もこうならいいのに。</text>
+	</string>
+	<string id="ls_TS_chapter_6_name">
+		<text>«死のアーティファクト»</text>
+	</string>
+	<string id="ls_TS_chapter_6_desc">
+		<text>ノヴォシェペリチはゾーンの中でも謎が多くて面白い場所だ。きっと忘れられない土地になるだろう。
+		\nあの広大な森…さすがに圧倒されたな。それにしても、ここに長くいるほど嫌な予感がしてくる。</text>
+	</string>
+	<string id="ls_TS_chapter_7_name">
+		<text>«暗い井戸の底で»</text>
+	</string>
+	<string id="ls_TS_chapter_7_desc">
+		<text>部隊に任務が下った。ヤンター湖周辺に向かい、現地との通信が途絶えた原因を突き止めなくては。</text>
+	</string>
+	<string id="ls_TS_chapter_8_name">
+		<text>«対峙»</text>
+	</string>
+	<string id="ls_TS_chapter_8_desc">
+		<text>ドゥビニン教授が失踪し、研究所の上層部は相当気をもんでいる。
+		\n俺は教授の足取りを追うよう命じられた。できれば本人を見つけ出したい。</text>
+	</string>
+	<string id="ls_TS_chapter_9_name">
+		<text>«決着»</text>
+	</string>
+	<string id="ls_TS_chapter_9_desc">
+		<text>この地下研究所に何が隠されているのか、確かめる時が来た。
+		\nターマイト率いる傭兵たちは何者なのか。そして、ドゥビニン教授はここで何をしているのか。</text>
+	</string>
+	<string id="agr_composer_task_wait_time">
+		<text>持ち場を守る</text>
+	</string>
+	<string id="agr_composer_task_wait_controller_zone_time">
+		<text>プサイ活動を測定中</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_message_1">
+		<text>ストーカー、注文品がそろった。取りに来ていいぞ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_message_2">
+		<text>注文品が届いた。取りに来いよ。</text>
+	</string>
+	<string id="gar_stalker_nimble_order_complete_message_3">
+		<text>品物を取りに来ていいぞ、ストーカー。</text>
+	</string>
+	<string id="esc_stalker_liar_reward_message">
+		<text>相棒、シドとは話がついた。村に来てくれ。報酬を渡すよ。みんなとたき火のそばにいる。</text>
+	</string>
+	<string id="gar_stalker_google_chrome_actor_leave_message">
+		<text>なかなか折れないな、ストーカー。報酬に俺の隠し場所の座標を送るよ。じゃあ、気をつけてな。</text>
+	</string>
+	<string id="esc_actor_stalker_task_sos_message">
+		<text>SOSの発信源の座標を入手</text>
+	</string>
+	<string id="esc_actor_stalker_task_open_box_message">
+		<text>アックスの個人用ボックスから荷物を取り出せるようになった</text>
+	</string>
+	<string id="esc_fake_final_message_box_answer">
+		<text>本当にゾーンを離れますか？</text>
+	</string>
+	<string id="esc_fake_final_message_box_locked">
+		<text>引き返すことはできません！</text>
+	</string>
+	<string id="esc_pre_final_message_title">
+		<text>注意！</text>
+	</string>
+	<string id="esc_pre_final_message_text">
+		<text>この先、物語の重要な場面が続きます。\nこれまでの進行を失わないよう、先へ進む前に\nやり残したことをすべて済ませておいてください。</text>
+	</string>
+	<string id="esc_pre_final_message_confirm">
+		<text>続ける</text>
+	</string>
+</string_table>

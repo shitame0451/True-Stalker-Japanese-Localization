@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="mlab_stalker_fate_task">
+		<text>ストーカーの行方</text>
+	</string>
+	<string id="mlab_stalker_fate_task_name">
+		<text>ターマイトと話す</text>
+	</string>
+	<string id="mlab_stalker_fate_task_text">
+		<text>カリンスキーによると、アーティファクトの変異合成に協力してくれたアックスというストーカーを、ターマイトが殺したらしい。実に腹立たしい話だ。研究に力を貸してくれる貴重な人材を、むやみに失うわけにはいかない。真相を確かめるため、警備区画へ向かう。</text>
+	</string>
+	<string id="mlab_trials_task">
+		<text>試験</text>
+	</string>
+	<string id="mlab_trials_task_start_name">
+		<text>機材を起動する</text>
+	</string>
+	<string id="mlab_trials_task_start_text">
+		<text>研究所の上層部から、ゾーンで生じた変異を元に戻せるか調べるよう指示が出た。被験者には、何年もチョルノービリのゾーンをさまよっていた、ゾンビ化した民間人を数人確保した。元の暮らしに少しでも近づけられればいい。とはいえ、今日の試験はまだ第一歩だ。これから地道な作業が続く。</text>
+	</string>
+	<string id="mlab_trials_task_wait_name">
+		<text>試験が終わるのを待つ</text>
+	</string>
+	<string id="mlab_trials_task_wait_text">
+		<text>機材は起動した。あとは試験が終われば、待ちに待った結果が手に入る。</text>
+	</string>
+	<string id="mlab_trials_task_talk_name">
+		<text>助手と話す</text>
+	</string>
+	<string id="mlab_trials_task_talk_text">
+		<text>試験が終わった。結果を助手に聞こう。</text>
+	</string>
+	<string id="mlab_trials_task_final_name">
+		<text>自室で電話に出る</text>
+	</string>
+	<string id="mlab_trials_task_final_text">
+		<text>電話だ。おそらく上層部が試験の件でかけてきたのだろう。自室に戻って電話に出よう。</text>
+	</string>
+	<string id="mlab_final_task">
+		<text>突入</text>
+	</string>
+	<string id="mlab_final_task_start_name">
+		<text>研究所の奥へ進む</text>
+	</string>
+	<string id="mlab_final_task_start_text">
+		<text>正体不明の一団が根城にしている地下施設に入った。どうやら研究所を造ったらしい。罠の一つや二つはあるはずだ。警戒しながら奥へ進み、ドゥビニンを見つけて、ここで何が行われているのか確かめる。</text>
+	</string>
+	<string id="mlab_final_task_scientist_boss_sprint_name">
+		<text>教授に追いつく</text>
+	</string>
+	<string id="mlab_final_task_scientist_boss_sprint_text">
+		<text>ドゥビニン教授は投降を拒んだ。追いついて逮捕する。</text>
+	</string>
+	<string id="mlab_final_task_search_merc_leader_name">
+		<text>傭兵を排除する</text>
+	</string>
+	<string id="mlab_final_task_search_merc_leader_text">
+		<text>教授は死んだ。俺の判断が正しかったかは分からない。ただ、教授に投降する気がなかったのは確かだ。研究所を最後まで調べて傭兵を排除し、できればターマイトも見つけ出す。</text>
+	</string>
+	<string id="mlab_final_task_search_merc_leader_second_name">
+		<text>傭兵を排除する</text>
+	</string>
+	<string id="mlab_final_task_search_merc_leader_second_text">
+		<text>電源は切れた。研究所の調査を終え、傭兵を排除して、生存者を避難させる。</text>
+	</string>
+	<string id="mlab_final_save_alives_name">
+		<text>生存者を避難させる</text>
+	</string>
+	<string id="mlab_final_save_alives_text">
+		<text>ターマイトは見つからなかったが、手下は全員倒した。あとは生存者を避難させるだけだ。</text>
+	</string>
+	<string id="mlab_final_task_follow_scientist_laborant_name">
+		<text>科学者についていく</text>
+	</string>
+	<string id="mlab_final_task_follow_scientist_laborant_text">
+		<text>研究助手の話では、ドゥビニンと残りの職員はテレポーターで研究所から逃げるつもりらしい。あの助手についていけば、地下施設の電源を落とす方法が分かる。</text>
+	</string>
+	<string id="mlab_final_task_teleport_off_name">
+		<text>テレポーターの電源を切る</text>
+	</string>
+	<string id="mlab_final_task_teleport_off_text">
+		<text>科学者から研究所の電源を落とす方法を教わった。これでドゥビニンは遠くへ行けないはずだ。</text>
+	</string>
+	<string id="mlab_final_task_talk_final_name">
+		<text>ドゥビニンと話す</text>
+	</string>
+	<string id="mlab_final_task_talk_final_text">
+		<text>研究所の電源は切れた。教授はもう逃げられないだろう。</text>
+	</string>
+</string_table>

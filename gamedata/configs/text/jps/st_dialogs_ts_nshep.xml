@@ -1,0 +1,1725 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="nsp_village_leader_start_dialog_0_0">
+		<text>やあ。ここじゃ見ない顔だな。どこから来たんだ？</text>
+	</string>
+	<string id="nsp_village_leader_idle_dialog_0_1_1">
+		<text>聞こうか。</text>
+	</string>
+	<string id="nsp_village_leader_idle_dialog_0_1_2">
+		<text>やあ。</text>
+	</string>
+	<string id="nsp_village_leader_idle_dialog_0_1_3">
+		<text>やあ、ストーカー。</text>
+	</string>
+	<string id="nsp_village_leader_start_actor_dialog_0">
+		<text>みんなと同じだ。コルドンから。</text>
+	</string>
+	<string id="nsp_village_leader_start_actor_dialog_1">
+		<text>それで、何をしにここまで来たんだ？</text>
+	</string>
+	<string id="nsp_village_leader_start_actor_dialog_2">
+		<text>みんなと同じでアーティファクトだ。あんたたちもそのためにいるんだろ？</text>
+	</string>
+	<string id="nsp_village_leader_start_actor_dialog_3">
+		<text>来る前に、この辺でどれだけ拾えるか聞いときゃよかったな、若いの。アーティファクトはあるにはあるが、数が少ない。出たそばから村のストーカーが持っていく。あいつら、目ざといからな。悪いが、手ぶらで帰ることになりそうだ。</text>
+	</string>
+	<string id="nsp_village_leader_start_actor_dialog_4">
+		<text>そうか、残念だな…</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_0">
+		<text>もう一つ聞きたい。カイトって呼ばれてるストーカーを知ってるか？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_1">
+		<text>何のために聞くんだ？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_2">
+		<text>死んだんだ。どうして死んだのか知りたい。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_3">
+		<text>何だって？何があったんだ？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_4">
+		<text>トンネルの上から飛び降りた。この書き置きを持ってた。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_5">
+		<text>またこんなことが…</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_6">
+		<text>どういうことだ？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_7">
+		<text>残念だが、自分で命を絶ったのはカイトが初めてじゃない…</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_8">
+		<text>何があいつを追い詰めたんだ？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_9">
+		<text>さあな。このところ、すっかり参ってたよ。ゾーンにはもううんざりって顔で、出ていきたがってた。二日ほど姿を見なかったから、とうとう出ていったのかと思ってたんだが…気の毒にな。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_10">
+		<text>書き置きに、何かにつけられてたとある。何のことだと思う？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_11">
+		<text>そうなのか？書き置きを見せてくれないか？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_12">
+		<text>ああ、いいよ。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_13">
+		<text>うーん、分からんな。この辺は妙な生き物やアノマリーだらけだが、この書き置きで何を指してるのか見当もつかん。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_14">
+		<text>あいつが初めてじゃないって言ったな。他にも自分で命を絶った奴がいるのか？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_15">
+		<text>ああ、もう半年前だ。この村の家でフェレットが自分を撃った。あいつには思い当たる理由がある。少なくとも、カイトの時ほど意外じゃなかった。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_16">
+		<text>どんな理由だ？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_17">
+		<text>借金だ。ガーベジから来たんだが、向こうでストーカーやトレーダーにかなり借りがあった。とはいえ、借金だけでそこまでするかね。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_18">
+		<text>そいつも書き置きを持ってなかったか？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_19">
+		<text>俺の知る限りじゃ、なかったな。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_20">
+		<text>そいつが自分を撃った家を調べてみてもいいか？</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_21">
+		<text>気になるなら見てきてくれ。何か見つけたら教えてくれよ。俺も何が起きてるのか知りたい。妙な偶然が重なっただけならいいんだが。家は村外れだ。あれ以来、気味が悪くて板でふさいである。フェレットが死んでから誰も入っちゃいない。</text>
+	</string>
+	<string id="nsp_village_leader_suicide_stalker_dialog_22">
+		<text>またな。</text>
+	</string>
+	<string id="nsp_village_leader_mysterious_home_end_dialog_0">
+		<text>フェレットが死んだ家に書き置きがあった。風で戸棚の裏に入り込んで、その時は見つからなかったんだろう。ほら、これだ。</text>
+	</string>
+	<string id="nsp_village_leader_mysterious_home_end_dialog_1">
+		<text>何だこりゃ。五つの影って何のことだ？ますます気味が悪いな。</text>
+	</string>
+	<string id="nsp_village_leader_mysterious_home_end_dialog_2">
+		<text>どう思う？</text>
+	</string>
+	<string id="nsp_village_leader_mysterious_home_end_dialog_3">
+		<text>さっぱりだ。あいつらにも悩みはあっただろうが、命を絶つほどか？理由まで似てる。やっぱり二人の身に何かあったんだ。早いとこ突き止めないと。</text>
+	</string>
+	<string id="nsp_village_leader_mysterious_home_end_dialog_4">
+		<text>どうする？</text>
+	</string>
+	<string id="nsp_village_leader_mysterious_home_end_dialog_5">
+		<text>もう少し話を集めよう。野営地へ行って、死んだ二人のことをさりげなく聞いてみてくれ。友達なら何か知ってるかもしれん。死ぬ前はどこにいた、どこへ行った、何のアーティファクトを拾った。どんな小さなことでも手掛かりになる。さっぱり分からんが、プサイ放射を浴びたのかもしれない。ただ俺たちが気づいてないだけで、すぐそこの茂みにプサイ能力者が潜んでるのかもな。何があったか調べたい。手を貸してくれると助かるよ。俺も、夕方になると川辺に野営するマスターストーカーの一隊に会ってくる。カイトがしばらく奴らの下で働いてたそうだ。面識はないが、話してくれるといいな。</text>
+	</string>
+	<string id="nsp_village_leader_mysterious_home_end_dialog_6">
+		<text>分かった。じゃあ行ってくる！</text>
+	</string>
+	<string id="nsp_village_leader_break_dialog_0_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="nsp_village_leader_break_dialog_0_2">
+		<text>またな。</text>
+	</string>
+	<string id="nsp_village_leader_break_dialog_0_3">
+		<text>またな。</text>
+	</string>
+	<string id="nsp_village_leader_break_dialog_0_4">
+		<text>また会おう。</text>
+	</string>
+	<string id="nsp_village_barmen_idle_dialog_0">
+		<text>ようこそ。見ての通り、小さな店だがね。</text>
+	</string>
+	<string id="nsp_village_barmen_mysterious_death_dialog_0">
+		<text>やあ！ちょっと聞きたいことがあるんだが。</text>
+	</string>
+	<string id="nsp_village_barmen_mysterious_death_dialog_1">
+		<text>例の妙な死について調べてるのか？</text>
+	</string>
+	<string id="nsp_village_barmen_mysterious_death_dialog_2">
+		<text>どうして知ってる？</text>
+	</string>
+	<string id="nsp_village_barmen_mysterious_death_dialog_3">
+		<text>バーテンダーだからな。一人前なら客のことは何でも知ってるもんだ。この辺の話で俺の耳に入らなかったことはない。</text>
+	</string>
+	<string id="nsp_village_barmen_mysterious_death_dialog_4">
+		<text>そいつはありがたい。じゃあ、あんたなら力になれそうだな。</text>
+	</string>
+	<string id="nsp_village_barmen_mysterious_death_dialog_5">
+		<text>力になりたいが、無理だな。あいつらがどこに行って何を拾ったか、そういうことはよく知ってた。でも死ぬ話なんて一度も聞かなかった。普通は酔えば何だってぺらぺらしゃべるだろ？あいつらはそんな話をしなかった。自分から命を絶ったとは思えん。誰かの仕業だよ。</text>
+	</string>
+	<string id="nsp_village_barmen_mysterious_death_dialog_6">
+		<text>なるほど。誰の？</text>
+	</string>
+	<string id="nsp_village_barmen_mysterious_death_dialog_7">
+		<text>俺に分かるかよ。分かってたらとっくに教えてる。よく考えて調べるしかないな。うまくいくといい。</text>
+	</string>
+	<string id="nsp_village_kutek_start_dialog_0_1_1">
+		<text>おっ、懐かしい顔だ！よお！</text>
+	</string>
+	<string id="nsp_village_kutek_start_dialog_0_1_2">
+		<text>おお、旧友じゃないか！</text>
+	</string>
+	<string id="nsp_village_kutek_start_dialog_0_2_1">
+		<text>何の用だ、ストーカー？</text>
+	</string>
+	<string id="nsp_village_kutek_start_dialog_0_2_2">
+		<text>言ってみろ。</text>
+	</string>
+	<string id="nsp_village_kutek_start_dialog_0_2_3">
+		<text>聞こうか。</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_0">
+		<text>やあやあ、シドロヴィッチの囚人さん！</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_1">
+		<text>今はもう違うぜ。やっとあのクソ爺からおさらばできた！チクらずにいてくれてありがとな！</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_2">
+		<text>いいって、誰だってそうするさ。ここでの暮らしはどうだ？コルドンよりいいか？</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_3">
+		<text>やってることは大して変わらん。アーティファクトを探して、獣を撃つ。ただ、シドロヴィッチに上納しなくて済む。</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_4">
+		<text>そもそも、どうしてあいつに借りができた？</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_5">
+		<text>シドロの商品を一人で運んでたら、軍の連中に捕まってな。生きて帰るには全部渡すしかなかった。クズどもめ。で、あの爺は働いて返すまで絶対に出ていかせねえってさ。だから、ひと芝居打つしかなかったんだ。</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_6">
+		<text>それがうまくいったんだな。おめでとう。</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_7">
+		<text>ああ、運がよかった…</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_bad_0">
+		<text>よお、どうしてる？</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_bad_1">
+		<text>シドロヴィッチをだます計画がうまくいってたら、もう少しマシだったけどな。誰が俺を売ったか知らないか？</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_bad_2">
+		<text>知らないな。</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_bad_3">
+		<text>このクズ野郎！ストーカーの風上にも置けねえ。お前も自分の頭を撃ち抜いちまえ。</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_bad_4">
+		<text>落ち着けって。なんでそんなに怒るんだ？俺はシドロと揉めたくなかっただけだ。</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_bad_5">
+		<text>揉めたくなかっただと…じゃあ大好きなシドロのケツでもなめてろ！</text>
+	</string>
+	<string id="nsp_village_kutek_start_actor_dialog_bad_6">
+		<text>…</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_0">
+		<text>なあ、ここには長いのか？カイトとフェレットの死について何か知ってるか？</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_1">
+		<text>もちろん知ってる。ここじゃみんな大騒ぎさ。</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_2">
+		<text>どう思う？</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_3">
+		<text>正直に言えば、さっさとずらかりたい。そんだけだ。今日まで何事もなく歩いてた奴が、次の日には自分の頭を撃ち抜くんだぞ。まともじゃねえ。ここは出た方がいい。お前もな。</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_4">
+		<text>俺はまだ行けない。ここに用があるし、何が起きてるのか知りたいんだ。どこから調べればいいと思う？</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_5">
+		<text>あの二人とはそんなに親しくなかったが、カイトの戦利品の隠し場所はたまたま小耳に挟んだ。他人の物を取るのは気が引けるが、もう要らないだろ？物資だけ回収して、ずらかろうと思ってたんだ。</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_6">
+		<text>どこにあるんだ？戦利品は要らないが、手掛かりがあるかもしれない。</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_7">
+		<text>地図に印をつけてやる。</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_8_1">
+		<text>助かる！達者でな。運がよけりゃ、また会おう！</text>
+	</string>
+	<string id="nsp_village_kutek_mysterious_dialog_8_2">
+		<text>なんだ、もう行った橋のそばじゃないか。あそこには手掛かりになりそうなものはなかった。ともかく、ありがとうな！</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_dialog_0_1">
+		<text>何の用だ、ストーカー？</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_dialog_0_2">
+		<text>何か用か？</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_dialog_0_3">
+		<text>どうした？</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_actor_dialog_0">
+		<text>何してるんだ、車でも組み立ててるのか？</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_actor_dialog_1">
+		<text>ああ。暇な時くらい何かしないとな。光熱放射が来るまではアーティファクトを探しても無駄だし、あの怠け者どもみたいに焚き火の前で尻に根を生やすのもごめんだろ？</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_actor_dialog_2">
+		<text>そりゃそうだ。そのオンボロはどこで拾った？</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_actor_dialog_3">
+		<text>この村さ。ほとんど無傷だ。部品をいくつか見つけりゃ、走るどころか飛ぶぞ！</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_actor_dialog_4">
+		<text>戦利品を運ぶのに便利そうだな。</text>
+	</string>
+	<string id="nsp_village_stalker_car_start_actor_dialog_5">
+		<text>そうとも！荷台いっぱいに積んでシドロヴィッチのとこに行くのさ。へへ！</text>
+	</string>
+	<string id="nsp_village_stalker_car_mysterious_death_dialog_0">
+		<text>ひとつ聞きたい。最近ストーカーが死んだ件、何か聞いてるか？</text>
+	</string>
+	<string id="nsp_village_stalker_car_mysterious_death_dialog_1">
+		<text>もちろん。自分で命を絶ったんだろ。ほかに何を話せって？</text>
+	</string>
+	<string id="nsp_village_stalker_car_mysterious_death_dialog_2">
+		<text>誰かが関わってるとは思わないのか？</text>
+	</string>
+	<string id="nsp_village_stalker_car_mysterious_death_dialog_3">
+		<text>どこが怪しいんだよ。フェレットは借金まみれだ。自分で頭を撃たなくても、いずれ取り立て屋に首を折られてたさ。カイトは前からちょっと妙な奴だったしな。俺に言わせりゃ、ただの偶然だ。</text>
+	</string>
+	<string id="nsp_village_stalker_car_mysterious_death_dialog_4">
+		<text>死ぬ前に誰と話してたか知ってるか？</text>
+	</string>
+	<string id="nsp_village_stalker_car_mysterious_death_dialog_5">
+		<text>少なくとも俺とは話してない。ほかは知らん。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_1_mysterious_death_dialog_0">
+		<text>やあ！ちょっと力を貸してくれないか？カイトとフェレットのことなんだが、何か知ってるか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_1_mysterious_death_dialog_1">
+		<text>いや。大して付き合いもなかったし、知らないな。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_1_mysterious_death_dialog_2">
+		<text>分かった。じゃあな。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_2_mysterious_death_dialog_0">
+		<text>よお、力を貸してくれ。地元のストーカーが妙な死に方をした件、あんたはどう思う？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_2_mysterious_death_dialog_1">
+		<text>よお、兄弟。惜しい奴らだった。いい友達だったよ…何を話せばいいかな。ここ何日か、フェレットは上の空でさ。つまらんことで言い争いまでした…本当は何があったかなんて、神様にしか分からんよ。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_2_mysterious_death_dialog_2">
+		<text>ありがとう、ストーカー。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_3_mysterious_death_dialog_0">
+		<text>こんにちは。ノヴォシェペリチ周辺でストーカーが妙な死に方をした件、何か知ってるか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_3_mysterious_death_dialog_1">
+		<text>俺は野営地に来たばっかりで、誰のことも知らないんだ。聞く相手を間違えてるぜ、ストーカー。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_3_mysterious_death_dialog_2">
+		<text>そうか。じゃあな。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_4_mysterious_death_dialog_0">
+		<text>あんたらの野営地でストーカーが死んだ件、どう思う？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_4_mysterious_death_dialog_1">
+		<text>探偵ごっこはよそでやれ。ほかの奴に聞いてくれ。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_4_mysterious_death_dialog_2">
+		<text>分かった。じゃあな。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_5_mysterious_death_dialog_0">
+		<text>なあ、力を貸してくれ。あんたらの野営地のストーカーがなぜ自分で命を絶ったのか調べてる。何か手掛かりはないか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_5_mysterious_death_dialog_1">
+		<text>探偵ごっこはよそでやってくれ、ストーカー。今は気分が最悪なんだ…</text>
+	</string>
+	<string id="nsp_village_bar_stalker_5_mysterious_death_dialog_2">
+		<text>邪魔したな…</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_dialog_0_1">
+		<text>よお。あんた誰だ？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_dialog_0_2_1">
+		<text>今度は何だ？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_dialog_0_2_2">
+		<text>何の用だ？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_dialog_0_2_3">
+		<text>聞こうか。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_actor_dialog_0">
+		<text>よお！ストーカーだよ。ただのストーカーだ。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_actor_dialog_1">
+		<text>で、ただのストーカーさんが何の用だ？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_actor_dialog_2_1">
+		<text>いや、何でもない。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_actor_dialog_2_2">
+		<text>話がある。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_start_actor_dialog_3">
+		<text>言ってみろ。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_0">
+		<text>カイトって呼ばれてるストーカーのことを聞きたい。知ってるか？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_1">
+		<text>もちろん知ってる。どうした？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_2">
+		<text>死んだよ。フェレットと同じで、自分で命を絶った。二人にどんなつながりがあって、何がそこまで追い詰めたのか調べてる。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_3">
+		<text>そいつは驚いたな…俺も知りたいよ。フェレットはまだ分かる。借金まみれで、バンディットに身ぐるみまではがされた。まあ、それが本当かも怪しい。取り立てをかわすための作り話だと俺は思ってる。だがカイトは…まともで、責任感のあるストーカーだった。何の理由もなしに、あいつがそんなことをするとは思えない…</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_4">
+		<text>死んだ二人に親しい友達はいなかったか？誰なら詳しく知ってる？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_5">
+		<text>カイトとしばらく探索に出てたのは俺だ。さっきも言ったが、頼れる奴だった。その頃はまさか自分で命を絶つなんて思いもしなかったよ。そのうちあいつがふさぎ込んじまって、俺は別の連中とアーティファクトを探しに行くようになった。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_6">
+		<text>フェレットの方は？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_7">
+		<text>いつも一人だったと思うが。ああ、待てよ…駆け出しが一人つるんでた。何ていったか…ザルムトだ！</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_8">
+		<text>どこへ行けば会える？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_9">
+		<text>さあな。野営地の裏を探してみろ。フェレットとはいつも、あの辺のぼろい小屋にいたからな。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_mysterious_death_dialog_10">
+		<text>ありがとう。聞いてみる。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_dialog_0_0">
+		<text>よう、座れよ。一服しようぜ。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_dialog_0_1_1">
+		<text>やあ、ストーカー。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_dialog_0_1_2">
+		<text>どうも。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_dialog_0_1_3">
+		<text>よお。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_actor_dialog_0">
+		<text>吸わないんだ。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_actor_dialog_1">
+		<text>じゃあ何の用だ？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_actor_dialog_2_1">
+		<text>いや、何でもない。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_actor_dialog_2_2">
+		<text>聞きたいことがある。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_start_actor_dialog_3">
+		<text>聞こうか。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_mysterious_death_dialog_0">
+		<text>カイトとフェレットを知ってたか？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_mysterious_death_dialog_1">
+		<text>小さな野営地だ。みんな顔見知りさ。何が聞きたいんだ？自分で命を絶った理由なら知らん。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_mysterious_death_dialog_2">
+		<text>死ぬ前にどこにいて、何をしてたか分かるか？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_mysterious_death_dialog_3">
+		<text>アーティファクトを探して、夜は酒を飲んでた。いつも通りだよ。四六時中見張ってたわけじゃないからな。それ以上は分からん。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_mysterious_death_dialog_4">
+		<text>誰か親しかった奴は？そいつらなら何か知ってるかも。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_mysterious_death_dialog_5">
+		<text>見当もつかんな。今日はこの一団とアーティファクトを探して、明日は別の一団とって具合だ。特に親しい奴は思い当たらん。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_mysterious_death_dialog_6">
+		<text>そうか、ありがとう。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_2_mysterious_death_dialog_0">
+		<text>よお。最近この野営地のストーカーが死んだ件、詳しいことは知ってるか？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_2_mysterious_death_dialog_1">
+		<text>惜しい奴らだった…詳しいことは何も。あの件まではほとんど野営地を出てないし、今は外に一歩も出る気はない。怖いからな。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_2_mysterious_death_dialog_2">
+		<text>分かった。達者でな。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_3_mysterious_death_dialog_0">
+		<text>よお。地元のストーカーが妙な死に方をした件、何か知ってるか？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_3_mysterious_death_dialog_1">
+		<text>ここに来たばかりで、本人たちのこともろくに知らなくてな。悪いが、役に立つ話は何もないよ。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_3_mysterious_death_dialog_2">
+		<text>元気でな。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_4_mysterious_death_dialog_0">
+		<text>よお、力を貸してくれないか？あんたの野営地でストーカーが妙な死に方をした件を調べてるんだ。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_4_mysterious_death_dialog_1">
+		<text>よお、ストーカー。悪いが、話せることは何もない。ただ、一つだけ確かだ。ここじゃ何か薄気味悪いことが起きてる。深入りするな。後悔するぞ！</text>
+	</string>
+	<string id="nsp_village_camp_stalker_4_mysterious_death_dialog_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_mysterious_death_dialog_0">
+		<text>よお。野営地を歩き回って疲れないか？ひとつ聞きたいんだが。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_mysterious_death_dialog_1">
+		<text>よお。座り込んでウォッカをあおってるより、歩き回る方が性に合っててね。何が知りたい？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_mysterious_death_dialog_2">
+		<text>あんたたちの野営地でストーカーが死んだ件、何か知ってるか？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_mysterious_death_dialog_3">
+		<text>おいおい、怪談ならよそでやってくれ。俺は何も知らん。そう単純な話じゃないことだけは確かだが…</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_mysterious_death_dialog_4">
+		<text>それはもう分かってる。じゃあな。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_2_mysterious_death_dialog_0">
+		<text>よお、野営地の見回りか？あんたたちの仲間が妙な死に方をした件で聞きたいんだが。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_2_mysterious_death_dialog_1">
+		<text>この件には関わらない方がいい気がする。あの気の毒な連中と同じ目に遭うぞ。俺は何も知らん。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_2_mysterious_death_dialog_2">
+		<text>そうか、元気でな。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_3_mysterious_death_dialog_0">
+		<text>よお。あんたらの野営地で、自分で命を絶ったストーカーたちのことを知ってるか？何か変わったことはなかったか？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_3_mysterious_death_dialog_1">
+		<text>よお、ストーカー。気味の悪い話には首を突っ込んでないよ。何か嫌なもんが絡んでる。調べるなら俺は抜きで頼む。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_3_mysterious_death_dialog_2">
+		<text>達者でな。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_0_1">
+		<text>よお！ザルムトか？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_0_2">
+		<text>よお！こんな所で一人で何してるんだ？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_1_1">
+		<text>そうだが、あんたは誰だ？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_1_2">
+		<text>休んでるんだ。あんたは何者だ？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_2">
+		<text>アックスと呼ばれてる。あんたの友達だったフェレットのことを聞きたい。覚えてるか？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_3">
+		<text>覚えてるよ。友達って言うほどじゃないけどな。仕事仲間みたいなもんさ。なんで気になるんだ？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_4">
+		<text>フェレットとカイトに何があったか知りたい。フェレットは死ぬ前の何日か、どんな様子だった？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_5">
+		<text>朝起きて稼ぎに行く。いつも通りさ。俺はコルドンにも寄らず直に来たから、生き延び方も掟も知らなくてな。あいつが師匠みたいに、何もかも教えてくれた。その代わり、しばらく俺は、ええと…おとり役だ。飯を運んだり、先にアノマリーに入ったり。何か月かそうしてたら、急にあいつがふさぎ込んだ。朝、「稼ぎに行こう」って起こしても「行かねえ、寝かせろ」だ。小銭一枚に目の色を変え、アーティファクト一つ見逃さないあいつがだぞ？俺は野営地で一日、二日と待った。あいつはピリピリして誰とも話さず、フードをかぶって家にこもった。酒も飲んでなかったと思うんだけどな。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_6">
+		<text>それからどうなった？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_7">
+		<text>腹が立って、ほかの連中と探索に出た。戦利品を持って帰ってあいつの家に入ったら…壁にあいつの脳みそが飛び散ってた。そういうことだよ。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_8">
+		<text>その前日のことは覚えてるか？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_9">
+		<text>変わったことはなかったな。橋の近くでジェリーフィッシュを二つ拾った。夜近くまであそこで粘って、薄暗くなってから戻ったよ。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_10">
+		<text>ミュータントには出くわしたか？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_11">
+		<text>ああ、ボアとブラインドドッグが何匹かいた。どうかしたか？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_12">
+		<text>いや。そう急にふさぎ込むもんかと思ってな。コントローラーかポルターガイストに会ったのかと。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_13">
+		<text>いや、そういうのには会ってない。この辺にはほとんどいないしな。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_14">
+		<text>そうか、話してくれてありがとう。結局、新しい手掛かりはなしか。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_15">
+		<text>何か分かったら、必ず教えてくれ。俺も気になるんだよ。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_16">
+		<text>分かった。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_17">
+		<text>なあ、ちょっと待て。知ってることは全部話したんだ。死んだあいつらの冥福を祈って、一杯つき合っちゃくれないか？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_18">
+		<text>仕方ないな。注いでくれ。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_19">
+		<text>悪くないだろ？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_20">
+		<text>いける、いける！もう少しずつ飲もう。いや、ちょっと待て。またそのクソウォッカで顔が引きつりそうだ。うぅ…</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_21">
+		<text>大丈夫か？もう一杯どうだ？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_mysterious_death_dialog_22">
+		<text>乾杯！</text>
+	</string>
+	<string id="nsp_village_suicide_informator_idle_dialog_0_1">
+		<text>どうしたんだ？</text>
+	</string>
+	<string id="nsp_village_suicide_informator_idle_dialog_0_2">
+		<text>よお、ストーカー。</text>
+	</string>
+	<string id="nsp_village_suicide_informator_idle_dialog_0_3">
+		<text>何しに来た？</text>
+	</string>
+	<string id="nsp_village_suicide_informator_idle_dialog_0_4">
+		<text>何の用だ？</text>
+	</string>
+	<string id="nsp_village_suicide_informator_idle_dialog_0_5">
+		<text>話してくれ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_dialog_0">
+		<text>また一人来たぞ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_dialog_1">
+		<text>何があった？どうしてみんな集まってるんだ？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_dialog_2">
+		<text>それがな…入って自分で見てくれ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_dialog_3">
+		<text>…</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_0">
+		<text>で、どう思う？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_1">
+		<text>俺に聞くのか？俺だってもう何が何だか分からないよ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_2">
+		<text>だよな。あの二人ならまだ分かる。でもユスタスだぞ？自分からやるわけがない！野営地のみんなも俺も、ただ事じゃないと思ってる。今日か、遅くとも明日にはここを出る。こんな所はもうごめんだ！何か分かったか？ユスタスから、この件を調べてるって聞いたぞ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_3">
+		<text>ほとんど何も。ただ…夕方になると橋のそばの川岸に野営するストーカーがいる。何か知ってるか？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_4">
+		<text>どのストーカーの話だ？この辺の連中はみんな野営地にいる。ハンターもいるが、奴らの拠点は森だ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_5">
+		<text>カイトは死ぬ少し前にそいつらの下で働いてた。フェレットも亡くなる前日に仲間とあの辺を通った。それにユスタスは話を聞きに、死ぬ前にそいつらの所へ行ったんだ。何かつながりがあるはずだ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_6">
+		<text>そんな一隊は聞いたこともない。いるなら俺たちが知らないはずはないんだが。この辺を歩き始めたのは昨日今日じゃないからな。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_7">
+		<text>よし、確かめよう。夕方にそっと様子を見に行く。いざとなったら応援を頼めるか？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_8">
+		<text>もちろんだ。合図一つで駆けつけるよ！</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_leader_suicide_letter_take_dialog_9">
+		<text>分かった。じゃあ、無線で連絡する。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_first_dialog_0">
+		<text>おい、何をする気だ？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_first_dialog_1">
+		<text>俺は…俺は…分かんない。何だよこれ。俺、ここで何してるんだ？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_first_dialog_2">
+		<text>こっちが聞きたいよ。橋のてっぺんで何してる？飛び降りる気か？どうしたんだ、あんた。ゾーンじゃただでさえ、そこらじゅうに死が転がってるってのに。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_first_dialog_3">
+		<text>そんなことするつもりはなかった！急に頭がぼうっとして…何も考えられない。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_first_dialog_4">
+		<text>よし、とにかくそこから降りろ。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_first_dialog_5">
+		<text>分かった…</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_break_dialog_0_1">
+		<text>またな。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_break_dialog_0_2">
+		<text>また会おう。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_break_dialog_0_3">
+		<text>そろそろ行くよ。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_start_dialog_0_1">
+		<text>どうも。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_start_dialog_0_2_1">
+		<text>やあ、ストーカー。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_start_dialog_0_2_2">
+		<text>こんにちは。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_start_dialog_0_2_3">
+		<text>話さないか？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_0">
+		<text>ああ、もう大丈夫だ。どうやってあそこに登ったのか、さっぱり覚えてなくて。助けてもらえなかったら、今頃橋の下のアノマリーでバラバラになってたよ。ありがとう！</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_1">
+		<text>礼はまた今度でいいよ、ストーカー。それより、どうしてあんなことになったんだ？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_2">
+		<text>最近、用があってこの辺に来たんだ。それで、地元のストーカーがどうして次々と死んでいくのか、一緒に調べることになった。どうも自分で命を絶ったらしいんだが、何かおかしいと思ってな。他にも理由はあるけど、まあそれはいい。焚き火で休んでる連中が関係してると思って話を聞きに行ったら…急に消えたんだ。それからも、ささやき声が聞こえたり、川の上に人影が見えたり…妙なことばかりで。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_3">
+		<text>飲みすぎたんじゃないのか？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_4">
+		<text>誓って本当だ！この目で見たんだよ！</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_5">
+		<text>分かった。実は疑っちゃいないよ。俺も見たからな。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_6">
+		<text>本当か？あれは何なんだ？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_7">
+		<text>実は俺も前から調べてたんだ。少しは分かったこともある。二人なら全部突き止められると思うが、手を組まないか？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_8">
+		<text>命の恩人だからな。もちろん協力するよ。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_9">
+		<text>じゃあ、分かったことを聞いてくれ。あの五人のストーカーは、とっくに死んでる。でも魂が安らげず、今もこの辺にいる。望みをかなえてやれば、地元のストーカーには手を出さなくなる。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_10">
+		<text>何を望んでるんだ？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_11">
+		<text>真っ当な報いだよ。あいつらは、金目当てで無残に殺された。仕組んだ奴が今、廃村の野営地にいる。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_12">
+		<text>だからあそこでストーカーが死んでるのか？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_13">
+		<text>たぶんな。村は呪われてる。あそこで暮らせば、誰だろうと村ごと呪われる。だから俺は村に足も踏み入れない。ほら、こうして生きてるだろ。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_14">
+		<text>じゃあ、幽霊にその望みをかなえてやればいい。犯人を渡すんだ！</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_15">
+		<text>そうだ。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_16">
+		<text>どうやって見つける？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_17">
+		<text>それが分かれば苦労しない。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_18">
+		<text>野営地には十人くらいいる。見分けるのは大変そうだ。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_19">
+		<text>死んだ奴の一人は俺の友達でな。死ぬ少し前に救難信号を寄こした。慌てて駆けつける途中、あいつから話を聞いた。誰に襲われたかは分からない。ただ、そいつからは機械油の臭いがひどくしたって。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_20">
+		<text>なるほど。野営地に行って探ってみる。そのあとはどこで会える？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_21">
+		<text>連絡が取れるようにしておこう。何かあれば、俺がお前を見つける。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_second_dialog_22">
+		<text>分かった。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_answer_dialog_0">
+		<text>まだ聞きたいことがある。答えてくれるか？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_answer_dialog_1">
+		<text>答えられるか分からんが、聞いてくれ。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_answer_dialog_2">
+		<text>どうしてストーカーたちは水の上に現れたんだ？かなり気味が悪かった…</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_answer_dialog_3">
+		<text>あいつらの血が川の一部になったんだ。まるでひとつに溶け合ったみたいにな。最後は、その川のおかげで安らぎを得て、犯人にも報いを受けさせられた。怪異か、アノマリーか、俺には分からん。ゾーンは放射能に汚染された土地であるだけじゃない。自分の意思で生きてるみたいなもんだ。理解するのは難しい。まともに答えられる奴はいないだろうな…</text>
+	</string>
+	<string id="nsp_village_stalker_car_deception_dialog_0_1">
+		<text>よお、車の修理はどうだ？</text>
+	</string>
+	<string id="nsp_village_stalker_car_deception_dialog_0_2">
+		<text>よお。車を直してるのか？うまくいってるか？</text>
+	</string>
+	<string id="nsp_village_stalker_car_deception_dialog_1">
+		<text>いまいちだ。こいつが走るとしたら、俺がスクラップ置き場まで蹴飛ばした時だな。</text>
+	</string>
+	<string id="nsp_village_stalker_car_deception_dialog_2">
+		<text>そう言うなよ。ちょうど知らせがある。</text>
+	</string>
+	<string id="nsp_village_stalker_car_deception_dialog_3">
+		<text>どんな知らせだ？</text>
+	</string>
+	<string id="nsp_village_stalker_car_deception_dialog_4">
+		<text>近くで科学者の一団がくたばってた。ストーカーに持ち物をあさられた後だったが、車はほとんど無傷で残ってた。部品を外すなら、と思って教えに来たんだ。</text>
+	</string>
+	<string id="nsp_village_stalker_car_deception_dialog_5">
+		<text>ほんとか？場所を教えてくれるか？こいつが直ったら、お前を一番に乗せてやるよ。</text>
+	</string>
+	<string id="nsp_village_stalker_car_deception_dialog_6">
+		<text>ああ、いいぞ。行こう。どうせ暇だしな。</text>
+	</string>
+	<string id="nsp_masters_stalker_car_final_dialog_0">
+		<text>どういうことだ？車はどこだ？</text>
+	</string>
+	<string id="nsp_masters_stalker_car_final_dialog_1">
+		<text>知るかよ。盗まれたんじゃないか？</text>
+	</string>
+	<string id="nsp_masters_stalker_car_final_dialog_2">
+		<text>こんなとこで誰が盗むんだよ？何言ってやがる？</text>
+	</string>
+	<string id="nsp_masters_stalker_car_final_dialog_3">
+		<text>ブーラーとか…</text>
+	</string>
+	<string id="nsp_masters_stalker_car_helper_dialog_0">
+		<text>終わったか？</text>
+	</string>
+	<string id="nsp_masters_stalker_car_helper_dialog_1">
+		<text>あんなにビビってたくせに、結局お前は何もしなくてよかっただろ。全部俺がやったんだ。腰抜けめ！</text>
+	</string>
+	<string id="nsp_masters_stalker_car_helper_dialog_2">
+		<text>どうも落ち着かない。やめといた方がよかったんじゃないか？誰かにばれたらどうする？</text>
+	</string>
+	<string id="nsp_masters_stalker_car_helper_dialog_3">
+		<text>誰にばれるんだよ？うちの野営地とは関係ない、よそから来た連中だ。それで俺たちは戦利品を手に入れたんだぞ。</text>
+	</string>
+	<string id="nsp_masters_stalker_car_helper_dialog_4">
+		<text>なあ、そろそろここを出よう。気味が悪い！</text>
+	</string>
+	<string id="nsp_masters_stalker_car_helper_dialog_5">
+		<text>ああ、行くか。先に行け。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_0">
+		<text>やあ。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_1">
+		<text>これで終わりか？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_2">
+		<text>ああ、終わりだ。ありがとう、ストーカー。よくやってくれた。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_3">
+		<text>これでみんな無事だといいが。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_4">
+		<text>ああ、もう大丈夫だ。間違いない。ただ、まだ片づけることが一つある。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_5">
+		<text>何だ？</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_6">
+		<text>あのストーカーたちを埋葬しないとな。俺もできなかったし、誰もやってやれなかった。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_7">
+		<text>ああ、そうするべきだな。気の毒に。儲けのためなら今じゃ何だってやる奴がいる。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_8">
+		<text>そうだな。金のことばかり考えて、肝心の生き方なんか滅多に考えない。何もかも間違ってたと気づくのは、死ぬほんの数秒前だ。それが一番やりきれん。さあ、あいつらを埋葬しよう。ちょうどそこに古いシャベルが転がってる。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_9">
+		<text>ああ、分かった。</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_10">
+		<text>俺のことも忘れるな…</text>
+	</string>
+	<string id="nsp_masters_stalker_wanderer_final_dialog_11">
+		<text>何だって？</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_0">
+		<text>おい、ストーカー！茂みに何を突っ込んでやがる。そいつをこっちに渡せ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_1">
+		<text>おいおい、何だよ急に。何に使うつもりだ？触るな！</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_2">
+		<text>こっちが知るか。高く売れるシロモノかもしれんし、爆弾かもしれねえだろ。俺たちは長いことこの森にいる。揉め事が起きないよう目を光らせるのは当然だ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_3">
+		<text>あんたらは誰だ？</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_4">
+		<text>ハンターだ。聞いたことあるか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_5_1">
+		<text>ないな。</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_5_2">
+		<text>何か聞いたことはある…</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_6">
+		<text>俺たちはここで狩りをして暮らしてる。よそ者にも、妙なガラクタにも用はない。そいつを返してほしけりゃ、俺たちの頭、ジャグに話せ。どうするかは頭が決める。ほら、案内するから来い。</text>
+	</string>
+	<string id="nsp_hunters_hunter_king_scanner_start_dialog_7">
+		<text>仕方ないか…</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_0">
+		<text>よう。何者だ？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_1">
+		<text>ただのストーカーだ…アックスと呼ばれてる。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_2">
+		<text>ただのストーカーが、機械を抱えて森をうろつくもんか。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_3">
+		<text>科学者の仕事を手伝ってるだけだ。この辺でアノマリーの活動を調べるから、スキャナーを置いてくれってさ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_4">
+		<text>スキャナーねえ。うちの技術屋に見せて、話が本当なら返す。心配するな。人の物を取る気はねえし、俺たちを怖がることもない。お前はミュータントじゃないだろ？ミュータントなら、とっくにたてがみ付きで俺の壁に飾ってるさ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_5">
+		<text>もうほとんど飾る場所なんてなさそうだけどな…この森でミュータントを狩ってるのか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_6">
+		<text>まあな。ゾーンでアノマリーだのアーティファクトだの怪物だのが出始めて、すぐに仲間とこっちに来た。お宝にはさほど興味がなかった。目当てはここの生き物だ。外の世界じゃ、こんな狩りはできねえ。間違った獲物を撃てば即、密猟者だ。ここじゃ外に負けないくらい獣がいるし、撃っても捕まるどころか、礼を言われて金までもらえる。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_7">
+		<text>ずいぶん人数が多いんだな。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_8">
+		<text>ほとんどは俺たちが森に野営地を作った後で来た奴らだ。お前みたいにアーティファクトを探しに来て、そのまま居着いた。ストーカーってのは欲深いしな。剥製にだって大金を出す客がいる。アーティファクトと同じぐらいにな。お前もやってみるか？人手は多い方が助かる。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_9">
+		<text>俺が？前の狩りじゃ散々だったよ。むしろ、狩られたのは俺の方でな…</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_10">
+		<text>ビビるなよ。いざとなったら仲間が援護する。初日からここにいるザハルが、ちょうどボアを狩りに行くところだ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_11">
+		<text>やってみるか。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_12">
+		<text>よし。外の焚き火のそばにいる。話しかけてこい。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_start_dialog_13">
+		<text>分かった。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_wait_hunt_dialog_0_1">
+		<text>ザハルのところへ行け。スキャナーは狩りが済んだら返す。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_wait_hunt_dialog_0_2">
+		<text>ザハルのとこへ行きな。お前の機械は、その間に調べとく。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_scanner_wait_hunt_dialog_0_3">
+		<text>ザハルと狩りに行ってこい。お前がこっそり置こうとした機械は、俺が調べておく。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_0">
+		<text>ザハルさん…ですか？狩りに混ぜてもらえるって聞いたんだ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_1">
+		<text>ザハルでいい、そう堅くなるな。ああ、手を貸してくれると助かる。うちの連中は別の用で出てて、今はアムールと俺だけなんだ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_2">
+		<text>アムール？</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_3">
+		<text>俺の犬だよ、アムール！怖がらなくていい。かみつきやしないよ。この辺のシュードドッグみたいに気性は荒くないんだ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_4">
+		<text>何をすればいい？</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_5">
+		<text>いつもの狩りだ。森の奥へ入って、ボアを捜して撃つ。俺がひづめを切り取ってる間は見張っててくれ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_6">
+		<text>ひづめなんか誰が欲しがるんだ？</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_7">
+		<text>何だ、知らないのか。科学者がいい値で買うんだよ。その先は知らんけどな。お前、科学者の仕事をしてるなら、研究施設に兵士が大勢いるのは見ただろ。あいつらにも何か食わせなきゃな。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_8">
+		<text>うえっ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_9_1">
+		<text>冗談だよ。まあ、たまによだれが出るけどな。よし、行こう。時はひづめなり、だ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_9_2">
+		<text>冗談だよ。まあ、たまによだれが出るけどな。そうだ、もうじき暗くなる。夜の森は危ないから、よけりゃここで休んでけ。朝か昼に出よう。ショットガンは手放すなよ。狩りで使うからな。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_9_3">
+		<text>冗談だよ。まあ、たまによだれが出るけどな。そうだ、ショットガンを手に入れとけ。お前らストーカーの豆鉄砲じゃ、森では使い物にならん。軍事基地を探せば何かあるはずだ。見つけたら昼間に来い。夜の狩りは死にに行くようなもんだ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_9_4">
+		<text>冗談だよ。まあ、たまによだれが出るけどな。そうだ、もうじき暗くなる。夜の森は危ないから、よけりゃここで休んでけ。朝か昼に出よう。それからショットガンを用意しろ。まともな武器なしで森に入るもんじゃない。お前らの豆鉄砲じゃ役に立たん。軍事基地を探せば何かあるはずだ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_10_1">
+		<text>行こう。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_10_2">
+		<text>分かった。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_0_1_1">
+		<text>さて、狩りの準備はいいか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_0_1_2">
+		<text>この辺の化け物どもをぶちのめす準備はいいか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_0_2_1">
+		<text>夜が明けたら来い。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_0_2_2">
+		<text>朝に顔を出せ。狩りに行こう。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_0_3_1">
+		<text>銃はどうした？ちゃんとしたショットガンを手に入れてこい！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_0_3_2">
+		<text>なんで銃がない？ショットガンを探してこい！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_0_4_1">
+		<text>明るくなったら来い。ショットガンは忘れるなよ！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_0_4_2">
+		<text>夜は出ないぞ。朝に来い。ショットガンも忘れるな。それなしじゃきついぞ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_1_1_1_agree">
+		<text>全部仕留めてやる！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_1_1_2_agree">
+		<text>化け物どもを片づけよう！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_1_1_1_wait">
+		<text>また今度来る。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_1_1_2_wait">
+		<text>あとで来るよ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_1_234_1">
+		<text>分かった。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_scanner_start_dialog_two_1_234_2">
+		<text>了解だ。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_0">
+		<text>やっと見つけた！ずいぶん捜したよ！</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_1">
+		<text>ここで何してるんだ？</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_2">
+		<text>危ないと知らせに来たんだ。ドゥビニンを信用するな！変成アーティファクトは、本人にも手下にも渡しちゃいけない。できるだけ遠くへ逃げてくれ。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_3">
+		<text>さっぱり分からん。どういうことだ？ドゥビニンが寄こした調査隊は、どうしていきなり撃ってきたんだ？</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_4">
+		<text>科学者なんかじゃないよ。まだ分からないか？何者かは知らないが、君が利用されたのは間違いない。君のように腕が立って、アーティファクトの変異合成をやり遂げられるストーカーが必要だったんだ。仕事が済んだ今、目撃者は邪魔になる。それを知って、捜し出して知らせなきゃと思った。湿地で助けてもらった借りがあるからね。君がいなければ、私もあのストーカーたちと一緒に葦の中で腐っていただろう。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_5">
+		<text>もう少し早く来てほしかったな…</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_6">
+		<text>離れた場所からどう連絡すればいいか分からなかったんだ。直接捜すしかなくて。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_7">
+		<text>あんたはどうなんだ？なぜ信じなきゃならない？ドゥビニンと働いてるだろ。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_8">
+		<text>一緒に働いていたよ。自分の仕事が科学のためじゃなかったなんて、考えもしなかった。たまたまドゥビニンが話しているのを聞いたんだ。誰と組んだかは知らないが、君を利用してアーティファクトを手に入れるつもりだった。それだけじゃない。もう分かったと思うが、目撃者も始末する気だ！私が狙われていてもおかしくない。事の次第が分かって、すぐここに向かったんだ。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_9">
+		<text>これからどうすればいい？</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_10">
+		<text>しばらく身を隠してくれ。アーティファクトは…なるべく遠くに隠してくれ。この保護容器に入れて、どこかに埋めるんだ。その方が確実だ。私の報告が研究所の上層部に届いて、ドゥビニンが逮捕されるといいんだが。とにかく今は逃げてくれ。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_11">
+		<text>ありがとう。どうお礼をすればいいか分からないな。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_12">
+		<text>これが片づいたら、その時にお礼を言ってくれればいい。そんな機会があるといいな。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_13">
+		<text>それじゃ、また会おう！</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_0_1">
+		<text>急いでくれ！</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_0_2">
+		<text>ここは危険だ。早く行ってくれ！</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_0_3">
+		<text>ぐずぐずしてる暇はない。行ってくれ！</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_1_1">
+		<text>気をつけてな。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_1_2">
+		<text>俺もじきにここを離れるよ。</text>
+	</string>
+	<string id="nsp_village_scientist_assistant_start_dialog_1_3">
+		<text>また会おう。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_0">
+		<text>ああ、畜生め！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_1">
+		<text>血が出てるぞ！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_2">
+		<text>大したことない！かすっただけだ。またあの化け物が出やがった！見たか？奴を見たか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_3">
+		<text>誰を？ボアか？もちろん見た！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_4">
+		<text>ボアか…ただのボアならどれだけよかったか！シュトック将軍だ。俺たちがそう呼んでる。半年もあの化け物を捕まえられずにいるんだ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_5">
+		<text>シュトック将軍？</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_6">
+		<text>見ただろ、あの図体。少なく見ても300キロはある！こっちがいくら追っても見つからねえくせに、いつも最悪の時に向こうから出てきやがる。仲間のコリャンは骨を折って今も医務室だ。かみ殺されなかっただけ運がよかった。行方不明の奴も何人かいる。あのクソ野郎の仕業だろうな！</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_7">
+		<text>野営地に戻ろう。血が噴き出してるぞ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_8">
+		<text>大したことないって。分かった、行こう。</text>
+	</string>
+	<string id="nsp_hunters_hunter_boss_wounded_dialog_9">
+		<text>立ってくれ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_after_hunt_dialog_0">
+		<text>お前はケガしてないか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_after_hunt_dialog_1">
+		<text>いや、大丈夫だ。ザハルは？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_after_hunt_dialog_2">
+		<text>命に別状はねえよ。こういうのは初めてじゃない。援護してくれて助かった。そうだ、お前のスキャナーを調べたぞ。本当にアノマリーフィールドを調べる機械みたいだな。持ってっていいぞ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_after_hunt_dialog_3">
+		<text>よかった。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_after_hunt_dialog_4">
+		<text>腕の立つストーカーらしいな。コルドンの知り合いに聞いたら、誰もが褒めてたぞ。仕事が欲しい時は寄ってくれ。ひづめや尻尾が余ったら、それも持ってこい。物資と交換してやる。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_after_hunt_dialog_5">
+		<text>覚えとく。みんなも達者でな！</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_0">
+		<text>森でとんでもなくデカいボアに出くわした…</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_1">
+		<text>シュトック将軍だ。名前までつけたんだが、あの野郎、捕まらねえ！森の茂みなら一つ残らず知ってるはずなのに、どこに隠れてるんだか。コリャンが食われかけてから、総出で二か月も追った。跡をたどっても、煙みたいに消えちまう。あの図体と頭のよさで、将軍と名づけたんだ。あの憎たらしい面を、いつか壁に飾ってやりたいよ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_2">
+		<text>ザハルが手傷を負わせたから、跡が残ってるかもしれない。もう一度捜してみないか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_3">
+		<text>二人も医務室で寝てて、行方不明の奴も何人かいる。これ以上、あいつを追いに人を出すわけにはいかん。アグロプロムから仲間が戻ったら、必ず新しい隊を組む。それまでは森で用心するよ。お前も周りをよく見とけ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_4_1">
+		<text>俺が追ってみようか？変わったミュータントとやり合ったこともあるし、どんな獲物か気になる。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_4_2">
+		<text>そうか…じゃあな。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_5">
+		<text>本気か？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_6_1">
+		<text>やってみるよ。あとはその時考える。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_6_2">
+		<text>やっぱり気が変わった…</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_7">
+		<text>本気なら止めない。うまくいったら相応の報酬は保証するぞ！</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_8">
+		<text>行ってくる。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_two_0">
+		<text>あのシュトックの件だ。俺が追いかけて、できれば仕留めてこようか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_two_1">
+		<text>そうしてくれたらありがたい、ストーカー。本当にやるのか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_two_2_1">
+		<text>ああ、やってみる。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_two_2_2">
+		<text>もう少し考える。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_two_3">
+		<text>じゃあ、気をつけてな。奴がザハルをなぎ倒した場所を調べてみろ。二人であいつに傷を負わせたって、ザハルから聞いた。血の跡を探せば、何か分かるかもしれん。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_start_dialog_two_4">
+		<text>やってみるよ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_0">
+		<text>いい知らせと悪い知らせがある。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_1">
+		<text>もったいぶるな！</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_2">
+		<text>行方不明になった仲間を一人見つけた。グリークだ。遺体は半分食われてた。ほら、これが最後の記録が残ってるPDAだ。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_3">
+		<text>グリークか…惜しい奴だ。いつも真っ先に狩りに出たがった。ここに拠点を構える時もずいぶん助けてくれた。どこで見つけたんだ？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_4">
+		<text>ここからがいい知らせだ。グリークを見つけたのはシュトックの巣だ。あいつは森の目立たない穴に隠れてた。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_5">
+		<text>シュトックを見たのか？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_6">
+		<text>仕留めたよ。湿地の向こうの小さな洞窟に死骸が転がってる。首でも切り取ってくるといい。ほかの部位でもな。</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_7">
+		<text>そりゃ最高の知らせだ！礼は弾むぞ。ほら、この銃はこの辺の化け物を仕留めるにはもってこいだ。改造もしてある。気に入るぞ。弾も二箱つけよう。どうだ？</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_8">
+		<text>ありがとう。十分だ！</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_9">
+		<text>また仕事が欲しけりゃ寄ってくれ。いつでも何かある！</text>
+	</string>
+	<string id="nsp_hunters_hunter_pot_general_boar_king_reward_dialog_10">
+		<text>じゃあな。またあんたらの森に顔を出すかもな。次は何も取り上げないでくれよ。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_0">
+		<text>楽器をいじめてんのか？</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_1">
+		<text>おい、どっか行く途中だったんだろ？なら、さっさと行けよ。こう見えても、俺は音楽を習ったんだ。何だってお前に文句を言われなきゃならん。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_2">
+		<text>音楽を？その腕なら、アパート中の住人を叩き起こす授業じゃ優等生だな。いやあ、「素晴らしい隣人」だよ！</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_3">
+		<text>おもしれえ奴だな！何だってそんなに絡むんだ？ギターを壊されたんだよ。だからこんな音なんだ。戦いでお陀仏さ…</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_4">
+		<text>何があった？</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_5">
+		<text>仲間と野営地に戻る途中、ろくでなしどもが戦利品をよこせって絡んできた。二人できっぱり断ったよ。何のために一日じゅうアノマリーをはい回ったと思ってるんだ？渡してたまるか！それでひと悶着あって、奴らに思い知らせてやった。一人の肩を撃ったら、みんな逃げたよ。ところが後で見たら、ギターに穴が開いてる！糸巻きまで少しやられててな。弾は俺のすぐそば、ほんの数センチを通ったんだぜ。俺は生きてるが、ギターはおしまいだ…もう弾いても楽しくねえ。ギターなしでどうしろってんだ…</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_6_1">
+		<text>気の毒にな。近くの村にはまた行くと思うから、地元の連中に聞いて、ギターを探してみるよ。見つかるとは約束できないけどな。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_6_2">
+		<text>気の毒にな。いいギターが見つかるといいな。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_6_3">
+		<text>近くの村に行ってきた。いい知らせだ、新しいギターだよ。ほら、持ってけ。俺が持ち歩いてても使わないしな。どうだ、弾けそうか？</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_7_1">
+		<text>本当か？ありがとう、相棒！</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_7_2">
+		<text>そう言ってくれるだけでもありがたい。じゃあな。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_7_3">
+		<text>いやあ、助かった！なんていいところに来るんだ！ちょっと待って、見せてくれ。ほとんど新品みたいだぞ！</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_8_1">
+		<text>礼はまだ早い！見つけたら何か弾いてくれよ！</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_8_2">
+		<text>元気でな。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_dialog_8_3">
+		<text>礼はまだ早い。何か弾いてみてくれ。</text>
+	</string>
+	<string id="nsp_musician_stalker_sad_idle_dialog_0_1">
+		<text>はあ…おや、ストーカーか。どうした？</text>
+	</string>
+	<string id="nsp_musician_stalker_sad_idle_dialog_0_2">
+		<text>何の用だ？</text>
+	</string>
+	<string id="nsp_musician_stalker_sad_idle_dialog_0_3">
+		<text>どうした？</text>
+	</string>
+	<string id="nsp_musician_stalker_sad_idle_dialog_0_4">
+		<text>まったく…ああ、何か用か？</text>
+	</string>
+	<string id="nsp_musician_stalker_sad_idle_dialog_0_5">
+		<text>何か弾けりゃいいんだが、もう楽器がない…</text>
+	</string>
+	<string id="nsp_musician_stalker_idle_dialog_0_1">
+		<text>会えてうれしいよ！</text>
+	</string>
+	<string id="nsp_musician_stalker_idle_dialog_0_2">
+		<text>何か弾こうか、ストーカー？</text>
+	</string>
+	<string id="nsp_musician_stalker_idle_dialog_0_3">
+		<text>どうも！</text>
+	</string>
+	<string id="nsp_musician_stalker_idle_dialog_0_4">
+		<text>よう、ストーカー。</text>
+	</string>
+	<string id="nsp_musician_stalker_idle_dialog_0_5">
+		<text>よお、ストーカー。弾いてやろうか？</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_second_dialog_0">
+		<text>どうだ、まだ指はギターを覚えてるか？ほら、受け取れ！</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_second_dialog_1">
+		<text>本気か？ありがたい！</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_second_dialog_2">
+		<text>弾いてみろよ！</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_third_dialog_0">
+		<text>近くの村で運よくギターが見つかったぞ。ほら、試しに弾いてみな。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_third_dialog_1">
+		<text>本当か？助かったよ、ありがとう、相棒！</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_third_dialog_2">
+		<text>まずは弾いてみてくれ！</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_0">
+		<text>よお、ちょっとした仕事があるんだが、手を貸してくれないか？</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_1">
+		<text>よお、あんたらフリーダムか？それは意外だな！揉める気がなきゃいいんだが。この前、あんたらの仲間と出くわした時は、あまり穏やかに済まなかったんでね…で、何を手伝えばいい？</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_2">
+		<text>俺たちは数少ない生き残りの分隊だ。もう消えかけてるよ…手短に言うと、目立たず腰を落ち着けられる拠点が要る。近くにちょうどいい石油貯蔵所があるが、バンディットが少なくとも十人はいる。俺たちだけで危ない橋は渡らないが、あんたが手を貸すなら話は別だ。すぐに出る。</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_3">
+		<text>俺にはどんな得があるんだ？それに、なぜ俺なんだ？</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_4">
+		<text>報酬は心配すんな。損はさせねえよ。声をかけたのはあんただけじゃない。踏切のそばに、穴の開いたギターを抱えてべそかいてるストーカーがいるだろ。バンディットに楽器を壊されたそうだが、やり返す度胸がないときた。この辺じゃ頼める奴もそういない。みんな普段は穴にこもってるからな。で、あんたはやるか？</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_5_1">
+		<text>いつ出る？</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_5_2">
+		<text>あんたらだけでも片づけられるだろ。どうしてもってなら別の奴を探してくれ。</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_6_1">
+		<text>夜まで待とう。見張りのことは俺たちで調べてある。入り口の奴らを同時に片づければ、残りは手間取らないさ。</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_6_2">
+		<text>そりゃ残念だな。じゃあ、道中気をつけて。</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_7_1">
+		<text>分かった。</text>
+	</string>
+	<string id="nsp_freedom_leader_start_first_dialog_7_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="nsp_freedom_leader_start_second_dialog_0">
+		<text>よう、どうした？</text>
+	</string>
+	<string id="nsp_freedom_leader_start_second_dialog_1_1">
+		<text>バンディットの件、手伝うよ。あんたらはまだやる気か？</text>
+	</string>
+	<string id="nsp_freedom_leader_start_second_dialog_1_2">
+		<text>いや、何でもない。</text>
+	</string>
+	<string id="nsp_freedom_leader_start_second_dialog_2">
+		<text>よし、そうこなくちゃな！聞いてくれ。夜まで待つんだ。見張りのことは俺たちで調べてある。入り口の奴らを同時に片づければ、残りは手間取らないさ。</text>
+	</string>
+	<string id="nsp_freedom_leader_start_second_dialog_3">
+		<text>分かった。</text>
+	</string>
+	<string id="nsp_freedom_leader_bandits_task_reward_dialog_0">
+		<text>なかなかうまく片づいたな！もっと面白い戦いもあったけど、悪くない。で、何じろじろ見てるんだ？</text>
+	</string>
+	<string id="nsp_freedom_leader_bandits_task_reward_dialog_1">
+		<text>にらめっこをしに来たわけじゃないんだ。分かるだろ？</text>
+	</string>
+	<string id="nsp_freedom_leader_bandits_task_reward_dialog_2">
+		<text>そう急かすなよ。ほら、俺の銃だ。最近手に入れたばっかで、まだ新品同然さ。俺は当分、もっと手頃なやつでいい。金も少しつけとくから、村でストーカー仲間と一杯やってこい。</text>
+	</string>
+	<string id="nsp_freedom_leader_bandits_task_reward_dialog_3">
+		<text>それなら話は別だ。これからどうする？</text>
+	</string>
+	<string id="nsp_freedom_leader_bandits_task_reward_dialog_4">
+		<text>ここに腰を落ち着けるさ。壁で囲まれてりゃ少しは安心だ。手が要る時は連絡するよ。じゃあ、今はちょっと休ませてくれ。</text>
+	</string>
+	<string id="nsp_freedom_leader_bandits_task_reward_dialog_5">
+		<text>じゃあな。</text>
+	</string>
+	<string id="nsp_freedom_leader_idle_dialog_0_1">
+		<text>よお、ストーカー。調子はどうだ？</text>
+	</string>
+	<string id="nsp_freedom_leader_idle_dialog_0_2">
+		<text>よお、相棒。</text>
+	</string>
+	<string id="nsp_freedom_leader_idle_dialog_0_3">
+		<text>何か話があるか？</text>
+	</string>
+	<string id="nsp_freedom_leader_fail_idle_dialog_0_1">
+		<text>何の用だ、よそ者？</text>
+	</string>
+	<string id="nsp_freedom_leader_fail_idle_dialog_0_2">
+		<text>何が要る？</text>
+	</string>
+	<string id="nsp_freedom_leader_fail_idle_dialog_0_3">
+		<text>ここで何をうろついてる？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_first_dialog_0">
+		<text>なあ、頼みがある。バンディットの件で世話になったついでに、もう一つ力を貸してくれないか。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_first_dialog_1">
+		<text>聞こう。何が問題なんだ？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_first_dialog_2">
+		<text>キメラだって？あんなのは相手にしたことがない。何のために危ない橋を渡らなきゃならないんだ？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_first_dialog_3">
+		<text>この前、報酬が少なかったか？今度も前に負けないくらい出すぞ！</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_second_dialog_0">
+		<text>なあ、バンディットを皆殺しにしたのはお前か？俺らが来た時には、みんな死んでたぞ！</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_second_dialog_1">
+		<text>辺りを歩いてたらあのクズどもに出くわして、少し撃つ羽目になってな。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_second_dialog_2">
+		<text>謙遜すんなよ。ほら、なんにせよお前には報酬を払わないとな！</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_second_dialog_3">
+		<text>思いがけないな、ありがとう！それで、俺に何の用だったんだ？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_second_dialog_4">
+		<text>キメラだって？相手にしたことなんてないぞ。俺に何の得がある？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_second_dialog_5">
+		<text>ストーカー、今回も報酬は弾む。残り少ないフリーダムを助けてくれよ！</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_third_dialog_0">
+		<text>なあ、頼みがある。バンディットは自力で片づけたが、今度はストーカーの手を借りないとどうにもならない。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_third_dialog_1">
+		<text>どんな話だ？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_third_dialog_2">
+		<text>まさかキメラとはな。あんなのとやり合ったことはない。なんで今、そんな仕事を引き受けなきゃならないんだ？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_third_dialog_3">
+		<text>ストーカー、報酬は弾むから心配するな。あの化け物を片づける手を貸してくれ。近くをうろつかれちゃ、安心して眠れない。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_dialog_monster_info">
+		<text>この近くにキメラが出る。ゾーンでも指折りの化け物だ。地元のハンターだって手は出さない。連中は離れた所に住んでるから放っておける。だが俺たちの目と鼻の先をうろついてるんだ。片づけるのに手を貸してくれ。こういう時は銃が一丁増えるだけで大違いだ。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_dialog_actor_need_to_think_1">
+		<text>考えさせてくれ。行くなら準備もいる。一緒に狩る気になったら知らせるよ。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_dialog_actor_need_to_think_2">
+		<text>ああ、あんまり引き延ばすなよ！</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_start_dialog_actor_need_to_think_3">
+		<text>またな。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_wait_dialog_0">
+		<text>なあ、あんまり待たせるなよ。キメラ狩りに出る準備はいいか？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_wait_dialog_1_1">
+		<text>準備はできた。いつ出る？</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_wait_dialog_1_2">
+		<text>まだ準備ができてない。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_wait_dialog_2">
+		<text>暗くなってから出る。あの化け物は夜にしか狩りに出ない。昼間はどこかに隠れてるようだ。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_wait_dialog_3">
+		<text>じゃあ、幸運を祈ろう。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_reward_dialog_0">
+		<text>どうだ？あんなにビビってたのにな！</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_reward_dialog_1">
+		<text>恐ろしい奴だった。あんなのを一人で仕留められる奴はそういないだろうな。</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_reward_dialog_2">
+		<text>ま、もう済んだことだ。ほら、約束通り、手を貸してくれた礼だよ。俺たちは戻る。気が向いたらまた寄ってくれ。そういや言いそびれたが、うちで修理もできる。あんたなら、この辺の相場よりずっと安くしとくよ！</text>
+	</string>
+	<string id="nsp_freedom_leader_monster_task_reward_dialog_3">
+		<text>ありがとう、覚えとくよ！じゃあな、みんな。</text>
+	</string>
+	<string id="nsp_village_barmen_guitar_dialog_0">
+		<text>よう、バーテンダー！この辺で余ってるギターはないか？</text>
+	</string>
+	<string id="nsp_village_barmen_guitar_dialog_1">
+		<text>やあ、旅人。誰かが時々弾いてる。ここまで聞こえてくるけど、誰だか知らん。あんまり上手くないな。ここだけの話だぞ。</text>
+	</string>
+	<string id="nsp_village_barmen_guitar_dialog_2">
+		<text>教えてくれてありがとう。</text>
+	</string>
+	<string id="nsp_village_stalker_car_guitar_dialog_0">
+		<text>邪魔して悪いが、この辺でギターが手に入る場所を知らないか？</text>
+	</string>
+	<string id="nsp_village_stalker_car_guitar_dialog_1">
+		<text>は？ギター？俺の専門外だ。ほかの奴に聞け。</text>
+	</string>
+	<string id="nsp_village_stalker_car_guitar_dialog_2">
+		<text>誰か弾いてたりしないか？心当たりは？</text>
+	</string>
+	<string id="nsp_village_stalker_car_guitar_dialog_3">
+		<text>さあな。知らねえよ。邪魔するな。</text>
+	</string>
+	<string id="nsp_village_stalker_car_guitar_dialog_4">
+		<text>じゃあな。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_0">
+		<text>ストーカー、この村に余ってるギターはないか？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_1">
+		<text>いいところに来たな！村の酔っ払いからギターを取り上げたんだ。連れと騒いでてな。ろくに弾けもしないのにさ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_2">
+		<text>もらっていいか？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_3">
+		<text>ああ、持っていけ！</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_4">
+		<text>今は持ってないのか？どこに隠した？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_5">
+		<text>説明するより地図に印をつける方が早い。座標を教えるから行ってくれ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_6">
+		<text>ありがとな！</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_7">
+		<text>ほら、行ってこい。今度はまともな奴の手に渡るといいな。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_1_guitar_dialog_8">
+		<text>じゃあな！</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_2_guitar_dialog_0">
+		<text>この村でギターを弾く奴はいるか？どうしても一つ欲しいんだ。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_2_guitar_dialog_1">
+		<text>時々弾いてるよ。ただ、来る奴も去る奴もいるから、誰かまでは分からないな。村のバーへ行ってみろ。誰かが力を貸してくれるかもしれない。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_2_guitar_dialog_2">
+		<text>ありがとう。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_3_guitar_dialog_0">
+		<text>ストーカー、この村に余ってるギターはないか？どこかに転がってたりしないか？</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_3_guitar_dialog_1">
+		<text>ストーカーがよく弾いてるから、ギターはある。たぶん一つだけじゃない。望みはあるぞ。それ以上は力になれないが。</text>
+	</string>
+	<string id="nsp_village_stalker_patrol_3_guitar_dialog_2">
+		<text>悪くない話だ。もう少し探してみる。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_village_dialog_2_phrase_0">
+		<text>なあ、この村に余ってるギターはないか？</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_village_dialog_2_phrase_1">
+		<text>そういう話なら村のバーで聞け。中にいる連中に尋ねてみな。</text>
+	</string>
+	<string id="nsp_musician_stalker_guitar_task_village_dialog_2_phrase_2">
+		<text>分かった、ありがとう。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_1_guitar_dialog_0">
+		<text>よお！この辺りでギターを手に入れられるか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_1_guitar_dialog_1">
+		<text>よお。来たばかりだし、長居するつもりもない。悪いが力になれないな。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_1_guitar_dialog_2">
+		<text>分かった。ほかの連中に聞いてみる。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_2_guitar_dialog_0">
+		<text>ストーカー、この村で余ってるギターが見つかりそうな場所を知らないか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_2_guitar_dialog_1">
+		<text>見つかるとも！この前も、ギターを拾ったからもうすぐ弾くんだって話してた奴がいた。そいつがまだ弾いてないなら、探してみるのもいいんじゃないか。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_2_guitar_dialog_2">
+		<text>雲をつかむような話だな。まあ、ありがとな。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_3_guitar_dialog_0">
+		<text>なあ、この村でギターを見つけられそうか？誰か弾いてる奴を知らないか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_3_guitar_dialog_1">
+		<text>コルドンから友達が来たら、俺も時々弾く。でも今はないよ。そいつが持って帰ったんだ。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_3_guitar_dialog_2">
+		<text>地元の奴で誰か知らないか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_3_guitar_dialog_3">
+		<text>誰かが弾いてたけど、顔は覚えてないよ。俺はここの人間じゃないからな。その辺を回って聞いてみな。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_3_guitar_dialog_4">
+		<text>じゃあな。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_4_guitar_dialog_0">
+		<text>ストーカー、この村に余ってるギターがないか知らないか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_4_guitar_dialog_1">
+		<text>消えろよ、よそ者。休んでるんだ。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_4_guitar_dialog_2">
+		<text>分かったよ。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_5_guitar_dialog_0">
+		<text>ストーカー、この辺でギターが手に入る場所はないか？</text>
+	</string>
+	<string id="nsp_village_bar_stalker_5_guitar_dialog_1">
+		<text>見当もつかない。外で聞いてみろ。</text>
+	</string>
+	<string id="nsp_village_bar_stalker_5_guitar_dialog_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_guitar_dialog_0">
+		<text>よお。余ってるギターを持ってる奴はいないか？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_guitar_dialog_1">
+		<text>何だってお前にギターをやらなきゃならないんだ？そんなお人よし、まずいないだろ。はは！</text>
+	</string>
+	<string id="nsp_village_camp_stalker_1_guitar_dialog_2">
+		<text>じゃあな。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_2_guitar_dialog_0">
+		<text>やあ！村で余ってるギターが手に入る場所はあるか？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_2_guitar_dialog_1">
+		<text>なあ、なんで俺に絡むんだ？ほかの奴に聞けよ。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_2_guitar_dialog_2">
+		<text>じゃあな。口数の少ない奴だな。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_3_guitar_dialog_0">
+		<text>よお、ストーカー。ここでギターを手に入れられそうな場所を知らないか？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_3_guitar_dialog_1">
+		<text>ギターか…ここから失せろ！</text>
+	</string>
+	<string id="nsp_village_camp_stalker_3_guitar_dialog_2">
+		<text>落ち着けって。もう行くよ…</text>
+	</string>
+	<string id="nsp_village_camp_stalker_4_guitar_dialog_0">
+		<text>なあ、そっちでギターを手に入れられないか？</text>
+	</string>
+	<string id="nsp_village_camp_stalker_4_guitar_dialog_1">
+		<text>失せろ。ないよ。</text>
+	</string>
+	<string id="nsp_village_camp_stalker_4_guitar_dialog_2">
+		<text>覚えとくよ…</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_guitar_dialog_0">
+		<text>なあ、そこからなら村じゅう見渡せるだろ。ギターを手に入れたいんだ。心当たりはないか？</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_guitar_dialog_1">
+		<text>そうだな、この辺に「音楽家」が一人いる。ジムカ・コジナクと呼ばれてる奴だ。この前、相棒とべろんべろんになるまで飲んで、村じゅうに響くように弾きやがった。近くにバリシュって奴もいるから、聞いてみな。結局、あの酔っ払いどもからギターを取り上げたのはそいつだからな。</text>
+	</string>
+	<string id="nsp_village_stalker_bridge_guitar_dialog_2">
+		<text>教えてくれてありがとう。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_guitar_dialog_0">
+		<text>なあ、この辺でギターを手に入れるにはどこへ行けばいい？</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_guitar_dialog_1">
+		<text>村の奴らに聞いてくれ。俺は知らないな。</text>
+	</string>
+	<string id="nsp_village_stalker_suicide_informator_guitar_dialog_2">
+		<text>分かった。</text>
+	</string>
+	<string id="nsp_hunter_pot_monsters_dialog_0">
+		<text>怪物の剥製なんて、あんたら以外にも欲しがる奴がいるのか？</text>
+	</string>
+	<string id="nsp_hunter_pot_monsters_dialog_1">
+		<text>金持ちが屋敷に飾って、自分と同じように着飾った客に自慢するんだ。チョルノービリのゾーンへ行って、この危ない化け物を自分の手で倒したんだぞ、ってな。要は見栄だよ。まあ、一例にすぎないがな。見栄えがいいから買う奴もいれば、研究に使う奴までいる。目的は色々さ。</text>
+	</string>
+	<string id="nsp_hunter_pot_character_dialog_0">
+		<text>あんたらの集団についてもう少し聞かせてくれ。</text>
+	</string>
+	<string id="nsp_hunter_pot_character_dialog_1">
+		<text>もう分かってると思うが、うちの主な稼ぎは狩りだ。あまり傷をつけずに仕留めた奴は、剥製にする。科学者から生体試料を頼まれることもある。残りは肉だ。</text>
+	</string>
+	<string id="nsp_hunter_pot_character_dialog_2">
+		<text>化け物の肉を本当に食うのか？</text>
+	</string>
+	<string id="nsp_hunter_pot_character_dialog_3">
+		<text>この辺のボアの肉は、外の世界のイノシシ肉に味じゃ負けてない。今んとこ誰も死んじゃいないよ。ブーラーやキャットやイズロムみたいに、どこでどう変異したかも分からん化け物は、もちろん食わねえがな。</text>
+	</string>
+	<string id="nsp_hunter_pot_character_dialog_4">
+		<text>あんたと一緒にいる連中は何者だ？</text>
+	</string>
+	<string id="nsp_hunter_pot_character_dialog_5">
+		<text>大半は外の世界で知り合った。住んでる所はばらばらでも、狩りには一緒に出たよ。毎年夏になるとタイガに集まって、丸一か月、自然の中で好きに過ごした。ゾーンの話を聞いた時は、ここで腕を試せるって、みんな目を輝かせたよ。それで住み着いたってわけだ。今お前を連れてきたクニャージは、一番古い友達だ。学生の頃、同じ修復の専門学校に通ってた。剥製づくりを覚えたのも、そこだよ。</text>
+	</string>
+	<string id="nsp_hunter_opex_trade_dialog_0">
+		<text>あんたと取引できるってことか？</text>
+	</string>
+	<string id="nsp_hunter_opex_trade_dialog_1">
+		<text>そうだ。怪物の部位を持ってきたなら、出してくれ。買い取るぞ。ゾーンでうちより高く買う所はない。ただ先に言っとくが、腐ったやつや腸やケツなんかは持ってくるなよ！まあ、お前は分別がありそうだから、そんなもんを切り取ったりしないだろうが。</text>
+	</string>
+	<string id="nsp_hunter_opex_character_dialog_0">
+		<text>あんたのことを聞かせてくれ。</text>
+	</string>
+	<string id="nsp_hunter_opex_character_dialog_1">
+		<text>ゾーンに来る前はアストラハンに住んでた。魚を獲って、塩漬けにして、スイカも売ってた。絵に描いたようなアストラハンの住人さ！ゾーンのことを聞いた途端、もう来たくてたまらなくなってな。女房には分かってもらえず、大げんかだよ…ま、あんな奴は知ったこっちゃねえ。ここは居心地がいいし、後悔もない。女房よりいいもんがあるしな。はは！分かるか？分からない？まあいいさ…</text>
+	</string>
+	<string id="nsp_hunter_boss_character_dialog_0">
+		<text>あんたのことを聞かせてくれ。</text>
+	</string>
+	<string id="nsp_hunter_boss_character_dialog_1">
+		<text>聞くなら座れ。前はエラニにいた。知らんだろうが、まあいい。狩りも釣りも大好きだったが、今の法律じゃ好きにできん。免許だ許可だ、審査だ検査だ…お役所仕事ばかりさ！噂を聞くと、仲間とUAZに飛び乗って来た。ハンターには天国だ。手つかずの土地で法律もなく、獲り方も道具も自由だ！そんな目で見るな。生き物をいたぶってるわけじゃない。化け物を退治すりゃ外は安全になり、懐も潤う。コルドンには長居せず、一番の奥地と知ってここに直行した。チョルノービリの手つかずの自然だ！野営地を作った時は誰もいなかった。ストーカーも来てなかったよ。アーティファクト目当ての連中やフリーダム、犯罪者が来たのはその後さ。</text>
+	</string>
+	<string id="nsp_hunter_chupa_character_dialog_0">
+		<text>どうした？落ち着かない顔だぞ。</text>
+	</string>
+	<string id="nsp_hunter_chupa_character_dialog_1">
+		<text>見ろよ！あの面を見ろ！死んでるってのに、見てるだけで背筋が凍る！</text>
+	</string>
+	<string id="nsp_hunter_chupa_character_dialog_2">
+		<text>誰のことだ？</text>
+	</string>
+	<string id="nsp_hunter_chupa_character_dialog_3">
+		<text>誰って、見えないのか？俺の向かいにある剥製だよ！</text>
+	</string>
+	<string id="nsp_hunter_chupa_character_dialog_4">
+		<text>ただの剥製だろ…</text>
+	</string>
+	<string id="nsp_hunter_chupa_character_dialog_5">
+		<text>まるでまだ生きてるみたいなんだ。夜中に何度も動くのを見た。声まで出すんだぞ。生き返るみたいに！ここ、何かがおかしいよ…</text>
+	</string>
+	<string id="nsp_hunter_chupa_character_dialog_6">
+		<text>ここの暮らしに疲れてるんじゃないか。村のバーにでも行って、一日気を紛らわせてこいよ。森でそんなことばっかり考えてたら、人里から離れっぱなしでおかしくなるぞ。</text>
+	</string>
+	<string id="nsp_hunter_chupa_character_dialog_7">
+		<text>ここを離れられないよ。あの剥製から目を離すわけにいかない！いつ生き返るか分からないぞ！</text>
+	</string>
+	<string id="nsp_hunter_king_character_dialog_0">
+		<text>あんたのことを聞かせてくれ。</text>
+	</string>
+	<string id="nsp_hunter_king_character_dialog_1">
+		<text>このハンターの野営地は、俺とジャグが作ったんだ！昔は狩りなんて全然好きじゃなかったんだけどな。学校でジャグと会って、すっかりはめられちまった。最初は趣味でカモを撃ちに行くだけだったが、そのうち地元で同好会を作った。「事務所」って呼んでたよ。その事務所のほぼ全員で、ここにやって来たってわけだ。だが仲間はのめり込みすぎた。あれはよくない。外の世界のアパートを売り払って、女房とも別れた。親や子どもがいることまで忘れた奴もいるよ…俺は二、三か月に一度は家に帰るようにしてる。家族に顔を見せて、金を渡すんだ。まあ、人それぞれ自分の人生だ。好きに生きればいいけどな。</text>
+	</string>
+	<string id="nsp_hunter_slim_character_dialog_0">
+		<text>あんたのことを聞かせてくれ。</text>
+	</string>
+	<string id="nsp_hunter_slim_character_dialog_1">
+		<text>ほかの奴らに聞きな。今日はしゃべる気分じゃない。</text>
+	</string>
+</string_table>

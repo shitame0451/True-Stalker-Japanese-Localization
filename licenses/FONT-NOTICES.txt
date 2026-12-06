@@ -1,0 +1,53 @@
+========================================================================
+FONT NOTICES AND LICENSE INFORMATION — TS Sans JP (Medium)
+========================================================================
+
+Composite Font Name:
+  Family Name      : TS Sans JP
+  Subfamily Name   : Medium (Windows RIBBI: Family="TS Sans JP Medium", Subfamily="Regular")
+  PostScript Name  : TSSansJP-Medium
+  License          : SIL Open Font License, Version 1.1 (OFL-1.1)
+
+This composite font is a Modified Version created by combining glyphs from
+the following two open-source font families, both licensed under the
+SIL Open Font License, Version 1.1:
+
+------------------------------------------------------------------------
+1. Roboto SemiBold (v3.016, weight 600; instantiated from unhinted Variable TTF)
+------------------------------------------------------------------------
+  Role        : Half-width Latin, ASCII symbols, Cyrillic, Greek, and
+                proportional European punctuation/symbols
+  Source URL  : https://github.com/googlefonts/roboto-3-classic/releases/tag/v3.016
+                (unhinted/Roboto[ital,wdth,wght].ttf, named instance SemiBold wght=600)
+                https://github.com/google/fonts/tree/main/ofl/roboto
+  Copyright   : Copyright 2011 The Roboto Project Authors
+                (https://github.com/googlefonts/roboto-classic)
+  License     : SIL Open Font License, Version 1.1 (see Roboto-OFL.txt)
+  Reserved Font Name : None specified in OFL.txt
+
+------------------------------------------------------------------------
+2. BIZ UDGothic Bold (v1.05, weight 700)
+------------------------------------------------------------------------
+  Role        : Hiragana, Katakana, Kanji (CJK Unified Ideographs),
+                Japanese/fullwidth punctuation & symbols, halfwidth Katakana,
+                arrows, box/geometric symbols, Roman numerals, etc.
+  Source URL  : https://github.com/google/fonts/tree/main/ofl/bizudgothic
+                (BIZUDGothic-Bold.ttf)
+                https://fonts.google.com/specimen/BIZ+UDGothic
+  Copyright   : Copyright 2022 The BIZ UDGothic Project Authors
+                (https://github.com/googlefonts/morisawa-biz-ud-mincho)
+  License     : SIL Open Font License, Version 1.1 (see BIZUDGothic-OFL.txt)
+  Reserved Font Name : None specified in OFL.txt
+
+------------------------------------------------------------------------
+Compliance Notes (SIL OFL 1.1)
+------------------------------------------------------------------------
+- Per OFL 1.1 Condition 3, this Modified Version uses the independent primary
+  font name "TS Sans JP" and does NOT use any Reserved Font Name or the
+  original brand/family names ("Roboto", "BIZ UDGothic").
+- Per OFL 1.1 Condition 2 and 5, this composite font and any derivative font
+  software must remain licensed under SIL Open Font License 1.1 and must
+  retain the above copyright notices and license texts (Roboto-OFL.txt and
+  BIZUDGothic-OFL.txt).
+- Per OFL 1.1 Condition 1, neither the Font Software nor its components may
+  be sold by themselves.

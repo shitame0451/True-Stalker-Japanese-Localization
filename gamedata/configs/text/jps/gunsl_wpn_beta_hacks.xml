@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_wpn_l85_as_lr300_name">
+		<text>L85A2（特殊仕様・タイプ1）</text>
+	</string>	
+	<string id="gunsl_wpn_l85_as_lr300_descr">
+		<text>フリーダムの武器工房で命中精度と信頼性を高める改造を受けたL85A2。</text>
+	</string>
+
+	<string id="gunsl_wpn_l85_as_f2000_name">
+		<text>L85A2（特殊仕様・タイプ2）</text>
+	</string>	
+	<string id="gunsl_wpn_l85_as_f2000_descr">
+		<text>複数の傭兵部隊が発注した、少数生産のL85A2。グレネードランチャーと照準器を備える。専門の工房でなければアタッチメントを取り外して別の銃に移すことはできない。拾った「戦利品」から部品を取り、自分の武器を改造したがる連中への対策だろう。</text>
+	</string>
+	
+	<string id="gunsl_wpn_ak74_as_sig550_strelok_name">
+		<text>ストレロクのAK-101</text>
+	</string>
+	<string id="gunsl_wpn_ak74_as_sig550_strelok_descr">
+		<text>このアサルトライフルは製造からかなり経っているが、前の持ち主が大切に扱っていたことがひと目で分かる。全体を分解・整備して各部品のかみ合わせを入念に調整してあり、威力もいくらか増している。ストックにはキリル文字の「С」と16個の小さな十字が丁寧に刻まれている。</text>
+	</string>
+	
+	<string id="gunsl_wpn_ak74_as_g36_name">
+		<text>AK-101（特殊仕様）</text>
+	</string>	
+	<string id="gunsl_wpn_ak74_as_g36_descr">
+		<text>フリーダムの職人がゾーンでの使用に合わせて改造したAK-101。ベースモデルより命中精度が高く、射手が感じる反動も小さい。</text>
+	</string>	
+	
+	<string id="gunsl_wpn_val_as_groza_name">
+		<text>AS Val（特殊仕様）</text>
+	</string>	
+	<string id="gunsl_wpn_val_as_groza_descr">
+		<text>タクティカルグリップを標準装備したAS Valの強襲仕様。</text>
+	</string>	
+
+	<string id="gunsl_wpn_ak74_as_pkm_name">
+		<text>AK-74M（特殊仕様）</text>
+	</string>
+	<string id="gunsl_wpn_ak74_as_pkm_descr">
+		<text>誰が何のためにAK-74Mに機関銃弾用の銃身を載せたのかは定かではない。この異色の銃に遭遇して、その実力を思い知らされたストーカーの部隊は一つや二つではない。弾の威力は相手に生き残る余地を与えず、精度の低さも大容量のマガジンで補える。ただし改造のため、アンダーバレルグレネードランチャーは装着できない。</text>
+	</string>	
+
+	<string id="gunsl_wpn_ak74_as_pkm_zulus_name">
+		<text>ズールーのAK-74M</text>
+	</string>
+	<string id="gunsl_wpn_ak74_as_pkm_zulus_descr">
+		<text>かつてズールーが所有していた武器。7.62mm口径の銃身と大容量マガジンを備え、使い慣れた者の手に渡れば脅威となる。反動を抑えるには相当な力が要るが、前の持ち主には何の問題もなかった。</text>
+	</string>	
+	
+</string_table>

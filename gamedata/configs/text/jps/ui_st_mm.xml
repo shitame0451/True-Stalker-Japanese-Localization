@@ -1,0 +1,591 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="Clear">
+		<text>晴れ</text>
+	</string>
+	<string id="Cloudy">
+		<text>曇り</text>
+	</string>
+	<string id="Default">
+		<text>中</text>
+	</string>
+	<string id="Extreme">
+		<text>最高</text>
+	</string>
+	<string id="High">
+		<text>高</text>
+	</string>
+	<string id="Low">
+		<text>低</text>
+	</string>
+	<string id="Minimum">
+		<text>最低</text>
+	</string>
+	<string id="Night">
+		<text>夜</text>
+	</string>
+	<string id="Rain">
+		<text>雨</text>
+	</string>
+	<string id="game type">
+		<text>ゲームタイプ</text>
+	</string>
+	<string id="gd_master">
+		<text>マスター</text>
+	</string>
+	<string id="gd_novice">
+		<text>ルーキー</text>
+	</string>
+	<string id="gd_veteran">
+		<text>ベテラン</text>
+	</string>
+	<string id="renderer_r1">
+		<text>DIRECTX 9</text>
+	</string>
+	<string id="renderer_r2">
+		<text>DIRECTX 9</text>
+	</string>
+	<string id="renderer_r2.5">
+		<text>DIRECTX 9+</text>
+	</string>
+	<string id="renderer_r3">
+		<text>DIRECTX 10</text>
+	</string>
+	<string id="renderer_r4">
+		<text>DIRECTX 11</text>
+	</string>
+	<string id="st_opt_high">
+		<text>高</text>
+	</string>
+	<string id="st_opt_low">
+		<text>低</text>
+	</string>
+	<string id="st_opt_medium">
+		<text>中</text>
+	</string>
+	<string id="st_opt_off">
+		<text>オフ</text>
+	</string>
+	<string id="st_opt_windowed">
+		<text>ウィンドウ</text>
+	</string>
+	<string id="st_opt_borderless">
+		<text>ボーダーレス</text>
+	</string>
+	<string id="st_opt_fullscreen">
+		<text>フルスクリーン</text>
+	</string>
+	<string id="ui_mm_60_hz">
+		<text>リフレッシュレート60 Hz</text>
+	</string>
+	<string id="ui_mm_r2_reflections">
+		<text>反射の品質</text>
+	</string>
+	<string id="ui_mm_r2_wet_surface">
+		<text>水たまり</text>
+	</string>
+	<string id="ui_mm_r3_grass_interactive">
+		<text>草木の反応</text>
+	</string>
+	<string id="ui_mm_r3_new_rain_drops">
+		<text>新しい雨粒の表現</text>
+	</string>
+	<string id="ui_mm_action">
+		<text>アクション</text>
+	</string>
+	<string id="ui_mm_advanced">
+		<text>詳細設定</text>
+	</string>
+	<string id="ui_mm_alternative">
+		<text>第2キー</text>
+	</string>
+	<string id="ui_mm_anisotropic">
+		<text>異方性フィルタリング</text>
+	</string>
+	<string id="ui_mm_apply">
+		<text>適用</text>
+	</string>
+	<string id="ui_mm_back">
+		<text>戻る</text>
+	</string>
+	<string id="ui_mm_blood">
+		<text>血の表現</text>
+	</string>
+	<string id="ui_mm_brightness">
+		<text>明るさ</text>
+	</string>
+	<string id="ui_mm_cancel">
+		<text>キャンセル</text>
+	</string>
+	<string id="ui_mm_contrast">
+		<text>コントラスト</text>
+	</string>
+	<string id="ui_mm_controls">
+		<text>操作</text>
+	</string>
+	<string id="ui_mm_credits">
+		<text>クレジット</text>
+	</string>
+	<string id="ui_mm_crosshair_distance">
+		<text>照準先までの距離</text>
+	</string>
+	<string id="ui_mm_default">
+		<text>デフォルト</text>
+	</string>
+	<string id="ui_mm_delete">
+		<text>削除</text>
+	</string>
+	<string id="ui_mm_delete_existing_file_q">
+		<text>セーブデータを削除しますか？</text>
+	</string>
+	<string id="ui_mm_filling_save_list">
+		<text>セーブデータ一覧を読み込み中…</text>
+	</string>
+	<string id="ui_mm_detail_density">
+		<text>草の密度</text>
+	</string>
+	<string id="ui_mm_difficulty">
+		<text>難易度</text>
+	</string>
+	<string id="ui_mm_dof">
+		<text>被写界深度</text>
+	</string>
+	<string id="ui_mm_vignette">
+		<text>周辺減光</text>
+	</string>
+	<string id="ui_mm_vibrance">
+		<text>彩度</text>
+	</string>
+	<string id="ui_mm_vibrance_intensity">
+		<text>彩度の強さ</text>
+	</string>
+	<string id="ui_mm_dyn_crosshair">
+		<text>動的クロスヘア</text>
+	</string>
+	<string id="ui_mm_dynamic_music">
+		<text>状況に応じたBGM</text>
+	</string>
+	<string id="ui_mm_eax">
+		<text>EAX</text>
+	</string>
+	<string id="ui_mm_streamer_mode">
+		<text>配信者モード</text>
+	</string>
+	<string id="ui_mm_monitor">
+		<text>モニター</text>
+	</string>
+	<string id="ui_mm_screenmode">
+		<text>画面モード</text>
+	</string>
+	<string id="ui_mm_gameplay">
+		<text>ゲーム</text>
+	</string>
+	<string id="ui_mm_gamma">
+		<text>ガンマ</text>
+	</string>
+	<string id="ui_mm_geometry_lod">
+		<text>オブジェクトの精細度</text>
+	</string>
+	<string id="ui_mm_invert_mouse">
+		<text>マウスの上下反転</text>
+	</string>
+	<string id="ui_mm_key">
+		<text>キー</text>
+	</string>
+	<string id="ui_mm_keyboard_setup">
+		<text>キー設定</text>
+	</string>
+	<string id="ui_mm_last_save">
+		<text>つづきから</text>
+	</string>
+	<string id="ui_mm_light_distance">
+		<text>照明の描画距離</text>
+	</string>
+	<string id="ui_mm_load">
+		<text>ロード</text>
+	</string>
+	<string id="ui_mm_load_game_menu">
+		<text>ロード</text>
+	</string>
+	<string id="ui_mm_load_game_menu_caption">
+		<text>ゲームをロード</text>
+	</string>
+	<string id="ui_mm_save_game_menu_caption">
+		<text>ゲームをセーブ</text>
+	</string>
+	<string id="ui_mm_load_game">
+		<text>ロード</text>
+	</string>
+	<string id="ui_mm_master">
+		<text>マスター</text>
+	</string>
+	<string id="ui_mm_master_volume">
+		<text>効果音の音量</text>
+	</string>
+	<string id="ui_mm_hud_weapon_volume">
+		<text>プレイヤーの武器の音量</text>
+	</string>
+	<string id="ui_mm_mouse_sense">
+		<text>マウス感度</text>
+	</string>
+	<string id="ui_mm_msaa_alphatest">
+		<text>アルファテストのアンチエイリアス</text>
+	</string>
+	<string id="ui_mm_msaa_opt">
+		<text>MSAAの最適化</text>
+	</string>
+	<string id="ui_mm_multiplayer">
+		<text>マルチプレイ</text>
+	</string>
+	<string id="ui_mm_music_volume">
+		<text>BGMの音量</text>
+	</string>
+	<string id="ui_mm_need_restart">
+		<text>ゲームの再起動が必要です</text>
+	</string>
+	<string id="ui_mm_network_game">
+		<text>マルチプレイ</text>
+	</string>
+	<string id="ui_mm_play">
+		<text>プレイ</text>
+	</string>
+	<string id="ui_mm_newgame">
+		<text>ニューゲーム</text>
+	</string>
+	<string id="ui_mm_novice">
+		<text>ルーキー</text>
+	</string>
+	<string id="ui_mm_npc_torch">
+		<text>NPCのライト</text>
+	</string>
+	<string id="ui_mm_options">
+		<text>オプション</text>
+	</string>
+	<string id="ui_mm_options_n">
+		<text>オプション</text>
+	</string>
+	<string id="ui_mm_particles_distance">
+		<text>パーティクルの描画距離</text>
+	</string>
+	<string id="ui_mm_quality_presets">
+		<text>画質プリセット</text>
+	</string>
+	<string id="ui_mm_quit2windows">
+		<text>ゲームを終了</text>
+	</string>
+	<string id="ui_mm_quit_game">
+		<text>メインメニューへ</text>
+	</string>
+	<string id="ui_mm_quit_game_message">
+		<text>メインメニューに戻りますか？</text>
+	</string>
+	<string id="ui_mm_quit_windows_message">
+		<text>ゲームを終了しますか？</text>
+	</string>
+	<string id="ui_mm_r2_detail_bump">
+		<text>ディテールバンプ</text>
+	</string>
+	<string id="ui_mm_r2_steep_parallax">
+		<text>スティープパララックス</text>
+	</string>
+	<string id="ui_mm_r2_sun">
+		<text>太陽光による影</text>
+	</string>
+	<string id="ui_mm_r2_sun_details">
+		<text>草の影</text>
+	</string>
+	<string id="ui_mm_r2_sun_quality">
+		<text>太陽光による影の品質</text>
+	</string>
+	<string id="ui_mm_r3_DX10_1">
+		<text>DirectX 10.1を使用</text>
+	</string>
+	<string id="ui_mm_r3_MSAA">
+		<text>全画面アンチエイリアス</text>
+	</string>
+	<string id="ui_mm_r3_dynamic_wet_surfaces">
+		<text>地面や物体の濡れ表現</text>
+	</string>
+	<string id="ui_mm_r3_gbuffer_opt">
+		<text>ジオメトリバッファの最適化</text>
+	</string>
+	<string id="ui_mm_r3_volumetric_smoke">
+		<text>ボリュームスモーク</text>
+	</string>
+	<string id="ui_mm_render_2">
+		<text>レンダラー2</text>
+	</string>
+	<string id="ui_mm_renderer">
+		<text>レンダラー</text>
+	</string>
+	<string id="ui_mm_resolution">
+		<text>解像度</text>
+	</string>
+	<string id="ui_mm_return_game">
+		<text>ゲームに戻る</text>
+	</string>
+	<string id="ui_mm_save">
+		<text>セーブ</text>
+	</string>
+	<string id="ui_mm_save_game">
+		<text>セーブ</text>
+	</string>
+	<string id="ui_mm_save_game_menu">
+		<text>セーブ</text>
+	</string>
+	<string id="ui_mm_show_crosshair">
+		<text>クロスヘアを表示</text>
+	</string>
+	<string id="ui_mm_crosshair_build">
+		<text>ドット照準</text>
+	</string>
+	<string id="ui_mm_fov_val">
+		<text>視野角</text>
+	</string>
+	<string id="ui_mm_show_weapon">
+		<text>武器を表示</text>
+	</string>
+	<string id="ui_mm_simply">
+		<text>基本設定</text>
+	</string>
+	<string id="ui_mm_snd_device">
+		<text>オーディオデバイス</text>
+	</string>
+	<string id="ui_mm_soft_particles">
+		<text>ソフトパーティクル</text>
+	</string>
+	<string id="ui_mm_soft_water">
+		<text>水際の境界をなじませる</text>
+	</string>
+	<string id="ui_mm_sound">
+		<text>サウンド</text>
+	</string>
+	<string id="ui_mm_sound_quality">
+		<text>サウンド品質</text>
+	</string>
+	<string id="ui_mm_stalker">
+		<text>ストーカー</text>
+	</string>
+	<string id="ui_mm_sun_quality">
+		<text>影の品質</text>
+	</string>
+	<string id="ui_mm_particles_opt">
+		<text>パーティクルの最適化</text>
+	</string>
+	<string id="ui_mm_particles_distance">
+		<text>パーティクルの描画距離</text>
+	</string>
+	<string id="ui_mm_sun_shafts">
+		<text>サンシャフト</text>
+	</string>
+	<string id="ui_mm_r3_msaa">
+		<text>MSAA</text>
+	</string>
+	<string id="ui_mm_switch_torch">
+		<text>NPCがライトを使用</text>
+	</string>
+	<string id="ui_mm_texture_quality">
+		<text>テクスチャ品質</text>
+	</string>
+	<string id="ui_mm_tips">
+		<text>NPCの識別表示</text>
+	</string>
+	<string id="ui_mm_wpn_auto_reload">
+		<text>自動リロード</text>
+	</string>
+	<string id="ui_mm_veteran">
+		<text>ベテラン</text>
+	</string>
+	<string id="ui_mm_video">
+		<text>グラフィック</text>
+	</string>
+	<string id="ui_mm_vis_distance">
+		<text>視界距離</text>
+	</string>
+	<string id="ui_mm_volumetric_light">
+		<text>ボリュームライト</text>
+	</string>
+	<string id="ui_mm_vsync">
+		<text>垂直同期</text>
+	</string>
+	<string id="ui_st_invalid_saved_game">
+		<text>セーブデータのバージョンが一致しません</text>
+	</string>
+	<string id="ui_st_invalid_saved_file_name">
+		<text>ファイル名に使用できない文字が含まれています</text>
+	</string>
+	<string id="ui_st_reset">
+		<text>Сбросить</text>
+	</string>
+	<string id="ui_st_sell_all">
+		<text>Продать всё</text>
+	</string>
+	<string id="version">
+		<text>バージョン</text>
+	</string>
+	<string id="ui_mm_crouch_toggle">
+		<text>しゃがみ操作</text>
+	</string>
+	<string id="ui_mm_sprint_toggle">
+		<text>ダッシュ操作</text>
+	</string>
+	<string id="ui_mm_aim_toggle">
+		<text>照準操作</text>
+	</string>
+	<string id="ui_mm_active_task_toggle">
+		<text>進行中のタスクの表示操作</text>
+	</string>
+	<string id="ui_mm_important_save">
+		<text>オートセーブ</text>
+	</string>
+	<string id="ui_mm_r1_detail_textures">
+		<text>ディテールテクスチャ</text>
+	</string>
+	<string id="ui_mm_ssao_quality">
+		<text>SSAOの品質</text>
+	</string>
+	<string id="ui_mm_ssao_text">
+		<text>AOモード</text>
+	</string>
+	<string id="st_opt_default">
+		<text>SSAO（デフォルト）</text>
+	</string>
+	<string id="st_opt_hdao">
+		<text>HDAO (AMD)</text>
+	</string>
+	<string id="st_opt_hbao">
+		<text>HBAO (NVIDIA)</text>
+	</string>
+	<string id="ui_st_disable_hud">
+		<text>HUDを表示</text>
+	</string>
+	<string id="gd_stalker">
+		<text>ストーカー</text>
+	</string>
+	<string id="st_opt_extreme">
+		<text>最高</text>
+	</string>
+	<string id="st_opt_ultra">
+		<text>非常に高い</text>
+	</string>
+	<string id="ui_mm_r4_enable_tessellation">
+		<text>テッセレーション</text>
+	</string>
+	<string id="ui_mm_confirm_changes">
+		<text>変更を適用しますか？</text>
+	</string>
+	<string id="ui_mm_actor_shadow">
+		<text>プレイヤーの影</text>
+	</string>
+	<string id="ui_mm_bloodmarks">
+		<text>キャラクターに付着する血</text>
+	</string>
+	<string id="ui_mm_sun_details">
+		<text>草の影</text>
+	</string>
+	<string id="ui_mm_keypress_on_start">
+		<text>ロード後に一時停止</text>
+	</string>
+	<string id="ui_mm_subtitles">
+		<text>字幕</text>
+	</string>
+	<string id="ui_mm_subtitles_slow">
+		<text>字幕のフェード</text>
+	</string>
+	<string id="ui_mm_subtitles_font">
+		<text>字幕サイズ</text>
+	</string>
+	<string id="ui_mm_talk_font">
+		<text>会話の文字サイズ</text>
+	</string>
+	<string id="st_opt_subtitles_font_small">
+		<text>小</text>
+	</string>
+	<string id="st_opt_subtitles_font_medium">
+		<text>中</text>
+	</string>
+	<string id="st_opt_subtitles_font_large">
+		<text>大</text>
+	</string>
+	<string id="ui_st_want_to_leave_game">
+		<text>メインメニューに戻りますか？</text>
+	</string>
+	<string id="st_btn_yes">
+		<text>はい</text>
+	</string>
+	<string id="st_btn_not">
+		<text>いいえ</text>
+	</string>
+	<string id="st_btn_ok">
+		<text>OK</text>
+	</string>
+	<string id="st_btn_return">
+		<text>戻る</text>
+	</string>
+	<string id="ui_st_load_game_warning">
+		<text>未保存のデータは失われます</text>
+	</string>
+	<string id="ui_st_save_file_name_is_empty">
+		<text>セーブ名を入力してください</text>
+	</string>
+	<string id="ui_st_save_file_exist_owerwrite">
+		<text>同名のセーブデータが既にあります</text>
+	</string>
+	<string id="st_btn_overwrite">
+		<text>上書き</text>
+	</string>
+	<string id="ui_st_save_save_name_exist">
+		<text>この名前は既に使われています</text>
+	</string>
+	<string id="st_btn_save_more">
+		<text>新規作成</text>
+	</string>
+	<string id="ui_st_mm_error">
+		<text>エラー</text>
+	</string>
+	<string id="st_mm_lock_save">
+		<text>現在はセーブできません</text>
+	</string>
+	<string id="ui_st_off">
+		<text>オフ</text>
+	</string>
+	<string id="ui_st_on">
+		<text>オン</text>
+	</string>
+	<string id="ui_st_press">
+		<text>押す</text>
+	</string>
+	<string id="ui_st_hold">
+		<text>長押し</text>
+	</string>
+	<string id="mouse1">
+		<text>左クリック</text>
+	</string>
+	<string id="mouse2">
+		<text>右クリック</text>
+	</string>
+	<string id="ui_mm_hud_strafes">
+		<text>武器の慣性</text>
+	</string>
+	<string id="ui_mm_hud_bobbing">
+		<text>武器の揺れ（開発版風）</text>
+	</string>
+	<string id="ui_mm_hud_collision">
+		<text>武器の接触判定</text>
+	</string>
+	<string id="ui_mm_multi_item_pickup">
+		<text>アイテムをまとめて拾う</text>
+	</string>
+	<string id="ui_mm_slow_crouch">
+		<text>なめらかなしゃがみ動作</text>
+	</string>
+	<string id="ui_mm_reload_dof">
+		<text>リロード時のぼかし</text>
+	</string>
+	<string id="ui_mm_show_actor_helmet">
+		<text>プレイヤーのヘルメットを表示</text>
+	</string>
+	<string id="st_mm_cant_find_saves">
+		<text>セーブデータが見つかりません</text>
+	</string>
+</string_table>

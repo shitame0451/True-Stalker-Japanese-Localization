@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_wpn_svu_up_sights_name">
+		<text>トリチウムインサート</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_sights_descr">
+		<text>照準器に発光インサートを組み込み、暗所でも素早く照準を合わせて射撃できるようにする。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_mag_name">
+		<text>軽量マガジン</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_mag_descr">
+		<text>標準マガジンを軽合金製に換え、銃全体を軽くする。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_priklad_weight_name">
+		<text>軽量ストック</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_priklad_weight_descr">
+		<text>標準のストックを中空の軽量品に換え、銃全体を軽くする。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_handle_anatomic_name">
+		<text>ゴム張りグリップ</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_handle_anatomic_descr">
+		<text>銃を握りやすくする。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_barrel_recoil_name">
+		<text>銃口コンペンセーター</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_barrel_recoil_descr">
+		<text>標準の消炎器を改良型マズルブレーキ付きのものに換え、反動を大幅に抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_barrel_bullet_speed_name">
+		<text>銃身の精密調整</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_barrel_bullet_speed_descr">
+		<text>弾の初速が上がり、威力が保たれる距離が伸び、阻止力も高まる。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_pokritie_name">
+		<text>特殊コーティング</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_pokritie_descr">
+		<text>保護コーティングを施し、銃の機構の摩耗を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_gascam_name">
+		<text>ガス取り出し機構の改良</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_gascam_descr">
+		<text>ガス取り出し機構を改良し、弾の初速を上げながら反動を抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_usm_rpm_name">
+		<text>撃発機構の高速化</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_usm_rpm_descr">
+		<text>連射速度が大幅に上がるが、そのぶん撃発機構の部品の摩耗が早まる。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_barrel_accuracy_name">
+		<text>ライフリングピッチの短い銃身</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_barrel_accuracy_descr">
+		<text>命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_mag_lock_name">
+		<text>給弾機構の改良</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_mag_lock_descr">
+		<text>給弾機構の部品を精密にすり合わせ、発射後に次弾が送られない不具合を最小限に抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_light_tsevie_name">
+		<text>軽量ハンドガード</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_light_tsevie_descr">
+		<text>銃を軽量化する。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_zatvor_reliability_name">
+		<text>高強度ボルトキャリア</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_zatvor_reliability_descr">
+		<text>標準のボルトキャリアを高強度合金製に換えることで、部品の整備が必要になるまでに繰り返せる発射と再装填の回数が大幅に増える。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_zatvor_accuracy_name">
+		<text>ボルトキャリアの精密調整</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_zatvor_accuracy_descr">
+		<text>命中精度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_zatvor_balancer_recoil_name">
+		<text>バランス調整済みボルトキャリア</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_zatvor_balancer_recoil_descr">
+		<text>ボルトキャリアのバランスを調整し、発射時に銃が照準線からずれるのを抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_usm_reliability_name">
+		<text>耐摩耗撃発機構</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_usm_reliability_descr">
+		<text>標準の撃発機構の部品を高強度品に換え、寿命を延ばす。ゾーンの過酷な環境でも確実に作動する。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_anatomic_pokritie_tsevie_name">
+		<text>ゴム張りハンドガード</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_anatomic_pokritie_tsevie_descr">
+		<text>銃を握りやすくする。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_prujina_name">
+		<text>強化ばね</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_prujina_descr">
+		<text>連射速度を高める。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_priclad_rezina_name">
+		<text>改良型バットプレート</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_priclad_rezina_descr">
+		<text>肩の形に合わせたゴム製バットプレートが、射手が感じる発射時の反動を和らげる。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_sheka_name">
+		<text>チークパッド</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_sheka_descr">
+		<text>狙いをつけて撃つ際に、射手が感じる反動を大幅に抑える。</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_titan_details_name">
+		<text>補強レシーバー</text>
+	</string>
+	<string id="gunsl_wpn_svu_up_titan_details_descr">
+		<text>銃の信頼性を高める。</text>
+	</string>
+</string_table>

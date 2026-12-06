@@ -1,0 +1,291 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="yan_start_task">
+		<text>ヤンター湖</text>
+	</string>
+	<string id="yan_start_task_go_name">
+		<text>科学者の移動ラボへ向かう</text>
+	</string>
+	<string id="yan_start_task_go_text">
+		<text>作戦区域に到着した。スカイはパイロットの護衛に残り、衛星との接続を試みる。つながれば、ここの状況を離れた場所から知らせてくれる。俺たちは科学者の移動ラボを調査する。必要なことがそこで全部分かるといいが。この一帯をしらみつぶしに歩き回るのはごめんだ。</text>
+	</string>
+	<string id="yan_start_task_check_territory_name">
+		<text>移動ラボの周囲を調べる</text>
+	</string>
+	<string id="yan_start_task_check_territory_text">
+		<text>ホッターブが移動ラボの扉を開けている間に、周囲をくまなく調べておこう。何か面白いものが見つかるかもしれない。</text>
+	</string>
+	<string id="yan_start_task_xottab_back_name">
+		<text>ホッターブのところへ戻る</text>
+	</string>
+	<string id="yan_start_task_xottab_back_text">
+		<text>移動ラボの扉はもう開いたらしい。ホッターブのところへ戻ろう。</text>
+	</string>
+	<string id="yan_start_task_check_bunker_name">
+		<text>移動ラボの情報を残さず集める</text>
+	</string>
+	<string id="yan_start_task_check_bunker_text">
+		<text>上層部がまず欲しがっているのは、ヤンター湖の科学者が何を研究していたか、その情報だ。資料も、科学者個人のPDAも、記録媒体も、全部回収する。まずは移動ラボからだ。一人で行く方が気が楽だ。</text>
+	</string>
+	<string id="yan_start_task_go_back_name">
+		<text>入手した情報をスカイに渡す</text>
+	</string>
+	<string id="yan_start_task_go_back_text">
+		<text>科学者の移動ラボで見つかる情報は全部集めた。中にいた人間は、死んでいるかゾンビ化していた。サハロフも例外じゃない。回収したデータをスカイに渡そう。そのうちいくつかを解読してもらい、結果を見て次の手を決める。</text>
+	</string>
+	<string id="yan_something_in_silence">
+		<text>静寂に潜むもの</text>
+	</string>
+	<string id="yan_something_in_silence_start_talk_name">
+		<text>ヴスリチと話す</text>
+	</string>
+	<string id="yan_something_in_silence_start_talk_text">
+		<text>見張りについていたヴスリチが何かを見た。詳しく聞こう。</text>
+	</string>
+	<string id="yan_something_in_silence_talk_koval_name">
+		<text>コヴァリと話す</text>
+	</string>
+	<string id="yan_something_in_silence_talk_koval_text">
+		<text>移動ラボの裏の沼地で妙なアノマリーが見つかった。コヴァリを連れて見に行こう。あいつが現場でどれだけやれるかも見ておく。</text>
+	</string>
+	<string id="yan_something_in_silence_go_koval_name">
+		<text>コヴァリとアノマリーの現場へ向かう</text>
+	</string>
+	<string id="yan_something_in_silence_go_koval_text">
+		<text>上層部の狙いの一つは、アノマリーも含め、ヤンター湖で何が起きているのかを洗いざらい調べることだ。アノマリーに詳しいコヴァリがうちの分隊に回されたのも、そのためだろう。</text>
+	</string>
+	<string id="yan_something_in_silence_second_talk_koval_name">
+		<text>コヴァリと話す</text>
+	</string>
+	<string id="yan_something_in_silence_second_talk_koval_text">
+		<text>俺たちが近づくと、あの妙な煙は消えた。この先どうするか、コヴァリと話そう。</text>
+	</string>
+	<string id="yan_something_in_silence_cover_koval_name">
+		<text>コヴァリを援護する</text>
+	</string>
+	<string id="yan_something_in_silence_cover_koval_text">
+		<text>コヴァリは、こんなアノマリーは見たことがないと言っている。そもそもあれがアノマリーかどうかも分からん。手に入る情報は集めておこう。コヴァリが機材を調整する間は、俺が援護に回る。</text>
+	</string>
+	<string id="yan_someone_alive">
+		<text>生存者</text>
+	</string>
+	<string id="yan_someone_alive_start_name">
+		<text>信号の発信源に向かう</text>
+	</string>
+	<string id="yan_someone_alive_start_text">
+		<text>誰か生き延びたかもしれない。近くでそいつのPDAらしい信号を拾った。確かめに行こう。</text>
+	</string>
+	<string id="yan_someone_alive_follow_stalker_name">
+		<text>ストーカーを野営地に連れていく</text>
+	</string>
+	<string id="yan_someone_alive_follow_stalker_text">
+		<text>ヤンターで初めて生存者を見つけた。あいつの話を聞けば、何があったか見えてくるはずだ。だいぶ参っているようだから、まずは野営地に連れていき、少し落ち着かせよう。</text>
+	</string>
+	<string id="yan_someone_alive_talk_with_stalker_name">
+		<text>ストーカーから事情を聞く</text>
+	</string>
+	<string id="yan_someone_alive_talk_with_stalker_text">
+		<text>生き残ったストーカーから、できるだけ多くの情報を聞き出そう。ヤンターの科学者がしていた研究について何を知っている？あいつを追っていた黒い煙の正体は？聞きたいことは山ほどある。</text>
+	</string>
+	<string id="yan_missing_koval">
+		<text>行方不明</text>
+	</string>
+	<string id="yan_missing_koval_start_name">
+		<text>コヴァリを捜す</text>
+	</string>
+	<string id="yan_missing_koval_start_text">
+		<text>コヴァリが無線に応答しない。最後に見かけた場所を調べよう。</text>
+	</string>
+	<string id="yan_missing_koval_wait_name">
+		<text>コヴァリが戻るのを待つ</text>
+	</string>
+	<string id="yan_missing_koval_wait_text">
+		<text>あの馬鹿、どこかへ消えた。何かあったとは思えない。ひとまず戻るのを待って、その間にほかの任務を進めよう。</text>
+	</string>
+	<string id="yan_missing_koval_spot_seen_name">
+		<text>信号をたどってコヴァリを捜す</text>
+	</string>
+	<string id="yan_missing_koval_spot_seen_text">
+		<text>コヴァリは無線に出ないが、アーチアノマリーの近くで奴の信号を拾った。現場を見てこよう。何だってあんな所に行ったんだ？</text>
+	</string>
+	<string id="yan_missing_koval_dogs_attack_name">
+		<text>コヴァリを助けてミュータントを撃退する</text>
+	</string>
+	<string id="yan_missing_koval_dogs_attack_text">
+		<text>コヴァリがアノマリーの近くでミュータントに出くわした。撃退を援護する。</text>
+	</string>
+	<string id="yan_missing_koval_talk_name">
+		<text>コヴァリと話す</text>
+	</string>
+	<string id="yan_missing_koval_talk_text">
+		<text>ミュータントは片づいた。コヴァリの奴、何だってアノマリーに近づいたんだ。確かめよう。</text>
+	</string>
+	<string id="yan_collect_info">
+		<text>情報収集</text>
+	</string>
+	<string id="yan_collect_info_start_name">
+		<text>スカイと話す</text>
+	</string>
+	<string id="yan_collect_info_start_text">
+		<text>俺が離れている間に、スカイが回収したデータから何か拾えたかもしれない。話を聞こう。</text>
+	</string>
+	<string id="yan_collect_info_search_name">
+		<text>印のついた場所で情報を集める</text>
+	</string>
+	<string id="yan_collect_info_search_text">
+		<text>科学者の遺体がありそうな一帯を、スカイが俺のPDAに送ってくれた。現場を調べて、何でもいいから情報を拾う。ホッターブとヴスリチはアグロプロム側の調査に向かった。俺は工場の周りを調べる。</text>
+	</string>
+	<string id="yan_collect_info_talk_with_sky_name">
+		<text>入手したデータをスカイに届ける</text>
+	</string>
+	<string id="yan_collect_info_talk_with_sky_text">
+		<text>その場で分かったこともあるが、残りはスカイに分析してもらわないと分からん。全部持っていって任せよう。</text>
+	</string>
+	<string id="yan_labx16_task">
+		<text>崩落口</text>
+	</string>
+	<string id="yan_labx16_task_start_name">
+		<text>冷却装置を起動する</text>
+	</string>
+	<string id="yan_labx16_task_start_text">
+		<text>ラボX16のメインホールにできた崩落口の周りで、プサイ放射の影響を弱める方法をスカイが見つけた。これで近くのストーカーの遺体まで行ける。あいつが何か持っていれば、ここで何が起きたかを知る手掛かりになるかもしれない。</text>
+	</string>
+	<string id="yan_labx16_task_go_check_corp_name">
+		<text>ストーカーの遺体に近づく</text>
+	</string>
+	<string id="yan_labx16_task_go_check_corp_text">
+		<text>冷却装置を起動した。プサイ放射はほぼ収まった。これで崩落口のそばにあるストーカーの遺体に近づける。</text>
+	</string>
+	<string id="yan_labx16_task_check_corp_name">
+		<text>ストーカーの遺体を調べる</text>
+	</string>
+	<string id="yan_labx16_task_check_corp_text">
+		<text>遺体もろとも、研究所の廃墟に落ちた…さて、任務の手掛かりになる物を持ってないか調べよう。</text>
+	</string>
+	<string id="yan_labx16_second_task">
+		<text>閉じ込められて</text>
+	</string>
+	<string id="yan_labx16_task_second_escape_lab_name">
+		<text>地下からの出口を探す</text>
+	</string>
+	<string id="yan_labx16_task_second_escape_lab_text">
+		<text>研究所の廃墟に落ちた。骨も折れてないし、どうやら俺は無事だ。だが無線機は粉々だ。地上へは自力で戻るしかない。もっとも、ここでならヤンターで何が起きたか、その全容がつかめるかもしれない。</text>
+	</string>
+	<string id="yan_labx16_task_second_search_key_name">
+		<text>制御室に入る方法を探す</text>
+	</string>
+	<string id="yan_labx16_task_second_search_key_text">
+		<text>あの恐ろしい装置の主制御盤は、たぶん扉の向こうだ。何か面白いものが見つかるかもしれない。とにかく、まずは中に入らないと。</text>
+	</string>
+	<string id="yan_labx16_task_second_check_dispatcher_room_name">
+		<text>管制室を調べる</text>
+	</string>
+	<string id="yan_labx16_task_second_check_dispatcher_room_text">
+		<text>管制室には、最後に交わされた通信の記録か、ほかに使えそうな情報が残っているかもしれない。</text>
+	</string>
+	<string id="yan_labx16_task_second_check_brain_control_room_name">
+		<text>制御室を調べる</text>
+	</string>
+	<string id="yan_labx16_task_second_check_brain_control_room_text">
+		<text>軍の管制員の遺体から鍵が出てきた。この辺に鍵のかかった扉はそう多くない。制御室の鍵だといいが…</text>
+	</string>
+	<string id="yan_labx16_task_second_escape_lab_two_name">
+		<text>地下からの出口を探す</text>
+	</string>
+	<string id="yan_labx16_task_second_escape_lab_two_text">
+		<text>ラボX16で何が起きたか、手掛かりはつかめた。そろそろここを出よう。</text>
+	</string>
+	<string id="yan_labx16_task_talk_with_sky_name">
+		<text>スカイと話す</text>
+	</string>
+	<string id="yan_labx16_task_talk_with_sky_text">
+		<text>うちの解析担当に話を聞こう。先に渡したデータから、何か引き出せたかもしれない。</text>
+	</string>
+	<string id="yan_mysterious_stranger_task">
+		<text>謎の男</text>
+	</string>
+	<string id="yan_mysterious_stranger_task_start_name">
+		<text>排水路で寝ぐらを探す</text>
+	</string>
+	<string id="yan_mysterious_stranger_task_start_text">
+		<text>まさかイワヌィチに会うとはな。もう生きて会うことはないと思っていた。ここで会った男は信用するなと言われたが、どうやって知ったんだ？間違いなくあのストーカーのことだ。もう一度、話を聞き出さないと。出口を探しながら、奴の寝ぐらにも寄ってみよう。イワヌィチの話じゃ、排水路のどこかにある。</text>
+	</string>
+	<string id="yan_mysterious_stranger_task_back_to_lager_name">
+		<text>野営地に戻り、今後の対応を決める</text>
+	</string>
+	<string id="yan_mysterious_stranger_task_back_to_lager_text">
+		<text>マトヴェイと呼ばれるストーカーが、あの謎の男について洗いざらい話してくれた。男の狙いは、一刻も早くここを出ること。それだけのために最初から嘘をついていた。野営地に戻ったら、あいつをどうするか決めよう。ここに残すか？連れ帰って裁判にかけるか？それとも俺が裁くか？</text>
+	</string>
+	<string id="yan_source_of_interference">
+		<text>妨害の発生源</text>
+	</string>
+	<string id="yan_source_of_interference_talk_with_vuslich_name">
+		<text>ヴスリチと話す</text>
+	</string>
+	<string id="yan_source_of_interference_talk_with_vuslich_text">
+		<text>ヤンターで何が起きたか、知りたい情報はほぼそろった。あとは故障したプサイ波発生装置をどうにかするだけだ。現場にはヴスリチとコヴァリを連れていく。コヴァリは野営地に残したくない。</text>
+	</string>
+	<string id="yan_source_of_interference_open_angar_name">
+		<text>格納庫を開ける</text>
+	</string>
+	<string id="yan_source_of_interference_open_angar_text">
+		<text>科学者の移動ラボのそばに格納庫がある。閉じ込められたゾンビの中に、スィチャノフ教授がいるかもしれない。格納庫をこじ開け、ゾンビを倒して教授のPDAを回収する。</text>
+	</string>
+	<string id="yan_source_of_interference_take_pda_name">
+		<text>スィチャノフのPDAを探す</text>
+	</string>
+	<string id="yan_source_of_interference_take_pda_text">
+		<text>格納庫は開いた。あとはゾンビを片づけて、スィチャノフ教授の持っている記録媒体を探すだけだ。</text>
+	</string>
+	<string id="yan_source_of_interference_wait_decryption_name">
+		<text>データの解読を待つ</text>
+	</string>
+	<string id="yan_source_of_interference_wait_decryption_text">
+		<text>スィチャノフ教授の遺体からPDAが見つかった。データの取り出しが済むまで待とう。</text>
+	</string>
+	<string id="yan_source_of_interference_go_factory_name">
+		<text>現場に向かう</text>
+	</string>
+	<string id="yan_source_of_interference_go_factory_text">
+		<text>プサイ波発生装置の場所が分かった。分隊で現場に向かい、装置を止める。</text>
+	</string>
+	<string id="yan_source_of_interference_koval_need_help_name">
+		<text>コヴァリの様子を確かめる</text>
+	</string>
+	<string id="yan_source_of_interference_koval_need_help_text">
+		<text>コヴァリが突然立ち止まった。どうしたのか確認しよう。</text>
+	</string>
+	<string id="yan_source_of_interference_off_emitter_name">
+		<text>プサイ波発生装置を停止する</text>
+	</string>
+	<string id="yan_source_of_interference_off_emitter_text">
+		<text>目標地点に着いた。あとはプサイ波発生装置を止めるだけだ。うまくいくといいが…</text>
+	</string>
+	<string id="yan_source_of_interference_talk_with_squad_name">
+		<text>分隊のもとへ戻る</text>
+	</string>
+	<string id="yan_source_of_interference_talk_with_squad_text">
+		<text>装置を止めた。分隊のところに戻って、みんなの様子を確かめよう。</text>
+	</string>
+	<string id="yan_source_of_interference_go_back_name">
+		<text>仮設野営地に戻る</text>
+	</string>
+	<string id="yan_source_of_interference_go_back_text">
+		<text>情報はすべて集まり、何が起きたかの全容もつかめた。アグロプロムとの通信も回復した。野営地に戻って、基地へ引き揚げる支度をしよう。</text>
+	</string>
+	<string id="yan_source_of_interference_talk_with_sky_name">
+		<text>スカイと話す</text>
+	</string>
+	<string id="yan_source_of_interference_talk_with_sky_text">
+		<text>残りの情報をスカイに渡して、アグロプロムへ出発する準備をしよう。</text>
+	</string>
+	<string id="yan_final_task">
+		<text>正義の使者</text>
+	</string>
+	<string id="yan_final_task_main_title_name">
+		<text>デューティーの脱走兵をどうするか決める</text>
+	</string>
+	<string id="yan_final_task_main_title_text">
+		<text>帰る前に脱走兵と話そう。あいつをどうするか決めておかないと。</text>
+	</string>
+</string_table>

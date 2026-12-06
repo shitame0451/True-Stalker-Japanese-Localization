@@ -1,0 +1,441 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="gunsl_wpn_grenade_f1">
+		<text>F-1手榴弾</text>
+	</string>
+	<string id="gunsl_wpn_grenade_f1_descr">
+		<text>防御用の手榴弾。破片は中程度の防護性能を持つ防弾ベストを貫くことがあり、爆風は半径最大7mに及ぶ。ストーカーの手には主に兵士との物々交換を通じて渡る。</text>
+	</string>
+	<string id="gunsl_wpn_grenade_rgd5">
+		<text>RGD-5手榴弾</text>
+	</string>
+	<string id="gunsl_wpn_grenade_rgd5_descr">
+		<text>破片の効果範囲が狭い攻撃用の手榴弾。爆風の有効範囲は半径約5m。ストーカーはミュータントを巣穴から追い出すのによく使う。</text>
+	</string>
+	<string id="gunsl_wpn_grenade_rgn">
+		<text>RGN手榴弾</text>
+	</string>
+	<string id="gunsl_wpn_grenade_rgn_descr">
+		<text>攻撃用の対人破片手榴弾。衝撃・時限式の信管を備える。投げた人のすぐそばに落ちた場合の爆発を防ぐ安全機構も備える。</text>
+	</string>
+	<string id="gunsl_wpn_grenade_rgo">
+		<text>RGO手榴弾</text>
+	</string>
+	<string id="gunsl_wpn_grenade_rgo_descr">
+		<text>防御用の対人手榴弾。衝撃・時限式の信管を備える。投げた人のすぐそばに落ちた場合の爆発を防ぐ安全機構も備える。</text>
+	</string>
+	<string id="gunsl_wpn_grenade_smoke">
+		<text>RDG-M 発煙手榴弾</text>
+	</string>
+	<string id="gunsl_wpn_grenade_smoke_descr">
+		<text>煙幕を張るための手榴弾。煙幕ができるまでに10秒かかる。</text>
+	</string>
+	<string id="gunsl_wpn_grenade_flashbang">
+		<text>CTS 7290 閃光手榴弾</text>
+	</string>
+	<string id="gunsl_wpn_grenade_flashbang_descr">
+		<text>米国製の閃光手榴弾。強い光と音で相手の注意をそらし、ひるませたり動きを止めたりすることで、一時的に行動不能にする。</text>
+	</string>
+	<string id="gunsl_wpn_knife">
+		<text>OTs-04 コンバットナイフ</text>
+	</string>
+	<string id="gunsl_wpn_knife_descr">
+		<text>1980年代末から1990年代初頭にかけてトゥーラの中央設計研究局（TsKIB）が開発した、ソ連内務省国内軍の特殊部隊向けナイフ。迫力のある現代的なデザインが特徴。槍先形の片刃には長い傾斜面があり、峰の先端寄りには刃が付き、残りの大半は細かい歯ののこぎりになっている。</text>
+	</string>
+	<string id="gunsl_wpn_knife_6x4">
+		<text>6X4 銃剣</text>
+	</string>
+	<string id="gunsl_wpn_knife_6x4_descr">
+		<text>ソ連軍がAKMとAK74用に制式採用した汎用銃剣。6X3銃剣をベースに、主にさやの構造と柄の形を変更した。トゥーラ兵器工場とイジェフスク機械工場で、AK74およびAN-94用の6X5銃剣に取って代わられるまで生産された。</text>
+	</string>
+	<string id="gunsl_wpn_pm">
+		<text>Makarov PM</text>
+	</string>
+	<string id="gunsl_wpn_pm_descr">
+		<text>ソ連時代の名残で、ゾーンで最もよく出回っているピストル。小型の護身用火器としては傑作の一つで、非常に信頼性が高く、扱いも手入れも簡単だ。ただし射程が短く、射撃精度も弾の威力も今ひとつ。同クラスの新型と比べると、装弾数が少ない割に重い。</text>
+	</string>
+	<string id="gunsl_wpn_pmm">
+		<text>表彰品のPMM</text>
+	</string>
+	<string id="gunsl_wpn_pmm_descr">
+		<text>1990年代初頭にPMをベースに開発された、マカロフピストルの近代化型。フレームを補強し、スライドを重くしたが、部品の7割はPMと互換性がある。薬室にらせん状の溝を設けたことで、より強力な弾薬にも対応している。</text>
+	</string>
+	<string id="gunsl_wpn_pb">
+		<text>PB</text>
+	</string>
+	<string id="gunsl_wpn_pb_descr">
+		<text>1960年代にマカロフピストルをベースに開発された消音ピストル。軍の偵察班やソ連KGBの要員向けに作られた。内蔵の消音器は、目立たず携帯できるよう二分割式になっている。前部のアタッチメントは使用直前に短時間で取り付けられる。緊急時には前部を外したままでも発射できるが、消音効果はほとんどない。</text>
+	</string>
+	<string id="gunsl_wpn_fort12">
+		<text>Fort-12</text>
+	</string>
+	<string id="gunsl_wpn_fort12_descr">
+		<text>主に法執行機関や治安組織向けに作られたウクライナ製ピストル。PMより精度と取り回しに優れ、装弾数も多い。ゾーンに流入するのは、主に検査で不合格となった品だ。初期型特有の不具合を抱えた個体もよく見かける。それでも戦闘性能は比較的高く、ストーカーの間で需要がある。</text>
+	</string>
+	<string id="gunsl_wpn_fort17">
+		<text>Fort-17</text>
+	</string>
+	<string id="gunsl_wpn_fort17_descr">
+		<text>ウクライナのフォルト社が開発・生産する半自動ピストル。Fort-12の派生型で、フレームはガラス繊維で補強した耐衝撃性ポリアミド製。グリップのパネルを交換して、射手の手に合わせられる。ピカティニーレールにレーザー照準器やライトなどの装備を取り付けることも可能。樹脂の採用により軽量化し、製造しやすくなってコストも下がった。</text>
+	</string>
+	<string id="gunsl_wpn_gsh18">
+		<text>GSh-18</text>
+	</string>
+	<string id="gunsl_wpn_gsh18_descr">
+		<text>旧式化したPMの後継として、1990年代末にトゥーラの計器設計局で開発されたロシア製ピストル。同クラスでは非常に軽く、装弾数にも余裕がある。手に対して銃身の位置が低く、重量バランスもよいため、精度と集弾性に優れる。2001年から量産され、ロシアの軍や治安機関で護身用に採用されている。</text>
+	</string>
+	<string id="gunsl_wpn_grach">
+		<text>MP-443 Grach</text>
+	</string>
+	<string id="gunsl_wpn_grach_descr">
+		<text>従来のPMが現代の要求を満たせなくなり、1990年代にその後継として開発されたヤリギン設計のピストル。2000年の試験で「Grach」開発計画の競争に勝ち、ロシア軍の新たな標準装備に採用された。射撃精度は高いが、ゾーンの過酷な環境では信頼性に難があり、ストーカーの人気はいまひとつ。</text>
+	</string>
+	<string id="gunsl_wpn_stechkin">
+		<text>APS</text>
+	</string>
+	<string id="gunsl_wpn_stechkin_descr">
+		<text>I. Ya. スチェチキンが1940年代末に設計した自動ピストル。1951年、マカロフピストルと同時にソ連軍に採用された。精度が高く、フルオート射撃も可能なため、火力ではマカロフを大幅に上回る。当初は直接戦闘に加わる将校や戦闘車両の乗員向けだった。しかし、大柄でホルスターもかさばり、操作性にも難があるため、実際には携帯にも使用にも不便だった。間もなく生産が打ち切られ、既製品の多くは倉庫に送られた。ゾーンにあるのは、そこから流れ着いたものだ。</text>
+	</string>
+	<string id="gunsl_wpn_apb">
+		<text>APB</text>
+	</string>
+	<string id="gunsl_wpn_apb_descr">
+		<text>特殊部隊の要請で有名なスチェチキンピストルを改修した消音型。元のモデルが生産を終えてから14年後の1972年に採用された。その割に違いは少なく、主な変更点は消音器用のねじを切った銃身と折りたたみ式ストックくらい。この個体には残念ながらストックが付いていない。</text>
+	</string>
+	<string id="gunsl_wpn_tt33">
+		<text>TT-33 Tokarev</text>
+	</string>
+	<string id="gunsl_wpn_tt33_descr">
+		<text>F. V. トカレフが1930年に設計した、ソ連初の軍用半自動ピストル。第二次世界大戦で高い実績を残した。現代の基準では旧式だが、手入れが簡単で、外観に迫力があり、強力な弾薬を使う。倉庫から多数見つかったこともあり、一部のストーカーからは今も人気が高い。とりわけバンディットがよく使っている。</text>
+	</string>
+	<string id="gunsl_wpn_sr1m">
+		<text>SR-1MP Gyurza</text>
+	</string>
+	<string id="gunsl_wpn_sr1m_descr">
+		<text>治安機関の特殊部隊向けに作られた新型のロシア製ピストル。防弾ベストなどを着用した相手に対処するため、専用の強力な徹甲弾を使う。フレーム前部の左右に溝があり、ライトやレーザー照準器などを装着できる。性能は優秀だが、対応する弾薬が手に入りにくいこともあって、ゾーンではめったに見かけない。</text>
+	</string>
+	<string id="gunsl_wpn_beretta">
+		<text>Beretta 92FS</text>
+	</string>
+	<string id="gunsl_wpn_beretta_descr">
+		<text>やや大柄だが信頼性には定評があり、多くの国の軍や警察で採用されている。強力な弾薬と装弾数の多さから、犯罪者にも同じくらい人気がある。ゾーンに流れ着くのは、たいてい古い型だ。</text>
+	</string>
+	<string id="gunsl_wpn_walther">
+		<text>Walther P99</text>
+	</string>
+	<string id="gunsl_wpn_walther_descr">
+		<text>西側製の優れたピストル。信頼性と精度に優れ、装弾数も多い。操作性は同クラスでも最高と言っていい。ゾーンに入ってからは、ベテランにも懐に余裕のあるルーキーにも広く使われるようになった。</text>
+	</string>
+	<string id="gunsl_wpn_hpsa">
+		<text>Browning Hi-Power</text>
+	</string>
+	<string id="gunsl_wpn_hpsa_descr">
+		<text>20世紀前半にJ. ブローニングとディユドネ・サイヴが設計した半自動ピストル。古い設計だが、今でも世界各地で根強い人気がある。</text>
+	</string>
+	<string id="gunsl_wpn_glock17">
+		<text>Glock 17</text>
+	</string>
+	<string id="gunsl_wpn_glock17_descr">
+		<text>1980年代、オーストリア軍向けにGLOCKが開発した。同社にとって初のピストル開発だったが、銃そのものの出来が良かっただけでなく、現代の火器に樹脂部品を適切に取り入れることの有効性も示した。本体の大半に耐熱性プラスチックを使い、軽さと強度を両立している。操作性と信頼性が高く、従来型の安全装置を備えないため、抜いてすぐ撃てる。こうした特徴から、民間の護身用火器として世界中に普及した。ゾーンにある一部の個体は、傭兵が装備として持ち込んだらしい。</text>
+	</string>
+	<string id="gunsl_wpn_colt1911">
+		<text>Colt M1911A1</text>
+	</string>
+	<string id="gunsl_wpn_colt1911_descr">
+		<text>半自動ピストルの定番となり、20世紀のあらゆる武力紛争をくぐり抜けた銃の改良型。原型も派生型も、今なお数十社、あるいは数百社のメーカーが製造している。唯一の弱点と言えるのは装弾数の少なさだが、強力な弾薬がある程度それを補っている。</text>
+	</string>
+	<string id="gunsl_wpn_sig220">
+		<text>SIG Sauer P220</text>
+	</string>
+	<string id="gunsl_wpn_sig220_descr">
+		<text>世界各地の特殊部隊で人気のピストル。操作性と射撃精度に優れる。装弾数は少ないが、弾の威力は高く、スイス時計のように確実に作動する。ベテランのストーカーや傭兵から根強い人気があるのもうなずける。</text>
+	</string>
+	<string id="gunsl_wpn_sig220_nimble">
+		<text>SIG Sauer P220 Combat</text>
+	</string>
+	<string id="gunsl_wpn_sig220_nimble_descr">
+		<text>多くのストーカーに知られるピストルの戦術仕様。ライトやレーザー照準器などを追加できるレールを備える。ゾーンではあまり見かけない。</text>
+	</string>
+	<string id="gunsl_wpn_usp">
+		<text>HK USP Tactical</text>
+	</string>
+	<string id="gunsl_wpn_usp_descr">
+		<text>信頼性と耐久性が非常に高く、射撃精度にも優れたドイツ製ピストル。大柄で重心が高く、かさばるスライドのせいで目立たず携帯しにくいといった難点はあるが、ベテランの間ではかなり人気がある。Tactical型は消音器を装着できるよう銃身が延長されている。 </text>
+	</string>
+	<string id="gunsl_wpn_usp_match">
+		<text>HK USP Match</text>
+	</string>
+	<string id="gunsl_wpn_usp_match_descr">
+		<text>USPの競技用モデル。銃口のコンペンセイターが、その重みで射撃時の銃身の跳ね上がりを抑える。USP Matchは1999年に生産を終了した。この個体は、かつてウルフハウンドと呼ばれる傭兵の持ち物だったという。</text>
+	</string>
+	<string id="gunsl_wpn_fiveseven">
+		<text>FN Five-seveN</text>
+	</string>
+	<string id="gunsl_wpn_fiveseven_descr">
+		<text>短機関銃FN P90と組み合わせるため、1990年代末に開発された。軽量で装弾数が多く、弾薬の威力も信頼性も高い。優れたピストルの一つとして、傭兵たちに広く好まれている。</text>
+	</string>
+	<string id="gunsl_wpn_eagle">
+		<text>Desert Eagle Mark XIX</text>
+	</string>
+	<string id="gunsl_wpn_eagle_descr">
+		<text>大きく重く、桁外れの威力を持つ、まさに「ポケットに入る大砲」。中型・大型の獣を狩るため、また50m以上離れたシルエット標的を撃つ競技のために開発された。値段の高さと重さ、その大きさから、ゾーンではさほど普及していない。</text>
+	</string>
+	<string id="gunsl_wpn_deagle_uniq">
+		<text>Steppe Eagle</text>
+	</string>
+	<string id="gunsl_wpn_deagle_uniq_descr">
+		<text>Desert Eagleの珍しい改造型。特注の木製グリップが手によくなじみ、銃をしっかり保持できるため、射撃精度が上がっている。</text>
+	</string>
+	<string id="gunsl_wpn_bm16">
+		<text>TOZ-66</text>
+	</string>
+	<string id="gunsl_wpn_bm16_descr">
+		<text>水平二連の狩猟用散弾銃。バンディットやルーキーの間で広く使われている。近距離ではなかなか頼りになる。</text>
+	</string>
+	<string id="gunsl_wpn_toz34">
+		<text>TOZ-34</text>
+	</string>
+	<string id="gunsl_wpn_toz34_descr">
+		<text>広く普及している上下二連の狩猟用散弾銃。十分な精度と高い阻止力があり、ミュータント相手にも、防護の手薄な敵との銃撃戦にも強い。大半の火器に比べて安く手に入れやすいため、ゾーン外縁部のルーキーやバンディットによく使われている。</text>
+	</string>
+	<string id="gunsl_wpn_wincheaster1300">
+		<text>Winchester 1300</text>
+	</string>
+	<string id="gunsl_wpn_wincheaster1300_descr">
+		<text>西側製のポンプアクション式滑腔散弾銃。信頼性が高く、再装填も速いため広く使われている。全部品に防食コーティングが施されている。</text>
+	</string>
+	<string id="gunsl_wpn_wincheaster1300_trapper">
+		<text>Winchester 1300 Predator</text>
+	</string>
+	<string id="gunsl_wpn_wincheaster1300_trapper_descr">
+		<text>かつてトラッパーが所有していた特注の散弾銃。持ち主が何より求めたのは、どんなにしぶといミュータントでも一発で仕留められることだった。</text>
+	</string>
+	<string id="gunsl_wpn_spas12">
+		<text>Franchi SPAS-12</text>
+	</string>
+	<string id="gunsl_wpn_spas12_descr">
+		<text>20世紀後半に開発された特殊用途の滑腔散弾銃。今も警察や軍の強襲部隊で汎用の戦闘用火器として使われている。信頼性が高く、さまざまな状況に対応できる。重く、構造も複雑で高価だが、ミュータント対策に有効なためゾーンでもかなり人気がある。</text>
+	</string>
+	<string id="gunsl_wpn_spas12_nimble">
+		<text>Franchi SPAS-12 Carabiner</text>
+	</string>
+	<string id="gunsl_wpn_spas12_nimble_descr">
+		<text>SPAS-12をベースに強襲部隊専用として開発された派生型。元のモデルと同様に自動射撃が可能だが、この型は反動をさらに効果的に抑える。</text>
+	</string>
+	<string id="gunsl_wpn_protecta">
+		<text>Armsel Protecta</text>
+	</string>
+	<string id="gunsl_wpn_protecta_descr">
+		<text>軍や警察の特殊部隊の火力を高めるために開発された、滑腔式の戦闘用散弾銃。装弾数が多く実用連射速度も高いが、大柄で重く、再装填にも時間がかかる。ゾーンでは珍しく、主にミュータントの巣を一掃するのに使われている。</text>
+	</string>
+	<string id="gunsl_wpn_saiga12">
+		<text>Saiga-12K</text>
+	</string>
+	<string id="gunsl_wpn_saiga12_descr">
+		<text>折りたたみ式の樹脂ストックを備えた12ゲージの半自動散弾銃。カラシニコフ自動小銃がベースで、非常に信頼性が高く、手入れにも手間がかからない。ゾーンの獲物の狩猟はもちろん、近距離から中距離の銃撃戦にも使える。用途の広さと頑丈さから、ストーカーに重宝されている。標準仕様でダブテールマウントを備え、各種照準器を取り付けられる。</text>
+	</string>
+	<string id="gunsl_wpn_vintorez">
+		<text>VSS Vintorez</text>
+	</string>
+	<string id="gunsl_wpn_vintorez_descr">
+		<text>中距離で発砲音と銃口炎を抑えて射撃するための特殊狙撃銃。もともとは射手の位置を悟られてはならない特殊作戦向けに使われていた。専用弾は貫通力とストッピングパワーに優れ、一体型の消音器によって発砲音はほとんど聞こえない。マガジンの装弾数は少ないものの、ストーカーの間では高く評価されている。ただし、消音のために弾の初速が比較的低く、弾道が大きく弧を描くため、長距離狙撃用の目盛りが刻まれたスコープは使いづらい。</text>
+	</string>
+	<string id="gunsl_wpn_vintorez_nimble">
+		<text>VSS Vintorez "Tide"</text>
+	</string>
+	<string id="gunsl_wpn_vintorez_nimble_descr">
+		<text>消音狙撃銃VSS Vintorezをベースに、軍の特殊部隊向けに開発された。ベースモデルより連射速度を落とし、そのぶん威力を高めている。</text>
+	</string>
+	<string id="gunsl_wpn_svd">
+		<text>SVD Dragunov</text>
+	</string>
+	<string id="gunsl_wpn_svd_descr">
+		<text>約半世紀にわたって市場に出回り、きわめて信頼性が高く扱いやすい狙撃銃として評価を確立した。軍では主に、アサルトライフルでは届かない遠方の目標を狙うために使われる。ストーカーからは、分厚いミュータントの皮や上等な防弾ベストさえ撃ち抜く貫通力が評価されている。</text>
+	</string>
+	<string id="gunsl_wpn_svd_nimble">
+		<text>SVD Dragunov "Lynx"</text>
+	</string>
+	<string id="gunsl_wpn_svd_nimble_descr">
+		<text>固有の名を持つSVDの特別な一丁。各部の機構は手作業で完全に分解・整備されている。外見は標準型と変わらないが、命中精度と威力のバランスははるかに優れている。</text>
+	</string>
+	<string id="gunsl_wpn_svu">
+		<text>SVU</text>
+	</string>
+	<string id="gunsl_wpn_svu_descr">
+		<text>SVDの新型にあたる短縮狙撃銃。ブルパップ方式を採用し、全長を抑えている。SVDより軽量で実用連射速度が高く、近・中距離での命中精度もほぼ同等。現在は軍でもストーカーの間でも高い人気を誇る。</text>
+	</string>
+	<string id="gunsl_wpn_svu_nimble">
+		<text>SVU-A</text>
+	</string>
+	<string id="gunsl_wpn_svu_nimble_descr">
+		<text>短縮狙撃銃SVUを発展させ、フルオート射撃を可能にしたモデル。ゾーンでは珍しい銃で、かつてはフリーダムの伝説的な守護者、マックスの持ち物だった。</text>
+	</string>
+	<string id="gunsl_wpn_gauss">
+		<text>ガウスライフル</text>
+	</string>
+	<string id="gunsl_wpn_gauss_descr">
+		<text>「製品62号」の名で知られる、きわめて精度の高い先端兵器。ゾーン内の秘密研究所で開発された。電磁石で弾をきわめて高速まで加速し、桁外れの貫通力を生み出す。反動は小さく、7.62x54mm口径の狙撃銃と同程度。バッテリーには十分なエネルギーを蓄えられるよう、静電性アーティファクトの粒子が使われている。電子光学式スコープを内蔵し、本体左側には銃の状態や性能を監視する小型コンピューター用のマウントがある。</text>
+	</string>
+	<string id="gunsl_wpn_umirotvoritel">
+		<text>正体不明の武器</text>
+	</string>
+	<string id="gunsl_wpn_umirotvoritel_descr">
+		<text>詳細不明の武器。動作原理はまだ判明していない。ただし故障しているのは明らかで、引き金を引いても何も起こらない。</text>
+	</string>
+	<string id="gunsl_wpn_ak74u">
+		<text>AKS-74U</text>
+	</string>
+	<string id="gunsl_wpn_ak74u_descr">
+		<text>1970年代末に開発されたAK-74の短縮型。主に戦闘車両の乗員や空挺部隊向けだが、小型のため内務省や警備組織でも広く使われている。取り回しがよく、隠して携行しやすいうえ、弾の貫通力も高い。一方、有効射程は短く、ストッピングパワーも比較的低い。</text>
+	</string>
+	<string id="gunsl_wpn_ak74ub">
+		<text>AKS-74UB</text>
+	</string>
+	<string id="gunsl_wpn_ak74ub_descr">
+		<text>特殊部隊向けに作られたAK-74の短縮・消音型。標準のマズルデバイスをPBS-4消音器に換装している。標準の木製ハンドガードと金属製ストックも樹脂製に変更されている。</text>
+	</string>
+	<string id="gunsl_wpn_ak74">
+		<text>AK-74M</text>
+	</string>
+	<string id="gunsl_wpn_ak74_descr">
+		<text>1974年型のアサルトライフル。本銃の登場を機に、ワルシャワ条約機構諸国の軍は小口径・低反動弾への移行を進めた。大型コンペンセーターはもともと小さい反動をさらに抑え、どの射撃モードでも命中精度と集弾性を高める。左側に折りたためるポリマー製ストックと、照準器用の汎用ダブテイルマウントを装備。ゾーン全域に出回り、どの派閥のストーカーにも根強い人気がある。</text>
+	</string>
+	<string id="gunsl_wpn_ak101_name">
+		<text>AK-101</text>
+	</string>
+	<string id="gunsl_wpn_ak101_descr">
+		<text>世界的に有名な銃器メーカーが、NATO加盟国の市場への参入を目指して開発した比較的新しいモデル。ベースのAK-74Mとの主な違いは口径で、NATO標準弾を使用する。</text>
+	</string>
+	<string id="gunsl_wpn_ak103_name">
+		<text>AK-103</text>
+	</string>
+	<string id="gunsl_wpn_ak103_descr">
+		<text>世界的に有名な銃器メーカーが、NATO加盟国の市場への参入を目指して開発した比較的新しいモデル。ベースのAK-74Mとの主な違いは口径で、AKMの標準弾を使用する。</text>
+	</string>
+	<string id="gunsl_wpn_an94">
+		<text>AN-94 "Abakan"</text>
+	</string>
+	<string id="gunsl_wpn_an94_descr">
+		<text>旧式化したAK-74の後継として開発されたアサルトライフル。大きな特徴の一つは、高精度の2点バースト射撃。通常の倍の連射速度で、100メートル先でも2発が同じ箇所に着弾する。2発分のストッピングパワーと貫通力が重なり、目標を仕留めやすくなる。</text>
+	</string>
+	<string id="gunsl_wpn_groza">
+		<text>OTs-14 "Groza"</text>
+	</string>
+	<string id="gunsl_wpn_groza_descr">
+		<text>AKS-74Uをベースに特殊部隊向けに開発された、グレネードランチャー付きのアサルトライフル。ブルパップ方式で全長を抑えながら、使用弾薬の威力により、防弾ベストを着た敵にも有効。モジュール構造を採用しており、改造の自由度が高い。</text>
+	</string>
+	<string id="gunsl_wpn_groza_nimble">
+		<text>OTs-14 "Storm"</text>
+	</string>
+	<string id="gunsl_wpn_groza_nimble_descr">
+		<text>ゾーンで活動する部隊向けに、OTs-14 Grozaをベースに開発されたグレネードランチャー付きアサルトライフルの試作型。5.45x39mm弾を使用するため、広く出回っているカラシニコフ系アサルトライフルの標準マガジンが使える。</text>
+	</string>
+	<string id="gunsl_wpn_val">
+		<text>AS Val</text>
+	</string>
+	<string id="gunsl_wpn_val_descr">
+		<text>特殊狙撃銃Vintorezをもとに、特殊部隊用の消音火器として開発されたアサルトライフル。射手の位置を悟られずに、防弾ベストを着た敵にも有効な射撃を行える。一体型の消音器と、重い弾頭を備えた9x39mm弾が大きな特徴。</text>
+	</string>
+	<string id="gunsl_wpn_bizon">
+		<text>PP-19 Bizon</text>
+	</string>
+	<string id="gunsl_wpn_bizon_descr">
+		<text>1990年代初頭にロシア内務省の発注で開発されたサブマシンガン。イジェフスク製の多くの銃と同様、カラシニコフ系アサルトライフルの機構をもとに設計され、多くの部品に互換性がある。拳銃弾に対応させる際、小型化のために作動機構を見直し、PP-19ではシンプルブローバック方式を採用した。小型で容量の大きいヘリカルマガジンを備え、照準器用のダブテイルマウントも付いている。</text>
+	</string>
+	<string id="gunsl_wpn_p90">
+		<text>FN P90</text>
+	</string>
+	<string id="gunsl_wpn_p90_descr">
+		<text>1990年代半ばにFN Herstalが開発したベルギー製のサブマシンガン。主に戦車などの戦闘車両の乗員向けに設計された。人間工学に基づく先進的な設計で扱いやすく、レーザー照準器を内蔵する。P90用に開発された5.7x28mm SS190弾は貫通力が高く、跳弾しにくい。</text>
+	</string>
+	<string id="gunsl_wpn_mp5">
+		<text>HK MP5</text>
+	</string>
+	<string id="gunsl_wpn_mp5_descr">
+		<text>信頼性、扱いやすさ、命中精度の高さで広く支持されているサブマシンガン。多くの国で軍や警察に採用され、闇市場にも流出。やがてゾーンにも持ち込まれた。</text>
+	</string>
+	<string id="gunsl_wpn_ump45">
+		<text>HK UMP45</text>
+	</string>
+	<string id="gunsl_wpn_ump45_descr">
+		<text>HK MP5シリーズを補完するため、1990年代に開発されたサブマシンガン。大口径で連射速度が高く、命中精度も確保した次世代の近接戦闘用火器を目指して設計された。</text>
+	</string>
+	<string id="gunsl_wpn_mp5sd">
+		<text>HK MP5SD</text>
+	</string>
+	<string id="gunsl_wpn_mp5sd_descr">
+		<text>一体型の消音器とガス抜き穴のある銃身を備えた消音型。信頼性、扱いやすさ、命中精度の高さで広く支持されている。多くの国で軍や警察に採用され、闇市場にも流出。やがてゾーンにも持ち込まれた。</text>
+	</string>
+	<string id="gunsl_wpn_l85">
+		<text>L85A2</text>
+	</string>
+	<string id="gunsl_wpn_l85_descr">
+		<text>ブルパップ方式を採用したイギリス製のアサルトライフル。単発射撃での高い命中精度と、改造の余地が大きいことが主な長所。連射時には命中精度が大きく落ち、作動不良も起きやすい。</text>
+	</string>
+	<string id="gunsl_wpn_lr300">
+		<text>Z-M LR-300</text>
+	</string>
+	<string id="gunsl_wpn_lr300_descr">
+		<text>名銃の系譜を継ぐ新型。変更されたのは実質的に、銃身、ガス作動部、ボルト周りを収めたアッパーレシーバーに限られるが、それによって扱いやすさと信頼性が向上し、重量も減った。命中精度は高いが、汚れに弱いため、ゾーンの過酷な環境にはあまり向かない。</text>
+	</string>
+	<string id="gunsl_wpn_sig550">
+		<text>SIG SG-550</text>
+	</string>
+	<string id="gunsl_wpn_sig550_descr">
+		<text>比較的新しいアサルトライフルシリーズの一つ。信頼性、命中精度、扱いやすさを兼ね備え、このクラスでは屈指の性能を誇る。ゾーンではめったに出回らず値も張るため、たいていはベテランのストーカーが取り寄せて手に入れる。</text>
+	</string>
+	<string id="gunsl_wpn_sig552">
+		<text>SIG SG-552 Commando</text>
+	</string>
+	<string id="gunsl_wpn_sig552_descr">
+		<text>スイス製アサルトライフルSIG SG-550を短縮した、警察の特殊部隊向けモデル。SG-550ではガスピストンロッドに作用する復座ばねが、このモデルではボルトキャリアに直接作用する。ベースモデル同様、信頼性と命中精度に優れており、SWATやイギリスのSASなど、各国の治安・特殊部隊で高く評価されている。</text>
+	</string>
+	<string id="gunsl_wpn_sig552_strelok">
+		<text>ストレロクのSIG SG-552</text>
+	</string>
+	<string id="gunsl_wpn_sig552_strelok_descr">
+		<text>このSIG SG-552 Commandoは製造からかなり経っているが、前の持ち主が大切に扱っていたことがひと目で分かる。全体を分解・整備して各部品のかみ合わせを入念に調整してあり、威力もいくらか増している。ストックにはキリル文字の「С」と16個の小さな十字が丁寧に刻まれている。</text>
+	</string>
+	<string id="gunsl_wpn_g36">
+		<text>HK G36</text>
+	</string>
+	<string id="gunsl_wpn_g36_descr">
+		<text>西側の自動火器の新しい流れを体現する一丁。ディレードブローバックに代わり、ショートストローク・ガスピストン方式を採用している。その変更が功を奏し、軽量で信頼性が高く、取り回しにも優れた第一級のアサルトライフルに仕上がっている。</text>
+	</string>
+	<string id="gunsl_wpn_fn2000">
+		<text>FN F2000</text>
+	</string>
+	<string id="gunsl_wpn_fn2000_descr">
+		<text>未来的な外見を持つ、モジュール構造の量産型アサルトライフル。40mmグレネードランチャーと、射撃管制コンピューターを備えた照準器を搭載する。見た目は大柄だが操作性に優れ、どの射撃モードでも扱いやすく、信頼性も高い。</text>
+	</string>
+	<string id="gunsl_wpn_pkm">
+		<text>PKM</text>
+	</string>
+	<string id="gunsl_wpn_pkm_descr">
+		<text>ベルト給弾式の軍用機関銃を携行型にしたモデル。重量があり命中精度も今ひとつだが、ゾーンではそれなりに普及している。主な用途は、数で勝る敵を抑え込むことと、ミュータントの巣の掃討。</text>
+	</string>
+	<string id="gunsl_wpn_pkm_zulus">
+		<text>ズールーのPKM</text>
+	</string>
+	<string id="gunsl_wpn_pkm_zulus_descr">
+		<text>ズールーが所有していた機関銃。大容量の弾薬箱と、特に信頼性の高い復座機構が特徴。改造で重量が増したが、前の持ち主には何の問題もなかった。</text>
+	</string>
+	<string id="gunsl_wpn_rg6">
+		<text>RG6</text>
+	</string>
+	<string id="gunsl_wpn_rg6_descr">
+		<text>ドラムの薬室を6本のライフリング付き銃身で構成した、リボルバー式のグレネードランチャー。遮蔽物に隠れた敵や広範囲の目標に対処するためのもので、警備の厳重な施設を攻めるときや、特にしぶといミュータントとの戦闘でも役に立つ。</text>
+	</string>
+	<string id="gunsl_wpn_rpg7">
+		<text>RPG-7V</text>
+	</string>
+	<string id="gunsl_wpn_rpg7_descr">
+		<text>1960年代型のグレネードランチャー。軍の倉庫に大量に残っていたものが、略奪を経てゾーンに流れ込んだ。滑腔式で一発ずつ装填する無反動式の発射器。大きく重いためストーカーの間で人気が高いとはいえないが、圧倒的な破壊力と扱いの簡単さから、ゾーンにも根強い愛用者がいる。</text>
+	</string>
+	<string id="gunsl_wpn_rgm-40">
+		<text>RGM-40 Kastet</text>
+	</string>
+	<string id="gunsl_wpn_rgm-40_descr">
+		<text>ロシア製のコンパクトな単発式グレネードランチャー。銃身下に取り付けるGP-30をベースに、取り付け金具に代えて伸縮式ストックを備えた鋼管を組み込んでいる。主に法執行機関が非致死性弾薬の発射に用いるが、広く普及している通常のVOG-25やVOG-25Pも使用できる。</text>
+	</string>
+</string_table>

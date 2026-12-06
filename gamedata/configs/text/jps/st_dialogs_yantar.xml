@@ -1,0 +1,843 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="yan_xottab_door_open_dialog_0">
+		<text>扉をこじ開けた。科学者たちは化け物を食い止めるために封鎖しようとしたらしい。中は真っ暗で不気味だ。ひどい臭いもする。だが、静かみたいだな。</text>
+	</string>
+	<string id="yan_xottab_door_open_dialog_1">
+		<text>ああ、見えてる。いいか、全員で入るのは得策じゃない。中は俺一人で調べる。お前たちはここにいろ。</text>
+	</string>
+	<string id="yan_xottab_door_open_dialog_2">
+		<text>了解だ。</text>
+	</string>
+	<string id="yan_xottab_door_open_dialog_3">
+		<text>よし、行ってくる。ここで気を抜くなよ。</text>
+	</string>
+	<string id="yan_xottab_after_check_bunker_dialog_0">
+		<text>どうだった？中で銃声とうなり声が聞こえたが。</text>
+	</string>
+	<string id="yan_xottab_after_check_bunker_dialog_1">
+		<text>移動ラボの職員は全員ゾンビ化してた。始末するしかなかった。部屋をひと通り調べて、いくらかデータを拾った。必要な情報が全部入ってれば、ここから出られるんだがな。嫌な場所だ。そっちはどうだ？</text>
+	</string>
+	<string id="yan_xottab_after_check_bunker_dialog_2">
+		<text>静かだ。静かすぎて気味が悪い。移動ラボには激しい戦闘の跡が残ってる。野営地は間違いなくミュータントの大群に襲われたんだ。生きてる奴は誰もいない。</text>
+	</string>
+	<string id="yan_xottab_after_check_bunker_dialog_3">
+		<text>それなら好都合だ。野営地に戻るぞ。拾ったデータの中身を確かめよう。頼まれた情報が全部そろってたら、ここから飛び立つ。</text>
+	</string>
+	<string id="yan_sky_wait_check_bunker_dialog_0_1">
+		<text>何か分かったか？</text>
+	</string>
+	<string id="yan_sky_wait_check_bunker_dialog_0_2">
+		<text>そっちはどうだ？移動ラボの調査は進んでるか？</text>
+	</string>
+	<string id="yan_sky_wait_check_bunker_dialog_0_3">
+		<text>聞かせてくれ。どうだった？</text>
+	</string>
+	<string id="yan_sky_wait_check_bunker_dialog_1_1">
+		<text>移動ラボはまだ調べ終わってない。</text>
+	</string>
+	<string id="yan_sky_wait_check_bunker_dialog_1_2">
+		<text>やってるところだ。</text>
+	</string>
+	<string id="yan_sky_wait_check_bunker_dialog_1_3">
+		<text>まだ途中だ。</text>
+	</string>
+	<string id="yan_sky_after_check_bunker_dialog_0">
+		<text>どうだった？</text>
+	</string>
+	<string id="yan_sky_after_check_bunker_dialog_1">
+		<text>中は全滅だ。生存者はなし、ミュータントの姿すら見当たらない。ドローンのデータはどうだ？</text>
+	</string>
+	<string id="yan_sky_after_check_bunker_dialog_2">
+		<text>こっちも同じだ。動きは一切ない。ミュータントの動きも拾えてない。</text>
+	</string>
+	<string id="yan_sky_after_check_bunker_dialog_3">
+		<text>それが怖いんだ。移動ラボで見つけたデータを持ってきた。復号できれば、次にどう動くか、何を探すか、そもそもここで何が起きたかまで分かるはずだ。妙な話だが、どんな戦闘任務より、この静けさのほうが怖い。</text>
+	</string>
+	<string id="yan_sky_after_check_bunker_dialog_4">
+		<text>まったくだ。今すぐ復号に取りかかるよ。</text>
+	</string>
+	<string id="yan_sky_after_check_bunker_dialog_5">
+		<text>頼む、急いでくれ。ここは一刻も早く切り上げたい。</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_0">
+		<text>隊長？</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_1">
+		<text>どうした？</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_2">
+		<text>見てくれ。ほら、移動ラボの裏の沼地のそばに煙が見えるだろ。タイヤでも燃やしてるみたいに真っ黒だ。</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_3_1">
+		<text>アノマリーか？</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_3_2">
+		<text>移動ラボの裏で見た。近づくと消えたぞ。何かのアノマリーか？</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_4">
+		<text>アノマリーには見えないな、隊長。まるで誰かが発煙筒を糸で引っぱってるみたいだ。</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_5">
+		<text>気になるな…大佐はうちの新入りをアノマリーの専門家だとか言ってたな。あいつを連れて調べてくる。</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_6">
+		<text>俺たちも付いていくか？</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_7">
+		<text>いや、キャンプに残ってデータの復号を待ってろ。ついでにコヴァリの腕前も確かめておく。いざ修羅場になったとき、あいつを当てにできるか見極めておかないとな。</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_8">
+		<text>分かった。</text>
+	</string>
+	<string id="yan_vuslich_something_start_dialog_9">
+		<text>またな。</text>
+	</string>
+	<string id="yan_vuslich_something_idle_dialog_0_1">
+		<text>何か分かったか？</text>
+	</string>
+	<string id="yan_vuslich_something_idle_dialog_0_2">
+		<text>何か進展は？</text>
+	</string>
+	<string id="yan_vuslich_something_idle_dialog_0_3">
+		<text>何か面白いことでもあったか、隊長？</text>
+	</string>
+	<string id="yan_vuslich_something_idle_dialog_1_1">
+		<text>特にない。持ち場に戻れ。</text>
+	</string>
+	<string id="yan_vuslich_something_idle_dialog_1_2">
+		<text>特にない。監視を続けてくれ。</text>
+	</string>
+	<string id="yan_vuslich_something_idle_dialog_1_3">
+		<text>持ち場の仕事に戻ってくれ。</text>
+	</string>
+	<string id="yan_koval_start_anomaly_dialog_0">
+		<text>何でしょう。</text>
+	</string>
+	<string id="yan_koval_start_anomaly_dialog_1">
+		<text>支度しろ。お前の出番だ。スキャナーも探知機も全部持ってこい。近くに調べたいアノマリーがある。</text>
+	</string>
+	<string id="yan_koval_start_anomaly_dialog_2">
+		<text>分かった。行こう。</text>
+	</string>
+	<string id="yan_koval_start_anomaly_dialog_3">
+		<text>急げ。</text>
+	</string>
+	<string id="yan_koval_second_anomaly_dialog_0">
+		<text>妙なものだな…</text>
+	</string>
+	<string id="yan_koval_second_anomaly_dialog_1">
+		<text>どうだ？</text>
+	</string>
+	<string id="yan_koval_second_anomaly_dialog_2">
+		<text>アノマリーならいろいろ見てきたし、自分から中に入ったこともある。でもこんなのは初めてだ。ガーベジでストーカーたちが黒い煙の噂をしてた。光熱放射のあとに新しいアノマリーができたってな。ホラを吹いてたのか、本当に見たのかは分からないが、ひょっとしたらこれかもしれない。</text>
+	</string>
+	<string id="yan_koval_second_anomaly_dialog_3">
+		<text>俺たちのすぐそばを飛んでいって、そのまま消えた。アノマリーがそんな動きをするのか？</text>
+	</string>
+	<string id="yan_koval_second_anomaly_dialog_4">
+		<text>俺が知ってるアノマリーじゃ、そんなことは絶対ない。スキャナーを何台か置いて、辺りをよく調べよう。</text>
+	</string>
+	<string id="yan_koval_second_anomaly_dialog_5">
+		<text>俺は何をすればいい？</text>
+	</string>
+	<string id="yan_koval_second_anomaly_dialog_6">
+		<text>特には。こっちは俺一人でやれる。ただ、何があるか分からないし、援護してくれると助かる。</text>
+	</string>
+	<string id="yan_koval_second_anomaly_dialog_7">
+		<text>分かった。始めろ。</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_0">
+		<text>助けてくれ、頼む、助けてくれ！</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_1">
+		<text>何者だ？</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_2">
+		<text>俺か？ストーカーだ！ストーカーだって！あの黒い化け物、あそこにいるんだ！見えないのか！？</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_3">
+		<text>ここには誰もいない！</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_4">
+		<text>追いかけてきたんだ！あそこ、工場のあたりで！</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_5">
+		<text>落ち着け。誰に追われたんだ？</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_6">
+		<text>ああ、あんたたちに会えてよかった！ここから連れ出してくれないか？金は払う！金ならたくさんあるんだ！アーティファクトだって！何でも渡すから、頼む、助けてくれ！</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_7">
+		<text>落ち着け！まずお前が何者で、どうやってここへ来たのか、何があったのかを話せ。話はそれからだ。</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_8">
+		<text>科学者の下で働いてたんだ。そしたら移動ラボがミュータントに襲われて…命からがら逃げたのに、あれが付いてきて…何なのか分からないんだ！濃い煙みたいな黒い何かがずっと追ってきて、ここから出してくれない！どこへ逃げても、気づけば元の場所に戻ってるんだ！頼む、助けてくれ！</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_9">
+		<text>こっちに協力してくれるなら助ける。知ってることを全部、落ち着いて順番に話してくれ。そうすれば一緒に連れていく。それでいいか？</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_10">
+		<text>ああ、それでいい！何でもする！</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_11">
+		<text>ほかに何人生き残った？</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_12">
+		<text>誰もいない。俺一人だ。ほかはミュータントに殺された。</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_13">
+		<text>よし、今から俺たちの野営地へ行く。あそこなら安全だ。着いたら、何があったか洗いざらい聞かせてもらうぞ。</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_14">
+		<text>分かった！それで、いったい何者なんだ？軍の連中か？</text>
+	</string>
+	<string id="yan_aver_panic_start_dialog_15">
+		<text>軍か…ついてこい。遅れるなよ。道なりにまっすぐだ。仮設基地はもうすぐそこだ。</text>
+	</string>
+	<string id="yan_sky_idle_dialog_0_1">
+		<text>どうも、隊長。</text>
+	</string>
+	<string id="yan_sky_idle_dialog_0_2">
+		<text>聞こうか。</text>
+	</string>
+	<string id="yan_sky_idle_dialog_0_3">
+		<text>どうした、ボス。</text>
+	</string>
+	<string id="yan_sky_idle_dialog_1_1">
+		<text>じゃあな。</text>
+	</string>
+	<string id="yan_sky_idle_dialog_1_2">
+		<text>また会おう。</text>
+	</string>
+	<string id="yan_sky_idle_dialog_1_3">
+		<text>またな。</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_0">
+		<text>一緒にいるのが、例の生き残りか？</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_1">
+		<text>ああ。科学者に雇われた、ただのストーカーだとさ。移動ラボをミュータントが襲って、中じゃ誰も助からなかったらしい。あの汚れっぷりに伸び放題のひげだ。ずいぶん長くここにいるんだろう。ここから出られないと言ってる。少し落ち着かせてから、じっくり話を聞く。</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_2">
+		<text>分かった。こっちもゾンビ化した科学者のPDAからデータを解読した。どうも、ミュータントの襲撃だけじゃ説明がつかない。</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_3">
+		<text>何が分かった？</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_4">
+		<text>データを全部取り出せたのは、サハロフの助手たちのPDAと、研究室のパソコンのハードディスクだけだ。要は、科学者たちがラボX16を本腰入れて調べてたってことだ。何のためかは知らんが、定期的に交代で中に入って作業してた。一か月前、何かの拍子に大きな揺れが起きた。移動ラボにはミュータントが押し寄せ、湖は水位が上がって低地が丸ごと水につかった。何が起きたのかはまだ分からん。サハロフ教授のPDAはまだ開けられない。いちばん面白い情報はたぶんそこだ。もう少しいじってみるよ。</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_5">
+		<text>どのくらいかかる？</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_6">
+		<text>できることはやってる。分かり次第すぐ知らせるよ。で、その間に分隊にもやってもらいたいことがある。研究室のパソコンから勤務表を拾った。異変が起きたとき、移動ラボの外にいた職員がいる。ラボX16の中にいた奴も、ヤンター生産施設の敷地にいた奴もいる。ほかに何人か、最後に信号を拾えたのがアグロプロム側の湿地だ。衛星との通信が切れる直前の科学者全員の位置を、地図に落としておいた。遺体を調べて、記録媒体は手に入るだけ持ってきたほうがいい。ひょっとしたら、ほかにも生き残りがいるかもしれないしな。</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_7">
+		<text>分かった。お前は生き残りとパイロットと一緒に野営地に残り、データの解読を続けろ。ヴスリチとホッターブには、移動ラボ裏の一帯を任せる。そこで情報を集めてもらおう。</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_8">
+		<text>了解した！コヴァリはどうする？どこへ消えたか心当たりはあるか？</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_9">
+		<text>二つ考えられる。ここで見たものに参って逃げたか、俺たちが見た黒い煙と何か関係があるかだ。あのストーカーも、そいつに追われたとか言ってた。何なのか調べてみる。</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_10">
+		<text>分かった。コヴァリの信号を捉えたら知らせる。</text>
+	</string>
+	<string id="yan_sky_after_panic_stalker_dialog_11">
+		<text>連絡する。じゃあな。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_0">
+		<text>いつここから飛び立てるんだ？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_1">
+		<text>飛べるようになり次第だ。どれだけ早く飛べるかは、お前の話にもかかってる。順を追って聞こう。何者だ？名前は？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_2">
+		<text>みんな俺をアヴェルと呼んでる。三か月前に稼ぎに来て、それからは科学者に言われたことをやってた。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_3">
+		<text>黒い化け物に追われたと言ったな。そいつは何だ？何から逃げた？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_4">
+		<text>何なのかは分からない。でも、ずっとつけられてるんだ！ここを出ようと一方向にまっすぐ歩いても、またあれに見つかって元の場所に戻される。もうずいぶん前から試してるが、どうやっても出られないんだ。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_5">
+		<text>お前が現れる少し前に、うちの仲間が一人消えた。あの化け物が関わってると思うか？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_6">
+		<text>かもしれないな。分からない。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_7">
+		<text>そいつを撃ってみたか？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_8">
+		<text>いや、やめた方がいい。銃口を向けただけで、武器を手からはじき飛ばされる。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_9">
+		<text>ほかに生き残りはいないと言ったな。本当か？誰にも会ってないのか？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_10">
+		<text>ああ、間違いない。ずいぶん長くここにいるが、出くわすのは遺体ばかりだ。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_11">
+		<text>どうやって生き残った？ミュータントが襲ってきた時はどこにいたんだ？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_12">
+		<text>工場から戻る途中、ミュータントの大群が見えたんだ。排水路に隠れたら、連中はそのまま走り過ぎていった。それで助かったんだよ。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_13">
+		<text>科学者が工場や研究所で何をしてたか知ってるか？お前は何を任されてた？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_14">
+		<text>知らない。機材を運んで、そばに立ってただけだ。工場の建物にも研究所にも、入る許可はなかった。それで、いつここから飛び立てるんだ？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_15">
+		<text>残念だが、今の話だけじゃ出発は早まらない。本当にほかに話せることはないのか？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_16">
+		<text>ええと…悪いが、もう何も…</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_17">
+		<text>何か思い出せば、俺たちにもお前にも助けになる。俺がいない間によく考えておけ。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_18">
+		<text>どこへ行くんだ？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_19">
+		<text>お前が話さなかったことを調べに行く。ここにいろ。野営地から出るなよ。分かったか？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_20">
+		<text>分かった…</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_21">
+		<text>話の続きはあとだ。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_0_1">
+		<text>もうすぐ飛び立つのか？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_0_2">
+		<text>いつここを出られるんだ？</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_0_3">
+		<text>早くここから出られれば…</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_1_1">
+		<text>待つしかない。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_1_2">
+		<text>泣き言はやめろ。こっちだって楽じゃないんだ。</text>
+	</string>
+	<string id="yan_aver_interrogation_dialog_1_3">
+		<text>わめくな。出られるようになったらすぐ出る。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_0">
+		<text>ふう、助かったよ。どうやら全部倒したみたいだな！</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_1">
+		<text>ここで何してる？どうして機材を置きっぱなしにした？</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_2">
+		<text>放り出してない。アノマリーの詳しいデータを取るために置いてきたんだ。ざっと調べたときは何も出なかったし、今もあそこにアノマリー活動の痕跡はない。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_3">
+		<text>ならここで何してる？なぜ断りもなく持ち場を離れた？</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_4">
+		<text>アノマリーを見つけたから、じっくり調べようと思ったんだ。俺たちが見た黒い煙は、これが発生源かもしれない。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_5">
+		<text>何をでたらめ言ってる。バックパックを見せろ！</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_6">
+		<text>何で見せなきゃならない？</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_7">
+		<text>いいから中身を全部出せ！俺を馬鹿にしてるのか？アグロプロムで見つけた時もアノマリーのそばで、今度もそうだ。元ストーカーだったな…昔の稼業でも思い出してたか？</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_8">
+		<text>くたばれ！あんたには関係ない！</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_9">
+		<text>いいか。お前が大佐の婿だろうが息子だろうが、いとこだろうが、俺の知ったことじゃない。大佐がお前を同行させたからって、俺の命令を無視していいわけじゃない。次に同じことをしたら銃床で歯を叩き折る。お前一人のせいで作戦を危うくする気はない。俺が必要だと言ったときに、分隊は全員そろってなきゃならん。お前を捜してゾーン中を走り回ってる暇はないんだ。分かったか？</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_10">
+		<text>よく分かりました。二度とやりません。すみません、ボス。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_11">
+		<text>無線に出なかったのはなぜだ？</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_12">
+		<text>落としました。ここへ来たとき、ミュータントの死体が転がってると思ったんです。近づいてみたら、どいつもこいつも寝てただけで！そのうち一匹が動いたんで撃ったら、みんな目を覚まして飛びかかってきました。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_13">
+		<text>妙だな。ブラッドサッカーが眠るって話は知り合いの少佐から聞いたが、スノークや犬までとはな。よし、機材がデータを取り終えるまで、あとどれくらいだ？</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_14">
+		<text>あと二時間くらいです。あそこに何かあれば、ですが。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_15">
+		<text>よし、それまで待ってから機材を回収して、野営地へ戻れ。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_16">
+		<text>隊長はどうするんです？俺の助けは要らないんですか？</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_17">
+		<text>お前の助けは要らん。一番助かるのは、お前が野営地から一歩も出ないでいることだ。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_18">
+		<text>分かりました。</text>
+	</string>
+	<string id="yan_koval_after_monsters_attack_dialog_19">
+		<text>よし、行け。</text>
+	</string>
+	<string id="yan_sky_collect_info_compl_dialog_first_0">
+		<text>どうだ、何か見つかったか？</text>
+	</string>
+	<string id="yan_sky_collect_info_compl_dialog_first_1">
+		<text>ああ。このガラクタ、引き取ってくれ。その場で分かったこともあるが、残りは任せる。</text>
+	</string>
+	<string id="yan_sky_collect_info_compl_dialog_first_2">
+		<text>分かった、貸してくれ。ちょっといじってみる。その間にコヴァリを見てきてくれ。信号を拾ったって知らせたろ。</text>
+	</string>
+	<string id="yan_sky_collect_info_compl_dialog_first_3">
+		<text>今から行く。</text>
+	</string>
+	<string id="yan_sky_collect_info_compl_dialog_second_0">
+		<text>情報は集まったか？コヴァリはどうした？</text>
+	</string>
+	<string id="yan_sky_collect_info_compl_dialog_second_1">
+		<text>ほら、ゾンビ化した科学者の遺体からかき集めた機器だ。その場で分かったこともあるが、残りは任せる。コヴァリは無事だ。詳しい話は今度な。</text>
+	</string>
+	<string id="yan_sky_collect_info_compl_dialog_second_2">
+		<text>そりゃよかった。あと、移動ラボのデータを調べて分かったことがある。ラボX16のメインホールが崩れた場所の近くに、ストーカーの遺体があるだろ。工場の敷地にある格納庫で冷却装置を起動すれば、崩落口の辺りのプサイ放射が安定して、遺体に近づけるはずだ。主な発生源は事実上壊れてる。なのに何でまだ放射が出てるのか、そこがよく分からない。まあ、何があってもおかしくないか。座標を送るよ。ああ、冷却装置は前にレフシャってストーカーが調整してた。サハロフのノートPCにあった図面じゃ、ボタン一つで起動できる。長居する必要はないよ。じゃあ、気をつけて！</text>
+	</string>
+	<string id="yan_sky_collect_info_compl_dialog_second_3">
+		<text>まったく、厄介な仕事だな。分かった、やれることをやってみる。</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_0">
+		<text>やあ、よく来たな！</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_1">
+		<text>あんたは誰だ？どうやってここに？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_2">
+		<text>俺が分からないか、リョーシャ？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_3">
+		<text>えっ？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_4">
+		<text>ヴァシーリー・イワノヴィチ・コンドラチュク。軍のストーカーの第四分隊の隊長だ！</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_5">
+		<text>まさか！ヴァシーリー・イワノヴィチ、どうやってここに？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_6">
+		<text>退役したんで、故郷に帰ることにしたんだ。この辺で育ってな。父も祖父もヤンター生産施設で働いてた。今じゃ俺がここで化け物どもを撃ってる。少しでも安全になりゃ、みんなも家に戻ってくるかもしれん。まあ座れ。茶でも飲みながら話そう。</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_7">
+		<text>病気で退役されたと聞きました。お加減はいかがです？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_8">
+		<text>すっかりガタが来てるよ。目もよく見えんし、耳も遠い。関節がやられて、歩くのもやっとだ。反応も昔ほど速くない。だが、あの世へ行くにはまだ早いらしい。こうしてゾーンを歩き回ってる。お前はどうだ？まだ軍にいるのか？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_9">
+		<text>はい。うちの連中も一緒です。スカイ、ヴスリチ、ホッターブです。後任として、俺が指揮を任されました。口添えしていただいて、ありがとうございます。</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_10">
+		<text>お前以上にうまくやれる奴はいない。原発のそばで全員お陀仏になるところだった。分隊を引き揚げさせたのは正しい。人の命のほうがずっと大事だ。上の連中には誰一人それが分からん。人がどうなろうと、目標にたどり着きさえすればいいんだ。たどり着いて、それで何が得られる？どれだけ頑張っても、ゾーンはすべての秘密を明かしちゃくれん。ゾーンに逆らうんじゃない。理解するんだ。いつ足を止め、いつ先へ進むか。それが分かれば、俺の歳までここを歩き回れるかもしれんな。</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_11">
+		<text>あの件もご存じなんですか？うちの分隊が原発への強行突破を拒んだことも？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_12">
+		<text>もちろんだ！それから二か月はみんなその話で持ちきりだった。お前は正しいことをしたよ。軍のストーカーの分隊はほとんどがあそこで全滅した。遺体は今もあそこに転がってる。埋めてやる奴もいない。だからあれでよかったんだ！</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_13">
+		<text>ここに一人でいて、怖くないんですか？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_14">
+		<text>何が怖いもんか。怖がるのは奴らのほうだ！今まであの化け物どもをどれだけ撃ってきたと思う？だが、お前はここじゃ気をつけろ…</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_15">
+		<text>何かあるんですか？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_16">
+		<text>ここに一人いる。人間と呼んでいいかは怪しいがな。そこのゾンビどものほうが、あの犬畜生よりよっぽど人間らしい。いいか、あいつには用心しろ。信用するな。選ぶ時が来たら、正しい決断をしろ。いざという時にそれができるのは、もう証明しただろ。</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_17">
+		<text>誰のことです？</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_18">
+		<text>ここでお前が会った奴だ。寝ぐらを見てこい。全部分かる。場所は排水路だ。俺の後ろの部屋を抜けて、床の穴から下りるんだ。あとは出口もすぐ見つかる。どうせ道に迷ったんだろ。俺はもう行くよ。時間だ。</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_19">
+		<text>待ってください、どういうことです？一緒に行きましょう。うちの連中も喜びます。そばにいたほうが安心でしょう。</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_20">
+		<text>自分の心配をしろ、アリョーシャ。行ってこい。また会えるさ。</text>
+	</string>
+	<string id="yan_labx16_oldster_start_dialog_21">
+		<text>待ってください！</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_0">
+		<text>もう幻覚でも見えてんのか？何者だ、あんた？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_1">
+		<text>こっちも聞きたい。どうだ、生きてるか？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_2">
+		<text>さあ、どうかな…まだ息はしてるみたいだ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_3">
+		<text>手を貸そうか？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_4">
+		<text>何ができるってんだ？あの馬鹿が包帯を巻いたが、何の役に立つ？今日か明日にはくたばりそうだ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_5">
+		<text>何があった？馬鹿って誰のことだ？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_6">
+		<text>ここに一人いる。いや、いたんだ。もう何時間も姿を見てない。俺をナイフで刺して、血が流れるまま放っていきやがった。そのくせ俺がいないとここを出られないって気づいたら、慌てて手当てし始めたよ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_7">
+		<text>よし、最初から順に聞かせてくれ。こっちもできるだけ力になる。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_8">
+		<text>そもそもあんたは誰なんだ？どこかで見た制服だな…軍のストーカーだろ？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_9">
+		<text>そうだ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_10">
+		<text>まさか、救助に来たのか？もう助ける相手なんていない。遅いんだよ！</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_11">
+		<text>何があったか調べて、生存者を全員連れ帰るために来た。知ってることを全部話せ。そしたら俺たちが助けてやる。何者だ？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_12">
+		<text>マトヴェイだ。本名はセリョーガ。マトヴェイってのはゾーンでついたあだ名だ。ここじゃ科学者と契約して、調査隊の護衛やら機材運びやら、ちょっとした雑用をやってた。怪しいつてのあるクラッチの下でこき使われるより、よっぽどマシだ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_13">
+		<text>ここで働いてたのは分かった。そのあと何が起きた？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_14">
+		<text>さあな。工場から戻るところでさ。科学者の機材を移動ラボまで運ばなきゃならなかったんだ。そしたら、何かが盛大に吹っ飛んだ。怖くなって排水路に飛び込んだら、今度はスノークの大群だ！バックパックを放り出して逃げたよ。途中で配管に穴を見つけて飛び込んだ。奴らはここまで来られなかった。何時間ここにいたかね。十時間か、十五時間か。静かになったから外に出てみたら、まるで別世界だ。科学者は死んでるし、移動ラボの辺りは地獄絵図だ。ゾンビだらけで、ミュータントがそこら中をうろついてる。辺りを歩いてみたが、生きてる奴は一人もいなかった。排水路でもう一晩しのいで、朝になったらアグロプロムへ向かうことにした。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_15">
+		<text>だが、お前はまだここにいる…</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_16">
+		<text>ああ、まだここにいる…朝になって物資をまとめて、湖の方へ向かったんだ。アノマリーを避ける道さえ知ってれば、湖沿いにアグロプロムまで抜けられる。静かなもんだったよ。そしたらいきなり、茂みからデューティーの奴が飛び出してきた！俺を見るなり「助けてくれ、あの化け物を撃て！」って叫ぶんだ。とっさに銃を構えて辺りを見たが、誰もいない。そいつは全身震えて、息も切らしてた。何時間も走り回ってたんだろうな。何から逃げてたのか、さっぱり分からなかった。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_17">
+		<text>それからどうなった？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_18">
+		<text>何があった、どこから来たって聞いたよ。デューティーはずっとこの辺に来てなかったからな。でも、ろくな答えは返ってこなかった。任務の途中でいきなりここに飛ばされて、黒い煙に追われてるんだと。頭がおかしくなったのかと思ったよ。ここにはいろんなミュータントがいるし、アノマリーも山ほどある。だが黒い煙なんて初耳だ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_19">
+		<text>自分では見てないのか？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_20">
+		<text>何を、あの煙をか？見てないよ。そもそも本当にいたのかね？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_21">
+		<text>そのあとどうした？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_22">
+		<text>少し横になって、息を整えてた。全身泥だらけでずぶぬれだったから、水筒を渡して、水でも飲んで顔を洗えって言ったんだ。マスクを外したとたん、誰だか分かったよ！二週間ほど前にデューティーがガーベジ中を捜し回ってた奴だ。仲間を殺して逃げたらしい。今じゃ検問所で、デューティーの連中が奴の写真をダーツの的にしてる。あの顔は忘れようがないさ。気づいた素振りは見せなかった。ここを出られたら、最後にどこで見たかジャトロフに知らせるつもりだった。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_23">
+		<text>まだ話せるか？大丈夫か？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_24">
+		<text>まだ耐えられる。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_25">
+		<text>なら、続きを聞かせてくれ。事情が分かり次第、手当てしてもらう。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_26">
+		<text>少し横になったと思ったら、どう出るんだ、どっちへ行くんだって質問攻めだ。追跡のプロが聞いて呆れるよ。ボルトで道を探りゃアグロプロムにも荒廃領域にも出られるのに、よっぽど迷ったらしい。一緒に行こうと誘った。アノマリーフィールドで先を歩かせて、おとりにする。死ねば殺しはゾーンが裁いたってことだ。抜けたらジャトロフに引き渡す。いい考えだと思ったよ。だが、立つのもやっとじゃ遠くまで行けない。排水路で飯を食わせて、休んでから出ることにした。奴はすぐ寝たが、俺は一睡もしなかった。翌朝、古い上着を貸して出発した。銃を渡す気にはなれなくて、一丁しかない、何かあれば俺が援護するって言ったよ。あいつ、思いのほか器用にアノマリーをかわして、一度も作動させずに抜けた。辺りの獣を驚かせずに済んだよ。一時間ほどでアグロプロムの外れに出ると、研究施設が見えた。安全な場所まであと一歩だ。奴は顔を輝かせてたし、俺も生還祝いにバーで最低一週間は飲み明かす気だった。そこでいきなり、脇腹をやられた。血が噴き出して、俺は地面に倒れた。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_27">
+		<text>どうして刺されたんだ？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_28">
+		<text>知るかよ。向こうも俺に気づいたのかもな。ガーベジにはよく顔を出してたから、覚えてたんだろう。引き渡されると思って怖くなったのかもな。それか、俺が気づいたのを見抜いたか。道案内に使うだけ使って、アグロプロムまであと一歩ってところで、俺を見殺しにしたんだ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_29">
+		<text>そのあとは？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_30">
+		<text>デューティーの奴はそのまま逃げた。傷口を押さえようとしたが、血が止まらなくて、身動きもできなかった。そのうち気を失って、目が覚めたら排水路だ。真っ先に目に入ったのが、あのクズのひげ面だよ。何日か寝てたんだろうな。よく生きてたもんだ。俺が目を開けたら、またあいつの顔がぱっと明るくなった。こっちはその面に唾でも吐いてやりたかったよ！</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_31">
+		<text>何て言い訳したんだ？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_32">
+		<text>こう言いやがった。「悪かった。たぶんコントローラーがいたんだ。自分でもどうしてあんなことをしたのか覚えてない」って。何がコントローラーだ、ふざけんな！医者のいる研究施設がすぐそこだったのに、なんで俺をここへ運んだのか聞いたよ。ヤンターの周りにアノマリーができて、何度出ようとしても戻されるんだと。あいつ、完全にイカれてる。「お前が立てるようになれば二人で出られる」って、やけに張り切ってたよ。実際、薬を捜し回って世話もしてくれた。そこは認めるよ。でも何の役に立った？治るどころか日に日に悪くなる。もう感染が始まってるかもしれん。あいつは出ていったきりだ。死んだのかもな。だとしたら、いい気味だ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_33">
+		<text>いや、生きてる。今は俺たちのところにいる。お前のことは何も言わなかったが、ここから出ることしか頭にないのは相変わらずだったよ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_34">
+		<text>あのクソ野郎！また俺を見捨てたのか。本当に犬畜生だろ、あいつ？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_35">
+		<text>ほかに何かあるか？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_36">
+		<text>知ってることは全部話した。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_37">
+		<text>分かった。少しの間ここを離れるが、必ず戻る。そしたらみんなでお前を連れ出す。それまで持ちこたえられるか？</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_38">
+		<text>ここまで耐えたんだ。もう少しくらい何とかなる。だから置いていかないでくれよ！スノークはここまでは来ないが、うなり声がするだけでぞっとする。今の俺じゃ身も守れないんだ。</text>
+	</string>
+	<string id="yan_labx16_wounded_stalker_start_dialog_39">
+		<text>待ってろ。すぐ戻る！</text>
+	</string>
+	<string id="yan_xottab_after_collectors_dialog_0">
+		<text>ジュラヴリョフか！？どこにいたんだ？もう一時間もこの辺を捜してたぞ！</text>
+	</string>
+	<string id="yan_xottab_after_collectors_dialog_1">
+		<text>地下に落ちた時に無線機が壊れた。連絡できなくてな。そっちはどうだ？何か見つけたか？</text>
+	</string>
+	<string id="yan_xottab_after_collectors_dialog_2">
+		<text>大したものはないな。ミュータントなら山ほどいた。科学者の遺体も二人分見つけたが、スカイはそこから使えそうなものを拾えなかったらしい。そっちはどうだ？</text>
+	</string>
+	<string id="yan_xottab_after_collectors_dialog_3">
+		<text>いろいろ分かった。じきにここから出られるといいな。俺が拾ったストーカーはまだ野営地にいるか？見張りはついてるか？</text>
+	</string>
+	<string id="yan_xottab_after_collectors_dialog_4">
+		<text>ああ、まだいる。いつ飛ぶんだって、しつこくてたまらん。どうした？</text>
+	</string>
+	<string id="yan_xottab_after_collectors_dialog_5">
+		<text>話はあとだ。排水路に負傷したストーカーがいる。死ぬ前に野営地へ運ばないと。</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_0">
+		<text>もう終わったのか？いつ飛び立てるんだ？</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_1">
+		<text>俺たちはもうすぐ出る。お前を乗せていくかどうかは別だ。</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_2">
+		<text>どういう意味だ？</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_3">
+		<text>協力すれば助けると言ったのは本気だ。それなのにお前は、協力するどころか俺たちにでたらめを吹き込んだ。</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_4">
+		<text>何のことだ…</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_5">
+		<text>全部知ってる。デューティーから逃げてることも、ストーカーをナイフで刺したこともな。これまでと同じ話じゃ済まんぞ。お前はどういう人間だ？一人を殺し、もう一人を死ぬに任せた。できるものなら、うちのヘリまで奪って逃げてたんじゃないか？</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_6">
+		<text>あんたも軍人なら分かるだろ。俺たちが殺した奴は、隊長からあんなに持ち上げてもらえるような男じゃなかった。俺たちは何年もデューティーに尽くして、何度も修羅場をくぐってきた。それなのに、手柄はなぜか全部あのクズのものだ。断言するが、俺はデューティーの誰もがやりたかったことをやっただけだ。みんなには度胸がなかったんだよ。</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_7">
+		<text>なら、あのストーカーは？なぜ刺した？</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_8">
+		<text>何よりも、この呪われたゾーンを出たい。何もかも忘れて、一からやり直したいんだ。あいつを逃がせば、間違いなく俺を売る。ストーカーは金に目がないからな。俺なんかすぐ捕まってたよ。殺すつもりはなかった。少し時間を稼いで、先に姿を消したかっただけだ。あいつなら自力で切り抜けられただろう。駆け出しじゃないんだからな。</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_9">
+		<text>聞かずにはいられないな。黒い煙って何だ？</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_10">
+		<text>情報を集めに来たんだろう？取引しよう。俺を逃がすなら全部話す。</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_11">
+		<text>それが切り札のつもりか？俺はそんなものに興味はないし、上層部が知りたがってるのはまったく別のことだ。</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_12">
+		<text>ここに置いていかないと約束してくれ。ほかは何をしてもいい。ただ置いていかないでくれ！</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_13">
+		<text>考えとく。で、煙は何だ？アノマリーか？</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_14">
+		<text>少し違うな。あいつが俺をここへ飛ばして、どこへも行かせないんだ。外に出ようとするたびに追いついてきて、元いた場所に戻しやがる。まるで俺の頭をおかしくしたいみたいだ。何なのか見当もつかない。殺しの報いみたいだよ。そんなこと、自分でもそうそう信じられないけどな。あんたたちも逃がしてもらえなかったら、どうする？</text>
+	</string>
+	<string id="yan_stalker_aver_after_collectors_dialog_15">
+		<text>本当に報いなら、お前を撃つだけだ。よし、ここで静かにしてろ。お前をどうするかは考えとく。妙な動きをしたら俺の部下が撃つぞ。</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_0">
+		<text>やっと戻ったか！みんな心配し始めてたぞ。無線機を壊したって聞いたが、本当か？</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_1_1">
+		<text>ああ、粉々だ。その代わり記録媒体をいくつか回収できた。壊れてたのもあるが、肝心な情報はいくらか手に入った。ほら。何が起きたか、見えてきた気がする。</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_1_2">
+		<text>ああ、粉々だ。研究所の中じゃこれといった収穫はなかったが、与えられた任務は果たした。それが一番大事だ。</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_2_1">
+		<text>なるほどな…みんなを助けるつもりで、かえって全員を死なせた科学者がいたのか。なんてことだ。そもそも、あの人は思い違いをしてた。一部の職員が訴えてた頭痛は、脳を使った装置が原因じゃなかった。研究室のパソコンを調べたら、科学者たちはヤンターの周辺からミュータントを追い払うために、小型のプサイ波発生装置を設置してたんだ。そのモジュールが一つ故障して、この辺りで通信障害が起きた。一部の職員が頭痛を起こしたのもそれでだ。上層部は技術者を送って直すと約束したが、修理は間に合わなかった。ラボX16の事故までは、通信状態は悪くてもアグロプロムと連絡が取れてた。爆発でそれも完全に途絶えたんだ。</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_2_2">
+		<text>それはそうと、地下にいる間に分かったことがある。一部の職員が訴えてた頭痛は、脳を使った装置が原因じゃなかった。研究室のパソコンを調べたら、科学者たちはヤンターの周辺からミュータントを追い払うために、小型のプサイ波発生装置を設置してたんだ。そのモジュールが一つ故障して、この辺りで通信障害が起きた。一部の職員が頭痛を起こしたのもそれでだ。上層部は技術者を送って直すと約束したが、修理は間に合わなかった。ラボX16の事故までは、通信状態は悪くてもアグロプロムと連絡が取れてた。爆発でそれも完全に途絶えたんだ。</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_3">
+		<text>そのプサイ波発生装置は止めたほうがよさそうだな。</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_4">
+		<text>ああ、止めないとな。技術資料も設置場所の情報も、全部スィチャノフ教授が持ってた。だが、お前もほかの連中も教授を見つけられなかった。記録媒体も当然見つかってない。心当たりはあるか？ひょっとしたら生き延びたかもしれない。</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_5">
+		<text>どうかな。少なくともヤンターにはいないはずだ。隅から隅まで調べたからな。ただ…</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_6">
+		<text>何だ？</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_7">
+		<text>移動ラボの近くに閉まった格納庫がある。中からゾンビのうなり声が聞こえた。そいつらの中にいるんじゃないか？</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_8">
+		<text>見てみないことには分からないな。俺も一緒に行こうか？</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_9">
+		<text>いや、ホッターブとここに残って、あのデューティーの奴を見張ってくれ。俺はヴスリチを連れていく。コヴァリもだ。厄介者二人から同時に目を離す気はない。</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_10">
+		<text>了解だ。気をつけてな！</text>
+	</string>
+	<string id="yan_soldier_sky_after_collectors_dialog_11">
+		<text>そっちも気を抜くなよ。じゃあな。</text>
+	</string>
+	<string id="yan_soldier_vuslich_interference_task_start_dialog_0">
+		<text>隊長！</text>
+	</string>
+	<string id="yan_soldier_vuslich_interference_task_start_dialog_1">
+		<text>もう一度、移動ラボまで散歩といくか？やっぱりあの格納庫をこじ開けて、中で必要な情報を探すことになった。</text>
+	</string>
+	<string id="yan_soldier_vuslich_interference_task_start_dialog_2">
+		<text>もちろんだ！二人で行くのか？</text>
+	</string>
+	<string id="yan_soldier_vuslich_interference_task_start_dialog_3">
+		<text>いや、コヴァリも連れていく。ここに置いていきたくない。</text>
+	</string>
+	<string id="yan_soldier_vuslich_interference_task_start_dialog_4">
+		<text>分かった。じゃあ行くか？</text>
+	</string>
+	<string id="yan_soldier_vuslich_interference_task_start_dialog_5">
+		<text>行こう！</text>
+	</string>
+	<string id="yan_soldier_koval_go_factory_psy_dialog_0">
+		<text>俺は…今…</text>
+	</string>
+	<string id="yan_soldier_koval_go_factory_psy_dialog_1">
+		<text>何で座り込んでる！</text>
+	</string>
+	<string id="yan_soldier_koval_go_factory_psy_dialog_2">
+		<text>気分が悪い。目が回るんだ。</text>
+	</string>
+	<string id="yan_soldier_koval_go_factory_psy_dialog_3">
+		<text>まったく、手のかかる奴だ！ここに来る途中でヘリから放り出しときゃよかった。座り込んでる暇はない。またミュータントが押し寄せるぞ！</text>
+	</string>
+	<string id="yan_soldier_koval_go_factory_psy_dialog_4">
+		<text>少しよくなった。もう行ける。</text>
+	</string>
+	<string id="yan_soldier_koval_go_factory_psy_dialog_5">
+		<text>よし。さっさと行くぞ！</text>
+	</string>
+	<string id="yan_soldier_vuslich_factory_final_dialog_0">
+		<text>ケガはないか、隊長？</text>
+	</string>
+	<string id="yan_soldier_vuslich_factory_final_dialog_1">
+		<text>大丈夫だ。そっちはどうだ？</text>
+	</string>
+	<string id="yan_soldier_vuslich_factory_final_dialog_2">
+		<text>みんな無事だ！コヴァリもなかなかやるじゃないか。ミュータントを撃ち倒してくれた。</text>
+	</string>
+	<string id="yan_soldier_vuslich_factory_final_dialog_3">
+		<text>あの役立たずも、少しは役に立ったか。野営地に戻るぞ。ここに突っ立ってても仕方ない。</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_0">
+		<text>早かったな！信号の強さからすると、うまくいったか？</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_1">
+		<text>ああ、ばっちりだ。これで任務は完了と見ていいな！</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_2">
+		<text>おめでとう！</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_3">
+		<text>待て。祝いは基地に帰ってからだ。負傷者はどうだ？</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_4">
+		<text>元気にしてるよ！ホッターブがざっと診た。命に別状はないが、医者に診せないとな。</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_5">
+		<text>脱走兵は？おとなしかったか？</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_6">
+		<text>すっかり縮こまってたよ！お前らがいない間、一言もしゃべらなかった。どうするつもりだ？</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_7">
+		<text>もう一度話してから決める。そういえば聞きそびれたが、ヴァシーリー・イワノヴィチを覚えてるか？</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_8">
+		<text>イワヌィチか？もちろんだ。忘れるわけがない。安らかに眠ってくれ。</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_9">
+		<text>どういう意味だ？</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_10">
+		<text>亡くなったんだよ。ゾーンを出て二週間も持たなかった。放射線障害だ。知ってると思ってたんだが。</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_11">
+		<text>まさか…</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_12">
+		<text>どうした？何で急に思い出したんだ？</text>
+	</string>
+	<string id="yan_soldier_sky_after_factory_final_dialog_13">
+		<text>いや、ちょっと気になってな。よし。帰る支度をしてくれ！</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_0">
+		<text>どうするか決まったか？一緒に連れていってくれるのか？頼む！</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_1">
+		<text>立派な科学者も、まっとうなストーカーも、死んでここで朽ち果てる。それでお前だけが俺たちと一緒に帰れるって？連れていく理由を一つでも言ってみろ。</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_2">
+		<text>こんなところに放っていかないでくれ！裁判でも牢屋でもいい。ここに残すのだけはやめてくれ！それよりひどいことはない。頼む！俺だって人間なんだ！</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_3_1">
+		<text>分かった。ただし戻ったら、お前がデューティーに引き渡されるよう、俺が責任を持つ。どうするかは連中に決めてもらう。</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_3_2">
+		<text>裁判だと？何を言ってる。ここはゾーンだ。お前を裁くのはゾーンだ。失せろ！お前は乗せない。</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_3_3">
+		<text>分かった、乗せてやる。ただし戻ったら、すぐ外の世界へ行ってもらう。これまでの悪事で終身刑になればいい。</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_3_4">
+		<text>お前は人間のクズだ。両手を頭の後ろに回せ！</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_4_1">
+		<text>それでいい。言うとおりにする。</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_4_2">
+		<text>いやだ、お願いだ、やめてくれ！</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_4_3">
+		<text>言うとおりにするから、ここに置いていくのだけはやめてくれ！</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_5_1">
+		<text>支度しろ。デューティーがお呼びだ！</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_5_2">
+		<text>失せろ。さもないと鉛玉をたっぷり食わせるぞ！</text>
+	</string>
+	<string id="yan_stalker_aver_final_dialog_5_3">
+		<text>泣き言は終わりだ。さっさと支度しろ。</text>
+	</string>
+</string_table>

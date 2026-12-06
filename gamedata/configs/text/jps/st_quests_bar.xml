@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="bar_duty_territory">
+		<text>デューティーの縄張り</text>
+	</string>
+	<string id="bar_duty_territory_start_name">
+		<text>地元の住人の信頼を得る</text>
+	</string>
+	<string id="bar_duty_territory_start_text">
+		<text>この辺りを自由に歩き回るには、まずバーの住人に信用してもらわないと。顔見知りが増えれば、割のいい仕事も回ってくるかもしれない。</text>
+	</string>
+	<string id="bar_duty_territory_final_name">
+		<text>プリチコ軍曹と話す</text>
+	</string>
+	<string id="bar_duty_territory_final_text">
+		<text>バーにはだいぶなじめたと思う。これならプリチコ軍曹も、デューティーの縄張りに通してくれるだろう。中でも何か仕事が見つかるかもしれない。</text>
+	</string>
+	<string id="bar_stalker_asshole_task">
+		<text>バンディットの企み</text>
+	</string>
+	<string id="bar_stalker_asshole_task_start_name">
+		<text>ストーカーたちとの待ち合わせに向かう</text>
+	</string>
+	<string id="bar_stalker_asshole_task_start_text">
+		<text>バーにいたストーカーに、ガーベジでバンディットに捕まった仲間を救い出してほしいと頼まれた。ほかの二人のストーカーに会って、襲撃の段取りを決めよう。</text>
+	</string>
+	<string id="bar_after_robbery">
+		<text>意識を取り戻して</text>
+	</string>
+	<string id="bar_after_robbery_start_name">
+		<text>状況の把握</text>
+	</string>
+	<string id="bar_after_robbery_start_text">
+		<text>撃たれたことはぼんやり覚えてる…気がついたらここにいた。ここがどこか調べないと。</text>
+	</string>
+	<string id="bar_after_robbery_talk_with_duty_name">
+		<text>デューティーの分隊員と話す</text>
+	</string>
+	<string id="bar_after_robbery_talk_with_duty_text">
+		<text>バーキープから、デューティーがバンディットから俺を助け出したと聞いた。あいつらと話して、何かしてやれることがあるか聞こう。</text>
+	</string>
+	<string id="bar_duty_help_present">
+		<text>珍しい頼み</text>
+	</string>
+	<string id="bar_duty_help_present_start_name">
+		<text>コルヴァロルに軍曹への贈り物を取りに行く</text>
+	</string>
+	<string id="bar_duty_help_present_start_text">
+		<text>リュベズノフ軍曹から、ガーベジにいる共通の知人のところへ行って、贈り物を受け取ってきてくれと頼まれた。</text>
+	</string>
+	<string id="bar_duty_help_present_final_name">
+		<text>軍曹に認識票とアーティファクトを届ける</text>
+	</string>
+	<string id="bar_duty_help_present_final_text">
+		<text>コルヴァロルは軍曹がなくした認識票に、アーティファクトまで添えてくれた。両方ともリュベズノフ軍曹に渡そう。</text>
+	</string>
+	<string id="bar_bandits_treasure_task">
+		<text>略奪品</text>
+	</string>
+	<string id="bar_bandits_treasure_task_start_name">
+		<text>バンディットの隠し場所へ行く</text>
+	</string>
+	<string id="bar_bandits_treasure_task_start_text">
+		<text>初めてバーに来た時、ガーベジのバンディットに殺されかけた。リュベズノフ軍曹が、そいつらの隠し場所の鍵をくれた。何か役に立つ物があるかもしれない。</text>
+	</string>
+	<string id="bar_bandits_treasure_task_second_name">
+		<text>バンディットの隠し場所を調べる</text>
+	</string>
+	<string id="bar_bandits_treasure_task_second_text">
+		<text>隠し場所のある部屋に入れた。役に立つ物がないか、よく調べてみよう。</text>
+	</string>
+	<string id="bar_after_robbery_box">
+		<text>私物</text>
+	</string>
+	<string id="bar_after_robbery_box_start_name">
+		<text>箱から持ち物を回収する</text>
+	</string>
+	<string id="bar_after_robbery_box_start_text">
+		<text>バーキープが、俺の持ち物を全部自分の部屋の箱に入れてくれた。取りに行こう。</text>
+	</string>
+	<string id="bar_mystical_dogs_task">
+		<text>バーへの道</text>
+	</string>
+	<string id="bar_mystical_dogs_task_start_name">
+		<text>救援要請に応える</text>
+	</string>
+	<string id="bar_mystical_dogs_task_start_text">
+		<text>バーの手前でストーカーたちが助けを求めている。あんな装備でどうやってここまで来たんだ？</text>
+	</string>
+	<string id="bar_mystical_dogs_task_kill_dogs_name">
+		<text>プサイドッグを片づける</text>
+	</string>
+	<string id="bar_mystical_dogs_task_kill_dogs_text">
+		<text>ストーカーの一団がプサイドッグの群れに阻まれて、バーまでたどり着けない。道を開こう。何より自分の安全のためだ。</text>
+	</string>
+	<string id="bar_prison_task">
+		<text>脱出</text>
+	</string>
+	<string id="bar_prison_task_start_name">
+		<text>出口を探す</text>
+	</string>
+	<string id="bar_prison_task_start_text">
+		<text>まさかバーで牢入りとは…急いでここから出る方法を探さないと。</text>
+	</string>
+	<string id="bar_prison_task_talk_with_koval_name">
+		<text>コヴァリと話す</text>
+	</string>
+	<string id="bar_prison_task_talk_with_koval_text">
+		<text>まさかここで会うとは！あいつのおかげで外に出られるかもしれない。</text>
+	</string>
+	<string id="bar_prison_task_follow_koval_name">
+		<text>コヴァリについていく</text>
+	</string>
+	<string id="bar_prison_task_follow_koval_text">
+		<text>窮地にコヴァリが助けに来た。ストーカーとして場数を踏んでいるという大佐の見立ては確かだった。今回はその経験に助けられた。</text>
+	</string>
+	<string id="bar_prison_task_projectors_off_name">
+		<text>デューティーの検問所の照明を切る</text>
+	</string>
+	<string id="bar_prison_task_projectors_off_text">
+		<text>巡回兵に見つからずに抜けるには、照明を落とすしかない。隣の建物にあるレバーを下げればいい。</text>
+	</string>
+	<string id="bar_prison_task_wait_duty_name">
+		<text>巡回兵から身を隠し、機を待つ</text>
+	</string>
+	<string id="bar_prison_task_wait_duty_text">
+		<text>検問所の照明を落とした。あとは巡回兵に見つからずに通り抜けられる時を待とう。</text>
+	</string>
+	<string id="bar_prison_task_sprint_to_military_name">
+		<text>デューティーの縄張りから脱出する</text>
+	</string>
+	<string id="bar_prison_task_sprint_to_military_text">
+		<text>デューティーの兵士に見つかった。一刻も早くここを抜ける。</text>
+	</string>
+	<string id="bar_prison_task_self_go_name">
+		<text>自力でバーから脱出する</text>
+	</string>
+	<string id="bar_prison_task_self_go_text">
+		<text>このクソみたいな状況を、今度は一人で切り抜けないと…</text>
+	</string>
+	<string id="bar_stalker_fireball_task">
+		<text>火遊び</text>
+	</string>
+	<string id="bar_stalker_fireball_task_kill_polters_name">
+		<text>炎を操るポルターガイストを倒す</text>
+	</string>
+	<string id="bar_stalker_fireball_task_kill_polters_text">
+		<text>バーのストーカー、ゲーナ・ホロウの仲間が、炎を操るポルターガイストに生きたまま焼かれた。軍事倉庫へ向かう道の近くへ行くなら、そいつらを片づけてほしいそうだ。</text>
+	</string>
+	<string id="bar_stalker_fireball_task_take_reward_name">
+		<text>報酬を受け取りに戻る</text>
+	</string>
+	<string id="bar_stalker_fireball_task_take_reward_text">
+		<text>炎を操るポルターガイストは、もうバーの住人を襲わない。ゲーナ・ホロウの所へ報酬をもらいに行こう。</text>
+	</string>
+	<string id="bar_drunk_stalker_task">
+		<text>酔っ払いの隠し場所</text>
+	</string>
+	<string id="bar_drunk_stalker_task_check_treasure_name">
+		<text>隠し場所へ行く</text>
+	</string>
+	<string id="bar_drunk_stalker_task_check_treasure_text">
+		<text>サーニャ・ボトルマンから、酔っ払いの隠し場所にはウォッカと珍しいアーティファクトが山ほどあると聞いた。運試しに、その場所を調べてみよう。</text>
+	</string>
+	<string id="bar_drunk_stalker_task_after_robbery_name">
+		<text>何があったか調べる</text>
+	</string>
+	<string id="bar_drunk_stalker_task_after_robbery_text">
+		<text>どうやら間抜けを狙った罠にかかったようだ…こんな簡単に身ぐるみをはがれるとは！そこにサーニャ・ボトルマンが現れた。いくつか聞きたいことがある。</text>
+	</string>
+	<string id="bar_drunk_stalker_task_final_name">
+		<text>サーニャ・ボトルマンをどうするか決める</text>
+	</string>
+	<string id="bar_drunk_stalker_task_final_text">
+		<text>サーニャ・ボトルマンは俺をだまして罠にかけたが、今は痛みでのたうち回って助けを求めている。回復キットを渡すか、あのクズをネズミの餌にしておくか？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_task">
+		<text>英雄か、処刑人か？</text>
+	</string>
+	<string id="bar_stalker_google_chrome_task_start_name">
+		<text>グースを捜す</text>
+	</string>
+	<string id="bar_stalker_google_chrome_task_start_text">
+		<text>グースを見つけて、アリーナに出るのを思いとどまらせないと。他に道があるはずだ。バーキープなら何か知っているだろう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_snake_info_name">
+		<text>クロームにコブラのことを聞く</text>
+	</string>
+	<string id="bar_stalker_google_chrome_snake_info_text">
+		<text>クロームがコブラをどう言おうが、知ったことか。あのクズはどうにかしないと！まず居場所を聞こう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_talk_snake_name">
+		<text>コブラと話す</text>
+	</string>
+	<string id="bar_stalker_google_chrome_talk_snake_text">
+		<text>用心しながらコブラと話をつけよう。すんなりいくとは思えない。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_follow_name">
+		<text>クロームについていく</text>
+	</string>
+	<string id="bar_stalker_google_chrome_follow_text">
+		<text>クロームはコブラを始末したがっている。ただ、話に引っかかるところがある。何のためにやるんだ？今はついていって、あとで考えよう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_arena_talk_name">
+		<text>アーニーと話す</text>
+	</string>
+	<string id="bar_stalker_google_chrome_arena_talk_text">
+		<text>いろいろあって、グースがアリーナに出ることを忘れてた。何があったのか、生きているのか確かめないと。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_read_note_name">
+		<text>グースの書き置きを読む</text>
+	</string>
+	<string id="bar_stalker_google_chrome_read_note_text">
+		<text>グースが死ぬ前に俺に書き置きを残した。何か詳しいことが分かるかもしれない。読んでみよう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_talk_after_read_name">
+		<text>クロームと話す</text>
+	</string>
+	<string id="bar_stalker_google_chrome_talk_after_read_text">
+		<text>どうやらクロームにだまされたらしい。コブラについての話はほとんどが嘘だった。だが何のために？本人に聞くしかない。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_take_items_name">
+		<text>コブラの隠れ家で自分の装備を取り戻す</text>
+	</string>
+	<string id="bar_stalker_google_chrome_take_items_text">
+		<text>冷や汗はかいたが、それほど悪い結果にはならなかった。クロームの話は本当らしいが、まだ全面的には信用できない。何か言ってないことがある。本人も言った通り、知らない奴をむやみに信じるもんじゃない。今は装備を取り戻して、コブラを追おう。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_to_garbage_name">
+		<text>クロームと合流する</text>
+	</string>
+	<string id="bar_stalker_google_chrome_to_garbage_text">
+		<text>バーの南の検問所の先でクロームと会う。コブラは本当に死ぬべき奴なのか？今は何ひとつ確信が持てない。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_attack_name">
+		<text>ストーカーたちを倒し、コブラと話せるか試す</text>
+	</string>
+	<string id="bar_stalker_google_chrome_attack_text">
+		<text>コブラの手下に用はないが、本人とは話したい。クロームとのいざこざをあいつはどう考えているのか知りたい。</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_name">
+		<text>クロームと話す</text>
+	</string>
+	<string id="bar_stalker_google_chrome_final_text">
+		<text>どうやら全部終わったらしい。クロームと話そう。</text>
+	</string>
+</string_table>

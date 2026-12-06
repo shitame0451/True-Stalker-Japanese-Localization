@@ -1,0 +1,510 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="st_save_esc_trader_take_job">
+		<text>最初の仕事</text>
+	</string>
+	<string id="st_save_esc_search_collector_arts">
+		<text>新たな探索</text>
+	</string>
+	<string id="st_save_esc_arts_for_trader">
+		<text>アーティファクト調達</text>
+	</string>
+	<string id="st_save_esc_fatalities_army">
+		<text>アノマリーの犠牲者</text>
+	</string>
+	<string id="st_save_esc_fanat_logovo_start">
+		<text>昔なじみ</text>
+	</string>
+	<string id="st_save_esc_logovo_take_dinamit">
+		<text>ミュータントの巣</text>
+	</string>
+	<string id="st_save_esc_actor_repair_ar">
+		<text>初めてのライフル</text>
+	</string>
+	<string id="st_save_esc_mechanic_night_polters">
+		<text>奇妙な光</text>
+	</string>
+	<string id="st_save_esc_trader_take_job_2">
+		<text>コルドンでの仕事</text>
+	</string>
+	<string id="st_save_esc_scientists_task">
+		<text>尾行</text>
+	</string>
+	<string id="st_save_second_esc_scientists_task">
+		<text>科学者の尾行</text>
+	</string>
+	<string id="st_save_esc_technic_inspect_object">
+		<text>奇妙な装置</text>
+	</string>
+	<string id="st_save_esc_defence_village">
+		<text>村への襲撃</text>
+	</string>
+	<string id="st_save_esc_technic_device_atp_task">
+		<text>スーツの調達</text>
+	</string>
+	<string id="st_save_esc_trader_fail_speak_jurok">
+		<text>頼れる親友</text>
+	</string>
+	<string id="st_save_esc_travel_task_provodnik">
+		<text>ガイドの仕事</text>
+	</string>
+	<string id="st_save_esc_travel_robbery_speak">
+		<text>強盗</text>
+	</string>
+	<string id="st_save_esc_travel_robbery_task">
+		<text>盗まれた荷物</text>
+	</string>
+	<string id="st_save_esc_go_to_garbage">
+		<text>未知への恐れ</text>
+	</string>
+	<string id="st_save_esc_find_the_missing_stalker">
+		<text>コルドンの熟練者たち</text>
+	</string>
+	<string id="st_save_esc_stalker_car_benzin_task">
+		<text>割のいい話</text>
+	</string>
+	<string id="st_save_esc_help_stalker_car">
+		<text>仲間の危機</text>
+	</string>
+	<string id="st_save_esc_task_for_trailer">
+		<text>行方不明のストーカー</text>
+	</string>
+	<string id="st_save_esc_task_for_trailer2">
+		<text>村に応援を求める</text>
+	</string>
+	<string id="st_save_esc_task_for_trailer3">
+		<text>フレッシュの群れを倒す</text>
+	</string>
+	<string id="st_save_gar_mishgan_attack_bandits">
+		<text>残りのバンディットを倒す</text>
+	</string>
+	<string id="st_save_gar_find_local_trader">
+		<text>ガーベジのトレーダー</text>
+	</string>
+	<string id="st_save_gar_inspect_level">
+		<text>周辺を調べる</text>
+	</string>
+	<string id="st_save_gar_spend_desertir">
+		<text>脱走兵</text>
+	</string>
+	<string id="st_save_gar_dyatlov_zastava_secret">
+		<text>ジャトロフの前哨基地の謎</text>
+	</string>
+	<string id="st_save_gar_duty_bandits_kill_task">
+		<text>デューティーへの協力</text>
+	</string>
+	<string id="st_save_gar_speak_gamzat_save">
+		<text>地元の医者</text>
+	</string>
+	<string id="st_save_gar_gamzat_task_hunt">
+		<text>危険な遠出</text>
+	</string>
+	<string id="st_save_gar_restore_health_task">
+		<text>負傷</text>
+	</string>
+	<string id="st_save_gar_task_for_stalker_messenger">
+		<text>魅力的な提案</text>
+	</string>
+	<string id="st_save_gar_to_meet_stalker_messenger">
+		<text>連絡役</text>
+	</string>
+	<string id="st_save_gar_known_stalker_messenger">
+		<text>死んだ連絡役</text>
+	</string>
+	<string id="st_save_gar_meet_stalkers_for_agroprom_case">
+		<text>暗証番号を求めて</text>
+	</string>
+	<string id="st_save_agr_agroprom_docs">
+		<text>鍵のかかったケース</text>
+	</string>
+	<string id="st_save_agr_diggers_take_weapons">
+		<text>銃</text>
+	</string>
+	<string id="st_save_agr_agroprom_docs_not_full">
+		<text>金庫の暗証番号</text>
+	</string>
+	<string id="st_save_agr_agroprom_docs_new_attempt">
+		<text>ケースの争奪戦</text>
+	</string>
+	<string id="st_save_go_to_darkvalley">
+		<text>ダークバレー</text>
+	</string>
+	<string id="st_save_val_monster_factory_quest">
+		<text>工場の怪異</text>
+	</string>
+	<string id="st_save_val_search_monster_quest">
+		<text>建物内の調査</text>
+	</string>
+	<string id="st_save_val_case_with_stones">
+		<text>石の入ったケース</text>
+	</string>
+	<string id="st_save_val_job_in_the_darkvalley">
+		<text>ダークバレーでの仕事</text>
+	</string>
+	<string id="st_save_val_labx18_inspect_level">
+		<text>地下偵察</text>
+	</string>
+	<string id="st_save_val_task_farm">
+		<text>作業班の仕事</text>
+	</string>
+	<string id="st_save_val_labx18_boom">
+		<text>隠し入口</text>
+	</string>
+	<string id="st_save_labx18_map_treasure">
+		<text>ストーカーの失踪</text>
+	</string>
+	<string id="st_save_labx18_task_code">
+		<text>暗証番号付きの扉</text>
+	</string>
+	<string id="st_save_esc_repair_nimble_rifle_1">
+		<text>特別なOTs-14 "Storm"</text>
+	</string>
+	<string id="st_save_esc_repair_nimble_rifle_2">
+		<text>ミハリチに頼まれた材料</text>
+	</string>
+	<string id="st_save_kat_primary_task">
+		<text>地下道</text>
+	</string>
+	<string id="st_save_val_treasure_task">
+		<text>フリーダムの隠し物</text>
+	</string>
+	<string id="st_save_start_speak_dolg">
+		<text>デューティーの前哨基地</text>
+	</string>
+	<string id="st_save_gar_case_final_task">
+		<text>帰還</text>
+	</string>
+	<string id="st_save_gar_stalker_medic_artefacts">
+		<text>怪物使い</text>
+	</string>
+	<string id="st_save_agru_diggers_robbery_search_weapon">
+		<text>囚われの身</text>
+	</string>
+	<string id="st_save_agr_stalker_help_sos_task">
+		<text>SOS信号</text>
+	</string>
+	<string id="st_save_agr_stalker_perch_task">
+		<text>危険な仕事</text>
+	</string>
+	<string id="st_save_agr_scientists_base_scientist_task_start">
+		<text>ドゥビニンに会う</text>
+	</string>
+	<string id="st_save_agr_soldier_post_task">
+		<text>腹を空かせた見張り</text>
+	</string>
+	<string id="st_save_agr_drunk_medic_search">
+		<text>酔っ払いの医者</text>
+	</string>
+	<string id="st_save_agr_scientific_job">
+		<text>科学研究</text>
+	</string>
+	<string id="st_save_agr_anomaly_scene_end">
+		<text>ストーカーを倒す</text>
+	</string>
+	<string id="st_save_agr_scientific_job_second">
+		<text>新天地</text>
+	</string>
+	<string id="st_save_gar_drunk_medic_start_task">
+		<text>新しい医者</text>
+	</string>
+	<string id="st_save_gar_drunk_medic_supplies_task">
+		<text>頼み事</text>
+	</string>
+	<string id="st_save_esc_village_new_meet">
+		<text>旧友たち</text>
+	</string>
+	<string id="st_save_esc_strange_things">
+		<text>奇妙な出来事</text>
+	</string>
+	<string id="st_save_nsp_scientific_job_place_scanners">
+		<text>アノマリー活動</text>
+	</string>
+	<string id="st_save_nsp_scientific_job_full">
+		<text>トランスミューテーション</text>
+	</string>
+	<string id="st_save_nsp_mysterious_death">
+		<text>謎の死</text>
+	</string>
+	<string id="st_save_nsp_village_gain_confidence">
+		<text>村のスキャナー</text>
+	</string>
+	<string id="st_save_nsp_suicide_stalker_treasure_task">
+		<text>カイトの戦利品</text>
+	</string>
+	<string id="st_save_nsp_scientific_job_generators">
+		<text>ジェネレーター</text>
+	</string>
+	<string id="st_save_nsp_polter_scaner_task">
+		<text>ポルターガイスト</text>
+	</string>
+	<string id="st_save_nsp_hunter_retrieve_scanner">
+		<text>狩猟</text>
+	</string>
+	<string id="st_save_nsp_hunter_retrieve_scanner_end">
+		<text>狩猟の終わり</text>
+	</string>
+	<string id="st_save_nsp_brawl_task">
+		<text>ひと騒動</text>
+	</string>
+	<string id="st_save_nsp_general_boar_task">
+		<text>シュトック将軍</text>
+	</string>
+	<string id="st_save_gar_start_bar_task">
+		<text>バー</text>
+	</string>
+	<string id="st_save_esc_jurok_drunk_task">
+		<text>相変わらず</text>
+	</string>
+	<string id="st_save_esc_technic_scientists_device_task">
+		<text>技術者の依頼</text>
+	</string>
+	<string id="st_save_esc_sweep_task">
+		<text>一掃</text>
+	</string>
+	<string id="st_save_agr_colonel_task">
+		<text>指揮官の呼び出し</text>
+	</string>
+	<string id="st_save_agr_before_sending">
+		<text>出発前</text>
+	</string>
+	<string id="st_save_nsp_musician_stalker_guitar_task">
+		<text>ノヴォシェペリチの音楽家</text>
+	</string>
+	<string id="st_save_yan_start_task">
+		<text>ヤンター湖</text>
+	</string>
+	<string id="st_save_yan_something_in_silence">
+		<text>静寂に潜むもの</text>
+	</string>
+	<string id="st_save_yan_someone_alive">
+		<text>生存者</text>
+	</string>
+	<string id="st_save_yan_missing_koval">
+		<text>失踪</text>
+	</string>
+	<string id="st_save_yan_collect_info">
+		<text>情報収集</text>
+	</string>
+	<string id="st_save_yan_labx16_task">
+		<text>突破口</text>
+	</string>
+	<string id="st_save_yan_labx16_second_task">
+		<text>罠の中</text>
+	</string>
+	<string id="st_save_yan_mysterious_stranger_task">
+		<text>謎の人物</text>
+	</string>
+	<string id="st_save_yan_source_of_interference">
+		<text>妨害の発生源</text>
+	</string>
+	<string id="st_save_yan_final_task">
+		<text>正義の使者</text>
+	</string>
+	<string id="st_save_bar_duty_territory">
+		<text>デューティーの縄張り</text>
+	</string>
+	<string id="st_save_bar_stalker_asshole_task">
+		<text>バンディットの巣窟</text>
+	</string>
+	<string id="st_save_bar_after_robbery">
+		<text>意識を取り戻して</text>
+	</string>
+	<string id="st_save_bar_duty_help_present">
+		<text>変わった頼み</text>
+	</string>
+	<string id="st_save_bar_bandits_treasure_task">
+		<text>略奪品</text>
+	</string>
+	<string id="st_save_bar_after_robbery_box">
+		<text>私物</text>
+	</string>
+	<string id="st_save_agr_after_yantar_task">
+		<text>目覚め</text>
+	</string>
+	<string id="st_save_agr_scientist_boss_info_task">
+		<text>上からの呼び出し</text>
+	</string>
+	<string id="st_save_agr_scientist_boss_search_task">
+		<text>行方不明の科学者</text>
+	</string>
+	<string id="st_save_val_bandits_base_passage_task">
+		<text>目的のために</text>
+	</string>
+	<string id="st_save_val_prison_task">
+		<text>バンディットの巣窟</text>
+	</string>
+	<string id="st_save_agr_tonnel_dogs_task">
+		<text>犬の襲撃</text>
+	</string>
+	<string id="st_save_esc_visit_trader_task">
+		<text>よそ者</text>
+	</string>
+	<string id="st_save_esc_first_actor_bridge_task">
+		<text>ストーカーの足取り</text>
+	</string>
+	<string id="st_save_esc_scientist_in_trouble_task">
+		<text>窮地の科学者</text>
+	</string>
+	<string id="st_save_gar_military_task">
+		<text>軍事倉庫へ</text>
+	</string>
+	<string id="st_save_bar_mystical_dogs_task">
+		<text>拠点の手前</text>
+	</string>
+	<string id="st_save_bar_prison_task_save">
+		<text>脱走</text>
+	</string>
+	<string id="st_save_second_bar_prison_task_save">
+		<text>見張り</text>
+	</string>
+	<string id="st_save_mil_search_unknowns_task">
+		<text>謎の人物たちを捜す</text>
+	</string>
+	<string id="st_save_mil_mercs_prison_task">
+		<text>捕虜の中の捕虜</text>
+	</string>
+	<string id="st_save_mkat_battle_task">
+		<text>バトルロイヤル</text>
+	</string>
+	<string id="st_save_mil_after_katakomb_task">
+		<text>大詰め</text>
+	</string>
+	<string id="st_save_mil_after_katakomb_trader_task">
+		<text>借りの清算</text>
+	</string>
+	<string id="st_save_mil_after_katakomb_trader_alternative_task">
+		<text>地元の商売人</text>
+	</string>
+	<string id="st_save_mil_after_katakomb_trader_sleep_task">
+		<text>休息</text>
+	</string>
+	<string id="st_save_mil_plan_interception_task">
+		<text>迎撃作戦</text>
+	</string>
+	<string id="st_save_mil_village_prisoner_task">
+		<text>地下の囚人</text>
+	</string>
+	<string id="st_save_mil_psy_helm_task">
+		<text>プサイヘルメット</text>
+	</string>
+	<string id="st_save_second_mil_psy_helm_task">
+		<text>部品の発見</text>
+	</string>
+	<string id="st_save_mil_heli_final_task">
+		<text>目標地点</text>
+	</string>
+	<string id="st_save_mil_helicopter_defence_task">
+		<text>援護</text>
+	</string>
+	<string id="st_save_mil_skylight_error_task">
+		<text>故障</text>
+	</string>
+	<string id="st_save_mlab_stalker_fate_task">
+		<text>ストーカーの運命</text>
+	</string>
+	<string id="st_save_mlab_trials_task">
+		<text>試練</text>
+	</string>
+	<string id="st_save_mlab_final_task">
+		<text>突破</text>
+	</string>
+	<string id="st_save_second_mlab_final_task">
+		<text>選択</text>
+	</string>
+	<string id="st_save_third_mlab_final_task">
+		<text>ドゥビニンに追いつく</text>
+	</string>
+	<string id="st_save_nsp_freedom_meet_task">
+		<text>フリーダムの部隊</text>
+	</string>
+	<string id="st_save_nsp_freedom_bandits_task">
+		<text>石油貯蔵所</text>
+	</string>
+	<string id="st_save_nsp_freedom_monster_task">
+		<text>大きな問題</text>
+	</string>
+	<string id="st_save_esc_composer_task">
+		<text>古参の面々</text>
+	</string>
+	<string id="st_save_esc_actor_provodnik_dialog_complete">
+		<text>ルーキーを村まで案内する</text>
+	</string>
+	<string id="st_save_esc_composer_task_wait_time">
+		<text>スムィシロフの指示を待つ</text>
+	</string>
+	<string id="st_save_gar_stalker_nimble_wait_order_task">
+		<text>特別注文</text>
+	</string>
+	<string id="st_save_esc_trader_notebook_task">
+		<text>ちょっとした仕事</text>
+	</string>
+	<string id="st_save_val_stalker_technic_task">
+		<text>無線愛好家</text>
+	</string>
+	<string id="st_save_esc_stalker_liar_task">
+		<text>珍しいアーティファクト</text>
+	</string>
+	<string id="st_save_esc_stalker_liar_task_art_good">
+		<text>アーティファクトの所在</text>
+	</string>
+	<string id="st_save_esc_stalker_liar_task_art_bad">
+		<text>ゴバーとの対立</text>
+	</string>
+	<string id="st_save_bar_stalker_fireball_task">
+		<text>火遊び</text>
+	</string>
+	<string id="st_save_bar_drunk_stalker_task">
+		<text>ブージーの隠し場所</text>
+	</string>
+	<string id="st_save_bar_drunk_stalker_task_second">
+		<text>状況の把握</text>
+	</string>
+	<string id="st_save_bar_stalker_google_chrome_task">
+		<text>英雄か処刑人か</text>
+	</string>
+	<string id="st_save_gar_stalker_google_chrome_task_attack_scene">
+		<text>コブラの部隊を倒す</text>
+	</string>
+	<string id="st_save_gar_stalker_medic_medic_final">
+		<text>ミュータントを撃退する</text>
+	</string>
+	<string id="st_save_yan_kill_xyecoc">
+		<text>ブーラーを倒す</text>
+	</string>
+	<string id="st_save_esc_stalker_technic_toolkit_task_save">
+		<text>ミハリチの手伝い</text>
+	</string>
+	<string id="st_save_val_monster_scene_kill_xyecoyc">
+		<text>怪物を倒す</text>
+	</string>
+	<string id="st_save_gar_scientist_in_trouble_scene_complete">
+		<text>コヴァリを救出する</text>
+	</string>
+	<string id="st_save_esc_composer_task_actor_check_corpses">
+		<text>死亡現場の調査</text>
+	</string>
+	<string id="st_save_val_composer_task_stalker_leader_see_actor">
+		<text>ヴィジアとの面会</text>
+	</string>
+	<string id="st_save_agr_composer_task_monsters_complete">
+		<text>防衛成功</text>
+	</string>
+	<string id="st_save_agr_composer_task_controller_part">
+		<text>測定</text>
+	</string>
+	<string id="st_save_esc_composer_task_trader_psy_blockade">
+		<text>シドロヴィッチの薬</text>
+	</string>
+	<string id="st_save_esc_composer_task_scientist_wait_actor">
+		<text>スムィシロフに報告</text>
+	</string>
+	<string id="st_save_esc_actor_stalker_sos_task">
+		<text>奇妙な信号</text>
+	</string>
+	<string id="st_save_agr_composer_task_final">
+		<text>クラスターが立ち去った</text>
+	</string>
+	<string id="st_save_labx18_polter_boss_death">
+		<text>ポルターガイストのリーダーを撃破</text>
+	</string>
+</string_table>

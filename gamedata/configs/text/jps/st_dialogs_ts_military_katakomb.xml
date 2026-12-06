@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="mkat_merc_leader_dialog_0">
+		<text>また会ったな？</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_1">
+		<text>もうお前しか残ってないのか？どうして俺を殺さなかった？</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_2">
+		<text>口にするのも不愉快だが、お前の力が要る。最後まで生き残れば生かして帰すなど、真っ赤な嘘だ。こういうゲームの噂は前にも聞いた。でたらめだと思っていたが、本当だったわけだ。ここから生きて出た者はいない。あの傭兵どもは大した数ではないが、全員片づけるには二人で本気を出す必要があるな。</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_3">
+		<text>それであとから俺を背中から撃つのか？都合がいいな！</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_4">
+		<text>いいか…逃がしてやる。追うのをやめて、上には「教授は目の前でボアに食われた」と報告しろ。そうすれば生きて帰れる。まだ追ってくるなら死ぬぞ。俺が保証する。</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_5">
+		<text>それで結局、お前たちは何者なんだ？</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_6">
+		<text>俺たちは善人さ。本当だとも！</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_7">
+		<text>善人はストーカーを橋から吊るしたりしない。</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_8">
+		<text>橋に吊るしたストーカーか…あれは俺たちに逆らおうとする者へのメッセージだ。実際に逆らった連中がどうなったかは、知っているだろう。俺だって望んでやったわけじゃない。殺しも、あんな残酷な吊るし方もな…だが、人間というのは愚かな羊だ。英雄でもないくせに英雄ぶりたがる。だからふさわしい居場所を教えてやった。墓の中だ。奴らにも選択の余地はあった…今のお前と同じようにな。そして、自分で選んだわけだ。さあ、ぐずぐずしてると二人ともこの地下道でくたばるぞ。</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_9">
+		<text>何か案があるのか？入り口は一つで、厳重に見張っているはずだ。</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_10">
+		<text>抜け穴に目をつけてある。どこぞの化け物が掘った穴だが、まるで俺たちのために掘ったみたいだ。そこから出てみよう。あとは手際次第。魔法なんか要らないさ。</text>
+	</string>
+	<string id="mkat_merc_leader_dialog_11">
+		<text>分かった、行こう。</text>
+	</string>
+</string_table>

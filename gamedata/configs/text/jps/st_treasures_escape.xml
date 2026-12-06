@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<string_table>
+	<string id="esc_treasure_1_name">
+		<text>間抜けの戦利品</text>
+	</string>
+	<string id="esc_treasure_1_descr">
+		<text>シドのところへ行く途中、この辺の間抜けがトンボみたいに跳ね回って戦利品を隠すのを見た。ちょっと見てみたい。屋根の下を探すといい。</text>
+	</string>
+	<string id="esc_treasure_2_name">
+		<text>村のそばの丸太</text>
+	</string>
+	<string id="esc_treasure_2_descr">
+		<text>まったく、やってられるか。トンネルでまた兵隊のクソ機関銃に押さえ込まれて、はいずって逃げる羽目になった。荷物が重すぎて丸太の中に隠した。暗くなったら取りに行く。</text>
+	</string>
+	<string id="esc_treasure_3_name">
+		<text>肩ひものないバックパック</text>
+	</string>
+	<string id="esc_treasure_3_descr">
+		<text>べろんべろんでバックパックを振り回してたら、肩ひもが切れて屋根に飛んでった。はしごを探そう。</text>
+	</string>
+	<string id="esc_treasure_4_name">
+		<text>UAZの中の金庫</text>
+	</string>
+	<string id="esc_treasure_4_descr">
+		<text>道路に停まった食パンみたいなUAZに、目立たない金庫がある。余った荷物を入れて後で取りに来る。</text>
+	</string>
+	<string id="esc_treasure_5_name">
+		<text>木の上の戦利品</text>
+	</string>
+	<string id="esc_treasure_5_descr">
+		<text>くそ、いい隠し場所を見つけたぞ。木の上だ。誰にも見つかるもんか。</text>
+	</string>
+	<string id="esc_treasure_6_name">
+		<text>車輪の下</text>
+	</string>
+	<string id="esc_treasure_6_descr">
+		<text>前に仲間とストーカーの身ぐるみをはいだら、PDAに隠し場所の座標があった。「車輪の下」だと。どういう意味だ？</text>
+	</string>
+	<string id="esc_treasure_7_name">
+		<text>製粉所のバックパック</text>
+	</string>
+	<string id="esc_treasure_7_descr">
+		<text>兵隊から逃げて製粉所に飛び込み、バックパックを隠した。兵隊はすぐそこまで来てる。逃げ切れそうにない。</text>
+	</string>
+	<string id="esc_treasure_8_name">
+		<text>目立たない花壇</text>
+	</string>
+	<string id="esc_treasure_8_descr">
+		<text>線路のそばで花壇を見つけて、荷物を全部押し込んだ。盗られる心配はない。兵隊の巡回が俺専用の見張りだ。</text>
+	</string>
+	<string id="esc_treasure_9_name">
+		<text>トンネル脇の茂み</text>
+	</string>
+	<string id="esc_treasure_9_descr">
+		<text>トンネルのそばに戦利品を置けそうな場所を見つけた。戻ったときに回収する。</text>
+	</string>
+	<string id="esc_treasure_10_name">
+		<text>電気を帯びたドラム缶</text>
+	</string>
+	<string id="esc_treasure_10_descr">
+		<text>なんで兵隊なんかに金を払わなきゃならないんだ？いつもどおりアノマリーを抜けよう。ついでに戦利品も隠しておく。</text>
+	</string>
+	<string id="esc_treasure_11_name">
+		<text>アノマリーの岩</text>
+	</string>
+	<string id="esc_treasure_11_descr">
+		<text>前にストーカーを始末したとき、隠し場所の座標を見つけた。中にはすげえアノマリーのジャケットがあった。アノマリーの岩にアノマリーのジャケットだ。ジャケットはもらって、ここには腹ごしらえ用に食料を少し残しておく。</text>
+	</string>
+	<string id="esc_treasure_12_name">
+		<text>ストーカーの墓</text>
+	</string>
+	<string id="esc_treasure_12_descr">
+		<text>亡くなった仲間のところに荷物を預けてきた。誰も手を出さないといいが。</text>
+	</string>
+	<string id="esc_treasure_13_name">
+		<text>検問所の奥</text>
+	</string>
+	<string id="esc_treasure_13_descr">
+		<text>ガーベジへ向かう途中の検問所に、戦利品を少し隠しておく。この重さじゃ、じきにバックパックがもたなくなる。</text>
+	</string>
+	<string id="esc_treasure_14_name">
+		<text>軍のスタッシュ</text>
+	</string>
+	<string id="esc_treasure_14_descr">
+		<text>巡回の兵隊に追い詰められたから、仕方なく始末した。死体から取ったものは、すぐそばに隠した。</text>
+	</string>
+	<string id="esc_treasure_15_name">
+		<text>切り株のスタッシュ</text>
+	</string>
+	<string id="esc_treasure_15_descr">
+		<text>切り株に荷物を入れた。目印は近くにある、放射線を出してるトラック。</text>
+	</string>
+	<string id="esc_treasure_16_name">
+		<text>放射線を出す地下室</text>
+	</string>
+	<string id="esc_treasure_16_descr">
+		<text>でかい箱を見つけた。たぶん2年前に死体を運んでたトラックのやつだ。誰がこの地下室に持ち込んだんだ？戦利品はその箱に隠した。少し放射線が出てるが、かえって盗られにくくていい。</text>
+	</string>
+	<string id="esc_treasure_17_name">
+		<text>茂みの中のパイプ</text>
+	</string>
+	<string id="esc_treasure_17_descr">
+		<text>金属のパイプを見つけた。余った荷物を少し入れておける。</text>
+	</string>
+	<string id="esc_treasure_18_name">
+		<text>配電盤のスタッシュ</text>
+	</string>
+	<string id="esc_treasure_18_descr">
+		<text>ルーキーがそこの配電盤に荷物を隠すのを見た。何が入ってるか見てみよう。</text>
+	</string>
+	<string id="esc_treasure_19_name">
+		<text>水中のハッチ</text>
+	</string>
+	<string id="esc_treasure_19_descr">
+		<text>この辺の汚染された場所で、水の下に埋まってるハッチを見つけた。誰のために、何のために埋めたんだか。戦利品はここに隠す。誰にも見つかりっこない。</text>
+	</string>
+	<string id="esc_treasure_20_name">
+		<text>道端の切り株</text>
+	</string>
+	<string id="esc_treasure_20_descr">
+		<text>ストーカーの死体を見つけた。戦利品を持ってたうえに、隠し場所もあるらしい。そのうち見に行く。</text>
+	</string>
+	<string id="esc_treasure_21_name">
+		<text>トレーラーのスタッシュ</text>
+	</string>
+	<string id="esc_treasure_21_descr">
+		<text>別に仲間の物をくすねるようなやつじゃないが、みんなの装備の余りはトレーラーに隠しておく。</text>
+	</string>
+	<string id="esc_treasure_22_name">
+		<text>悪臭のするガレージ</text>
+	</string>
+	<string id="esc_treasure_22_descr">
+		<text>ひどい臭いだ。兵隊の死体が腐ってやがる。まあいい、これなら誰も近寄らねえ。戦利品は臭いの元のそばに隠しとく。</text>
+	</string>
+	<string id="esc_treasure_23_name">
+		<text>ダークバレーへのトンネル</text>
+	</string>
+	<string id="esc_treasure_23_descr">
+		<text>トンネルでアーティファクトを探すあいだ、バックパックは茂みに置いておく。身軽な方がいい。</text>
+	</string>
+	<string id="esc_treasure_24_name">
+		<text>ボスの墓</text>
+	</string>
+	<string id="esc_treasure_24_descr">
+		<text>ボスの墓に戦利品を隠した。盗むやつがいたら、墓から起き上がってぶっ飛ばしてくれるさ。へへっ。</text>
+	</string>
+	<string id="esc_treasure_25_name">
+		<text>一本きりの十字架</text>
+	</string>
+	<string id="esc_treasure_25_descr">
+		<text>ぽつんとあるストーカーの墓を見つけた。戦利品を少し隠しておいた。誰もこんな場所に来ないだろう。</text>
+	</string>
+	<string id="esc_treasure_26_name">
+		<text>目立たない丸太</text>
+	</string>
+	<string id="esc_treasure_26_descr">
+		<text>製粉所のそば、タンクがあるところの丸太に余った戦利品を隠した。</text>
+	</string>
+	<string id="esc_treasure_27_name">
+		<text>木の上</text>
+	</string>
+	<string id="esc_treasure_27_descr">
+		<text>バックパックを木の上に放り上げた。俺でもたどり着くのに苦労する場所だ。他のやつならなおさらだ。</text>
+	</string>
+	<string id="esc_treasure_28_name">
+		<text>貨車の下</text>
+	</string>
+	<string id="esc_treasure_28_descr">
+		<text>全部は持っていけない。貨車の下に隠し場所を作ろう。</text>
+	</string>
+	<string id="esc_quest_treasure_1_name">
+		<text>KAMAZの運転席</text>
+	</string>
+	<string id="esc_quest_treasure_1_descr">
+		<text>KAMAZの運転席の隠し場所に、なかなかいい戦利品がある。</text>
+	</string>
+	<string id="esc_quest_treasure_2_name">
+		<text>二両の貨車</text>
+	</string>
+	<string id="esc_quest_treasure_2_descr">
+		<text>近くに貨車が二両ある。どちらか一方に荷物が隠してある。</text>
+	</string>
+	<string id="esc_quest_treasure_3_name">
+		<text>車両基地のバックパック</text>
+	</string>
+	<string id="esc_quest_treasure_3_descr">
+		<text>車両基地には見つけにくい隠し場所がある。中身も悪くない。</text>
+	</string>
+	<string id="esc_quest_treasure_4_name">
+		<text>農場の金庫</text>
+	</string>
+	<string id="esc_quest_treasure_4_descr">
+		<text>コルドンの大きな金庫に、なかなかいいお宝が隠してある。</text>
+	</string>
+	<string id="esc_quest_treasure_5_name">
+		<text>灼熱</text>
+	</string>
+	<string id="esc_quest_treasure_5_descr">
+		<text>ここに隠し場所がある。アノマリーの中だが、わざわざ入り込むだけの価値はある。</text>
+	</string>
+	<string id="esc_quest_treasure_6_name">
+		<text>橋の下</text>
+	</string>
+	<string id="esc_quest_treasure_6_descr">
+		<text>兵隊の鼻先に隠し場所がある。見つけるのは難しい。</text>
+	</string>
+</string_table>
